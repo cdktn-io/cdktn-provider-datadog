@@ -4,7 +4,7 @@
 
 ### IntegrationGcpSts <a name="IntegrationGcpSts" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts datadog_integration_gcp_sts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer"></a>
 
@@ -34,6 +34,7 @@ integrationGcpSts.IntegrationGcpSts(
   is_security_command_center_enabled: bool | IResolvable = None,
   metric_namespace_configs: IResolvable | typing.List[IntegrationGcpStsMetricNamespaceConfigs] = None,
   monitored_resource_configs: IResolvable | typing.List[IntegrationGcpStsMonitoredResourceConfigs] = None,
+  project_filter_configs: IResolvable | typing.List[IntegrationGcpStsProjectFilterConfigs] = None,
   region_filter_configs: typing.List[str] = None,
   resource_collection_enabled: bool | IResolvable = None
 )
@@ -63,6 +64,7 @@ integrationGcpSts.IntegrationGcpSts(
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.isSecurityCommandCenterEnabled">is_security_command_center_enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | When enabled, Datadog will attempt to collect Security Command Center Findings. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.metricNamespaceConfigs">metric_namespace_configs</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs">IntegrationGcpStsMetricNamespaceConfigs</a>]</code> | Configurations for GCP metric namespaces. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.monitoredResourceConfigs">monitored_resource_configs</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs">IntegrationGcpStsMonitoredResourceConfigs</a>]</code> | Configurations for GCP monitored resources. Only monitored resources that apply to specified filters are imported into Datadog. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.projectFilterConfigs">project_filter_configs</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]</code> | Configurations that limit which GCP projects Datadog monitors, out of the projects this service account can access. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.regionFilterConfigs">region_filter_configs</a></code> | <code>typing.List[str]</code> | Configurations for GCP location filtering, such as region, multi-region, or zone. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.resourceCollectionEnabled">resource_collection_enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | When enabled, Datadog scans for all project-level resources in your GCP environment. |
 
@@ -134,7 +136,7 @@ Must be unique amongst siblings in the same scope
 
 Your service account email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#client_email IntegrationGcpSts#client_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#client_email IntegrationGcpSts#client_email}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Tags to be associated with GCP metrics and service checks from your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#account_tags IntegrationGcpSts#account_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#account_tags IntegrationGcpSts#account_tags}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Silence monitors for expected GCE instance shutdowns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#automute IntegrationGcpSts#automute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#automute IntegrationGcpSts#automute}
 
 ---
 
@@ -166,7 +168,7 @@ List of filters to limit the Cloud Run revisions that are pulled into Datadog by
 
 Only Cloud Run revision resources that apply to specified filters are imported into Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#cloud_run_revision_filters IntegrationGcpSts#cloud_run_revision_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#cloud_run_revision_filters IntegrationGcpSts#cloud_run_revision_filters}
 
 ---
 
@@ -178,7 +180,7 @@ List of filters to limit the VM instances that are pulled into Datadog by using 
 
 Only VM instance resources that apply to specified filters are imported into Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#host_filters IntegrationGcpSts#host_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#host_filters IntegrationGcpSts#host_filters}
 
 ---
 
@@ -188,9 +190,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether Datadog collects cloud security posture management resources from your GCP project.
 
-If enabled, requires `resource_collection_enabled` to also be enabled.
+If enabled, requires `resource_collection_enabled` or `is_org_folder_resource_collection_enabled` to also be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_cspm_enabled IntegrationGcpSts#is_cspm_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_cspm_enabled IntegrationGcpSts#is_cspm_enabled}
 
 ---
 
@@ -200,7 +202,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When enabled, Datadog collects metrics where location is explicitly stated as 'global' or where location information cannot be deduced from GCP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_global_location_enabled IntegrationGcpSts#is_global_location_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_global_location_enabled IntegrationGcpSts#is_global_location_enabled}
 
 ---
 
@@ -210,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When enabled, Datadog scans for organization and folder-level resources under the organization the Service Account lives in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_org_folder_resource_collection_enabled IntegrationGcpSts#is_org_folder_resource_collection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_org_folder_resource_collection_enabled IntegrationGcpSts#is_org_folder_resource_collection_enabled}
 
 ---
 
@@ -220,7 +222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When enabled, Datadog includes the `X-Goog-User-Project` header to attribute Google Cloud billing and quota usage to the monitored project instead of the default service account project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_per_project_quota_enabled IntegrationGcpSts#is_per_project_quota_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_per_project_quota_enabled IntegrationGcpSts#is_per_project_quota_enabled}
 
 ---
 
@@ -230,7 +232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When enabled, Datadog scans for all resource change data in your Google Cloud environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_resource_change_collection_enabled IntegrationGcpSts#is_resource_change_collection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_resource_change_collection_enabled IntegrationGcpSts#is_resource_change_collection_enabled}
 
 ---
 
@@ -242,7 +244,7 @@ When enabled, Datadog will attempt to collect Security Command Center Findings.
 
 Note: This requires additional permissions on the service account. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_security_command_center_enabled IntegrationGcpSts#is_security_command_center_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_security_command_center_enabled IntegrationGcpSts#is_security_command_center_enabled}
 
 ---
 
@@ -252,7 +254,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Configurations for GCP metric namespaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#metric_namespace_configs IntegrationGcpSts#metric_namespace_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#metric_namespace_configs IntegrationGcpSts#metric_namespace_configs}
 
 ---
 
@@ -262,7 +264,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Configurations for GCP monitored resources. Only monitored resources that apply to specified filters are imported into Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#monitored_resource_configs IntegrationGcpSts#monitored_resource_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#monitored_resource_configs IntegrationGcpSts#monitored_resource_configs}
+
+---
+
+##### `project_filter_configs`<sup>Optional</sup> <a name="project_filter_configs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.Initializer.parameter.projectFilterConfigs"></a>
+
+- *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]
+
+Configurations that limit which GCP projects Datadog monitors, out of the projects this service account can access.
+
+Each `type` (`project_id` or `project_label`) can have at most one configuration. `filters` support the `*` and `?` wildcards, and a leading `!` makes a filter an exclusion. For `project_label`, each filter is a label in the form `key:value`. A project is monitored only if it passes the filters of every configured type. By default, Datadog monitors every project the service account can access. Omit this field to keep the current filters, or set it to `[]` to remove them.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#project_filter_configs IntegrationGcpSts#project_filter_configs}
 
 ---
 
@@ -274,7 +288,7 @@ Configurations for GCP location filtering, such as region, multi-region, or zone
 
 Only monitored resources that match the specified regions are imported into Datadog. By default, Datadog collects from all locations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#region_filter_configs IntegrationGcpSts#region_filter_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#region_filter_configs IntegrationGcpSts#region_filter_configs}
 
 ---
 
@@ -284,7 +298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When enabled, Datadog scans for all project-level resources in your GCP environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#resource_collection_enabled IntegrationGcpSts#resource_collection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#resource_collection_enabled IntegrationGcpSts#resource_collection_enabled}
 
 ---
 
@@ -318,6 +332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.moveToId">move_to_id</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.putMetricNamespaceConfigs">put_metric_namespace_configs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.putMonitoredResourceConfigs">put_monitored_resource_configs</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.putProjectFilterConfigs">put_project_filter_configs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetAccountTags">reset_account_tags</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetAutomute">reset_automute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetCloudRunRevisionFilters">reset_cloud_run_revision_filters</a></code> | *No description.* |
@@ -330,6 +345,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetIsSecurityCommandCenterEnabled">reset_is_security_command_center_enabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetMetricNamespaceConfigs">reset_metric_namespace_configs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetMonitoredResourceConfigs">reset_monitored_resource_configs</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetProjectFilterConfigs">reset_project_filter_configs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetRegionFilterConfigs">reset_region_filter_configs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetResourceCollectionEnabled">reset_resource_collection_enabled</a></code> | *No description.* |
 
@@ -711,6 +727,20 @@ def put_monitored_resource_configs(
 
 ---
 
+##### `put_project_filter_configs` <a name="put_project_filter_configs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.putProjectFilterConfigs"></a>
+
+```python
+def put_project_filter_configs(
+  value: IResolvable | typing.List[IntegrationGcpStsProjectFilterConfigs]
+) -> None
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.putProjectFilterConfigs.parameter.value"></a>
+
+- *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]
+
+---
+
 ##### `reset_account_tags` <a name="reset_account_tags" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetAccountTags"></a>
 
 ```python
@@ -781,6 +811,12 @@ def reset_metric_namespace_configs() -> None
 
 ```python
 def reset_monitored_resource_configs() -> None
+```
+
+##### `reset_project_filter_configs` <a name="reset_project_filter_configs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetProjectFilterConfigs"></a>
+
+```python
+def reset_project_filter_configs() -> None
 ```
 
 ##### `reset_region_filter_configs` <a name="reset_region_filter_configs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.resetRegionFilterConfigs"></a>
@@ -909,7 +945,7 @@ The construct id used in the generated config for the IntegrationGcpSts to impor
 
 The id of the existing IntegrationGcpSts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,6 +979,7 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.metricNamespaceConfigs">metric_namespace_configs</a></code> | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigsList">IntegrationGcpStsMetricNamespaceConfigsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.monitoredResourceConfigs">monitored_resource_configs</a></code> | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigsList">IntegrationGcpStsMonitoredResourceConfigsList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.projectFilterConfigs">project_filter_configs</a></code> | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList">IntegrationGcpStsProjectFilterConfigsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.accountTagsInput">account_tags_input</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.automuteInput">automute_input</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.clientEmailInput">client_email_input</a></code> | <code>str</code> | *No description.* |
@@ -956,6 +993,7 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.isSecurityCommandCenterEnabledInput">is_security_command_center_enabled_input</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.metricNamespaceConfigsInput">metric_namespace_configs_input</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs">IntegrationGcpStsMetricNamespaceConfigs</a>]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.monitoredResourceConfigsInput">monitored_resource_configs_input</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs">IntegrationGcpStsMonitoredResourceConfigs</a>]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.projectFilterConfigsInput">project_filter_configs_input</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.regionFilterConfigsInput">region_filter_configs_input</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.resourceCollectionEnabledInput">resource_collection_enabled_input</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.accountTags">account_tags</a></code> | <code>typing.List[str]</code> | *No description.* |
@@ -1156,6 +1194,16 @@ monitored_resource_configs: IntegrationGcpStsMonitoredResourceConfigsList
 
 ---
 
+##### `project_filter_configs`<sup>Required</sup> <a name="project_filter_configs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.projectFilterConfigs"></a>
+
+```python
+project_filter_configs: IntegrationGcpStsProjectFilterConfigsList
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList">IntegrationGcpStsProjectFilterConfigsList</a>
+
+---
+
 ##### `account_tags_input`<sup>Optional</sup> <a name="account_tags_input" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.accountTagsInput"></a>
 
 ```python
@@ -1283,6 +1331,16 @@ monitored_resource_configs_input: IResolvable | typing.List[IntegrationGcpStsMon
 ```
 
 - *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs">IntegrationGcpStsMonitoredResourceConfigs</a>]
+
+---
+
+##### `project_filter_configs_input`<sup>Optional</sup> <a name="project_filter_configs_input" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpSts.property.projectFilterConfigsInput"></a>
+
+```python
+project_filter_configs_input: IResolvable | typing.List[IntegrationGcpStsProjectFilterConfigs]
+```
+
+- *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]
 
 ---
 
@@ -1484,6 +1542,7 @@ integrationGcpSts.IntegrationGcpStsConfig(
   is_security_command_center_enabled: bool | IResolvable = None,
   metric_namespace_configs: IResolvable | typing.List[IntegrationGcpStsMetricNamespaceConfigs] = None,
   monitored_resource_configs: IResolvable | typing.List[IntegrationGcpStsMonitoredResourceConfigs] = None,
+  project_filter_configs: IResolvable | typing.List[IntegrationGcpStsProjectFilterConfigs] = None,
   region_filter_configs: typing.List[str] = None,
   resource_collection_enabled: bool | IResolvable = None
 )
@@ -1513,6 +1572,7 @@ integrationGcpSts.IntegrationGcpStsConfig(
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.isSecurityCommandCenterEnabled">is_security_command_center_enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | When enabled, Datadog will attempt to collect Security Command Center Findings. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.metricNamespaceConfigs">metric_namespace_configs</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs">IntegrationGcpStsMetricNamespaceConfigs</a>]</code> | Configurations for GCP metric namespaces. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.monitoredResourceConfigs">monitored_resource_configs</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs">IntegrationGcpStsMonitoredResourceConfigs</a>]</code> | Configurations for GCP monitored resources. Only monitored resources that apply to specified filters are imported into Datadog. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.projectFilterConfigs">project_filter_configs</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]</code> | Configurations that limit which GCP projects Datadog monitors, out of the projects this service account can access. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.regionFilterConfigs">region_filter_configs</a></code> | <code>typing.List[str]</code> | Configurations for GCP location filtering, such as region, multi-region, or zone. |
 | <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.resourceCollectionEnabled">resource_collection_enabled</a></code> | <code>bool \| cdktn.IResolvable</code> | When enabled, Datadog scans for all project-level resources in your GCP environment. |
 
@@ -1598,7 +1658,7 @@ client_email: str
 
 Your service account email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#client_email IntegrationGcpSts#client_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#client_email IntegrationGcpSts#client_email}
 
 ---
 
@@ -1612,7 +1672,7 @@ account_tags: typing.List[str]
 
 Tags to be associated with GCP metrics and service checks from your account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#account_tags IntegrationGcpSts#account_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#account_tags IntegrationGcpSts#account_tags}
 
 ---
 
@@ -1626,7 +1686,7 @@ automute: bool | IResolvable
 
 Silence monitors for expected GCE instance shutdowns.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#automute IntegrationGcpSts#automute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#automute IntegrationGcpSts#automute}
 
 ---
 
@@ -1642,7 +1702,7 @@ List of filters to limit the Cloud Run revisions that are pulled into Datadog by
 
 Only Cloud Run revision resources that apply to specified filters are imported into Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#cloud_run_revision_filters IntegrationGcpSts#cloud_run_revision_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#cloud_run_revision_filters IntegrationGcpSts#cloud_run_revision_filters}
 
 ---
 
@@ -1658,7 +1718,7 @@ List of filters to limit the VM instances that are pulled into Datadog by using 
 
 Only VM instance resources that apply to specified filters are imported into Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#host_filters IntegrationGcpSts#host_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#host_filters IntegrationGcpSts#host_filters}
 
 ---
 
@@ -1672,9 +1732,9 @@ is_cspm_enabled: bool | IResolvable
 
 Whether Datadog collects cloud security posture management resources from your GCP project.
 
-If enabled, requires `resource_collection_enabled` to also be enabled.
+If enabled, requires `resource_collection_enabled` or `is_org_folder_resource_collection_enabled` to also be enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_cspm_enabled IntegrationGcpSts#is_cspm_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_cspm_enabled IntegrationGcpSts#is_cspm_enabled}
 
 ---
 
@@ -1688,7 +1748,7 @@ is_global_location_enabled: bool | IResolvable
 
 When enabled, Datadog collects metrics where location is explicitly stated as 'global' or where location information cannot be deduced from GCP.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_global_location_enabled IntegrationGcpSts#is_global_location_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_global_location_enabled IntegrationGcpSts#is_global_location_enabled}
 
 ---
 
@@ -1702,7 +1762,7 @@ is_org_folder_resource_collection_enabled: bool | IResolvable
 
 When enabled, Datadog scans for organization and folder-level resources under the organization the Service Account lives in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_org_folder_resource_collection_enabled IntegrationGcpSts#is_org_folder_resource_collection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_org_folder_resource_collection_enabled IntegrationGcpSts#is_org_folder_resource_collection_enabled}
 
 ---
 
@@ -1716,7 +1776,7 @@ is_per_project_quota_enabled: bool | IResolvable
 
 When enabled, Datadog includes the `X-Goog-User-Project` header to attribute Google Cloud billing and quota usage to the monitored project instead of the default service account project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_per_project_quota_enabled IntegrationGcpSts#is_per_project_quota_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_per_project_quota_enabled IntegrationGcpSts#is_per_project_quota_enabled}
 
 ---
 
@@ -1730,7 +1790,7 @@ is_resource_change_collection_enabled: bool | IResolvable
 
 When enabled, Datadog scans for all resource change data in your Google Cloud environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_resource_change_collection_enabled IntegrationGcpSts#is_resource_change_collection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_resource_change_collection_enabled IntegrationGcpSts#is_resource_change_collection_enabled}
 
 ---
 
@@ -1746,7 +1806,7 @@ When enabled, Datadog will attempt to collect Security Command Center Findings.
 
 Note: This requires additional permissions on the service account. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#is_security_command_center_enabled IntegrationGcpSts#is_security_command_center_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#is_security_command_center_enabled IntegrationGcpSts#is_security_command_center_enabled}
 
 ---
 
@@ -1760,7 +1820,7 @@ metric_namespace_configs: IResolvable | typing.List[IntegrationGcpStsMetricNames
 
 Configurations for GCP metric namespaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#metric_namespace_configs IntegrationGcpSts#metric_namespace_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#metric_namespace_configs IntegrationGcpSts#metric_namespace_configs}
 
 ---
 
@@ -1774,7 +1834,23 @@ monitored_resource_configs: IResolvable | typing.List[IntegrationGcpStsMonitored
 
 Configurations for GCP monitored resources. Only monitored resources that apply to specified filters are imported into Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#monitored_resource_configs IntegrationGcpSts#monitored_resource_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#monitored_resource_configs IntegrationGcpSts#monitored_resource_configs}
+
+---
+
+##### `project_filter_configs`<sup>Optional</sup> <a name="project_filter_configs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsConfig.property.projectFilterConfigs"></a>
+
+```python
+project_filter_configs: IResolvable | typing.List[IntegrationGcpStsProjectFilterConfigs]
+```
+
+- *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]
+
+Configurations that limit which GCP projects Datadog monitors, out of the projects this service account can access.
+
+Each `type` (`project_id` or `project_label`) can have at most one configuration. `filters` support the `*` and `?` wildcards, and a leading `!` makes a filter an exclusion. For `project_label`, each filter is a label in the form `key:value`. A project is monitored only if it passes the filters of every configured type. By default, Datadog monitors every project the service account can access. Omit this field to keep the current filters, or set it to `[]` to remove them.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#project_filter_configs IntegrationGcpSts#project_filter_configs}
 
 ---
 
@@ -1790,7 +1866,7 @@ Configurations for GCP location filtering, such as region, multi-region, or zone
 
 Only monitored resources that match the specified regions are imported into Datadog. By default, Datadog collects from all locations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#region_filter_configs IntegrationGcpSts#region_filter_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#region_filter_configs IntegrationGcpSts#region_filter_configs}
 
 ---
 
@@ -1804,7 +1880,7 @@ resource_collection_enabled: bool | IResolvable
 
 When enabled, Datadog scans for all project-level resources in your GCP environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#resource_collection_enabled IntegrationGcpSts#resource_collection_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#resource_collection_enabled IntegrationGcpSts#resource_collection_enabled}
 
 ---
 
@@ -1826,9 +1902,9 @@ integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs.property.disabled">disabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#disabled IntegrationGcpSts#disabled}. |
-| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs.property.filters">filters</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}. |
-| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#id IntegrationGcpSts#id}. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs.property.disabled">disabled</a></code> | <code>bool \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#disabled IntegrationGcpSts#disabled}. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs.property.filters">filters</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMetricNamespaceConfigs.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#id IntegrationGcpSts#id}. |
 
 ---
 
@@ -1840,7 +1916,7 @@ disabled: bool | IResolvable
 
 - *Type:* bool | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#disabled IntegrationGcpSts#disabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#disabled IntegrationGcpSts#disabled}.
 
 ---
 
@@ -1852,7 +1928,7 @@ filters: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}.
 
 ---
 
@@ -1864,7 +1940,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#id IntegrationGcpSts#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#id IntegrationGcpSts#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1888,8 +1964,8 @@ integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs.property.filters">filters</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}. |
-| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#type IntegrationGcpSts#type}. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs.property.filters">filters</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#type IntegrationGcpSts#type}. |
 
 ---
 
@@ -1901,7 +1977,7 @@ filters: typing.List[str]
 
 - *Type:* typing.List[str]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}.
 
 ---
 
@@ -1913,7 +1989,53 @@ type: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_gcp_sts#type IntegrationGcpSts#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#type IntegrationGcpSts#type}.
+
+---
+
+### IntegrationGcpStsProjectFilterConfigs <a name="IntegrationGcpStsProjectFilterConfigs" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs.Initializer"></a>
+
+```python
+from cdktn_provider_datadog import integration_gcp_sts
+
+integrationGcpSts.IntegrationGcpStsProjectFilterConfigs(
+  filters: typing.List[str] = None,
+  type: str = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs.property.filters">filters</a></code> | <code>typing.List[str]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs.property.type">type</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#type IntegrationGcpSts#type}. |
+
+---
+
+##### `filters`<sup>Optional</sup> <a name="filters" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs.property.filters"></a>
+
+```python
+filters: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#filters IntegrationGcpSts#filters}.
+
+---
+
+##### `type`<sup>Optional</sup> <a name="type" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs.property.type"></a>
+
+```python
+type: str
+```
+
+- *Type:* str
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_gcp_sts#type IntegrationGcpSts#type}.
 
 ---
 
@@ -2988,6 +3110,528 @@ internal_value: IResolvable | IntegrationGcpStsMonitoredResourceConfigs
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsMonitoredResourceConfigs">IntegrationGcpStsMonitoredResourceConfigs</a>
+
+---
+
+
+### IntegrationGcpStsProjectFilterConfigsList <a name="IntegrationGcpStsProjectFilterConfigsList" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer"></a>
+
+```python
+from cdktn_provider_datadog import integration_gcp_sts
+
+integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str,
+  wraps_set: bool
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer.parameter.wrapsSet">wraps_set</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wraps_set`<sup>Required</sup> <a name="wraps_set" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.allWithMapKey">all_with_map_key</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.get">get</a></code> | *No description.* |
+
+---
+
+##### `all_with_map_key` <a name="all_with_map_key" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.allWithMapKey"></a>
+
+```python
+def all_with_map_key(
+  map_key_attribute_name: str
+) -> DynamicListTerraformIterator
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `map_key_attribute_name`<sup>Required</sup> <a name="map_key_attribute_name" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* str
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.get"></a>
+
+```python
+def get(
+  index: typing.Union[int, float]
+) -> IntegrationGcpStsProjectFilterConfigsOutputReference
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.get.parameter.index"></a>
+
+- *Type:* typing.Union[int, float]
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]</code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsList.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | typing.List[IntegrationGcpStsProjectFilterConfigs]
+```
+
+- *Type:* cdktn.IResolvable | typing.List[<a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>]
+
+---
+
+
+### IntegrationGcpStsProjectFilterConfigsOutputReference <a name="IntegrationGcpStsProjectFilterConfigsOutputReference" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_datadog import integration_gcp_sts
+
+integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str,
+  complex_object_index: typing.Union[int, float],
+  complex_object_is_from_set: bool
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.complexObjectIndex">complex_object_index</a></code> | <code>typing.Union[int, float]</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.complexObjectIsFromSet">complex_object_is_from_set</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complex_object_index`<sup>Required</sup> <a name="complex_object_index" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* typing.Union[int, float]
+
+the index of this item in the list.
+
+---
+
+##### `complex_object_is_from_set`<sup>Required</sup> <a name="complex_object_is_from_set" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resetFilters">reset_filters</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resetType">reset_type</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `reset_filters` <a name="reset_filters" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resetFilters"></a>
+
+```python
+def reset_filters() -> None
+```
+
+##### `reset_type` <a name="reset_type" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.resetType"></a>
+
+```python
+def reset_type() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.filtersInput">filters_input</a></code> | <code>typing.List[str]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.typeInput">type_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.filters">filters</a></code> | <code>typing.List[str]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.type">type</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `filters_input`<sup>Optional</sup> <a name="filters_input" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.filtersInput"></a>
+
+```python
+filters_input: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+---
+
+##### `type_input`<sup>Optional</sup> <a name="type_input" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.typeInput"></a>
+
+```python
+type_input: str
+```
+
+- *Type:* str
+
+---
+
+##### `filters`<sup>Required</sup> <a name="filters" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.filters"></a>
+
+```python
+filters: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+---
+
+##### `type`<sup>Required</sup> <a name="type" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.type"></a>
+
+```python
+type: str
+```
+
+- *Type:* str
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigsOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | IntegrationGcpStsProjectFilterConfigs
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.integrationGcpSts.IntegrationGcpStsProjectFilterConfigs">IntegrationGcpStsProjectFilterConfigs</a>
 
 ---
 

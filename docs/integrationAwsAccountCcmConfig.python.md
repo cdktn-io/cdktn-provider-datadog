@@ -4,7 +4,7 @@
 
 ### IntegrationAwsAccountCcmConfig <a name="IntegrationAwsAccountCcmConfig" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config datadog_integration_aws_account_ccm_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.Initializer"></a>
 
@@ -22,7 +22,8 @@ integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig(
   provider: TerraformProvider = None,
   provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecProvisioner] = None,
   aws_account_config_id: str,
-  ccm_config: IntegrationAwsAccountCcmConfigCcmConfig = None
+  ccm_config: IntegrationAwsAccountCcmConfigCcmConfig = None,
+  migrate_from_cloud_account_id: typing.Union[int, float] = None
 )
 ```
 
@@ -39,6 +40,7 @@ integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig(
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.Initializer.parameter.awsAccountConfigId">aws_account_config_id</a></code> | <code>str</code> | Unique Datadog ID of the AWS Account Integration Config. |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.Initializer.parameter.ccmConfig">ccm_config</a></code> | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigCcmConfig">IntegrationAwsAccountCcmConfigCcmConfig</a></code> | ccm_config block. |
+| <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.Initializer.parameter.migrateFromCloudAccountId">migrate_from_cloud_account_id</a></code> | <code>typing.Union[int, float]</code> | ID of the Legacy CUR cloud account (the `id` of its `datadog_aws_cur_config` resource) to migrate to this CUR 2.0 configuration. Only used when the resource is created: Datadog copies the account's history and archives the Legacy CUR account when the migration completes. Changing it later has no effect. Value must be at least 1. |
 
 ---
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 Unique Datadog ID of the AWS Account Integration Config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#aws_account_config_id IntegrationAwsAccountCcmConfig#aws_account_config_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#aws_account_config_id IntegrationAwsAccountCcmConfig#aws_account_config_id}
 
 ---
 
@@ -118,7 +120,17 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 ccm_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#ccm_config IntegrationAwsAccountCcmConfig#ccm_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#ccm_config IntegrationAwsAccountCcmConfig#ccm_config}
+
+---
+
+##### `migrate_from_cloud_account_id`<sup>Optional</sup> <a name="migrate_from_cloud_account_id" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.Initializer.parameter.migrateFromCloudAccountId"></a>
+
+- *Type:* typing.Union[int, float]
+
+ID of the Legacy CUR cloud account (the `id` of its `datadog_aws_cur_config` resource) to migrate to this CUR 2.0 configuration. Only used when the resource is created: Datadog copies the account's history and archives the Legacy CUR account when the migration completes. Changing it later has no effect. Value must be at least 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#migrate_from_cloud_account_id IntegrationAwsAccountCcmConfig#migrate_from_cloud_account_id}
 
 ---
 
@@ -152,6 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.moveToId">move_to_id</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.putCcmConfig">put_ccm_config</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.resetCcmConfig">reset_ccm_config</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.resetMigrateFromCloudAccountId">reset_migrate_from_cloud_account_id</a></code> | *No description.* |
 
 ---
 
@@ -517,7 +530,7 @@ def put_ccm_config(
 
 data_export_configs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#data_export_configs IntegrationAwsAccountCcmConfig#data_export_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#data_export_configs IntegrationAwsAccountCcmConfig#data_export_configs}
 
 ---
 
@@ -525,6 +538,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 ```python
 def reset_ccm_config() -> None
+```
+
+##### `reset_migrate_from_cloud_account_id` <a name="reset_migrate_from_cloud_account_id" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.resetMigrateFromCloudAccountId"></a>
+
+```python
+def reset_migrate_from_cloud_account_id() -> None
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -641,7 +660,7 @@ The construct id used in the generated config for the IntegrationAwsAccountCcmCo
 
 The id of the existing IntegrationAwsAccountCcmConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -675,7 +694,9 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.awsAccountConfigIdInput">aws_account_config_id_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.ccmConfigInput">ccm_config_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigCcmConfig">IntegrationAwsAccountCcmConfigCcmConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.migrateFromCloudAccountIdInput">migrate_from_cloud_account_id_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.awsAccountConfigId">aws_account_config_id</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.migrateFromCloudAccountId">migrate_from_cloud_account_id</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 
 ---
 
@@ -861,6 +882,16 @@ ccm_config_input: IResolvable | IntegrationAwsAccountCcmConfigCcmConfig
 
 ---
 
+##### `migrate_from_cloud_account_id_input`<sup>Optional</sup> <a name="migrate_from_cloud_account_id_input" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.migrateFromCloudAccountIdInput"></a>
+
+```python
+migrate_from_cloud_account_id_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
 ##### `aws_account_config_id`<sup>Required</sup> <a name="aws_account_config_id" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.awsAccountConfigId"></a>
 
 ```python
@@ -868,6 +899,16 @@ aws_account_config_id: str
 ```
 
 - *Type:* str
+
+---
+
+##### `migrate_from_cloud_account_id`<sup>Required</sup> <a name="migrate_from_cloud_account_id" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfig.property.migrateFromCloudAccountId"></a>
+
+```python
+migrate_from_cloud_account_id: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
 
 ---
 
@@ -921,7 +962,7 @@ data_export_configs: IResolvable | typing.List[IntegrationAwsAccountCcmConfigCcm
 
 data_export_configs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#data_export_configs IntegrationAwsAccountCcmConfig#data_export_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#data_export_configs IntegrationAwsAccountCcmConfig#data_export_configs}
 
 ---
 
@@ -963,7 +1004,7 @@ bucket_name: str
 
 Name of the S3 bucket where the Cost and Usage Report is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#bucket_name IntegrationAwsAccountCcmConfig#bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#bucket_name IntegrationAwsAccountCcmConfig#bucket_name}
 
 ---
 
@@ -977,7 +1018,7 @@ bucket_region: str
 
 AWS region of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#bucket_region IntegrationAwsAccountCcmConfig#bucket_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#bucket_region IntegrationAwsAccountCcmConfig#bucket_region}
 
 ---
 
@@ -991,7 +1032,7 @@ report_name: str
 
 Name of the Cost and Usage Report.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#report_name IntegrationAwsAccountCcmConfig#report_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#report_name IntegrationAwsAccountCcmConfig#report_name}
 
 ---
 
@@ -1005,7 +1046,7 @@ report_prefix: str
 
 S3 prefix where the Cost and Usage Report is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#report_prefix IntegrationAwsAccountCcmConfig#report_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#report_prefix IntegrationAwsAccountCcmConfig#report_prefix}
 
 ---
 
@@ -1019,7 +1060,7 @@ report_type: str
 
 Type of the Cost and Usage Report.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#report_type IntegrationAwsAccountCcmConfig#report_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#report_type IntegrationAwsAccountCcmConfig#report_type}
 
 ---
 
@@ -1039,7 +1080,8 @@ integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig(
   provider: TerraformProvider = None,
   provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecProvisioner] = None,
   aws_account_config_id: str,
-  ccm_config: IntegrationAwsAccountCcmConfigCcmConfig = None
+  ccm_config: IntegrationAwsAccountCcmConfigCcmConfig = None,
+  migrate_from_cloud_account_id: typing.Union[int, float] = None
 )
 ```
 
@@ -1056,6 +1098,7 @@ integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig(
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig.property.awsAccountConfigId">aws_account_config_id</a></code> | <code>str</code> | Unique Datadog ID of the AWS Account Integration Config. |
 | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig.property.ccmConfig">ccm_config</a></code> | <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigCcmConfig">IntegrationAwsAccountCcmConfigCcmConfig</a></code> | ccm_config block. |
+| <code><a href="#@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig.property.migrateFromCloudAccountId">migrate_from_cloud_account_id</a></code> | <code>typing.Union[int, float]</code> | ID of the Legacy CUR cloud account (the `id` of its `datadog_aws_cur_config` resource) to migrate to this CUR 2.0 configuration. Only used when the resource is created: Datadog copies the account's history and archives the Legacy CUR account when the migration completes. Changing it later has no effect. Value must be at least 1. |
 
 ---
 
@@ -1139,7 +1182,7 @@ aws_account_config_id: str
 
 Unique Datadog ID of the AWS Account Integration Config.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#aws_account_config_id IntegrationAwsAccountCcmConfig#aws_account_config_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#aws_account_config_id IntegrationAwsAccountCcmConfig#aws_account_config_id}
 
 ---
 
@@ -1153,7 +1196,21 @@ ccm_config: IntegrationAwsAccountCcmConfigCcmConfig
 
 ccm_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_aws_account_ccm_config#ccm_config IntegrationAwsAccountCcmConfig#ccm_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#ccm_config IntegrationAwsAccountCcmConfig#ccm_config}
+
+---
+
+##### `migrate_from_cloud_account_id`<sup>Optional</sup> <a name="migrate_from_cloud_account_id" id="@cdktn/provider-datadog.integrationAwsAccountCcmConfig.IntegrationAwsAccountCcmConfigConfig.property.migrateFromCloudAccountId"></a>
+
+```python
+migrate_from_cloud_account_id: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+ID of the Legacy CUR cloud account (the `id` of its `datadog_aws_cur_config` resource) to migrate to this CUR 2.0 configuration. Only used when the resource is created: Datadog copies the account's history and archives the Legacy CUR account when the migration completes. Changing it later has no effect. Value must be at least 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_aws_account_ccm_config#migrate_from_cloud_account_id IntegrationAwsAccountCcmConfig#migrate_from_cloud_account_id}
 
 ---
 
