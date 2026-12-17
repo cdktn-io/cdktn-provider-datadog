@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,67 +15,91 @@ export interface StatusPageConfig extends cdktn.TerraformMetaArguments {
   /**
   * The company logo displayed on the status page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#company_logo StatusPage#company_logo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#company_logo StatusPage#company_logo}
   */
   readonly companyLogo?: string;
   /**
   * The subdomain prefix used to build the status page's URL.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#domain_prefix StatusPage#domain_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#domain_prefix StatusPage#domain_prefix}
   */
   readonly domainPrefix: string;
   /**
   * The header image included in subscriber emails.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#email_header_image StatusPage#email_header_image}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#email_header_image StatusPage#email_header_image}
   */
   readonly emailHeaderImage?: string;
   /**
+  * Whether email notifications are enabled for the status page. Must be enabled when `subscriptions_enabled` is `true`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#email_notifications_enabled StatusPage#email_notifications_enabled}
+  */
+  readonly emailNotificationsEnabled?: boolean | cdktn.IResolvable;
+  /**
   * The favicon displayed for the status page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#favicon StatusPage#favicon}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#favicon StatusPage#favicon}
   */
   readonly favicon?: string;
   /**
+  * Whether Microsoft Teams subscriber notifications are enabled for the status page.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#ms_teams_subscriptions_enabled StatusPage#ms_teams_subscriptions_enabled}
+  */
+  readonly msTeamsSubscriptionsEnabled?: boolean | cdktn.IResolvable;
+  /**
   * The name of the status page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#name StatusPage#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#name StatusPage#name}
   */
   readonly name: string;
   /**
+  * Whether the RSS feed is enabled for the status page.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#rss_feed_enabled StatusPage#rss_feed_enabled}
+  */
+  readonly rssFeedEnabled?: boolean | cdktn.IResolvable;
+  /**
   * The icon used for the status page's Slack app integration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#slack_app_icon StatusPage#slack_app_icon}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#slack_app_icon StatusPage#slack_app_icon}
   */
   readonly slackAppIcon?: string;
   /**
   * Whether Slack subscriber notifications are enabled for the status page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#slack_subscriptions_enabled StatusPage#slack_subscriptions_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#slack_subscriptions_enabled StatusPage#slack_subscriptions_enabled}
   */
   readonly slackSubscriptionsEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Whether subscriber notifications are enabled for the status page.
+  * Whether the email subscription option is shown on the status page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#subscriptions_enabled StatusPage#subscriptions_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#subscriptions_enabled StatusPage#subscriptions_enabled}
   */
   readonly subscriptionsEnabled?: boolean | cdktn.IResolvable;
   /**
-  * The type of the status page. Valid values are: public, internal.
+  * The type of the status page. Valid values are: public, internal, private. Private pages are only accessible to users allowed by the page's email access policies, managed with `datadog_status_page_email_access_policy`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#type StatusPage#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#type StatusPage#type}
   */
   readonly type: string;
   /**
+  * The layout of components on the status page. Defaults to `list`. `grid` requires `visualization_type` to be `component_name_only`; changing `visualization_type` to any other value resets the layout to `list`. Valid values are `list`, `grid`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#visualization_layout StatusPage#visualization_layout}
+  */
+  readonly visualizationLayout?: string;
+  /**
   * How component statuses are visualized on the page. Valid values are: bars_and_uptime_percentage, bars_only, component_name_only.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#visualization_type StatusPage#visualization_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#visualization_type StatusPage#visualization_type}
   */
   readonly visualizationType: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page datadog_status_page}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page datadog_status_page}
 */
 export class StatusPage extends cdktn.TerraformResource {
 
@@ -91,7 +115,7 @@ export class StatusPage extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a StatusPage resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the StatusPage to import
-  * @param importFromId The id of the existing StatusPage that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing StatusPage that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the StatusPage to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -103,7 +127,7 @@ export class StatusPage extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page datadog_status_page} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page datadog_status_page} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -114,7 +138,7 @@ export class StatusPage extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_status_page',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -128,12 +152,16 @@ export class StatusPage extends cdktn.TerraformResource {
     this._companyLogo = config.companyLogo;
     this._domainPrefix = config.domainPrefix;
     this._emailHeaderImage = config.emailHeaderImage;
+    this._emailNotificationsEnabled = config.emailNotificationsEnabled;
     this._favicon = config.favicon;
+    this._msTeamsSubscriptionsEnabled = config.msTeamsSubscriptionsEnabled;
     this._name = config.name;
+    this._rssFeedEnabled = config.rssFeedEnabled;
     this._slackAppIcon = config.slackAppIcon;
     this._slackSubscriptionsEnabled = config.slackSubscriptionsEnabled;
     this._subscriptionsEnabled = config.subscriptionsEnabled;
     this._type = config.type;
+    this._visualizationLayout = config.visualizationLayout;
     this._visualizationType = config.visualizationType;
   }
 
@@ -201,6 +229,22 @@ export class StatusPage extends cdktn.TerraformResource {
     return this._emailHeaderImage;
   }
 
+  // email_notifications_enabled - computed: true, optional: true, required: false
+  private _emailNotificationsEnabled?: boolean | cdktn.IResolvable; 
+  public get emailNotificationsEnabled() {
+    return this.getBooleanAttribute('email_notifications_enabled');
+  }
+  public set emailNotificationsEnabled(value: boolean | cdktn.IResolvable) {
+    this._emailNotificationsEnabled = value;
+  }
+  public resetEmailNotificationsEnabled() {
+    this._emailNotificationsEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get emailNotificationsEnabledInput() {
+    return this._emailNotificationsEnabled;
+  }
+
   // enabled - computed: true, optional: false, required: false
   public get enabled() {
     return this.getBooleanAttribute('enabled');
@@ -232,6 +276,22 @@ export class StatusPage extends cdktn.TerraformResource {
     return this.getStringAttribute('modified_at');
   }
 
+  // ms_teams_subscriptions_enabled - computed: true, optional: true, required: false
+  private _msTeamsSubscriptionsEnabled?: boolean | cdktn.IResolvable; 
+  public get msTeamsSubscriptionsEnabled() {
+    return this.getBooleanAttribute('ms_teams_subscriptions_enabled');
+  }
+  public set msTeamsSubscriptionsEnabled(value: boolean | cdktn.IResolvable) {
+    this._msTeamsSubscriptionsEnabled = value;
+  }
+  public resetMsTeamsSubscriptionsEnabled() {
+    this._msTeamsSubscriptionsEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get msTeamsSubscriptionsEnabledInput() {
+    return this._msTeamsSubscriptionsEnabled;
+  }
+
   // name - computed: false, optional: false, required: true
   private _name?: string; 
   public get name() {
@@ -248,6 +308,22 @@ export class StatusPage extends cdktn.TerraformResource {
   // page_url - computed: true, optional: false, required: false
   public get pageUrl() {
     return this.getStringAttribute('page_url');
+  }
+
+  // rss_feed_enabled - computed: true, optional: true, required: false
+  private _rssFeedEnabled?: boolean | cdktn.IResolvable; 
+  public get rssFeedEnabled() {
+    return this.getBooleanAttribute('rss_feed_enabled');
+  }
+  public set rssFeedEnabled(value: boolean | cdktn.IResolvable) {
+    this._rssFeedEnabled = value;
+  }
+  public resetRssFeedEnabled() {
+    this._rssFeedEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get rssFeedEnabledInput() {
+    return this._rssFeedEnabled;
   }
 
   // slack_app_icon - computed: true, optional: true, required: false
@@ -311,6 +387,22 @@ export class StatusPage extends cdktn.TerraformResource {
     return this._type;
   }
 
+  // visualization_layout - computed: true, optional: true, required: false
+  private _visualizationLayout?: string; 
+  public get visualizationLayout() {
+    return this.getStringAttribute('visualization_layout');
+  }
+  public set visualizationLayout(value: string) {
+    this._visualizationLayout = value;
+  }
+  public resetVisualizationLayout() {
+    this._visualizationLayout = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get visualizationLayoutInput() {
+    return this._visualizationLayout;
+  }
+
   // visualization_type - computed: false, optional: false, required: true
   private _visualizationType?: string; 
   public get visualizationType() {
@@ -333,12 +425,16 @@ export class StatusPage extends cdktn.TerraformResource {
       company_logo: cdktn.stringToTerraform(this._companyLogo),
       domain_prefix: cdktn.stringToTerraform(this._domainPrefix),
       email_header_image: cdktn.stringToTerraform(this._emailHeaderImage),
+      email_notifications_enabled: cdktn.booleanToTerraform(this._emailNotificationsEnabled),
       favicon: cdktn.stringToTerraform(this._favicon),
+      ms_teams_subscriptions_enabled: cdktn.booleanToTerraform(this._msTeamsSubscriptionsEnabled),
       name: cdktn.stringToTerraform(this._name),
+      rss_feed_enabled: cdktn.booleanToTerraform(this._rssFeedEnabled),
       slack_app_icon: cdktn.stringToTerraform(this._slackAppIcon),
       slack_subscriptions_enabled: cdktn.booleanToTerraform(this._slackSubscriptionsEnabled),
       subscriptions_enabled: cdktn.booleanToTerraform(this._subscriptionsEnabled),
       type: cdktn.stringToTerraform(this._type),
+      visualization_layout: cdktn.stringToTerraform(this._visualizationLayout),
       visualization_type: cdktn.stringToTerraform(this._visualizationType),
     };
   }
@@ -363,17 +459,35 @@ export class StatusPage extends cdktn.TerraformResource {
         type: "simple",
         storageClassType: "string",
       },
+      email_notifications_enabled: {
+        value: cdktn.booleanToHclTerraform(this._emailNotificationsEnabled),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
+      },
       favicon: {
         value: cdktn.stringToHclTerraform(this._favicon),
         isBlock: false,
         type: "simple",
         storageClassType: "string",
       },
+      ms_teams_subscriptions_enabled: {
+        value: cdktn.booleanToHclTerraform(this._msTeamsSubscriptionsEnabled),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
+      },
       name: {
         value: cdktn.stringToHclTerraform(this._name),
         isBlock: false,
         type: "simple",
         storageClassType: "string",
+      },
+      rss_feed_enabled: {
+        value: cdktn.booleanToHclTerraform(this._rssFeedEnabled),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
       },
       slack_app_icon: {
         value: cdktn.stringToHclTerraform(this._slackAppIcon),
@@ -395,6 +509,12 @@ export class StatusPage extends cdktn.TerraformResource {
       },
       type: {
         value: cdktn.stringToHclTerraform(this._type),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+      visualization_layout: {
+        value: cdktn.stringToHclTerraform(this._visualizationLayout),
         isBlock: false,
         type: "simple",
         storageClassType: "string",

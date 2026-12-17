@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/gcp_uc_config
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,13 +15,77 @@ export interface DataDatadogGcpUcConfigConfig extends cdktn.TerraformMetaArgumen
   /**
   * The Datadog cloud account ID for the GCP Usage Cost configuration you want to retrieve information about.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/gcp_uc_config#cloud_account_id DataDatadogGcpUcConfig#cloud_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config#cloud_account_id DataDatadogGcpUcConfig#cloud_account_id}
   */
   readonly cloudAccountId: number;
 }
+export interface DataDatadogGcpUcConfigCudMetadataConfig {
+}
+
+export function dataDatadogGcpUcConfigCudMetadataConfigToTerraform(struct?: DataDatadogGcpUcConfigCudMetadataConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatadogGcpUcConfigCudMetadataConfigToHclTerraform(struct?: DataDatadogGcpUcConfigCudMetadataConfig): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatadogGcpUcConfigCudMetadataConfigOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatadogGcpUcConfigCudMetadataConfig | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatadogGcpUcConfigCudMetadataConfig | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // dataset_id - computed: true, optional: false, required: false
+  public get datasetId() {
+    return this.getStringAttribute('dataset_id');
+  }
+
+  // project_id - computed: true, optional: false, required: false
+  public get projectId() {
+    return this.getStringAttribute('project_id');
+  }
+
+  // table_id - computed: true, optional: false, required: false
+  public get tableId() {
+    return this.getStringAttribute('table_id');
+  }
+}
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config}
 */
 export class DataDatadogGcpUcConfig extends cdktn.TerraformDataSource {
 
@@ -37,7 +101,7 @@ export class DataDatadogGcpUcConfig extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogGcpUcConfig resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogGcpUcConfig to import
-  * @param importFromId The id of the existing DataDatadogGcpUcConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/gcp_uc_config#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogGcpUcConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogGcpUcConfig to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -49,7 +113,7 @@ export class DataDatadogGcpUcConfig extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/gcp_uc_config datadog_gcp_uc_config} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -60,7 +124,7 @@ export class DataDatadogGcpUcConfig extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_gcp_uc_config',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -104,6 +168,27 @@ export class DataDatadogGcpUcConfig extends cdktn.TerraformDataSource {
   // created_at - computed: true, optional: false, required: false
   public get createdAt() {
     return this.getStringAttribute('created_at');
+  }
+
+  // cud_metadata_config - computed: true, optional: false, required: false
+  private _cudMetadataConfig = new DataDatadogGcpUcConfigCudMetadataConfigOutputReference(this, "cud_metadata_config");
+  public get cudMetadataConfig() {
+    return this._cudMetadataConfig;
+  }
+
+  // cud_metadata_error_codes - computed: true, optional: false, required: false
+  public get cudMetadataErrorCodes() {
+    return this.getNumberListAttribute('cud_metadata_error_codes');
+  }
+
+  // cud_metadata_state - computed: true, optional: false, required: false
+  public get cudMetadataState() {
+    return this.getStringAttribute('cud_metadata_state');
+  }
+
+  // cud_metadata_status_updated_at - computed: true, optional: false, required: false
+  public get cudMetadataStatusUpdatedAt() {
+    return this.getStringAttribute('cud_metadata_status_updated_at');
   }
 
   // dataset - computed: true, optional: false, required: false
