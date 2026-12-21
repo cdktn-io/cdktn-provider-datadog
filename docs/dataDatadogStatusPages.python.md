@@ -4,7 +4,7 @@
 
 ### DataDatadogStatusPages <a name="DataDatadogStatusPages" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_pages datadog_status_pages}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_pages datadog_status_pages}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.Initializer"></a>
 
@@ -106,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Filter the results to pages with this exact name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_pages#name DataDatadogStatusPages#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_pages#name DataDatadogStatusPages#name}
 
 ---
 
@@ -122,6 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.toHclTerraform">to_hcl_terraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
@@ -131,6 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getStringAttribute">get_string_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.instanceFqn">instance_fqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.resetName">reset_name</a></code> | *No description.* |
 
@@ -235,6 +237,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getAnyMapAttribute"></a>
 
@@ -359,6 +377,27 @@ def get_string_map_attribute(
 ###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.getStringMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* str
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPages.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
 
 ---
 
@@ -496,7 +535,7 @@ The construct id used in the generated config for the DataDatadogStatusPages to 
 
 The id of the existing DataDatadogStatusPages that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_pages#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_pages#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -827,7 +866,7 @@ name: str
 
 Filter the results to pages with this exact name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_pages#name DataDatadogStatusPages#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_pages#name DataDatadogStatusPages#name}
 
 ---
 
@@ -1263,7 +1302,9 @@ Returns a reversible string representation.
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.name">name</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.pageUrl">page_url</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.rssFeedEnabled">rss_feed_enabled</a></code> | <code>cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.type">type</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.visualizationLayout">visualization_layout</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.visualizationType">visualization_type</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.internalValue">internal_value</a></code> | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPages">DataDatadogStatusPagesStatusPages</a></code> | *No description.* |
 
@@ -1343,10 +1384,30 @@ page_url: str
 
 ---
 
+##### `rss_feed_enabled`<sup>Required</sup> <a name="rss_feed_enabled" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.rssFeedEnabled"></a>
+
+```python
+rss_feed_enabled: IResolvable
+```
+
+- *Type:* cdktn.IResolvable
+
+---
+
 ##### `type`<sup>Required</sup> <a name="type" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.type"></a>
 
 ```python
 type: str
+```
+
+- *Type:* str
+
+---
+
+##### `visualization_layout`<sup>Required</sup> <a name="visualization_layout" id="@cdktn/provider-datadog.dataDatadogStatusPages.DataDatadogStatusPagesStatusPagesOutputReference.property.visualizationLayout"></a>
+
+```python
+visualization_layout: str
 ```
 
 - *Type:* str

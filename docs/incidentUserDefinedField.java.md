@@ -4,7 +4,7 @@
 
 ### IncidentUserDefinedField <a name="IncidentUserDefinedField" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field datadog_incident_user_defined_field}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field datadog_incident_user_defined_field}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.Initializer"></a>
 
@@ -122,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the incident type this field is associated with. Changing the incident type forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
 
 ---
 
@@ -134,7 +134,7 @@ The unique identifier of the field.
 
 Must start with a letter or digit and contain only letters, digits, underscores, or periods. Changing the name forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
 
 ---
 
@@ -146,7 +146,7 @@ The data type of the field.
 
 Changing the type forces a new resource. Valid values are `dropdown`, `multiselect`, `textbox`, `textarray`, `metrictag`, `autocomplete`, `number`, `datetime`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
 
 ---
 
@@ -156,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The section in which the field appears: `what_happened` or `why_it_happened`. When unset, the field appears in the Attributes section.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
 
 ---
 
@@ -166,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The default value for the field. Must be one of the valid values when `valid_values` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
 
 ---
 
@@ -176,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The human-readable name shown in the UI. Defaults to a formatted version of the name if not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
 
 ---
 
@@ -186,7 +186,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A decimal string representing the field's display order in the UI. Assigned by the server when not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
 
 ---
 
@@ -196,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When true, users must fill out this field on incidents. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
 
 ---
 
@@ -208,7 +208,7 @@ For metric tag-type fields only, the metric tag key that powers the autocomplete
 
 Changing the tag key forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
 
 ---
 
@@ -218,7 +218,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 valid_value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
 
 ---
 
@@ -234,6 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -246,6 +247,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -351,6 +353,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addMoveTarget"></a>
 
@@ -498,6 +514,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -729,7 +764,7 @@ The construct id used in the generated config for the IncidentUserDefinedField t
 
 The id of the existing IncidentUserDefinedField that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1342,7 +1377,7 @@ public java.lang.String getIncidentType();
 
 The ID of the incident type this field is associated with. Changing the incident type forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
 
 ---
 
@@ -1358,7 +1393,7 @@ The unique identifier of the field.
 
 Must start with a letter or digit and contain only letters, digits, underscores, or periods. Changing the name forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
 
 ---
 
@@ -1374,7 +1409,7 @@ The data type of the field.
 
 Changing the type forces a new resource. Valid values are `dropdown`, `multiselect`, `textbox`, `textarray`, `metrictag`, `autocomplete`, `number`, `datetime`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
 
 ---
 
@@ -1388,7 +1423,7 @@ public java.lang.String getCategory();
 
 The section in which the field appears: `what_happened` or `why_it_happened`. When unset, the field appears in the Attributes section.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
 
 ---
 
@@ -1402,7 +1437,7 @@ public java.lang.String getDefaultValue();
 
 The default value for the field. Must be one of the valid values when `valid_values` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
 
 ---
 
@@ -1416,7 +1451,7 @@ public java.lang.String getDisplayName();
 
 The human-readable name shown in the UI. Defaults to a formatted version of the name if not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
 
 ---
 
@@ -1430,7 +1465,7 @@ public java.lang.String getOrdinal();
 
 A decimal string representing the field's display order in the UI. Assigned by the server when not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
 
 ---
 
@@ -1444,7 +1479,7 @@ public java.lang.Boolean|IResolvable getRequired();
 
 When true, users must fill out this field on incidents. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
 
 ---
 
@@ -1460,7 +1495,7 @@ For metric tag-type fields only, the metric tag key that powers the autocomplete
 
 Changing the tag key forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
 
 ---
 
@@ -1474,7 +1509,7 @@ public IResolvable|java.util.List<IncidentUserDefinedFieldValidValue> getValidVa
 
 valid_value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
 
 ---
 
@@ -1526,7 +1561,7 @@ public java.lang.String getDisplayName();
 
 The human-readable display name for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
 
 ---
 
@@ -1540,7 +1575,7 @@ public java.lang.String getValue();
 
 The identifier that is stored when this option is selected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#value IncidentUserDefinedField#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#value IncidentUserDefinedField#value}
 
 ---
 
@@ -1554,7 +1589,7 @@ public java.lang.String getDescription();
 
 A detailed description of the valid value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#description IncidentUserDefinedField#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#description IncidentUserDefinedField#description}
 
 ---
 
@@ -1568,7 +1603,7 @@ public java.lang.String getShortDescription();
 
 A short description of the valid value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#short_description IncidentUserDefinedField#short_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#short_description IncidentUserDefinedField#short_description}
 
 ---
 

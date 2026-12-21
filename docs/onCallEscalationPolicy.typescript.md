@@ -4,7 +4,7 @@
 
 ### OnCallEscalationPolicy <a name="OnCallEscalationPolicy" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy datadog_on_call_escalation_policy}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy datadog_on_call_escalation_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -172,6 +174,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.addMoveTarget"></a>
 
@@ -318,6 +334,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicy.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -530,7 +565,7 @@ The construct id used in the generated config for the OnCallEscalationPolicy to 
 
 The id of the existing OnCallEscalationPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -955,7 +990,7 @@ public readonly name: string;
 
 A human-readable name for the escalation policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#name OnCallEscalationPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#name OnCallEscalationPolicy#name}
 
 ---
 
@@ -969,7 +1004,7 @@ public readonly resolvePageOnPolicyEnd: boolean | IResolvable;
 
 If true, pages will be automatically resolved if unacknowledged after the final step. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#resolve_page_on_policy_end OnCallEscalationPolicy#resolve_page_on_policy_end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#resolve_page_on_policy_end OnCallEscalationPolicy#resolve_page_on_policy_end}
 
 ---
 
@@ -985,7 +1020,7 @@ If set, policy will be retried this many times after the final step.
 
 Must be in the range 0-10. Value must be between 0 and 10. Defaults to `0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#retries OnCallEscalationPolicy#retries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#retries OnCallEscalationPolicy#retries}
 
 ---
 
@@ -999,7 +1034,7 @@ public readonly step: IResolvable | OnCallEscalationPolicyStep[];
 
 step block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#step OnCallEscalationPolicy#step}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#step OnCallEscalationPolicy#step}
 
 ---
 
@@ -1013,7 +1048,7 @@ public readonly teams: string[];
 
 A list of team ids associated with the escalation policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#teams OnCallEscalationPolicy#teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#teams OnCallEscalationPolicy#teams}
 
 ---
 
@@ -1047,7 +1082,7 @@ public readonly escalateAfterSeconds: number;
 
 Defines how many seconds to wait before escalating to the next step. Value must be between 60 and 36000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#escalate_after_seconds OnCallEscalationPolicy#escalate_after_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#escalate_after_seconds OnCallEscalationPolicy#escalate_after_seconds}
 
 ---
 
@@ -1063,7 +1098,7 @@ Specifies how this escalation step will assign targets.
 
 Can be `default` (page all targets at once) or `round-robin`. Valid values are `default`, `round-robin`. Defaults to `"default"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#assignment OnCallEscalationPolicy#assignment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#assignment OnCallEscalationPolicy#assignment}
 
 ---
 
@@ -1077,7 +1112,7 @@ public readonly target: IResolvable | OnCallEscalationPolicyStepTarget[];
 
 target block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#target OnCallEscalationPolicy#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#target OnCallEscalationPolicy#target}
 
 ---
 
@@ -1095,10 +1130,25 @@ const onCallEscalationPolicyStepTarget: onCallEscalationPolicy.OnCallEscalationP
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTarget.property.agent">agent</a></code> | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a></code> | Agent target configuration. This feature is in preview. Contact Datadog Support for access. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTarget.property.position">position</a></code> | <code>string</code> | For schedule targets, specifies which on-call user to page. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTarget.property.schedule">schedule</a></code> | <code>string</code> | Targeted schedule ID. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTarget.property.team">team</a></code> | <code>string</code> | Targeted team ID. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTarget.property.user">user</a></code> | <code>string</code> | Targeted user ID. |
+
+---
+
+##### `agent`<sup>Optional</sup> <a name="agent" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTarget.property.agent"></a>
+
+```typescript
+public readonly agent: OnCallEscalationPolicyStepTargetAgent;
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a>
+
+Agent target configuration. This feature is in preview. Contact Datadog Support for access.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#agent OnCallEscalationPolicy#agent}
 
 ---
 
@@ -1114,7 +1164,7 @@ For schedule targets, specifies which on-call user to page.
 
 Valid values: `current` (default), `previous`, `next`. Valid values are `current`, `previous`, `next`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#position OnCallEscalationPolicy#position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#position OnCallEscalationPolicy#position}
 
 ---
 
@@ -1128,7 +1178,7 @@ public readonly schedule: string;
 
 Targeted schedule ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#schedule OnCallEscalationPolicy#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#schedule OnCallEscalationPolicy#schedule}
 
 ---
 
@@ -1142,7 +1192,7 @@ public readonly team: string;
 
 Targeted team ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#team OnCallEscalationPolicy#team}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#team OnCallEscalationPolicy#team}
 
 ---
 
@@ -1156,7 +1206,42 @@ public readonly user: string;
 
 Targeted user ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_escalation_policy#user OnCallEscalationPolicy#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#user OnCallEscalationPolicy#user}
+
+---
+
+### OnCallEscalationPolicyStepTargetAgent <a name="OnCallEscalationPolicyStepTargetAgent" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent.Initializer"></a>
+
+```typescript
+import { onCallEscalationPolicy } from '@cdktn/provider-datadog'
+
+const onCallEscalationPolicyStepTargetAgent: onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent.property.id">id</a></code> | <code>string</code> | Agent target ID. Generated by the API when omitted. This feature is in preview. Contact Datadog Support for access. |
+
+---
+
+##### `id`<sup>Optional</sup> <a name="id" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+Agent target ID. Generated by the API when omitted. This feature is in preview. Contact Datadog Support for access.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_escalation_policy#id OnCallEscalationPolicy#id}
+
+Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
+If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
 
 ---
 
@@ -1693,6 +1778,295 @@ public readonly internalValue: IResolvable | OnCallEscalationPolicyStep;
 ---
 
 
+### OnCallEscalationPolicyStepTargetAgentOutputReference <a name="OnCallEscalationPolicyStepTargetAgentOutputReference" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.Initializer"></a>
+
+```typescript
+import { onCallEscalationPolicy } from '@cdktn/provider-datadog'
+
+new onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.resetId">resetId</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetId` <a name="resetId" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.resetId"></a>
+
+```typescript
+public resetId(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.displayName">displayName</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.idInput">idInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.id">id</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `displayName`<sup>Required</sup> <a name="displayName" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.displayName"></a>
+
+```typescript
+public readonly displayName: string;
+```
+
+- *Type:* string
+
+---
+
+##### `idInput`<sup>Optional</sup> <a name="idInput" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.idInput"></a>
+
+```typescript
+public readonly idInput: string;
+```
+
+- *Type:* string
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | OnCallEscalationPolicyStepTargetAgent;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a>
+
+---
+
+
 ### OnCallEscalationPolicyStepTargetList <a name="OnCallEscalationPolicyStepTargetList" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetList.Initializer"></a>
@@ -1921,6 +2295,8 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.putAgent">putAgent</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resetAgent">resetAgent</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resetPosition">resetPosition</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resetSchedule">resetSchedule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resetTeam">resetTeam</a></code> | *No description.* |
@@ -2078,6 +2454,24 @@ Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
 
+##### `putAgent` <a name="putAgent" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.putAgent"></a>
+
+```typescript
+public putAgent(value: OnCallEscalationPolicyStepTargetAgent): void
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.putAgent.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a>
+
+---
+
+##### `resetAgent` <a name="resetAgent" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resetAgent"></a>
+
+```typescript
+public resetAgent(): void
+```
+
 ##### `resetPosition` <a name="resetPosition" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.resetPosition"></a>
 
 ```typescript
@@ -2109,6 +2503,8 @@ public resetUser(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.agent">agent</a></code> | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference">OnCallEscalationPolicyStepTargetAgentOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.agentInput">agentInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.positionInput">positionInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.scheduleInput">scheduleInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.teamInput">teamInput</a></code> | <code>string</code> | *No description.* |
@@ -2142,6 +2538,26 @@ public readonly fqn: string;
 ```
 
 - *Type:* string
+
+---
+
+##### `agent`<sup>Required</sup> <a name="agent" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.agent"></a>
+
+```typescript
+public readonly agent: OnCallEscalationPolicyStepTargetAgentOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgentOutputReference">OnCallEscalationPolicyStepTargetAgentOutputReference</a>
+
+---
+
+##### `agentInput`<sup>Optional</sup> <a name="agentInput" id="@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetOutputReference.property.agentInput"></a>
+
+```typescript
+public readonly agentInput: IResolvable | OnCallEscalationPolicyStepTargetAgent;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.onCallEscalationPolicy.OnCallEscalationPolicyStepTargetAgent">OnCallEscalationPolicyStepTargetAgent</a>
 
 ---
 

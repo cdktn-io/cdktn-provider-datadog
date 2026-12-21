@@ -4,7 +4,7 @@
 
 ### TeamSync <a name="TeamSync" id="@cdktn/provider-datadog.teamSync.TeamSync"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync datadog_team_sync}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync datadog_team_sync}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamSync.TeamSync.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSync.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -171,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.teamSync.TeamSync.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.teamSync.TeamSync.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.teamSync.TeamSync.addMoveTarget"></a>
 
@@ -317,6 +333,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.teamSync.TeamSync.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.teamSync.TeamSync.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.teamSync.TeamSync.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -523,7 +558,7 @@ The construct id used in the generated config for the TeamSync to import.
 
 The id of the existing TeamSync that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +908,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamsync"
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.source">Source</a></code> | <code>*string</code> | The external source platform for team synchronization. Valid values are `github`. |
+| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.source">Source</a></code> | <code>*string</code> | The external source platform for team synchronization. Valid values are `github`, `servicenow`. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.type">Type</a></code> | <code>*string</code> | The type of synchronization operation. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.frequency">Frequency</a></code> | <code>*string</code> | How often the sync process should run. Valid values are `once`, `continuously`, `paused`. Defaults to `"once"`. |
 | <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncConfig.property.selectionState">SelectionState</a></code> | <code>interface{}</code> | selection_state block. |
@@ -959,9 +994,9 @@ Source *string
 
 - *Type:* *string
 
-The external source platform for team synchronization. Valid values are `github`.
+The external source platform for team synchronization. Valid values are `github`, `servicenow`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#source TeamSync#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#source TeamSync#source}
 
 ---
 
@@ -977,7 +1012,7 @@ The type of synchronization operation.
 
 `link` connects teams by matching names. `provision` creates new teams when no match is found. Valid values are `link`, `provision`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#type TeamSync#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#type TeamSync#type}
 
 ---
 
@@ -991,7 +1026,7 @@ Frequency *string
 
 How often the sync process should run. Valid values are `once`, `continuously`, `paused`. Defaults to `"once"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#frequency TeamSync#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#frequency TeamSync#frequency}
 
 ---
 
@@ -1005,7 +1040,7 @@ SelectionState interface{}
 
 selection_state block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#selection_state TeamSync#selection_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#selection_state TeamSync#selection_state}
 
 ---
 
@@ -1019,7 +1054,7 @@ SyncMembership interface{}
 
 Whether to sync members from the external team to the Datadog team. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#sync_membership TeamSync#sync_membership}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#sync_membership TeamSync#sync_membership}
 
 ---
 
@@ -1057,7 +1092,7 @@ ExternalId TeamSyncSelectionStateExternalId
 
 external_id block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#external_id TeamSync#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#external_id TeamSync#external_id}
 
 ---
 
@@ -1071,7 +1106,7 @@ Operation *string
 
 The operation to perform on the selected hierarchy. Valid values are `include`. Defaults to `"include"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#operation TeamSync#operation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#operation TeamSync#operation}
 
 ---
 
@@ -1085,7 +1120,7 @@ Scope *string
 
 The scope of the selection. Valid values are `subtree`. Defaults to `"subtree"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#scope TeamSync#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#scope TeamSync#scope}
 
 ---
 
@@ -1106,8 +1141,8 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamsync"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncSelectionStateExternalId.property.type">Type</a></code> | <code>*string</code> | The type of external identifier. Valid values are `team`, `organization`. |
-| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncSelectionStateExternalId.property.value">Value</a></code> | <code>*string</code> | The external identifier value from the source platform (e.g. a GitHub organization ID or team ID). |
+| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncSelectionStateExternalId.property.type">Type</a></code> | <code>*string</code> | The type of external identifier. |
+| <code><a href="#@cdktn/provider-datadog.teamSync.TeamSyncSelectionStateExternalId.property.value">Value</a></code> | <code>*string</code> | The external identifier value from the source platform. |
 
 ---
 
@@ -1119,9 +1154,11 @@ Type *string
 
 - *Type:* *string
 
-The type of external identifier. Valid values are `team`, `organization`.
+The type of external identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#type TeamSync#type}
+For GitHub, `team` refers to a GitHub team and `organization` refers to a GitHub organization. For ServiceNow, `team` refers to a ServiceNow group and `organization` refers to a ServiceNow instance. Valid values are `team`, `organization`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#type TeamSync#type}
 
 ---
 
@@ -1133,9 +1170,11 @@ Value *string
 
 - *Type:* *string
 
-The external identifier value from the source platform (e.g. a GitHub organization ID or team ID).
+The external identifier value from the source platform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_sync#value TeamSync#value}
+For GitHub, this is the string representation of a GitHub organization ID or team ID. For ServiceNow, this is the instance name for `organization`, or `<instance_name>/<sys_id>` of the group for `team`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#value TeamSync#value}
 
 ---
 

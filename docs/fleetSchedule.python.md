@@ -4,7 +4,7 @@
 
 ### FleetSchedule <a name="FleetSchedule" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule datadog_fleet_schedule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule datadog_fleet_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.Initializer"></a>
 
@@ -114,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Human-readable name for the schedule. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#name FleetSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#name FleetSchedule#name}
 
 ---
 
@@ -124,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Datadog host query used to select the Agent upgrade targets. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#query FleetSchedule#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#query FleetSchedule#query}
 
 ---
 
@@ -134,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Weekly recurrence and maintenance-window configuration for the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#rule FleetSchedule#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#rule FleetSchedule#rule}
 
 ---
 
@@ -146,7 +146,7 @@ Whether the schedule creates deployments.
 
 Valid values are `active` and `inactive`. The API default is used when omitted. Valid values are `active`, `inactive`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#status FleetSchedule#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#status FleetSchedule#status}
 
 ---
 
@@ -158,7 +158,7 @@ Number of major Agent versions behind the latest version to target: `0`, `1`, or
 
 The API default is used when omitted. Value must be between 0 and 2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#version_to_latest FleetSchedule#version_to_latest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#version_to_latest FleetSchedule#version_to_latest}
 
 ---
 
@@ -174,6 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -186,6 +187,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.fleetSchedule.FleetSchedule.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -293,6 +295,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.addMoveTarget"></a>
 
@@ -465,6 +483,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-datadog.fleetSchedule.FleetSchedule.interpolationForAttribute"></a>
 
 ```python
@@ -561,7 +600,7 @@ def put_rule(
 
 Days when the schedule may run. Valid values are `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`, and `Sun`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#days_of_week FleetSchedule#days_of_week}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#days_of_week FleetSchedule#days_of_week}
 
 ---
 
@@ -571,7 +610,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Duration of the maintenance window in minutes. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#maintenance_window_duration FleetSchedule#maintenance_window_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#maintenance_window_duration FleetSchedule#maintenance_window_duration}
 
 ---
 
@@ -581,7 +620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Start of the maintenance window in 24-hour `HH:MM` format. Must use HH:MM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#start_maintenance_window FleetSchedule#start_maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#start_maintenance_window FleetSchedule#start_maintenance_window}
 
 ---
 
@@ -591,7 +630,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 IANA time zone used to interpret the maintenance window, for example `America/New_York` or `UTC`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#timezone FleetSchedule#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#timezone FleetSchedule#timezone}
 
 ---
 
@@ -721,7 +760,7 @@ The construct id used in the generated config for the FleetSchedule to import.
 
 The id of the existing FleetSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1159,7 +1198,7 @@ name: str
 
 Human-readable name for the schedule. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#name FleetSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#name FleetSchedule#name}
 
 ---
 
@@ -1173,7 +1212,7 @@ query: str
 
 Datadog host query used to select the Agent upgrade targets. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#query FleetSchedule#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#query FleetSchedule#query}
 
 ---
 
@@ -1187,7 +1226,7 @@ rule: FleetScheduleRule
 
 Weekly recurrence and maintenance-window configuration for the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#rule FleetSchedule#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#rule FleetSchedule#rule}
 
 ---
 
@@ -1203,7 +1242,7 @@ Whether the schedule creates deployments.
 
 Valid values are `active` and `inactive`. The API default is used when omitted. Valid values are `active`, `inactive`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#status FleetSchedule#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#status FleetSchedule#status}
 
 ---
 
@@ -1219,7 +1258,7 @@ Number of major Agent versions behind the latest version to target: `0`, `1`, or
 
 The API default is used when omitted. Value must be between 0 and 2.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#version_to_latest FleetSchedule#version_to_latest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#version_to_latest FleetSchedule#version_to_latest}
 
 ---
 
@@ -1259,7 +1298,7 @@ days_of_week: typing.List[str]
 
 Days when the schedule may run. Valid values are `Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`, and `Sun`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#days_of_week FleetSchedule#days_of_week}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#days_of_week FleetSchedule#days_of_week}
 
 ---
 
@@ -1273,7 +1312,7 @@ maintenance_window_duration: typing.Union[int, float]
 
 Duration of the maintenance window in minutes. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#maintenance_window_duration FleetSchedule#maintenance_window_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#maintenance_window_duration FleetSchedule#maintenance_window_duration}
 
 ---
 
@@ -1287,7 +1326,7 @@ start_maintenance_window: str
 
 Start of the maintenance window in 24-hour `HH:MM` format. Must use HH:MM format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#start_maintenance_window FleetSchedule#start_maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#start_maintenance_window FleetSchedule#start_maintenance_window}
 
 ---
 
@@ -1301,7 +1340,7 @@ timezone: str
 
 IANA time zone used to interpret the maintenance window, for example `America/New_York` or `UTC`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/fleet_schedule#timezone FleetSchedule#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/fleet_schedule#timezone FleetSchedule#timezone}
 
 ---
 
