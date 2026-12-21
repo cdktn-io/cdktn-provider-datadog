@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,43 +15,43 @@ export interface RumOperationConfig extends cdktn.TerraformMetaArguments {
   /**
   * ID of the RUM application the operation belongs to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#application_id RumOperation#application_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#application_id RumOperation#application_id}
   */
   readonly applicationId: string;
   /**
   * Category of the operation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#category RumOperation#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#category RumOperation#category}
   */
   readonly category?: string;
   /**
   * Description of the operation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#description RumOperation#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#description RumOperation#description}
   */
   readonly description?: string;
   /**
   * Human readable name of the operation. Defaults to `name`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#display_name RumOperation#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#display_name RumOperation#display_name}
   */
   readonly displayName?: string;
   /**
   * Unique name of the operation within the organization. Must not contain spaces. Changing it recreates the operation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#name RumOperation#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#name RumOperation#name}
   */
   readonly name: string;
   /**
   * Ordered steps defining how RUM events drive the operation lifecycle.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#steps RumOperation#steps}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#steps RumOperation#steps}
   */
   readonly steps: RumOperationSteps[] | cdktn.IResolvable;
   /**
   * Tags attached to the operation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#tags RumOperation#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#tags RumOperation#tags}
   */
   readonly tags?: string[];
 }
@@ -59,134 +59,35 @@ export interface RumOperationStepsCompositePredicates {
   /**
   * RUM event search query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#query RumOperation#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#query RumOperation#query}
   */
   readonly query: string;
 }
 
 export function rumOperationStepsCompositePredicatesToTerraform(struct?: RumOperationStepsCompositePredicates | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+  return rumOperationStepsNodesToTerraform(struct);
 }
-
 
 export function rumOperationStepsCompositePredicatesToHclTerraform(struct?: RumOperationStepsCompositePredicates | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RumOperationStepsCompositePredicatesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): RumOperationStepsCompositePredicates | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RumOperationStepsCompositePredicates | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._query = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
-}
-
-export class RumOperationStepsCompositePredicatesList extends cdktn.ComplexList {
-  public internalValue? : RumOperationStepsCompositePredicates[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): RumOperationStepsCompositePredicatesOutputReference {
-    return new RumOperationStepsCompositePredicatesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return rumOperationStepsNodesToHclTerraform(struct);
 }
 export interface RumOperationStepsComposite {
   /**
   * How the predicates combine. Valid values are `all_of`, `in_order`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#kind RumOperation#kind}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#kind RumOperation#kind}
   */
   readonly kind: string;
   /**
   * Maximum time window, in milliseconds, in which all predicates must match. Value must be between 0 and 1800000.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#max_window_ms RumOperation#max_window_ms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#max_window_ms RumOperation#max_window_ms}
   */
   readonly maxWindowMs?: number;
   /**
   * Predicates combined by the rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#predicates RumOperation#predicates}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#predicates RumOperation#predicates}
   */
   readonly predicates: RumOperationStepsCompositePredicates[] | cdktn.IResolvable;
 }
@@ -199,7 +100,7 @@ export function rumOperationStepsCompositeToTerraform(struct?: RumOperationSteps
   return {
     kind: cdktn.stringToTerraform(struct!.kind),
     max_window_ms: cdktn.numberToTerraform(struct!.maxWindowMs),
-    predicates: cdktn.listMapper(rumOperationStepsCompositePredicatesToTerraform, false)(struct!.predicates),
+    predicates: cdktn.listMapper(rumOperationStepsNodesToTerraform, false)(struct!.predicates),
   }
 }
 
@@ -223,10 +124,10 @@ export function rumOperationStepsCompositeToHclTerraform(struct?: RumOperationSt
       storageClassType: "number",
     },
     predicates: {
-      value: cdktn.listMapperHcl(rumOperationStepsCompositePredicatesToHclTerraform, false)(struct!.predicates),
+      value: cdktn.listMapperHcl(rumOperationStepsNodesToHclTerraform, false)(struct!.predicates),
       isBlock: true,
       type: "list",
-      storageClassType: "RumOperationStepsCompositePredicatesList",
+      storageClassType: "RumOperationStepsNodesList",
     },
   };
 
@@ -318,7 +219,7 @@ export class RumOperationStepsCompositeOutputReference extends cdktn.ComplexObje
   }
 
   // predicates - computed: false, optional: false, required: true
-  private _predicates = new RumOperationStepsCompositePredicatesList(this, "predicates", false);
+  private _predicates = new RumOperationStepsNodesList(this, "predicates", false);
   public get predicates() {
     return this._predicates;
   }
@@ -326,7 +227,7 @@ export class RumOperationStepsCompositeOutputReference extends cdktn.ComplexObje
     this._predicates.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get predicatesInput() {
+  public get predicatesInput(): RumOperationStepsCompositePredicates[] | cdktn.IResolvable | undefined {
     return this._predicates.internalValue;
   }
 }
@@ -334,7 +235,7 @@ export interface RumOperationStepsNodes {
   /**
   * RUM event search query.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#query RumOperation#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#query RumOperation#query}
   */
   readonly query: string;
 }
@@ -449,19 +350,19 @@ export interface RumOperationSteps {
   /**
   * Rule combining several predicates into this step. Exactly one of `nodes` or `composite` must be set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#composite RumOperation#composite}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#composite RumOperation#composite}
   */
   readonly composite?: RumOperationStepsComposite;
   /**
   * Queries matched by this step. Exactly one of `nodes` or `composite` must be set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#nodes RumOperation#nodes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#nodes RumOperation#nodes}
   */
   readonly nodes?: RumOperationStepsNodes[] | cdktn.IResolvable;
   /**
   * Lifecycle transition triggered by this step. Valid values are `start`, `update`, `stop`, `error`, `abandoned`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#type RumOperation#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#type RumOperation#type}
   */
   readonly type: string;
 }
@@ -632,7 +533,7 @@ export class RumOperationStepsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation datadog_rum_operation}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation datadog_rum_operation}
 */
 export class RumOperation extends cdktn.TerraformResource {
 
@@ -648,7 +549,7 @@ export class RumOperation extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a RumOperation resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the RumOperation to import
-  * @param importFromId The id of the existing RumOperation that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing RumOperation that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the RumOperation to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -660,7 +561,7 @@ export class RumOperation extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation datadog_rum_operation} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation datadog_rum_operation} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -671,7 +572,7 @@ export class RumOperation extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_rum_operation',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

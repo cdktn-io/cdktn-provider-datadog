@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogCostBudgetConfig extends cdktn.TerraformMetaArgument
   /**
   * The ID of the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#id DataDatadogCostBudget#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#id DataDatadogCostBudget#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -24,13 +24,13 @@ export interface DataDatadogCostBudgetConfig extends cdktn.TerraformMetaArgument
   /**
   * budget_line block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#budget_line DataDatadogCostBudget#budget_line}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#budget_line DataDatadogCostBudget#budget_line}
   */
   readonly budgetLine?: DataDatadogCostBudgetBudgetLine[] | cdktn.IResolvable;
   /**
   * entries block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#entries DataDatadogCostBudget#entries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#entries DataDatadogCostBudget#entries}
   */
   readonly entries?: DataDatadogCostBudgetEntries[] | cdktn.IResolvable;
 }
@@ -38,292 +38,49 @@ export interface DataDatadogCostBudgetBudgetLineChildTagFilters {
 }
 
 export function dataDatadogCostBudgetBudgetLineChildTagFiltersToTerraform(struct?: DataDatadogCostBudgetBudgetLineChildTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogCostBudgetEntriesTagFiltersToTerraform(struct);
 }
-
 
 export function dataDatadogCostBudgetBudgetLineChildTagFiltersToHclTerraform(struct?: DataDatadogCostBudgetBudgetLineChildTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogCostBudgetBudgetLineChildTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogCostBudgetBudgetLineChildTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogCostBudgetBudgetLineChildTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // tag_key - computed: true, optional: false, required: false
-  public get tagKey() {
-    return this.getStringAttribute('tag_key');
-  }
-
-  // tag_value - computed: true, optional: false, required: false
-  public get tagValue() {
-    return this.getStringAttribute('tag_value');
-  }
-}
-
-export class DataDatadogCostBudgetBudgetLineChildTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogCostBudgetBudgetLineChildTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogCostBudgetBudgetLineChildTagFiltersOutputReference {
-    return new DataDatadogCostBudgetBudgetLineChildTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogCostBudgetEntriesTagFiltersToHclTerraform(struct);
 }
 export interface DataDatadogCostBudgetBudgetLineParentTagFilters {
 }
 
 export function dataDatadogCostBudgetBudgetLineParentTagFiltersToTerraform(struct?: DataDatadogCostBudgetBudgetLineParentTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogCostBudgetEntriesTagFiltersToTerraform(struct);
 }
-
 
 export function dataDatadogCostBudgetBudgetLineParentTagFiltersToHclTerraform(struct?: DataDatadogCostBudgetBudgetLineParentTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogCostBudgetBudgetLineParentTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogCostBudgetBudgetLineParentTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogCostBudgetBudgetLineParentTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // tag_key - computed: true, optional: false, required: false
-  public get tagKey() {
-    return this.getStringAttribute('tag_key');
-  }
-
-  // tag_value - computed: true, optional: false, required: false
-  public get tagValue() {
-    return this.getStringAttribute('tag_value');
-  }
-}
-
-export class DataDatadogCostBudgetBudgetLineParentTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogCostBudgetBudgetLineParentTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogCostBudgetBudgetLineParentTagFiltersOutputReference {
-    return new DataDatadogCostBudgetBudgetLineParentTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogCostBudgetEntriesTagFiltersToHclTerraform(struct);
 }
 export interface DataDatadogCostBudgetBudgetLineTagFilters {
 }
 
 export function dataDatadogCostBudgetBudgetLineTagFiltersToTerraform(struct?: DataDatadogCostBudgetBudgetLineTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogCostBudgetEntriesTagFiltersToTerraform(struct);
 }
-
 
 export function dataDatadogCostBudgetBudgetLineTagFiltersToHclTerraform(struct?: DataDatadogCostBudgetBudgetLineTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogCostBudgetBudgetLineTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogCostBudgetBudgetLineTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogCostBudgetBudgetLineTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // tag_key - computed: true, optional: false, required: false
-  public get tagKey() {
-    return this.getStringAttribute('tag_key');
-  }
-
-  // tag_value - computed: true, optional: false, required: false
-  public get tagValue() {
-    return this.getStringAttribute('tag_value');
-  }
-}
-
-export class DataDatadogCostBudgetBudgetLineTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogCostBudgetBudgetLineTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogCostBudgetBudgetLineTagFiltersOutputReference {
-    return new DataDatadogCostBudgetBudgetLineTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogCostBudgetEntriesTagFiltersToHclTerraform(struct);
 }
 export interface DataDatadogCostBudgetBudgetLine {
   /**
   * child_tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#child_tag_filters DataDatadogCostBudget#child_tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#child_tag_filters DataDatadogCostBudget#child_tag_filters}
   */
   readonly childTagFilters?: DataDatadogCostBudgetBudgetLineChildTagFilters[] | cdktn.IResolvable;
   /**
   * parent_tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#parent_tag_filters DataDatadogCostBudget#parent_tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#parent_tag_filters DataDatadogCostBudget#parent_tag_filters}
   */
   readonly parentTagFilters?: DataDatadogCostBudgetBudgetLineParentTagFilters[] | cdktn.IResolvable;
   /**
   * tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#tag_filters DataDatadogCostBudget#tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#tag_filters DataDatadogCostBudget#tag_filters}
   */
   readonly tagFilters?: DataDatadogCostBudgetBudgetLineTagFilters[] | cdktn.IResolvable;
 }
@@ -334,9 +91,9 @@ export function dataDatadogCostBudgetBudgetLineToTerraform(struct?: DataDatadogC
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    child_tag_filters: cdktn.listMapper(dataDatadogCostBudgetBudgetLineChildTagFiltersToTerraform, true)(struct!.childTagFilters),
-    parent_tag_filters: cdktn.listMapper(dataDatadogCostBudgetBudgetLineParentTagFiltersToTerraform, true)(struct!.parentTagFilters),
-    tag_filters: cdktn.listMapper(dataDatadogCostBudgetBudgetLineTagFiltersToTerraform, true)(struct!.tagFilters),
+    child_tag_filters: cdktn.listMapper(dataDatadogCostBudgetEntriesTagFiltersToTerraform, true)(struct!.childTagFilters),
+    parent_tag_filters: cdktn.listMapper(dataDatadogCostBudgetEntriesTagFiltersToTerraform, true)(struct!.parentTagFilters),
+    tag_filters: cdktn.listMapper(dataDatadogCostBudgetEntriesTagFiltersToTerraform, true)(struct!.tagFilters),
   }
 }
 
@@ -348,22 +105,22 @@ export function dataDatadogCostBudgetBudgetLineToHclTerraform(struct?: DataDatad
   }
   const attrs = {
     child_tag_filters: {
-      value: cdktn.listMapperHcl(dataDatadogCostBudgetBudgetLineChildTagFiltersToHclTerraform, true)(struct!.childTagFilters),
+      value: cdktn.listMapperHcl(dataDatadogCostBudgetEntriesTagFiltersToHclTerraform, true)(struct!.childTagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogCostBudgetBudgetLineChildTagFiltersList",
+      storageClassType: "DataDatadogCostBudgetEntriesTagFiltersList",
     },
     parent_tag_filters: {
-      value: cdktn.listMapperHcl(dataDatadogCostBudgetBudgetLineParentTagFiltersToHclTerraform, true)(struct!.parentTagFilters),
+      value: cdktn.listMapperHcl(dataDatadogCostBudgetEntriesTagFiltersToHclTerraform, true)(struct!.parentTagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogCostBudgetBudgetLineParentTagFiltersList",
+      storageClassType: "DataDatadogCostBudgetEntriesTagFiltersList",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(dataDatadogCostBudgetBudgetLineTagFiltersToHclTerraform, true)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(dataDatadogCostBudgetEntriesTagFiltersToHclTerraform, true)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogCostBudgetBudgetLineTagFiltersList",
+      storageClassType: "DataDatadogCostBudgetEntriesTagFiltersList",
     },
   };
 
@@ -434,7 +191,7 @@ export class DataDatadogCostBudgetBudgetLineOutputReference extends cdktn.Comple
   }
 
   // child_tag_filters - computed: false, optional: true, required: false
-  private _childTagFilters = new DataDatadogCostBudgetBudgetLineChildTagFiltersList(this, "child_tag_filters", false);
+  private _childTagFilters = new DataDatadogCostBudgetEntriesTagFiltersList(this, "child_tag_filters", false);
   public get childTagFilters() {
     return this._childTagFilters;
   }
@@ -445,12 +202,12 @@ export class DataDatadogCostBudgetBudgetLineOutputReference extends cdktn.Comple
     this._childTagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get childTagFiltersInput() {
+  public get childTagFiltersInput(): DataDatadogCostBudgetBudgetLineChildTagFilters[] | cdktn.IResolvable | undefined {
     return this._childTagFilters.internalValue;
   }
 
   // parent_tag_filters - computed: false, optional: true, required: false
-  private _parentTagFilters = new DataDatadogCostBudgetBudgetLineParentTagFiltersList(this, "parent_tag_filters", false);
+  private _parentTagFilters = new DataDatadogCostBudgetEntriesTagFiltersList(this, "parent_tag_filters", false);
   public get parentTagFilters() {
     return this._parentTagFilters;
   }
@@ -461,12 +218,12 @@ export class DataDatadogCostBudgetBudgetLineOutputReference extends cdktn.Comple
     this._parentTagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parentTagFiltersInput() {
+  public get parentTagFiltersInput(): DataDatadogCostBudgetBudgetLineParentTagFilters[] | cdktn.IResolvable | undefined {
     return this._parentTagFilters.internalValue;
   }
 
   // tag_filters - computed: false, optional: true, required: false
-  private _tagFilters = new DataDatadogCostBudgetBudgetLineTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new DataDatadogCostBudgetEntriesTagFiltersList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -477,7 +234,7 @@ export class DataDatadogCostBudgetBudgetLineOutputReference extends cdktn.Comple
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): DataDatadogCostBudgetBudgetLineTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 }
@@ -596,7 +353,7 @@ export interface DataDatadogCostBudgetEntries {
   /**
   * tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#tag_filters DataDatadogCostBudget#tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#tag_filters DataDatadogCostBudget#tag_filters}
   */
   readonly tagFilters?: DataDatadogCostBudgetEntriesTagFilters[] | cdktn.IResolvable;
 }
@@ -722,7 +479,7 @@ export class DataDatadogCostBudgetEntriesList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget datadog_cost_budget}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget datadog_cost_budget}
 */
 export class DataDatadogCostBudget extends cdktn.TerraformDataSource {
 
@@ -738,7 +495,7 @@ export class DataDatadogCostBudget extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogCostBudget resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogCostBudget to import
-  * @param importFromId The id of the existing DataDatadogCostBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogCostBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogCostBudget to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -750,7 +507,7 @@ export class DataDatadogCostBudget extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/cost_budget datadog_cost_budget} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/cost_budget datadog_cost_budget} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -761,7 +518,7 @@ export class DataDatadogCostBudget extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_cost_budget',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

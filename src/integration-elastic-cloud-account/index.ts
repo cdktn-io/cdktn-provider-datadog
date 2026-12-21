@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,25 +15,25 @@ export interface IntegrationElasticCloudAccountConfig extends cdktn.TerraformMet
   /**
   * Authentication configured on the Elastic Cloud integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#authentication IntegrationElasticCloudAccount#authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#authentication IntegrationElasticCloudAccount#authentication}
   */
   readonly authentication: IntegrationElasticCloudAccountAuthentication;
   /**
   * Data Datadog collects from Elastic Cloud, keyed by dataflow id.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#dataflows IntegrationElasticCloudAccount#dataflows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#dataflows IntegrationElasticCloudAccount#dataflows}
   */
   readonly dataflows?: IntegrationElasticCloudAccountDataflows;
   /**
   * Human-readable name of the Elastic Cloud integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#name IntegrationElasticCloudAccount#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#name IntegrationElasticCloudAccount#name}
   */
   readonly name: string;
   /**
   * Settings configured on the Elastic Cloud integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#settings IntegrationElasticCloudAccount#settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#settings IntegrationElasticCloudAccount#settings}
   */
   readonly settings: IntegrationElasticCloudAccountSettings;
 }
@@ -41,25 +41,31 @@ export interface IntegrationElasticCloudAccountAuthenticationElasticCloudIntegra
   /**
   * The authentication method type. Valid values are `basic`. Defaults to `"basic"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#auth_type IntegrationElasticCloudAccount#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#auth_type IntegrationElasticCloudAccount#auth_type}
   */
   readonly authType?: string;
   /**
-  * Secret password or private key. This write-only value is not stored in Terraform state.
+  * Secret password or private key. Exactly one of `password` or `password_wo` must be set. Prefer `password_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#password_wo IntegrationElasticCloudAccount#password_wo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#password IntegrationElasticCloudAccount#password}
   */
-  readonly passwordWo: string;
+  readonly password?: string;
+  /**
+  * Secret password or private key. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#password_wo IntegrationElasticCloudAccount#password_wo}
+  */
+  readonly passwordWo?: string;
   /**
   * Version trigger for password_wo rotation. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#password_wo_version IntegrationElasticCloudAccount#password_wo_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#password_wo_version IntegrationElasticCloudAccount#password_wo_version}
   */
-  readonly passwordWoVersion: string;
+  readonly passwordWoVersion?: string;
   /**
   * Non-secret username or public identifier for the credential pair.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#username IntegrationElasticCloudAccount#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#username IntegrationElasticCloudAccount#username}
   */
   readonly username: string;
 }
@@ -71,6 +77,7 @@ export function integrationElasticCloudAccountAuthenticationElasticCloudIntegrat
   }
   return {
     auth_type: cdktn.stringToTerraform(struct!.authType),
+    password: cdktn.stringToTerraform(struct!.password),
     password_wo: cdktn.stringToTerraform(struct!.passwordWo),
     password_wo_version: cdktn.stringToTerraform(struct!.passwordWoVersion),
     username: cdktn.stringToTerraform(struct!.username),
@@ -86,6 +93,12 @@ export function integrationElasticCloudAccountAuthenticationElasticCloudIntegrat
   const attrs = {
     auth_type: {
       value: cdktn.stringToHclTerraform(struct!.authType),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    password: {
+      value: cdktn.stringToHclTerraform(struct!.password),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -136,6 +149,10 @@ export class IntegrationElasticCloudAccountAuthenticationElasticCloudIntegration
       hasAnyValues = true;
       internalValueResult.authType = this._authType;
     }
+    if (this._password !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.password = this._password;
+    }
     if (this._passwordWo !== undefined) {
       hasAnyValues = true;
       internalValueResult.passwordWo = this._passwordWo;
@@ -156,6 +173,7 @@ export class IntegrationElasticCloudAccountAuthenticationElasticCloudIntegration
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._authType = undefined;
+      this._password = undefined;
       this._passwordWo = undefined;
       this._passwordWoVersion = undefined;
       this._username = undefined;
@@ -168,6 +186,7 @@ export class IntegrationElasticCloudAccountAuthenticationElasticCloudIntegration
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._authType = value.authType;
+      this._password = value.password;
       this._passwordWo = value.passwordWo;
       this._passwordWoVersion = value.passwordWoVersion;
       this._username = value.username;
@@ -190,7 +209,23 @@ export class IntegrationElasticCloudAccountAuthenticationElasticCloudIntegration
     return this._authType;
   }
 
-  // password_wo - computed: false, optional: false, required: true
+  // password - computed: false, optional: true, required: false
+  private _password?: string; 
+  public get password() {
+    return this.getStringAttribute('password');
+  }
+  public set password(value: string) {
+    this._password = value;
+  }
+  public resetPassword() {
+    this._password = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get passwordInput() {
+    return this._password;
+  }
+
+  // password_wo - computed: false, optional: true, required: false
   private _passwordWo?: string; 
   /**
   * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
@@ -201,18 +236,24 @@ export class IntegrationElasticCloudAccountAuthenticationElasticCloudIntegration
   public set passwordWo(value: string) {
     this._passwordWo = value;
   }
+  public resetPasswordWo() {
+    this._passwordWo = undefined;
+  }
   // Temporarily expose input value. Use with caution.
   public get passwordWoInput() {
     return this._passwordWo;
   }
 
-  // password_wo_version - computed: false, optional: false, required: true
+  // password_wo_version - computed: false, optional: true, required: false
   private _passwordWoVersion?: string; 
   public get passwordWoVersion() {
     return this.getStringAttribute('password_wo_version');
   }
   public set passwordWoVersion(value: string) {
     this._passwordWoVersion = value;
+  }
+  public resetPasswordWoVersion() {
+    this._passwordWoVersion = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get passwordWoVersionInput() {
@@ -236,7 +277,7 @@ export interface IntegrationElasticCloudAccountAuthentication {
   /**
   * The basic authentication method and username configured on the account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_integration_account_basic_auth IntegrationElasticCloudAccount#elastic_cloud_integration_account_basic_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_integration_account_basic_auth IntegrationElasticCloudAccount#elastic_cloud_integration_account_basic_auth}
   */
   readonly elasticCloudIntegrationAccountBasicAuth?: IntegrationElasticCloudAccountAuthenticationElasticCloudIntegrationAccountBasicAuth;
 }
@@ -332,333 +373,53 @@ export interface IntegrationElasticCloudAccountDataflowsElasticCloudDetailedInde
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats {
   /**
   * Whether Datadog collects this data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsStatusOutputReference(this, "status");
-  public get status() {
-    return this._status;
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatus {
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats {
   /**
   * Whether Datadog collects this data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudIndexStatsToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudIndexStatsToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsStatusOutputReference(this, "status");
-  public get status() {
-    return this._status;
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudMetricsStatus {
 }
@@ -788,735 +549,121 @@ export interface IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskS
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats {
   /**
   * Whether Datadog collects this data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsStatusOutputReference(this, "status");
-  public get status() {
-    return this._status;
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatus {
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout {
   /**
   * Whether this tolerance is applied.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutStatusOutputReference(this, "status");
-  public get status() {
-    return this._status;
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatus {
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats {
   /**
   * Whether Datadog collects this data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsStatusOutputReference(this, "status");
-  public get status() {
-    return this._status;
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatus {
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats {
   /**
   * Whether Datadog collects this data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsStatusOutputReference(this, "status");
-  public get status() {
-    return this._status;
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatus {
 }
 
 export function integrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatusToTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToTerraform(struct);
 }
-
 
 export function integrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatusToHclTerraform(struct?: IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health - computed: true, optional: false, required: false
-  public get health() {
-    return this.getStringAttribute('health');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // updated_at - computed: true, optional: false, required: false
-  public get updatedAt() {
-    return this.getStringAttribute('updated_at');
-  }
+  return integrationElasticCloudAccountDataflowsElasticCloudMetricsStatusToHclTerraform(struct);
 }
 export interface IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats {
   /**
   * Whether Datadog collects this data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#enabled IntegrationElasticCloudAccount#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
@@ -1609,7 +756,7 @@ export class IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputRe
   }
 
   // status - computed: true, optional: false, required: false
-  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsStatusOutputReference(this, "status");
+  private _status = new IntegrationElasticCloudAccountDataflowsElasticCloudMetricsStatusOutputReference(this, "status");
   public get status() {
     return this._status;
   }
@@ -1618,43 +765,43 @@ export interface IntegrationElasticCloudAccountDataflows {
   /**
   * Primary shard metrics broken down per index, rather than aggregated across the cluster.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_detailed_index_stats IntegrationElasticCloudAccount#elastic_cloud_detailed_index_stats}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_detailed_index_stats IntegrationElasticCloudAccount#elastic_cloud_detailed_index_stats}
   */
   readonly elasticCloudDetailedIndexStats?: IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats;
   /**
   * Metrics for individual indices. Only the indices granted to the role of the user in `authentication` are collected.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_index_stats IntegrationElasticCloudAccount#elastic_cloud_index_stats}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_index_stats IntegrationElasticCloudAccount#elastic_cloud_index_stats}
   */
   readonly elasticCloudIndexStats?: IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats;
   /**
   * Metrics for cluster-level changes that have been submitted but not yet executed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_pending_task_stats IntegrationElasticCloudAccount#elastic_cloud_pending_task_stats}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_pending_task_stats IntegrationElasticCloudAccount#elastic_cloud_pending_task_stats}
   */
   readonly elasticCloudPendingTaskStats?: IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats;
   /**
   * Tolerance for slow primary shard requests, keeping the rest of the collection running when a primary shard request times out instead of failing the run. Only has an effect alongside `elastic-cloud-primary-shard-stats`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_primary_shard_graceful_timeout IntegrationElasticCloudAccount#elastic_cloud_primary_shard_graceful_timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_primary_shard_graceful_timeout IntegrationElasticCloudAccount#elastic_cloud_primary_shard_graceful_timeout}
   */
   readonly elasticCloudPrimaryShardGracefulTimeout?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout;
   /**
   * Metrics covering only the cluster's primary shards.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_primary_shard_stats IntegrationElasticCloudAccount#elastic_cloud_primary_shard_stats}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_primary_shard_stats IntegrationElasticCloudAccount#elastic_cloud_primary_shard_stats}
   */
   readonly elasticCloudPrimaryShardStats?: IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats;
   /**
   * Metrics for how many shards are allocated to each data node, and the disk space they use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_shard_allocation_stats IntegrationElasticCloudAccount#elastic_cloud_shard_allocation_stats}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_shard_allocation_stats IntegrationElasticCloudAccount#elastic_cloud_shard_allocation_stats}
   */
   readonly elasticCloudShardAllocationStats?: IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats;
   /**
   * Metrics about the actions taken by snapshot lifecycle management. Requires the `read_slm` Elasticsearch cluster privilege on the role of the user in `authentication`; without it this dataflow collects no data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_slm_stats IntegrationElasticCloudAccount#elastic_cloud_slm_stats}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#elastic_cloud_slm_stats IntegrationElasticCloudAccount#elastic_cloud_slm_stats}
   */
   readonly elasticCloudSlmStats?: IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats;
 }
@@ -1665,12 +812,12 @@ export function integrationElasticCloudAccountDataflowsToTerraform(struct?: Inte
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    elastic_cloud_detailed_index_stats: integrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsToTerraform(struct!.elasticCloudDetailedIndexStats),
-    elastic_cloud_index_stats: integrationElasticCloudAccountDataflowsElasticCloudIndexStatsToTerraform(struct!.elasticCloudIndexStats),
-    elastic_cloud_pending_task_stats: integrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsToTerraform(struct!.elasticCloudPendingTaskStats),
-    elastic_cloud_primary_shard_graceful_timeout: integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutToTerraform(struct!.elasticCloudPrimaryShardGracefulTimeout),
-    elastic_cloud_primary_shard_stats: integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsToTerraform(struct!.elasticCloudPrimaryShardStats),
-    elastic_cloud_shard_allocation_stats: integrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsToTerraform(struct!.elasticCloudShardAllocationStats),
+    elastic_cloud_detailed_index_stats: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudDetailedIndexStats),
+    elastic_cloud_index_stats: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudIndexStats),
+    elastic_cloud_pending_task_stats: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudPendingTaskStats),
+    elastic_cloud_primary_shard_graceful_timeout: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudPrimaryShardGracefulTimeout),
+    elastic_cloud_primary_shard_stats: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudPrimaryShardStats),
+    elastic_cloud_shard_allocation_stats: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudShardAllocationStats),
     elastic_cloud_slm_stats: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToTerraform(struct!.elasticCloudSlmStats),
   }
 }
@@ -1683,40 +830,40 @@ export function integrationElasticCloudAccountDataflowsToHclTerraform(struct?: I
   }
   const attrs = {
     elastic_cloud_detailed_index_stats: {
-      value: integrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsToHclTerraform(struct!.elasticCloudDetailedIndexStats),
+      value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudDetailedIndexStats),
       isBlock: true,
       type: "struct",
-      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats",
+      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats",
     },
     elastic_cloud_index_stats: {
-      value: integrationElasticCloudAccountDataflowsElasticCloudIndexStatsToHclTerraform(struct!.elasticCloudIndexStats),
+      value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudIndexStats),
       isBlock: true,
       type: "struct",
-      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats",
+      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats",
     },
     elastic_cloud_pending_task_stats: {
-      value: integrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsToHclTerraform(struct!.elasticCloudPendingTaskStats),
+      value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudPendingTaskStats),
       isBlock: true,
       type: "struct",
-      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats",
+      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats",
     },
     elastic_cloud_primary_shard_graceful_timeout: {
-      value: integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutToHclTerraform(struct!.elasticCloudPrimaryShardGracefulTimeout),
+      value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudPrimaryShardGracefulTimeout),
       isBlock: true,
       type: "struct",
-      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout",
+      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats",
     },
     elastic_cloud_primary_shard_stats: {
-      value: integrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsToHclTerraform(struct!.elasticCloudPrimaryShardStats),
+      value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudPrimaryShardStats),
       isBlock: true,
       type: "struct",
-      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats",
+      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats",
     },
     elastic_cloud_shard_allocation_stats: {
-      value: integrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsToHclTerraform(struct!.elasticCloudShardAllocationStats),
+      value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudShardAllocationStats),
       isBlock: true,
       type: "struct",
-      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats",
+      storageClassType: "IntegrationElasticCloudAccountDataflowsElasticCloudSlmStats",
     },
     elastic_cloud_slm_stats: {
       value: integrationElasticCloudAccountDataflowsElasticCloudSlmStatsToHclTerraform(struct!.elasticCloudSlmStats),
@@ -1809,7 +956,7 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
   }
 
   // elastic_cloud_detailed_index_stats - computed: true, optional: true, required: false
-  private _elasticCloudDetailedIndexStats = new IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStatsOutputReference(this, "elastic_cloud_detailed_index_stats");
+  private _elasticCloudDetailedIndexStats = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputReference(this, "elastic_cloud_detailed_index_stats");
   public get elasticCloudDetailedIndexStats() {
     return this._elasticCloudDetailedIndexStats;
   }
@@ -1820,12 +967,12 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
     this._elasticCloudDetailedIndexStats.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticCloudDetailedIndexStatsInput() {
+  public get elasticCloudDetailedIndexStatsInput(): IntegrationElasticCloudAccountDataflowsElasticCloudDetailedIndexStats | cdktn.IResolvable | undefined {
     return this._elasticCloudDetailedIndexStats.internalValue;
   }
 
   // elastic_cloud_index_stats - computed: true, optional: true, required: false
-  private _elasticCloudIndexStats = new IntegrationElasticCloudAccountDataflowsElasticCloudIndexStatsOutputReference(this, "elastic_cloud_index_stats");
+  private _elasticCloudIndexStats = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputReference(this, "elastic_cloud_index_stats");
   public get elasticCloudIndexStats() {
     return this._elasticCloudIndexStats;
   }
@@ -1836,7 +983,7 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
     this._elasticCloudIndexStats.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticCloudIndexStatsInput() {
+  public get elasticCloudIndexStatsInput(): IntegrationElasticCloudAccountDataflowsElasticCloudIndexStats | cdktn.IResolvable | undefined {
     return this._elasticCloudIndexStats.internalValue;
   }
 
@@ -1847,7 +994,7 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
   }
 
   // elastic_cloud_pending_task_stats - computed: true, optional: true, required: false
-  private _elasticCloudPendingTaskStats = new IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStatsOutputReference(this, "elastic_cloud_pending_task_stats");
+  private _elasticCloudPendingTaskStats = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputReference(this, "elastic_cloud_pending_task_stats");
   public get elasticCloudPendingTaskStats() {
     return this._elasticCloudPendingTaskStats;
   }
@@ -1858,12 +1005,12 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
     this._elasticCloudPendingTaskStats.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticCloudPendingTaskStatsInput() {
+  public get elasticCloudPendingTaskStatsInput(): IntegrationElasticCloudAccountDataflowsElasticCloudPendingTaskStats | cdktn.IResolvable | undefined {
     return this._elasticCloudPendingTaskStats.internalValue;
   }
 
   // elastic_cloud_primary_shard_graceful_timeout - computed: true, optional: true, required: false
-  private _elasticCloudPrimaryShardGracefulTimeout = new IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeoutOutputReference(this, "elastic_cloud_primary_shard_graceful_timeout");
+  private _elasticCloudPrimaryShardGracefulTimeout = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputReference(this, "elastic_cloud_primary_shard_graceful_timeout");
   public get elasticCloudPrimaryShardGracefulTimeout() {
     return this._elasticCloudPrimaryShardGracefulTimeout;
   }
@@ -1874,12 +1021,12 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
     this._elasticCloudPrimaryShardGracefulTimeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticCloudPrimaryShardGracefulTimeoutInput() {
+  public get elasticCloudPrimaryShardGracefulTimeoutInput(): IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardGracefulTimeout | cdktn.IResolvable | undefined {
     return this._elasticCloudPrimaryShardGracefulTimeout.internalValue;
   }
 
   // elastic_cloud_primary_shard_stats - computed: true, optional: true, required: false
-  private _elasticCloudPrimaryShardStats = new IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStatsOutputReference(this, "elastic_cloud_primary_shard_stats");
+  private _elasticCloudPrimaryShardStats = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputReference(this, "elastic_cloud_primary_shard_stats");
   public get elasticCloudPrimaryShardStats() {
     return this._elasticCloudPrimaryShardStats;
   }
@@ -1890,12 +1037,12 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
     this._elasticCloudPrimaryShardStats.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticCloudPrimaryShardStatsInput() {
+  public get elasticCloudPrimaryShardStatsInput(): IntegrationElasticCloudAccountDataflowsElasticCloudPrimaryShardStats | cdktn.IResolvable | undefined {
     return this._elasticCloudPrimaryShardStats.internalValue;
   }
 
   // elastic_cloud_shard_allocation_stats - computed: true, optional: true, required: false
-  private _elasticCloudShardAllocationStats = new IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStatsOutputReference(this, "elastic_cloud_shard_allocation_stats");
+  private _elasticCloudShardAllocationStats = new IntegrationElasticCloudAccountDataflowsElasticCloudSlmStatsOutputReference(this, "elastic_cloud_shard_allocation_stats");
   public get elasticCloudShardAllocationStats() {
     return this._elasticCloudShardAllocationStats;
   }
@@ -1906,7 +1053,7 @@ export class IntegrationElasticCloudAccountDataflowsOutputReference extends cdkt
     this._elasticCloudShardAllocationStats.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get elasticCloudShardAllocationStatsInput() {
+  public get elasticCloudShardAllocationStatsInput(): IntegrationElasticCloudAccountDataflowsElasticCloudShardAllocationStats | cdktn.IResolvable | undefined {
     return this._elasticCloudShardAllocationStats.internalValue;
   }
 
@@ -1930,13 +1077,13 @@ export interface IntegrationElasticCloudAccountSettings {
   /**
   * Comma-separated list of custom tags for this Elastic Cloud deployment.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#tags IntegrationElasticCloudAccount#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#tags IntegrationElasticCloudAccount#tags}
   */
   readonly tags?: string;
   /**
   * Elastic Cloud deployment URL.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#url IntegrationElasticCloudAccount#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#url IntegrationElasticCloudAccount#url}
   */
   readonly url: string;
 }
@@ -2056,7 +1203,7 @@ export class IntegrationElasticCloudAccountSettingsOutputReference extends cdktn
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account}
 */
 export class IntegrationElasticCloudAccount extends cdktn.TerraformResource {
 
@@ -2072,7 +1219,7 @@ export class IntegrationElasticCloudAccount extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a IntegrationElasticCloudAccount resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the IntegrationElasticCloudAccount to import
-  * @param importFromId The id of the existing IntegrationElasticCloudAccount that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing IntegrationElasticCloudAccount that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the IntegrationElasticCloudAccount to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2084,7 +1231,7 @@ export class IntegrationElasticCloudAccount extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_elastic_cloud_account datadog_integration_elastic_cloud_account} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2095,7 +1242,7 @@ export class IntegrationElasticCloudAccount extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_integration_elastic_cloud_account',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

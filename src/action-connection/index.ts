@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,190 +13,209 @@ import * as cdktn from 'cdktn';
 
 export interface ActionConnectionConfig extends cdktn.TerraformMetaArguments {
   /**
+  * AWS Secrets Manager settings shared by credential references. Required when a credential uses an AWS Secrets Manager reference. Optional for literal credentials. Available only on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#external_secrets_manager ActionConnection#external_secrets_manager}
+  */
+  readonly externalSecretsManager?: ActionConnectionExternalSecretsManager;
+  /**
   * Name of the connection
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#name ActionConnection#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#name ActionConnection#name}
   */
   readonly name: string;
   /**
   * User-defined tags associated with the connection. Each tag must follow the `key:value` format. The `default` tag key is reserved. See also `effective_tags`, which includes provider-level `default_tags`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#tags ActionConnection#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#tags ActionConnection#tags}
   */
   readonly tags?: string[];
   /**
   * anthropic block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#anthropic ActionConnection#anthropic}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#anthropic ActionConnection#anthropic}
   */
   readonly anthropic?: ActionConnectionAnthropic;
   /**
   * asana block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#asana ActionConnection#asana}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#asana ActionConnection#asana}
   */
   readonly asana?: ActionConnectionAsana;
   /**
   * aws block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#aws ActionConnection#aws}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#aws ActionConnection#aws}
   */
   readonly aws?: ActionConnectionAws;
   /**
   * azure block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#azure ActionConnection#azure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#azure ActionConnection#azure}
   */
   readonly azure?: ActionConnectionAzure;
   /**
   * circle_ci block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#circle_ci ActionConnection#circle_ci}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#circle_ci ActionConnection#circle_ci}
   */
   readonly circleCi?: ActionConnectionCircleCi;
   /**
   * clickup block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#clickup ActionConnection#clickup}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#clickup ActionConnection#clickup}
   */
   readonly clickup?: ActionConnectionClickup;
   /**
   * cloudflare block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#cloudflare ActionConnection#cloudflare}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#cloudflare ActionConnection#cloudflare}
   */
   readonly cloudflare?: ActionConnectionCloudflare;
   /**
   * config_cat block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#config_cat ActionConnection#config_cat}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#config_cat ActionConnection#config_cat}
   */
   readonly configCat?: ActionConnectionConfigCat;
   /**
   * datadog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#datadog ActionConnection#datadog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#datadog ActionConnection#datadog}
   */
   readonly datadog?: ActionConnectionDatadog;
   /**
   * fastly block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#fastly ActionConnection#fastly}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#fastly ActionConnection#fastly}
   */
   readonly fastly?: ActionConnectionFastly;
   /**
   * freshservice block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#freshservice ActionConnection#freshservice}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#freshservice ActionConnection#freshservice}
   */
   readonly freshservice?: ActionConnectionFreshservice;
   /**
   * gcp block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#gcp ActionConnection#gcp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#gcp ActionConnection#gcp}
   */
   readonly gcp?: ActionConnectionGcp;
   /**
   * gemini block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#gemini ActionConnection#gemini}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#gemini ActionConnection#gemini}
   */
   readonly gemini?: ActionConnectionGemini;
   /**
   * gitlab block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#gitlab ActionConnection#gitlab}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#gitlab ActionConnection#gitlab}
   */
   readonly gitlab?: ActionConnectionGitlab;
   /**
   * grey_noise block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#grey_noise ActionConnection#grey_noise}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#grey_noise ActionConnection#grey_noise}
   */
   readonly greyNoise?: ActionConnectionGreyNoise;
   /**
   * http block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#http ActionConnection#http}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#http ActionConnection#http}
   */
   readonly http?: ActionConnectionHttp;
   /**
   * launch_darkly block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#launch_darkly ActionConnection#launch_darkly}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#launch_darkly ActionConnection#launch_darkly}
   */
   readonly launchDarkly?: ActionConnectionLaunchDarkly;
   /**
   * notion block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#notion ActionConnection#notion}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#notion ActionConnection#notion}
   */
   readonly notion?: ActionConnectionNotion;
   /**
   * okta block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#okta ActionConnection#okta}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#okta ActionConnection#okta}
   */
   readonly okta?: ActionConnectionOkta;
   /**
   * openai block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#openai ActionConnection#openai}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#openai ActionConnection#openai}
   */
   readonly openai?: ActionConnectionOpenai;
   /**
   * service_now block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#service_now ActionConnection#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#service_now ActionConnection#service_now}
   */
   readonly serviceNow?: ActionConnectionServiceNow;
   /**
   * split block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#split ActionConnection#split}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#split ActionConnection#split}
   */
   readonly split?: ActionConnectionSplit;
   /**
   * statsig block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#statsig ActionConnection#statsig}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#statsig ActionConnection#statsig}
   */
   readonly statsig?: ActionConnectionStatsig;
   /**
   * virus_total block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#virus_total ActionConnection#virus_total}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#virus_total ActionConnection#virus_total}
   */
   readonly virusTotal?: ActionConnectionVirusTotal;
 }
-export interface ActionConnectionAnthropicApiKey {
+export interface ActionConnectionExternalSecretsManager {
   /**
-  * Anthropic API token. String length must be at least 1.
+  * ID of an AWS connection in the same organization used to retrieve secrets. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#connection_id ActionConnection#connection_id}
   */
-  readonly apiToken?: string;
+  readonly connectionId: string;
+  /**
+  * AWS region containing the secrets. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#region ActionConnection#region}
+  */
+  readonly region: string;
 }
 
-export function actionConnectionAnthropicApiKeyToTerraform(struct?: ActionConnectionAnthropicApiKey | cdktn.IResolvable): any {
+export function actionConnectionExternalSecretsManagerToTerraform(struct?: ActionConnectionExternalSecretsManager | cdktn.IResolvable): any {
   if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
   if (cdktn.isComplexElement(struct)) {
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
+    connection_id: cdktn.stringToTerraform(struct!.connectionId),
+    region: cdktn.stringToTerraform(struct!.region),
   }
 }
 
 
-export function actionConnectionAnthropicApiKeyToHclTerraform(struct?: ActionConnectionAnthropicApiKey | cdktn.IResolvable): any {
+export function actionConnectionExternalSecretsManagerToHclTerraform(struct?: ActionConnectionExternalSecretsManager | cdktn.IResolvable): any {
   if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
   if (cdktn.isComplexElement(struct)) {
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
+    connection_id: {
+      value: cdktn.stringToHclTerraform(struct!.connectionId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    region: {
+      value: cdktn.stringToHclTerraform(struct!.region),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -207,7 +226,7 @@ export function actionConnectionAnthropicApiKeyToHclTerraform(struct?: ActionCon
   return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
 }
 
-export class ActionConnectionAnthropicApiKeyOutputReference extends cdktn.ComplexObject {
+export class ActionConnectionExternalSecretsManagerOutputReference extends cdktn.ComplexObject {
   private isEmptyObject = false;
   private resolvableValue?: cdktn.IResolvable;
 
@@ -219,24 +238,29 @@ export class ActionConnectionAnthropicApiKeyOutputReference extends cdktn.Comple
     super(terraformResource, terraformAttribute, false);
   }
 
-  public get internalValue(): ActionConnectionAnthropicApiKey | cdktn.IResolvable | undefined {
+  public get internalValue(): ActionConnectionExternalSecretsManager | cdktn.IResolvable | undefined {
     if (this.resolvableValue) {
       return this.resolvableValue;
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
+    if (this._connectionId !== undefined) {
       hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
+      internalValueResult.connectionId = this._connectionId;
+    }
+    if (this._region !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.region = this._region;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
-  public set internalValue(value: ActionConnectionAnthropicApiKey | cdktn.IResolvable | undefined) {
+  public set internalValue(value: ActionConnectionExternalSecretsManager | cdktn.IResolvable | undefined) {
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
-      this._apiToken = undefined;
+      this._connectionId = undefined;
+      this._region = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -245,129 +269,156 @@ export class ActionConnectionAnthropicApiKeyOutputReference extends cdktn.Comple
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
+      this._connectionId = value.connectionId;
+      this._region = value.region;
     }
   }
 
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
+  // connection_id - computed: false, optional: false, required: true
+  private _connectionId?: string; 
+  public get connectionId() {
+    return this.getStringAttribute('connection_id');
   }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
+  public set connectionId(value: string) {
+    this._connectionId = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
+  public get connectionIdInput() {
+    return this._connectionId;
   }
+
+  // region - computed: false, optional: false, required: true
+  private _region?: string; 
+  public get region() {
+    return this.getStringAttribute('region');
+  }
+  public set region(value: string) {
+    this._region = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get regionInput() {
+    return this._region;
+  }
+}
+export interface ActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionAnthropicApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionAnthropicApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionAnthropicApiKey {
+  /**
+  * Anthropic API token. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  */
+  readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager;
+}
+
+export function actionConnectionAnthropicApiKeyToTerraform(struct?: ActionConnectionAnthropicApiKey | cdktn.IResolvable): any {
+  return actionConnectionGitlabApiKeyToTerraform(struct);
+}
+
+export function actionConnectionAnthropicApiKeyToHclTerraform(struct?: ActionConnectionAnthropicApiKey | cdktn.IResolvable): any {
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionAnthropic {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionAnthropicApiKey;
 }
 
 export function actionConnectionAnthropicToTerraform(struct?: ActionConnectionAnthropic | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionAnthropicApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionGitlabToTerraform(struct);
 }
-
 
 export function actionConnectionAnthropicToHclTerraform(struct?: ActionConnectionAnthropic | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionAnthropicApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionAnthropicApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabToHclTerraform(struct);
+}
+export interface ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionAnthropicOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionAsanaAccessTokenAccessTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionAnthropic | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionAnthropic | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionAnthropicApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionAnthropicApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionAsanaAccessTokenAccessTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionAsanaAccessToken {
   /**
   * Asana access token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#access_token ActionConnection#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#access_token ActionConnection#access_token}
   */
   readonly accessToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#access_token_aws_secrets_manager ActionConnection#access_token_aws_secrets_manager}
+  */
+  readonly accessTokenAwsSecretsManager?: ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager;
 }
 
 export function actionConnectionAsanaAccessTokenToTerraform(struct?: ActionConnectionAsanaAccessToken | cdktn.IResolvable): any {
@@ -377,6 +428,7 @@ export function actionConnectionAsanaAccessTokenToTerraform(struct?: ActionConne
   }
   return {
     access_token: cdktn.stringToTerraform(struct!.accessToken),
+    access_token_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.accessTokenAwsSecretsManager),
   }
 }
 
@@ -392,6 +444,12 @@ export function actionConnectionAsanaAccessTokenToHclTerraform(struct?: ActionCo
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    access_token_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.accessTokenAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -421,6 +479,10 @@ export class ActionConnectionAsanaAccessTokenOutputReference extends cdktn.Compl
       hasAnyValues = true;
       internalValueResult.accessToken = this._accessToken;
     }
+    if (this._accessTokenAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.accessTokenAwsSecretsManager = this._accessTokenAwsSecretsManager?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -429,6 +491,7 @@ export class ActionConnectionAsanaAccessTokenOutputReference extends cdktn.Compl
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._accessToken = undefined;
+      this._accessTokenAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -438,6 +501,7 @@ export class ActionConnectionAsanaAccessTokenOutputReference extends cdktn.Compl
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._accessToken = value.accessToken;
+      this._accessTokenAwsSecretsManager.internalValue = value.accessTokenAwsSecretsManager;
     }
   }
 
@@ -456,12 +520,28 @@ export class ActionConnectionAsanaAccessTokenOutputReference extends cdktn.Compl
   public get accessTokenInput() {
     return this._accessToken;
   }
+
+  // access_token_aws_secrets_manager - computed: false, optional: true, required: false
+  private _accessTokenAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "access_token_aws_secrets_manager");
+  public get accessTokenAwsSecretsManager() {
+    return this._accessTokenAwsSecretsManager;
+  }
+  public putAccessTokenAwsSecretsManager(value: ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager) {
+    this._accessTokenAwsSecretsManager.internalValue = value;
+  }
+  public resetAccessTokenAwsSecretsManager() {
+    this._accessTokenAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get accessTokenAwsSecretsManagerInput(): ActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._accessTokenAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionAsana {
   /**
   * access_token block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#access_token ActionConnection#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#access_token ActionConnection#access_token}
   */
   readonly accessToken?: ActionConnectionAsanaAccessToken;
 }
@@ -557,13 +637,13 @@ export interface ActionConnectionAwsAssumeRole {
   /**
   * AWS account that the connection is created for. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#account_id ActionConnection#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#account_id ActionConnection#account_id}
   */
   readonly accountId?: string;
   /**
   * Role to assume. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#role ActionConnection#role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#role ActionConnection#role}
   */
   readonly role?: string;
 }
@@ -698,7 +778,7 @@ export interface ActionConnectionAws {
   /**
   * assume_role block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#assume_role ActionConnection#assume_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#assume_role ActionConnection#assume_role}
   */
   readonly assumeRole?: ActionConnectionAwsAssumeRole;
 }
@@ -794,25 +874,25 @@ export interface ActionConnectionAzureTenant {
   /**
   * Azure application client ID. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#app_client_id ActionConnection#app_client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#app_client_id ActionConnection#app_client_id}
   */
   readonly appClientId?: string;
   /**
   * Azure application client secret. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#client_secret ActionConnection#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#client_secret ActionConnection#client_secret}
   */
   readonly clientSecret?: string;
   /**
   * Custom scope requested when acquiring an OAuth 2 access token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#custom_scopes ActionConnection#custom_scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#custom_scopes ActionConnection#custom_scopes}
   */
   readonly customScopes?: string;
   /**
   * Azure Active Directory tenant ID. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#tenant_id ActionConnection#tenant_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#tenant_id ActionConnection#tenant_id}
   */
   readonly tenantId?: string;
 }
@@ -995,7 +1075,7 @@ export interface ActionConnectionAzure {
   /**
   * tenant block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#tenant ActionConnection#tenant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#tenant ActionConnection#tenant}
   */
   readonly tenant?: ActionConnectionAzureTenant;
 }
@@ -1087,499 +1167,299 @@ export class ActionConnectionAzureOutputReference extends cdktn.ComplexObject {
     return this._tenant.internalValue;
   }
 }
+export interface ActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionCircleCiApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionCircleCiApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionCircleCiApiKey {
   /**
   * CircleCI API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionCircleCiApiKeyToTerraform(struct?: ActionConnectionCircleCiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
-  }
+  return actionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionCircleCiApiKeyToHclTerraform(struct?: ActionConnectionCircleCiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionCircleCiApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionCircleCiApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionCircleCiApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
-    }
-  }
-
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
-  }
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionCircleCi {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionCircleCiApiKey;
 }
 
 export function actionConnectionCircleCiToTerraform(struct?: ActionConnectionCircleCi | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionCircleCiApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionGitlabToTerraform(struct);
 }
-
 
 export function actionConnectionCircleCiToHclTerraform(struct?: ActionConnectionCircleCi | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionCircleCiApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionCircleCiApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabToHclTerraform(struct);
+}
+export interface ActionConnectionClickupApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionCircleCiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionClickupApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionClickupApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionCircleCi | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionCircleCi | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionCircleCiApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionCircleCiApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionClickupApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionClickupApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionClickupApiKey {
   /**
   * ClickUp API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionClickupApiKeyApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionClickupApiKeyToTerraform(struct?: ActionConnectionClickupApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
-  }
+  return actionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionClickupApiKeyToHclTerraform(struct?: ActionConnectionClickupApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionClickupApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionClickupApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionClickupApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
-    }
-  }
-
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
-  }
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionClickup {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionClickupApiKey;
 }
 
 export function actionConnectionClickupToTerraform(struct?: ActionConnectionClickup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionClickupApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionGitlabToTerraform(struct);
 }
-
 
 export function actionConnectionClickupToHclTerraform(struct?: ActionConnectionClickup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionClickupApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionClickupApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabToHclTerraform(struct);
+}
+export interface ActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionClickupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionCloudflareApiTokenApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionClickup | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionClickup | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionClickupApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionClickupApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionCloudflareApiTokenApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionCloudflareApiToken {
   /**
   * Cloudflare API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionCloudflareApiTokenToTerraform(struct?: ActionConnectionCloudflareApiToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
-  }
+  return actionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionCloudflareApiTokenToHclTerraform(struct?: ActionConnectionCloudflareApiToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
+}
+export interface ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionCloudflareApiTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManagerToTerraform(struct?: ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
+export function actionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManagerToHclTerraform(struct?: ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager {
   /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
   */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
 
-  public get internalValue(): ActionConnectionCloudflareApiToken | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function actionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: ActionConnectionCloudflareApiToken | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
-    }
-  }
-
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
-  }
+export function actionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionCloudflareGlobalApiToken {
   /**
   * Email address associated with the Cloudflare account. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#auth_email ActionConnection#auth_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#auth_email ActionConnection#auth_email}
   */
   readonly authEmail?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#auth_email_aws_secrets_manager ActionConnection#auth_email_aws_secrets_manager}
+  */
+  readonly authEmailAwsSecretsManager?: ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager;
+  /**
   * Cloudflare global API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#global_api_key ActionConnection#global_api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#global_api_key ActionConnection#global_api_key}
   */
   readonly globalApiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#global_api_key_aws_secrets_manager ActionConnection#global_api_key_aws_secrets_manager}
+  */
+  readonly globalApiKeyAwsSecretsManager?: ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionCloudflareGlobalApiTokenToTerraform(struct?: ActionConnectionCloudflareGlobalApiToken | cdktn.IResolvable): any {
@@ -1589,7 +1469,9 @@ export function actionConnectionCloudflareGlobalApiTokenToTerraform(struct?: Act
   }
   return {
     auth_email: cdktn.stringToTerraform(struct!.authEmail),
+    auth_email_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.authEmailAwsSecretsManager),
     global_api_key: cdktn.stringToTerraform(struct!.globalApiKey),
+    global_api_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.globalApiKeyAwsSecretsManager),
   }
 }
 
@@ -1606,11 +1488,23 @@ export function actionConnectionCloudflareGlobalApiTokenToHclTerraform(struct?: 
       type: "simple",
       storageClassType: "string",
     },
+    auth_email_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.authEmailAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     global_api_key: {
       value: cdktn.stringToHclTerraform(struct!.globalApiKey),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    global_api_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.globalApiKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -1640,9 +1534,17 @@ export class ActionConnectionCloudflareGlobalApiTokenOutputReference extends cdk
       hasAnyValues = true;
       internalValueResult.authEmail = this._authEmail;
     }
+    if (this._authEmailAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.authEmailAwsSecretsManager = this._authEmailAwsSecretsManager?.internalValue;
+    }
     if (this._globalApiKey !== undefined) {
       hasAnyValues = true;
       internalValueResult.globalApiKey = this._globalApiKey;
+    }
+    if (this._globalApiKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.globalApiKeyAwsSecretsManager = this._globalApiKeyAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -1652,7 +1554,9 @@ export class ActionConnectionCloudflareGlobalApiTokenOutputReference extends cdk
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._authEmail = undefined;
+      this._authEmailAwsSecretsManager.internalValue = undefined;
       this._globalApiKey = undefined;
+      this._globalApiKeyAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -1662,7 +1566,9 @@ export class ActionConnectionCloudflareGlobalApiTokenOutputReference extends cdk
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._authEmail = value.authEmail;
+      this._authEmailAwsSecretsManager.internalValue = value.authEmailAwsSecretsManager;
       this._globalApiKey = value.globalApiKey;
+      this._globalApiKeyAwsSecretsManager.internalValue = value.globalApiKeyAwsSecretsManager;
     }
   }
 
@@ -1682,6 +1588,22 @@ export class ActionConnectionCloudflareGlobalApiTokenOutputReference extends cdk
     return this._authEmail;
   }
 
+  // auth_email_aws_secrets_manager - computed: false, optional: true, required: false
+  private _authEmailAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "auth_email_aws_secrets_manager");
+  public get authEmailAwsSecretsManager() {
+    return this._authEmailAwsSecretsManager;
+  }
+  public putAuthEmailAwsSecretsManager(value: ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager) {
+    this._authEmailAwsSecretsManager.internalValue = value;
+  }
+  public resetAuthEmailAwsSecretsManager() {
+    this._authEmailAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get authEmailAwsSecretsManagerInput(): ActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._authEmailAwsSecretsManager.internalValue;
+  }
+
   // global_api_key - computed: false, optional: true, required: false
   private _globalApiKey?: string; 
   public get globalApiKey() {
@@ -1697,18 +1619,34 @@ export class ActionConnectionCloudflareGlobalApiTokenOutputReference extends cdk
   public get globalApiKeyInput() {
     return this._globalApiKey;
   }
+
+  // global_api_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _globalApiKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "global_api_key_aws_secrets_manager");
+  public get globalApiKeyAwsSecretsManager() {
+    return this._globalApiKeyAwsSecretsManager;
+  }
+  public putGlobalApiKeyAwsSecretsManager(value: ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager) {
+    this._globalApiKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetGlobalApiKeyAwsSecretsManager() {
+    this._globalApiKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get globalApiKeyAwsSecretsManagerInput(): ActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._globalApiKeyAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionCloudflare {
   /**
   * api_token block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: ActionConnectionCloudflareApiToken;
   /**
   * global_api_token block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#global_api_token ActionConnection#global_api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#global_api_token ActionConnection#global_api_token}
   */
   readonly globalApiToken?: ActionConnectionCloudflareGlobalApiToken;
 }
@@ -1719,7 +1657,7 @@ export function actionConnectionCloudflareToTerraform(struct?: ActionConnectionC
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    api_token: actionConnectionCloudflareApiTokenToTerraform(struct!.apiToken),
+    api_token: actionConnectionGitlabApiKeyToTerraform(struct!.apiToken),
     global_api_token: actionConnectionCloudflareGlobalApiTokenToTerraform(struct!.globalApiToken),
   }
 }
@@ -1732,10 +1670,10 @@ export function actionConnectionCloudflareToHclTerraform(struct?: ActionConnecti
   }
   const attrs = {
     api_token: {
-      value: actionConnectionCloudflareApiTokenToHclTerraform(struct!.apiToken),
+      value: actionConnectionGitlabApiKeyToHclTerraform(struct!.apiToken),
       isBlock: true,
       type: "struct",
-      storageClassType: "ActionConnectionCloudflareApiToken",
+      storageClassType: "ActionConnectionGitlabApiKey",
     },
     global_api_token: {
       value: actionConnectionCloudflareGlobalApiTokenToHclTerraform(struct!.globalApiToken),
@@ -1798,7 +1736,7 @@ export class ActionConnectionCloudflareOutputReference extends cdktn.ComplexObje
   }
 
   // api_token - computed: false, optional: true, required: false
-  private _apiToken = new ActionConnectionCloudflareApiTokenOutputReference(this, "api_token");
+  private _apiToken = new ActionConnectionGitlabApiKeyOutputReference(this, "api_token");
   public get apiToken() {
     return this._apiToken;
   }
@@ -1809,7 +1747,7 @@ export class ActionConnectionCloudflareOutputReference extends cdktn.ComplexObje
     this._apiToken.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
+  public get apiTokenInput(): ActionConnectionCloudflareApiToken | cdktn.IResolvable | undefined {
     return this._apiToken.internalValue;
   }
 
@@ -1829,25 +1767,145 @@ export class ActionConnectionCloudflareOutputReference extends cdktn.ComplexObje
     return this._globalApiToken.internalValue;
   }
 }
+export interface ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManagerToTerraform(struct?: ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManagerToHclTerraform(struct?: ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManagerToTerraform(struct?: ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManagerToHclTerraform(struct?: ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionConfigCatSdkKeySdkKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionConfigCatSdkKeySdkKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionConfigCatSdkKey {
   /**
   * ConfigCat Public Management API password. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_password ActionConnection#api_password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_password ActionConnection#api_password}
   */
   readonly apiPassword?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_password_aws_secrets_manager ActionConnection#api_password_aws_secrets_manager}
+  */
+  readonly apiPasswordAwsSecretsManager?: ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager;
+  /**
   * ConfigCat Public Management API username. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_username ActionConnection#api_username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_username ActionConnection#api_username}
   */
   readonly apiUsername?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_username_aws_secrets_manager ActionConnection#api_username_aws_secrets_manager}
+  */
+  readonly apiUsernameAwsSecretsManager?: ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager;
+  /**
   * ConfigCat SDK key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#sdk_key ActionConnection#sdk_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#sdk_key ActionConnection#sdk_key}
   */
   readonly sdkKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#sdk_key_aws_secrets_manager ActionConnection#sdk_key_aws_secrets_manager}
+  */
+  readonly sdkKeyAwsSecretsManager?: ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager;
 }
 
 export function actionConnectionConfigCatSdkKeyToTerraform(struct?: ActionConnectionConfigCatSdkKey | cdktn.IResolvable): any {
@@ -1857,8 +1915,11 @@ export function actionConnectionConfigCatSdkKeyToTerraform(struct?: ActionConnec
   }
   return {
     api_password: cdktn.stringToTerraform(struct!.apiPassword),
+    api_password_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiPasswordAwsSecretsManager),
     api_username: cdktn.stringToTerraform(struct!.apiUsername),
+    api_username_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiUsernameAwsSecretsManager),
     sdk_key: cdktn.stringToTerraform(struct!.sdkKey),
+    sdk_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.sdkKeyAwsSecretsManager),
   }
 }
 
@@ -1875,17 +1936,35 @@ export function actionConnectionConfigCatSdkKeyToHclTerraform(struct?: ActionCon
       type: "simple",
       storageClassType: "string",
     },
+    api_password_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiPasswordAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     api_username: {
       value: cdktn.stringToHclTerraform(struct!.apiUsername),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
     },
+    api_username_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiUsernameAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     sdk_key: {
       value: cdktn.stringToHclTerraform(struct!.sdkKey),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    sdk_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.sdkKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -1915,13 +1994,25 @@ export class ActionConnectionConfigCatSdkKeyOutputReference extends cdktn.Comple
       hasAnyValues = true;
       internalValueResult.apiPassword = this._apiPassword;
     }
+    if (this._apiPasswordAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiPasswordAwsSecretsManager = this._apiPasswordAwsSecretsManager?.internalValue;
+    }
     if (this._apiUsername !== undefined) {
       hasAnyValues = true;
       internalValueResult.apiUsername = this._apiUsername;
     }
+    if (this._apiUsernameAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiUsernameAwsSecretsManager = this._apiUsernameAwsSecretsManager?.internalValue;
+    }
     if (this._sdkKey !== undefined) {
       hasAnyValues = true;
       internalValueResult.sdkKey = this._sdkKey;
+    }
+    if (this._sdkKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sdkKeyAwsSecretsManager = this._sdkKeyAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -1931,8 +2022,11 @@ export class ActionConnectionConfigCatSdkKeyOutputReference extends cdktn.Comple
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._apiPassword = undefined;
+      this._apiPasswordAwsSecretsManager.internalValue = undefined;
       this._apiUsername = undefined;
+      this._apiUsernameAwsSecretsManager.internalValue = undefined;
       this._sdkKey = undefined;
+      this._sdkKeyAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -1942,8 +2036,11 @@ export class ActionConnectionConfigCatSdkKeyOutputReference extends cdktn.Comple
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._apiPassword = value.apiPassword;
+      this._apiPasswordAwsSecretsManager.internalValue = value.apiPasswordAwsSecretsManager;
       this._apiUsername = value.apiUsername;
+      this._apiUsernameAwsSecretsManager.internalValue = value.apiUsernameAwsSecretsManager;
       this._sdkKey = value.sdkKey;
+      this._sdkKeyAwsSecretsManager.internalValue = value.sdkKeyAwsSecretsManager;
     }
   }
 
@@ -1963,6 +2060,22 @@ export class ActionConnectionConfigCatSdkKeyOutputReference extends cdktn.Comple
     return this._apiPassword;
   }
 
+  // api_password_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiPasswordAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_password_aws_secrets_manager");
+  public get apiPasswordAwsSecretsManager() {
+    return this._apiPasswordAwsSecretsManager;
+  }
+  public putApiPasswordAwsSecretsManager(value: ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager) {
+    this._apiPasswordAwsSecretsManager.internalValue = value;
+  }
+  public resetApiPasswordAwsSecretsManager() {
+    this._apiPasswordAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiPasswordAwsSecretsManagerInput(): ActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._apiPasswordAwsSecretsManager.internalValue;
+  }
+
   // api_username - computed: false, optional: true, required: false
   private _apiUsername?: string; 
   public get apiUsername() {
@@ -1977,6 +2090,22 @@ export class ActionConnectionConfigCatSdkKeyOutputReference extends cdktn.Comple
   // Temporarily expose input value. Use with caution.
   public get apiUsernameInput() {
     return this._apiUsername;
+  }
+
+  // api_username_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiUsernameAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_username_aws_secrets_manager");
+  public get apiUsernameAwsSecretsManager() {
+    return this._apiUsernameAwsSecretsManager;
+  }
+  public putApiUsernameAwsSecretsManager(value: ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager) {
+    this._apiUsernameAwsSecretsManager.internalValue = value;
+  }
+  public resetApiUsernameAwsSecretsManager() {
+    this._apiUsernameAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiUsernameAwsSecretsManagerInput(): ActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._apiUsernameAwsSecretsManager.internalValue;
   }
 
   // sdk_key - computed: false, optional: true, required: false
@@ -1994,12 +2123,28 @@ export class ActionConnectionConfigCatSdkKeyOutputReference extends cdktn.Comple
   public get sdkKeyInput() {
     return this._sdkKey;
   }
+
+  // sdk_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _sdkKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "sdk_key_aws_secrets_manager");
+  public get sdkKeyAwsSecretsManager() {
+    return this._sdkKeyAwsSecretsManager;
+  }
+  public putSdkKeyAwsSecretsManager(value: ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager) {
+    this._sdkKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetSdkKeyAwsSecretsManager() {
+    this._sdkKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sdkKeyAwsSecretsManagerInput(): ActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._sdkKeyAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionConfigCat {
   /**
   * sdk_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#sdk_key ActionConnection#sdk_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#sdk_key ActionConnection#sdk_key}
   */
   readonly sdkKey?: ActionConnectionConfigCatSdkKey;
 }
@@ -2091,31 +2236,191 @@ export class ActionConnectionConfigCatOutputReference extends cdktn.ComplexObjec
     return this._sdkKey.internalValue;
   }
 }
+export interface ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionDatadogApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionDatadogApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionDatadogApiKeyAppKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionDatadogApiKeyAppKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionDatadogApiKeyDatacenterAwsSecretsManagerToTerraform(struct?: ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionDatadogApiKeyDatacenterAwsSecretsManagerToHclTerraform(struct?: ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionDatadogApiKeySubdomainAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionDatadogApiKeySubdomainAwsSecretsManagerToTerraform(struct?: ActionConnectionDatadogApiKeySubdomainAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionDatadogApiKeySubdomainAwsSecretsManagerToHclTerraform(struct?: ActionConnectionDatadogApiKeySubdomainAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionDatadogApiKey {
   /**
   * Datadog API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager;
+  /**
   * Datadog application key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#app_key ActionConnection#app_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#app_key ActionConnection#app_key}
   */
   readonly appKey?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#app_key_aws_secrets_manager ActionConnection#app_key_aws_secrets_manager}
+  */
+  readonly appKeyAwsSecretsManager?: ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager;
+  /**
   * Datadog site data center. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#datacenter ActionConnection#datacenter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#datacenter ActionConnection#datacenter}
   */
   readonly datacenter?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#datacenter_aws_secrets_manager ActionConnection#datacenter_aws_secrets_manager}
+  */
+  readonly datacenterAwsSecretsManager?: ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager;
+  /**
   * Custom subdomain used for URLs generated with this connection. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#subdomain ActionConnection#subdomain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#subdomain ActionConnection#subdomain}
   */
   readonly subdomain?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#subdomain_aws_secrets_manager ActionConnection#subdomain_aws_secrets_manager}
+  */
+  readonly subdomainAwsSecretsManager?: ActionConnectionDatadogApiKeySubdomainAwsSecretsManager;
 }
 
 export function actionConnectionDatadogApiKeyToTerraform(struct?: ActionConnectionDatadogApiKey | cdktn.IResolvable): any {
@@ -2125,9 +2430,13 @@ export function actionConnectionDatadogApiKeyToTerraform(struct?: ActionConnecti
   }
   return {
     api_key: cdktn.stringToTerraform(struct!.apiKey),
+    api_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiKeyAwsSecretsManager),
     app_key: cdktn.stringToTerraform(struct!.appKey),
+    app_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.appKeyAwsSecretsManager),
     datacenter: cdktn.stringToTerraform(struct!.datacenter),
+    datacenter_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.datacenterAwsSecretsManager),
     subdomain: cdktn.stringToTerraform(struct!.subdomain),
+    subdomain_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.subdomainAwsSecretsManager),
   }
 }
 
@@ -2144,11 +2453,23 @@ export function actionConnectionDatadogApiKeyToHclTerraform(struct?: ActionConne
       type: "simple",
       storageClassType: "string",
     },
+    api_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     app_key: {
       value: cdktn.stringToHclTerraform(struct!.appKey),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    app_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.appKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
     datacenter: {
       value: cdktn.stringToHclTerraform(struct!.datacenter),
@@ -2156,11 +2477,23 @@ export function actionConnectionDatadogApiKeyToHclTerraform(struct?: ActionConne
       type: "simple",
       storageClassType: "string",
     },
+    datacenter_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.datacenterAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     subdomain: {
       value: cdktn.stringToHclTerraform(struct!.subdomain),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    subdomain_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.subdomainAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -2190,17 +2523,33 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
       hasAnyValues = true;
       internalValueResult.apiKey = this._apiKey;
     }
+    if (this._apiKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiKeyAwsSecretsManager = this._apiKeyAwsSecretsManager?.internalValue;
+    }
     if (this._appKey !== undefined) {
       hasAnyValues = true;
       internalValueResult.appKey = this._appKey;
+    }
+    if (this._appKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.appKeyAwsSecretsManager = this._appKeyAwsSecretsManager?.internalValue;
     }
     if (this._datacenter !== undefined) {
       hasAnyValues = true;
       internalValueResult.datacenter = this._datacenter;
     }
+    if (this._datacenterAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.datacenterAwsSecretsManager = this._datacenterAwsSecretsManager?.internalValue;
+    }
     if (this._subdomain !== undefined) {
       hasAnyValues = true;
       internalValueResult.subdomain = this._subdomain;
+    }
+    if (this._subdomainAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.subdomainAwsSecretsManager = this._subdomainAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -2210,9 +2559,13 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._apiKey = undefined;
+      this._apiKeyAwsSecretsManager.internalValue = undefined;
       this._appKey = undefined;
+      this._appKeyAwsSecretsManager.internalValue = undefined;
       this._datacenter = undefined;
+      this._datacenterAwsSecretsManager.internalValue = undefined;
       this._subdomain = undefined;
+      this._subdomainAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -2222,9 +2575,13 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._apiKey = value.apiKey;
+      this._apiKeyAwsSecretsManager.internalValue = value.apiKeyAwsSecretsManager;
       this._appKey = value.appKey;
+      this._appKeyAwsSecretsManager.internalValue = value.appKeyAwsSecretsManager;
       this._datacenter = value.datacenter;
+      this._datacenterAwsSecretsManager.internalValue = value.datacenterAwsSecretsManager;
       this._subdomain = value.subdomain;
+      this._subdomainAwsSecretsManager.internalValue = value.subdomainAwsSecretsManager;
     }
   }
 
@@ -2244,6 +2601,22 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
     return this._apiKey;
   }
 
+  // api_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_key_aws_secrets_manager");
+  public get apiKeyAwsSecretsManager() {
+    return this._apiKeyAwsSecretsManager;
+  }
+  public putApiKeyAwsSecretsManager(value: ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager) {
+    this._apiKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetApiKeyAwsSecretsManager() {
+    this._apiKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiKeyAwsSecretsManagerInput(): ActionConnectionDatadogApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._apiKeyAwsSecretsManager.internalValue;
+  }
+
   // app_key - computed: false, optional: true, required: false
   private _appKey?: string; 
   public get appKey() {
@@ -2258,6 +2631,22 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
   // Temporarily expose input value. Use with caution.
   public get appKeyInput() {
     return this._appKey;
+  }
+
+  // app_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _appKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "app_key_aws_secrets_manager");
+  public get appKeyAwsSecretsManager() {
+    return this._appKeyAwsSecretsManager;
+  }
+  public putAppKeyAwsSecretsManager(value: ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager) {
+    this._appKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetAppKeyAwsSecretsManager() {
+    this._appKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get appKeyAwsSecretsManagerInput(): ActionConnectionDatadogApiKeyAppKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._appKeyAwsSecretsManager.internalValue;
   }
 
   // datacenter - computed: false, optional: true, required: false
@@ -2276,6 +2665,22 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
     return this._datacenter;
   }
 
+  // datacenter_aws_secrets_manager - computed: false, optional: true, required: false
+  private _datacenterAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "datacenter_aws_secrets_manager");
+  public get datacenterAwsSecretsManager() {
+    return this._datacenterAwsSecretsManager;
+  }
+  public putDatacenterAwsSecretsManager(value: ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager) {
+    this._datacenterAwsSecretsManager.internalValue = value;
+  }
+  public resetDatacenterAwsSecretsManager() {
+    this._datacenterAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get datacenterAwsSecretsManagerInput(): ActionConnectionDatadogApiKeyDatacenterAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._datacenterAwsSecretsManager.internalValue;
+  }
+
   // subdomain - computed: false, optional: true, required: false
   private _subdomain?: string; 
   public get subdomain() {
@@ -2291,12 +2696,28 @@ export class ActionConnectionDatadogApiKeyOutputReference extends cdktn.ComplexO
   public get subdomainInput() {
     return this._subdomain;
   }
+
+  // subdomain_aws_secrets_manager - computed: false, optional: true, required: false
+  private _subdomainAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "subdomain_aws_secrets_manager");
+  public get subdomainAwsSecretsManager() {
+    return this._subdomainAwsSecretsManager;
+  }
+  public putSubdomainAwsSecretsManager(value: ActionConnectionDatadogApiKeySubdomainAwsSecretsManager) {
+    this._subdomainAwsSecretsManager.internalValue = value;
+  }
+  public resetSubdomainAwsSecretsManager() {
+    this._subdomainAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get subdomainAwsSecretsManagerInput(): ActionConnectionDatadogApiKeySubdomainAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._subdomainAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionDatadog {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionDatadogApiKey;
 }
@@ -2388,211 +2809,171 @@ export class ActionConnectionDatadogOutputReference extends cdktn.ComplexObject 
     return this._apiKey.internalValue;
   }
 }
+export interface ActionConnectionFastlyApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionFastlyApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionFastlyApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionFastlyApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionFastlyApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionFastlyApiKey {
   /**
   * Fastly API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionFastlyApiKeyApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionFastlyApiKeyToTerraform(struct?: ActionConnectionFastlyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: cdktn.stringToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionFastlyApiKeyToHclTerraform(struct?: ActionConnectionFastlyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: cdktn.stringToHclTerraform(struct!.apiKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionFastlyApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionFastlyApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionFastlyApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey?: string; 
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
-  public set apiKey(value: string) {
-    this._apiKey = value;
-  }
-  public resetApiKey() {
-    this._apiKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey;
-  }
+  return actionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionFastly {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionFastlyApiKey;
 }
 
 export function actionConnectionFastlyToTerraform(struct?: ActionConnectionFastly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionFastlyApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitToTerraform(struct);
 }
-
 
 export function actionConnectionFastlyToHclTerraform(struct?: ActionConnectionFastly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionFastlyApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionFastlyApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionSplitToHclTerraform(struct);
+}
+export interface ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionFastlyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionFreshserviceApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
+export function actionConnectionFreshserviceApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager {
   /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
   */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
 
-  public get internalValue(): ActionConnectionFastly | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function actionConnectionFreshserviceApiKeyDomainAwsSecretsManagerToTerraform(struct?: ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: ActionConnectionFastly | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionFastlyApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionFastlyApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionFreshserviceApiKeyDomainAwsSecretsManagerToHclTerraform(struct?: ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionFreshserviceApiKey {
   /**
   * Freshservice API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager;
+  /**
   * Freshservice domain. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#domain ActionConnection#domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#domain ActionConnection#domain}
   */
   readonly domain?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#domain_aws_secrets_manager ActionConnection#domain_aws_secrets_manager}
+  */
+  readonly domainAwsSecretsManager?: ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager;
 }
 
 export function actionConnectionFreshserviceApiKeyToTerraform(struct?: ActionConnectionFreshserviceApiKey | cdktn.IResolvable): any {
@@ -2602,7 +2983,9 @@ export function actionConnectionFreshserviceApiKeyToTerraform(struct?: ActionCon
   }
   return {
     api_key: cdktn.stringToTerraform(struct!.apiKey),
+    api_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiKeyAwsSecretsManager),
     domain: cdktn.stringToTerraform(struct!.domain),
+    domain_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.domainAwsSecretsManager),
   }
 }
 
@@ -2619,11 +3002,23 @@ export function actionConnectionFreshserviceApiKeyToHclTerraform(struct?: Action
       type: "simple",
       storageClassType: "string",
     },
+    api_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     domain: {
       value: cdktn.stringToHclTerraform(struct!.domain),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    domain_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.domainAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -2653,9 +3048,17 @@ export class ActionConnectionFreshserviceApiKeyOutputReference extends cdktn.Com
       hasAnyValues = true;
       internalValueResult.apiKey = this._apiKey;
     }
+    if (this._apiKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiKeyAwsSecretsManager = this._apiKeyAwsSecretsManager?.internalValue;
+    }
     if (this._domain !== undefined) {
       hasAnyValues = true;
       internalValueResult.domain = this._domain;
+    }
+    if (this._domainAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.domainAwsSecretsManager = this._domainAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -2665,7 +3068,9 @@ export class ActionConnectionFreshserviceApiKeyOutputReference extends cdktn.Com
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._apiKey = undefined;
+      this._apiKeyAwsSecretsManager.internalValue = undefined;
       this._domain = undefined;
+      this._domainAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -2675,7 +3080,9 @@ export class ActionConnectionFreshserviceApiKeyOutputReference extends cdktn.Com
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._apiKey = value.apiKey;
+      this._apiKeyAwsSecretsManager.internalValue = value.apiKeyAwsSecretsManager;
       this._domain = value.domain;
+      this._domainAwsSecretsManager.internalValue = value.domainAwsSecretsManager;
     }
   }
 
@@ -2695,6 +3102,22 @@ export class ActionConnectionFreshserviceApiKeyOutputReference extends cdktn.Com
     return this._apiKey;
   }
 
+  // api_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_key_aws_secrets_manager");
+  public get apiKeyAwsSecretsManager() {
+    return this._apiKeyAwsSecretsManager;
+  }
+  public putApiKeyAwsSecretsManager(value: ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager) {
+    this._apiKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetApiKeyAwsSecretsManager() {
+    this._apiKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiKeyAwsSecretsManagerInput(): ActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._apiKeyAwsSecretsManager.internalValue;
+  }
+
   // domain - computed: false, optional: true, required: false
   private _domain?: string; 
   public get domain() {
@@ -2710,12 +3133,28 @@ export class ActionConnectionFreshserviceApiKeyOutputReference extends cdktn.Com
   public get domainInput() {
     return this._domain;
   }
+
+  // domain_aws_secrets_manager - computed: false, optional: true, required: false
+  private _domainAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "domain_aws_secrets_manager");
+  public get domainAwsSecretsManager() {
+    return this._domainAwsSecretsManager;
+  }
+  public putDomainAwsSecretsManager(value: ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager) {
+    this._domainAwsSecretsManager.internalValue = value;
+  }
+  public resetDomainAwsSecretsManager() {
+    this._domainAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get domainAwsSecretsManagerInput(): ActionConnectionFreshserviceApiKeyDomainAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._domainAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionFreshservice {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionFreshserviceApiKey;
 }
@@ -2807,19 +3246,99 @@ export class ActionConnectionFreshserviceOutputReference extends cdktn.ComplexOb
     return this._apiKey.internalValue;
   }
 }
+export interface ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionGcpServiceAccountPrivateKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionGcpServiceAccountPrivateKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManagerToTerraform(struct?: ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManagerToHclTerraform(struct?: ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionGcpServiceAccount {
   /**
   * Google Cloud service account private key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#private_key ActionConnection#private_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#private_key ActionConnection#private_key}
   */
   readonly privateKey?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#private_key_aws_secrets_manager ActionConnection#private_key_aws_secrets_manager}
+  */
+  readonly privateKeyAwsSecretsManager?: ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager;
+  /**
   * Google Cloud service account email. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#service_account_email ActionConnection#service_account_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#service_account_email ActionConnection#service_account_email}
   */
   readonly serviceAccountEmail?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#service_account_email_aws_secrets_manager ActionConnection#service_account_email_aws_secrets_manager}
+  */
+  readonly serviceAccountEmailAwsSecretsManager?: ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager;
 }
 
 export function actionConnectionGcpServiceAccountToTerraform(struct?: ActionConnectionGcpServiceAccount | cdktn.IResolvable): any {
@@ -2829,7 +3348,9 @@ export function actionConnectionGcpServiceAccountToTerraform(struct?: ActionConn
   }
   return {
     private_key: cdktn.stringToTerraform(struct!.privateKey),
+    private_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.privateKeyAwsSecretsManager),
     service_account_email: cdktn.stringToTerraform(struct!.serviceAccountEmail),
+    service_account_email_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.serviceAccountEmailAwsSecretsManager),
   }
 }
 
@@ -2846,11 +3367,23 @@ export function actionConnectionGcpServiceAccountToHclTerraform(struct?: ActionC
       type: "simple",
       storageClassType: "string",
     },
+    private_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.privateKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     service_account_email: {
       value: cdktn.stringToHclTerraform(struct!.serviceAccountEmail),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    service_account_email_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.serviceAccountEmailAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -2880,9 +3413,17 @@ export class ActionConnectionGcpServiceAccountOutputReference extends cdktn.Comp
       hasAnyValues = true;
       internalValueResult.privateKey = this._privateKey;
     }
+    if (this._privateKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.privateKeyAwsSecretsManager = this._privateKeyAwsSecretsManager?.internalValue;
+    }
     if (this._serviceAccountEmail !== undefined) {
       hasAnyValues = true;
       internalValueResult.serviceAccountEmail = this._serviceAccountEmail;
+    }
+    if (this._serviceAccountEmailAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.serviceAccountEmailAwsSecretsManager = this._serviceAccountEmailAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -2892,7 +3433,9 @@ export class ActionConnectionGcpServiceAccountOutputReference extends cdktn.Comp
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._privateKey = undefined;
+      this._privateKeyAwsSecretsManager.internalValue = undefined;
       this._serviceAccountEmail = undefined;
+      this._serviceAccountEmailAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -2902,7 +3445,9 @@ export class ActionConnectionGcpServiceAccountOutputReference extends cdktn.Comp
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._privateKey = value.privateKey;
+      this._privateKeyAwsSecretsManager.internalValue = value.privateKeyAwsSecretsManager;
       this._serviceAccountEmail = value.serviceAccountEmail;
+      this._serviceAccountEmailAwsSecretsManager.internalValue = value.serviceAccountEmailAwsSecretsManager;
     }
   }
 
@@ -2922,6 +3467,22 @@ export class ActionConnectionGcpServiceAccountOutputReference extends cdktn.Comp
     return this._privateKey;
   }
 
+  // private_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _privateKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "private_key_aws_secrets_manager");
+  public get privateKeyAwsSecretsManager() {
+    return this._privateKeyAwsSecretsManager;
+  }
+  public putPrivateKeyAwsSecretsManager(value: ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager) {
+    this._privateKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetPrivateKeyAwsSecretsManager() {
+    this._privateKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get privateKeyAwsSecretsManagerInput(): ActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._privateKeyAwsSecretsManager.internalValue;
+  }
+
   // service_account_email - computed: false, optional: true, required: false
   private _serviceAccountEmail?: string; 
   public get serviceAccountEmail() {
@@ -2937,12 +3498,28 @@ export class ActionConnectionGcpServiceAccountOutputReference extends cdktn.Comp
   public get serviceAccountEmailInput() {
     return this._serviceAccountEmail;
   }
+
+  // service_account_email_aws_secrets_manager - computed: false, optional: true, required: false
+  private _serviceAccountEmailAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "service_account_email_aws_secrets_manager");
+  public get serviceAccountEmailAwsSecretsManager() {
+    return this._serviceAccountEmailAwsSecretsManager;
+  }
+  public putServiceAccountEmailAwsSecretsManager(value: ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager) {
+    this._serviceAccountEmailAwsSecretsManager.internalValue = value;
+  }
+  public resetServiceAccountEmailAwsSecretsManager() {
+    this._serviceAccountEmailAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get serviceAccountEmailAwsSecretsManagerInput(): ActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._serviceAccountEmailAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionGcp {
   /**
   * service_account block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#service_account ActionConnection#service_account}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#service_account ActionConnection#service_account}
   */
   readonly serviceAccount?: ActionConnectionGcpServiceAccount;
 }
@@ -3034,205 +3611,125 @@ export class ActionConnectionGcpOutputReference extends cdktn.ComplexObject {
     return this._serviceAccount.internalValue;
   }
 }
+export interface ActionConnectionGeminiApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionGeminiApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionGeminiApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionGeminiApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionGeminiApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionGeminiApiKey {
   /**
   * Gemini API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionGeminiApiKeyApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionGeminiApiKeyToTerraform(struct?: ActionConnectionGeminiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: cdktn.stringToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionGeminiApiKeyToHclTerraform(struct?: ActionConnectionGeminiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: cdktn.stringToHclTerraform(struct!.apiKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionGeminiApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionGeminiApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionGeminiApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey?: string; 
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
-  public set apiKey(value: string) {
-    this._apiKey = value;
-  }
-  public resetApiKey() {
-    this._apiKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey;
-  }
+  return actionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionGemini {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionGeminiApiKey;
 }
 
 export function actionConnectionGeminiToTerraform(struct?: ActionConnectionGemini | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionGeminiApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitToTerraform(struct);
 }
-
 
 export function actionConnectionGeminiToHclTerraform(struct?: ActionConnectionGemini | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionGeminiApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionGeminiApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionSplitToHclTerraform(struct);
+}
+export interface ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionGeminiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionGitlabApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionGemini | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionGemini | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionGeminiApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionGeminiApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionGitlabApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionGitlabApiKey {
   /**
   * GitLab API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionGitlabApiKeyToTerraform(struct?: ActionConnectionGitlabApiKey | cdktn.IResolvable): any {
@@ -3242,6 +3739,7 @@ export function actionConnectionGitlabApiKeyToTerraform(struct?: ActionConnectio
   }
   return {
     api_token: cdktn.stringToTerraform(struct!.apiToken),
+    api_token_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiTokenAwsSecretsManager),
   }
 }
 
@@ -3257,6 +3755,12 @@ export function actionConnectionGitlabApiKeyToHclTerraform(struct?: ActionConnec
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    api_token_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiTokenAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -3286,6 +3790,10 @@ export class ActionConnectionGitlabApiKeyOutputReference extends cdktn.ComplexOb
       hasAnyValues = true;
       internalValueResult.apiToken = this._apiToken;
     }
+    if (this._apiTokenAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiTokenAwsSecretsManager = this._apiTokenAwsSecretsManager?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -3294,6 +3802,7 @@ export class ActionConnectionGitlabApiKeyOutputReference extends cdktn.ComplexOb
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._apiToken = undefined;
+      this._apiTokenAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -3303,6 +3812,7 @@ export class ActionConnectionGitlabApiKeyOutputReference extends cdktn.ComplexOb
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._apiToken = value.apiToken;
+      this._apiTokenAwsSecretsManager.internalValue = value.apiTokenAwsSecretsManager;
     }
   }
 
@@ -3321,12 +3831,28 @@ export class ActionConnectionGitlabApiKeyOutputReference extends cdktn.ComplexOb
   public get apiTokenInput() {
     return this._apiToken;
   }
+
+  // api_token_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiTokenAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_token_aws_secrets_manager");
+  public get apiTokenAwsSecretsManager() {
+    return this._apiTokenAwsSecretsManager;
+  }
+  public putApiTokenAwsSecretsManager(value: ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager) {
+    this._apiTokenAwsSecretsManager.internalValue = value;
+  }
+  public resetApiTokenAwsSecretsManager() {
+    this._apiTokenAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiTokenAwsSecretsManagerInput(): ActionConnectionGitlabApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._apiTokenAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionGitlab {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionGitlabApiKey;
 }
@@ -3418,209 +3944,89 @@ export class ActionConnectionGitlabOutputReference extends cdktn.ComplexObject {
     return this._apiKey.internalValue;
   }
 }
+export interface ActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionGreyNoiseApiKey {
   /**
   * GreyNoise API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionGreyNoiseApiKeyToTerraform(struct?: ActionConnectionGreyNoiseApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: cdktn.stringToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionGreyNoiseApiKeyToHclTerraform(struct?: ActionConnectionGreyNoiseApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: cdktn.stringToHclTerraform(struct!.apiKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionGreyNoiseApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionGreyNoiseApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionGreyNoiseApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey?: string; 
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
-  public set apiKey(value: string) {
-    this._apiKey = value;
-  }
-  public resetApiKey() {
-    this._apiKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey;
-  }
+  return actionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionGreyNoise {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionGreyNoiseApiKey;
 }
 
 export function actionConnectionGreyNoiseToTerraform(struct?: ActionConnectionGreyNoise | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionGreyNoiseApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitToTerraform(struct);
 }
-
 
 export function actionConnectionGreyNoiseToHclTerraform(struct?: ActionConnectionGreyNoise | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionGreyNoiseApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionGreyNoiseApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionGreyNoiseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionGreyNoise | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionGreyNoise | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionGreyNoiseApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionGreyNoiseApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+  return actionConnectionSplitToHclTerraform(struct);
 }
 export interface ActionConnectionHttpTokenAuthBody {
   /**
   * Serialized body content. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#content ActionConnection#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#content ActionConnection#content}
   */
   readonly content?: string;
   /**
   * Content type of the body. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#content_type ActionConnection#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#content_type ActionConnection#content_type}
   */
   readonly contentType?: string;
 }
@@ -3745,13 +4151,13 @@ export interface ActionConnectionHttpTokenAuthHeader {
   /**
   * Header name. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#name ActionConnection#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#name ActionConnection#name}
   */
   readonly name?: string;
   /**
   *  String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#value ActionConnection#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#value ActionConnection#value}
   */
   readonly value?: string;
 }
@@ -3894,25 +4300,65 @@ export class ActionConnectionHttpTokenAuthHeaderList extends cdktn.ComplexList {
     return new ActionConnectionHttpTokenAuthHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionHttpTokenAuthTokenValueAwsSecretsManagerToTerraform(struct?: ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionHttpTokenAuthTokenValueAwsSecretsManagerToHclTerraform(struct?: ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionHttpTokenAuthToken {
   /**
   * Token name. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#name ActionConnection#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#name ActionConnection#name}
   */
   readonly name?: string;
   /**
   * Token type Valid values are `SECRET`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#type ActionConnection#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#type ActionConnection#type}
   */
   readonly type?: string;
   /**
   * Token value. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#value ActionConnection#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#value ActionConnection#value}
   */
   readonly value?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#value_aws_secrets_manager ActionConnection#value_aws_secrets_manager}
+  */
+  readonly valueAwsSecretsManager?: ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager;
 }
 
 export function actionConnectionHttpTokenAuthTokenToTerraform(struct?: ActionConnectionHttpTokenAuthToken | cdktn.IResolvable): any {
@@ -3924,6 +4370,7 @@ export function actionConnectionHttpTokenAuthTokenToTerraform(struct?: ActionCon
     name: cdktn.stringToTerraform(struct!.name),
     type: cdktn.stringToTerraform(struct!.type),
     value: cdktn.stringToTerraform(struct!.value),
+    value_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.valueAwsSecretsManager),
   }
 }
 
@@ -3951,6 +4398,12 @@ export function actionConnectionHttpTokenAuthTokenToHclTerraform(struct?: Action
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    value_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.valueAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -3990,6 +4443,10 @@ export class ActionConnectionHttpTokenAuthTokenOutputReference extends cdktn.Com
       hasAnyValues = true;
       internalValueResult.value = this._value;
     }
+    if (this._valueAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.valueAwsSecretsManager = this._valueAwsSecretsManager?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -4000,6 +4457,7 @@ export class ActionConnectionHttpTokenAuthTokenOutputReference extends cdktn.Com
       this._name = undefined;
       this._type = undefined;
       this._value = undefined;
+      this._valueAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -4011,6 +4469,7 @@ export class ActionConnectionHttpTokenAuthTokenOutputReference extends cdktn.Com
       this._name = value.name;
       this._type = value.type;
       this._value = value.value;
+      this._valueAwsSecretsManager.internalValue = value.valueAwsSecretsManager;
     }
   }
 
@@ -4061,6 +4520,22 @@ export class ActionConnectionHttpTokenAuthTokenOutputReference extends cdktn.Com
   public get valueInput() {
     return this._value;
   }
+
+  // value_aws_secrets_manager - computed: false, optional: true, required: false
+  private _valueAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "value_aws_secrets_manager");
+  public get valueAwsSecretsManager() {
+    return this._valueAwsSecretsManager;
+  }
+  public putValueAwsSecretsManager(value: ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager) {
+    this._valueAwsSecretsManager.internalValue = value;
+  }
+  public resetValueAwsSecretsManager() {
+    this._valueAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get valueAwsSecretsManagerInput(): ActionConnectionHttpTokenAuthTokenValueAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._valueAwsSecretsManager.internalValue;
+  }
 }
 
 export class ActionConnectionHttpTokenAuthTokenList extends cdktn.ComplexList {
@@ -4086,178 +4561,47 @@ export interface ActionConnectionHttpTokenAuthUrlParameter {
   /**
   * URL parameter name. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#name ActionConnection#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#name ActionConnection#name}
   */
   readonly name?: string;
   /**
   * URL parameter value. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#value ActionConnection#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#value ActionConnection#value}
   */
   readonly value?: string;
 }
 
 export function actionConnectionHttpTokenAuthUrlParameterToTerraform(struct?: ActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return actionConnectionHttpTokenAuthHeaderToTerraform(struct);
 }
-
 
 export function actionConnectionHttpTokenAuthUrlParameterToHclTerraform(struct?: ActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionHttpTokenAuthUrlParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ActionConnectionHttpTokenAuthUrlParameterList extends cdktn.ComplexList {
-  public internalValue? : ActionConnectionHttpTokenAuthUrlParameter[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ActionConnectionHttpTokenAuthUrlParameterOutputReference {
-    return new ActionConnectionHttpTokenAuthUrlParameterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return actionConnectionHttpTokenAuthHeaderToHclTerraform(struct);
 }
 export interface ActionConnectionHttpTokenAuth {
   /**
   * body block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#body ActionConnection#body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#body ActionConnection#body}
   */
   readonly body?: ActionConnectionHttpTokenAuthBody;
   /**
   * header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#header ActionConnection#header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#header ActionConnection#header}
   */
   readonly header?: ActionConnectionHttpTokenAuthHeader[] | cdktn.IResolvable;
   /**
   * token block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#token ActionConnection#token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#token ActionConnection#token}
   */
   readonly token?: ActionConnectionHttpTokenAuthToken[] | cdktn.IResolvable;
   /**
   * url_parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#url_parameter ActionConnection#url_parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#url_parameter ActionConnection#url_parameter}
   */
   readonly urlParameter?: ActionConnectionHttpTokenAuthUrlParameter[] | cdktn.IResolvable;
 }
@@ -4271,7 +4615,7 @@ export function actionConnectionHttpTokenAuthToTerraform(struct?: ActionConnecti
     body: actionConnectionHttpTokenAuthBodyToTerraform(struct!.body),
     header: cdktn.listMapper(actionConnectionHttpTokenAuthHeaderToTerraform, true)(struct!.header),
     token: cdktn.listMapper(actionConnectionHttpTokenAuthTokenToTerraform, true)(struct!.token),
-    url_parameter: cdktn.listMapper(actionConnectionHttpTokenAuthUrlParameterToTerraform, true)(struct!.urlParameter),
+    url_parameter: cdktn.listMapper(actionConnectionHttpTokenAuthHeaderToTerraform, true)(struct!.urlParameter),
   }
 }
 
@@ -4301,10 +4645,10 @@ export function actionConnectionHttpTokenAuthToHclTerraform(struct?: ActionConne
       storageClassType: "ActionConnectionHttpTokenAuthTokenList",
     },
     url_parameter: {
-      value: cdktn.listMapperHcl(actionConnectionHttpTokenAuthUrlParameterToHclTerraform, true)(struct!.urlParameter),
+      value: cdktn.listMapperHcl(actionConnectionHttpTokenAuthHeaderToHclTerraform, true)(struct!.urlParameter),
       isBlock: true,
       type: "list",
-      storageClassType: "ActionConnectionHttpTokenAuthUrlParameterList",
+      storageClassType: "ActionConnectionHttpTokenAuthHeaderList",
     },
   };
 
@@ -4421,7 +4765,7 @@ export class ActionConnectionHttpTokenAuthOutputReference extends cdktn.ComplexO
   }
 
   // url_parameter - computed: false, optional: true, required: false
-  private _urlParameter = new ActionConnectionHttpTokenAuthUrlParameterList(this, "url_parameter", false);
+  private _urlParameter = new ActionConnectionHttpTokenAuthHeaderList(this, "url_parameter", false);
   public get urlParameter() {
     return this._urlParameter;
   }
@@ -4432,7 +4776,7 @@ export class ActionConnectionHttpTokenAuthOutputReference extends cdktn.ComplexO
     this._urlParameter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get urlParameterInput() {
+  public get urlParameterInput(): ActionConnectionHttpTokenAuthUrlParameter[] | cdktn.IResolvable | undefined {
     return this._urlParameter.internalValue;
   }
 }
@@ -4440,13 +4784,13 @@ export interface ActionConnectionHttp {
   /**
   * Base HTTP url for the integration. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#base_url ActionConnection#base_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#base_url ActionConnection#base_url}
   */
   readonly baseUrl?: string;
   /**
   * token_auth block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#token_auth ActionConnection#token_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#token_auth ActionConnection#token_auth}
   */
   readonly tokenAuth?: ActionConnectionHttpTokenAuth;
 }
@@ -4567,403 +4911,243 @@ export class ActionConnectionHttpOutputReference extends cdktn.ComplexObject {
     return this._tokenAuth.internalValue;
   }
 }
+export interface ActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionLaunchDarklyApiKey {
   /**
   * LaunchDarkly API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionLaunchDarklyApiKeyToTerraform(struct?: ActionConnectionLaunchDarklyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
-  }
+  return actionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionLaunchDarklyApiKeyToHclTerraform(struct?: ActionConnectionLaunchDarklyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionLaunchDarklyApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionLaunchDarklyApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionLaunchDarklyApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
-    }
-  }
-
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
-  }
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionLaunchDarkly {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionLaunchDarklyApiKey;
 }
 
 export function actionConnectionLaunchDarklyToTerraform(struct?: ActionConnectionLaunchDarkly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionLaunchDarklyApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionGitlabToTerraform(struct);
 }
-
 
 export function actionConnectionLaunchDarklyToHclTerraform(struct?: ActionConnectionLaunchDarkly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionLaunchDarklyApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionLaunchDarklyApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabToHclTerraform(struct);
+}
+export interface ActionConnectionNotionApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionLaunchDarklyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionNotionApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionNotionApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionLaunchDarkly | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionLaunchDarkly | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionLaunchDarklyApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionLaunchDarklyApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionNotionApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionNotionApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionNotionApiKey {
   /**
   * Notion API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionNotionApiKeyApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionNotionApiKeyToTerraform(struct?: ActionConnectionNotionApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
-  }
+  return actionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionNotionApiKeyToHclTerraform(struct?: ActionConnectionNotionApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionNotionApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionNotionApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionNotionApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
-    }
-  }
-
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
-  }
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionNotion {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionNotionApiKey;
 }
 
 export function actionConnectionNotionToTerraform(struct?: ActionConnectionNotion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionNotionApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionGitlabToTerraform(struct);
 }
-
 
 export function actionConnectionNotionToHclTerraform(struct?: ActionConnectionNotion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionNotionApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionNotionApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabToHclTerraform(struct);
+}
+export interface ActionConnectionOktaApiTokenApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionNotionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionOktaApiTokenApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionOktaApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
+export function actionConnectionOktaApiTokenApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionOktaApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionOktaApiTokenDomainAwsSecretsManager {
   /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
   */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
 
-  public get internalValue(): ActionConnectionNotion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function actionConnectionOktaApiTokenDomainAwsSecretsManagerToTerraform(struct?: ActionConnectionOktaApiTokenDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: ActionConnectionNotion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionNotionApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionNotionApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionOktaApiTokenDomainAwsSecretsManagerToHclTerraform(struct?: ActionConnectionOktaApiTokenDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionOktaApiToken {
   /**
   * Okta API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionOktaApiTokenApiTokenAwsSecretsManager;
+  /**
   * Okta domain. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#domain ActionConnection#domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#domain ActionConnection#domain}
   */
   readonly domain?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#domain_aws_secrets_manager ActionConnection#domain_aws_secrets_manager}
+  */
+  readonly domainAwsSecretsManager?: ActionConnectionOktaApiTokenDomainAwsSecretsManager;
 }
 
 export function actionConnectionOktaApiTokenToTerraform(struct?: ActionConnectionOktaApiToken | cdktn.IResolvable): any {
@@ -4973,7 +5157,9 @@ export function actionConnectionOktaApiTokenToTerraform(struct?: ActionConnectio
   }
   return {
     api_token: cdktn.stringToTerraform(struct!.apiToken),
+    api_token_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiTokenAwsSecretsManager),
     domain: cdktn.stringToTerraform(struct!.domain),
+    domain_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.domainAwsSecretsManager),
   }
 }
 
@@ -4990,11 +5176,23 @@ export function actionConnectionOktaApiTokenToHclTerraform(struct?: ActionConnec
       type: "simple",
       storageClassType: "string",
     },
+    api_token_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiTokenAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     domain: {
       value: cdktn.stringToHclTerraform(struct!.domain),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    domain_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.domainAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -5024,9 +5222,17 @@ export class ActionConnectionOktaApiTokenOutputReference extends cdktn.ComplexOb
       hasAnyValues = true;
       internalValueResult.apiToken = this._apiToken;
     }
+    if (this._apiTokenAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiTokenAwsSecretsManager = this._apiTokenAwsSecretsManager?.internalValue;
+    }
     if (this._domain !== undefined) {
       hasAnyValues = true;
       internalValueResult.domain = this._domain;
+    }
+    if (this._domainAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.domainAwsSecretsManager = this._domainAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -5036,7 +5242,9 @@ export class ActionConnectionOktaApiTokenOutputReference extends cdktn.ComplexOb
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._apiToken = undefined;
+      this._apiTokenAwsSecretsManager.internalValue = undefined;
       this._domain = undefined;
+      this._domainAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -5046,7 +5254,9 @@ export class ActionConnectionOktaApiTokenOutputReference extends cdktn.ComplexOb
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._apiToken = value.apiToken;
+      this._apiTokenAwsSecretsManager.internalValue = value.apiTokenAwsSecretsManager;
       this._domain = value.domain;
+      this._domainAwsSecretsManager.internalValue = value.domainAwsSecretsManager;
     }
   }
 
@@ -5066,6 +5276,22 @@ export class ActionConnectionOktaApiTokenOutputReference extends cdktn.ComplexOb
     return this._apiToken;
   }
 
+  // api_token_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiTokenAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_token_aws_secrets_manager");
+  public get apiTokenAwsSecretsManager() {
+    return this._apiTokenAwsSecretsManager;
+  }
+  public putApiTokenAwsSecretsManager(value: ActionConnectionOktaApiTokenApiTokenAwsSecretsManager) {
+    this._apiTokenAwsSecretsManager.internalValue = value;
+  }
+  public resetApiTokenAwsSecretsManager() {
+    this._apiTokenAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiTokenAwsSecretsManagerInput(): ActionConnectionOktaApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._apiTokenAwsSecretsManager.internalValue;
+  }
+
   // domain - computed: false, optional: true, required: false
   private _domain?: string; 
   public get domain() {
@@ -5081,12 +5307,28 @@ export class ActionConnectionOktaApiTokenOutputReference extends cdktn.ComplexOb
   public get domainInput() {
     return this._domain;
   }
+
+  // domain_aws_secrets_manager - computed: false, optional: true, required: false
+  private _domainAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "domain_aws_secrets_manager");
+  public get domainAwsSecretsManager() {
+    return this._domainAwsSecretsManager;
+  }
+  public putDomainAwsSecretsManager(value: ActionConnectionOktaApiTokenDomainAwsSecretsManager) {
+    this._domainAwsSecretsManager.internalValue = value;
+  }
+  public resetDomainAwsSecretsManager() {
+    this._domainAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get domainAwsSecretsManagerInput(): ActionConnectionOktaApiTokenDomainAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._domainAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionOkta {
   /**
   * api_token block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: ActionConnectionOktaApiToken;
 }
@@ -5178,217 +5420,217 @@ export class ActionConnectionOktaOutputReference extends cdktn.ComplexObject {
     return this._apiToken.internalValue;
   }
 }
+export interface ActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionOpenaiApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: ActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionOpenaiApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: ActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionOpenaiApiKey {
   /**
   * OpenAI API token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token ActionConnection#api_token}
   */
   readonly apiToken?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+  */
+  readonly apiTokenAwsSecretsManager?: ActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager;
 }
 
 export function actionConnectionOpenaiApiKeyToTerraform(struct?: ActionConnectionOpenaiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_token: cdktn.stringToTerraform(struct!.apiToken),
-  }
+  return actionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionOpenaiApiKeyToHclTerraform(struct?: ActionConnectionOpenaiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_token: {
-      value: cdktn.stringToHclTerraform(struct!.apiToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionOpenaiApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionOpenaiApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiToken = this._apiToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionOpenaiApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiToken = value.apiToken;
-    }
-  }
-
-  // api_token - computed: false, optional: true, required: false
-  private _apiToken?: string; 
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
-  public set apiToken(value: string) {
-    this._apiToken = value;
-  }
-  public resetApiToken() {
-    this._apiToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiTokenInput() {
-    return this._apiToken;
-  }
+  return actionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionOpenai {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionOpenaiApiKey;
 }
 
 export function actionConnectionOpenaiToTerraform(struct?: ActionConnectionOpenai | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionOpenaiApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionGitlabToTerraform(struct);
 }
-
 
 export function actionConnectionOpenaiToHclTerraform(struct?: ActionConnectionOpenai | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionOpenaiApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionOpenaiApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionGitlabToHclTerraform(struct);
+}
+export interface ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionOpenaiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionServiceNowBasicAuthInstanceAwsSecretsManagerToTerraform(struct?: ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
+export function actionConnectionServiceNowBasicAuthInstanceAwsSecretsManagerToHclTerraform(struct?: ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager {
   /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
   */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
 
-  public get internalValue(): ActionConnectionOpenai | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function actionConnectionServiceNowBasicAuthPasswordAwsSecretsManagerToTerraform(struct?: ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: ActionConnectionOpenai | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
+export function actionConnectionServiceNowBasicAuthPasswordAwsSecretsManagerToHclTerraform(struct?: ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
 
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionOpenaiApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionOpenaiApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionServiceNowBasicAuthUsernameAwsSecretsManagerToTerraform(struct?: ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionServiceNowBasicAuthUsernameAwsSecretsManagerToHclTerraform(struct?: ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionServiceNowBasicAuth {
   /**
   * ServiceNow instance. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#instance ActionConnection#instance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#instance ActionConnection#instance}
   */
   readonly instance?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#instance_aws_secrets_manager ActionConnection#instance_aws_secrets_manager}
+  */
+  readonly instanceAwsSecretsManager?: ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager;
+  /**
   * ServiceNow password. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#password ActionConnection#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#password ActionConnection#password}
   */
   readonly password?: string;
   /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#password_aws_secrets_manager ActionConnection#password_aws_secrets_manager}
+  */
+  readonly passwordAwsSecretsManager?: ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager;
+  /**
   * ServiceNow username. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#username ActionConnection#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#username ActionConnection#username}
   */
   readonly username?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#username_aws_secrets_manager ActionConnection#username_aws_secrets_manager}
+  */
+  readonly usernameAwsSecretsManager?: ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager;
 }
 
 export function actionConnectionServiceNowBasicAuthToTerraform(struct?: ActionConnectionServiceNowBasicAuth | cdktn.IResolvable): any {
@@ -5398,8 +5640,11 @@ export function actionConnectionServiceNowBasicAuthToTerraform(struct?: ActionCo
   }
   return {
     instance: cdktn.stringToTerraform(struct!.instance),
+    instance_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.instanceAwsSecretsManager),
     password: cdktn.stringToTerraform(struct!.password),
+    password_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.passwordAwsSecretsManager),
     username: cdktn.stringToTerraform(struct!.username),
+    username_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.usernameAwsSecretsManager),
   }
 }
 
@@ -5416,17 +5661,35 @@ export function actionConnectionServiceNowBasicAuthToHclTerraform(struct?: Actio
       type: "simple",
       storageClassType: "string",
     },
+    instance_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.instanceAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     password: {
       value: cdktn.stringToHclTerraform(struct!.password),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
     },
+    password_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.passwordAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
+    },
     username: {
       value: cdktn.stringToHclTerraform(struct!.username),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    username_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.usernameAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -5456,13 +5719,25 @@ export class ActionConnectionServiceNowBasicAuthOutputReference extends cdktn.Co
       hasAnyValues = true;
       internalValueResult.instance = this._instance;
     }
+    if (this._instanceAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.instanceAwsSecretsManager = this._instanceAwsSecretsManager?.internalValue;
+    }
     if (this._password !== undefined) {
       hasAnyValues = true;
       internalValueResult.password = this._password;
     }
+    if (this._passwordAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.passwordAwsSecretsManager = this._passwordAwsSecretsManager?.internalValue;
+    }
     if (this._username !== undefined) {
       hasAnyValues = true;
       internalValueResult.username = this._username;
+    }
+    if (this._usernameAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.usernameAwsSecretsManager = this._usernameAwsSecretsManager?.internalValue;
     }
     return hasAnyValues ? internalValueResult : undefined;
   }
@@ -5472,8 +5747,11 @@ export class ActionConnectionServiceNowBasicAuthOutputReference extends cdktn.Co
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._instance = undefined;
+      this._instanceAwsSecretsManager.internalValue = undefined;
       this._password = undefined;
+      this._passwordAwsSecretsManager.internalValue = undefined;
       this._username = undefined;
+      this._usernameAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -5483,8 +5761,11 @@ export class ActionConnectionServiceNowBasicAuthOutputReference extends cdktn.Co
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._instance = value.instance;
+      this._instanceAwsSecretsManager.internalValue = value.instanceAwsSecretsManager;
       this._password = value.password;
+      this._passwordAwsSecretsManager.internalValue = value.passwordAwsSecretsManager;
       this._username = value.username;
+      this._usernameAwsSecretsManager.internalValue = value.usernameAwsSecretsManager;
     }
   }
 
@@ -5504,6 +5785,22 @@ export class ActionConnectionServiceNowBasicAuthOutputReference extends cdktn.Co
     return this._instance;
   }
 
+  // instance_aws_secrets_manager - computed: false, optional: true, required: false
+  private _instanceAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "instance_aws_secrets_manager");
+  public get instanceAwsSecretsManager() {
+    return this._instanceAwsSecretsManager;
+  }
+  public putInstanceAwsSecretsManager(value: ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager) {
+    this._instanceAwsSecretsManager.internalValue = value;
+  }
+  public resetInstanceAwsSecretsManager() {
+    this._instanceAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get instanceAwsSecretsManagerInput(): ActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._instanceAwsSecretsManager.internalValue;
+  }
+
   // password - computed: false, optional: true, required: false
   private _password?: string; 
   public get password() {
@@ -5518,6 +5815,22 @@ export class ActionConnectionServiceNowBasicAuthOutputReference extends cdktn.Co
   // Temporarily expose input value. Use with caution.
   public get passwordInput() {
     return this._password;
+  }
+
+  // password_aws_secrets_manager - computed: false, optional: true, required: false
+  private _passwordAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "password_aws_secrets_manager");
+  public get passwordAwsSecretsManager() {
+    return this._passwordAwsSecretsManager;
+  }
+  public putPasswordAwsSecretsManager(value: ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager) {
+    this._passwordAwsSecretsManager.internalValue = value;
+  }
+  public resetPasswordAwsSecretsManager() {
+    this._passwordAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get passwordAwsSecretsManagerInput(): ActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._passwordAwsSecretsManager.internalValue;
   }
 
   // username - computed: false, optional: true, required: false
@@ -5535,12 +5848,28 @@ export class ActionConnectionServiceNowBasicAuthOutputReference extends cdktn.Co
   public get usernameInput() {
     return this._username;
   }
+
+  // username_aws_secrets_manager - computed: false, optional: true, required: false
+  private _usernameAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "username_aws_secrets_manager");
+  public get usernameAwsSecretsManager() {
+    return this._usernameAwsSecretsManager;
+  }
+  public putUsernameAwsSecretsManager(value: ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager) {
+    this._usernameAwsSecretsManager.internalValue = value;
+  }
+  public resetUsernameAwsSecretsManager() {
+    this._usernameAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get usernameAwsSecretsManagerInput(): ActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager | cdktn.IResolvable | undefined {
+    return this._usernameAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionServiceNow {
   /**
   * basic_auth block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#basic_auth ActionConnection#basic_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#basic_auth ActionConnection#basic_auth}
   */
   readonly basicAuth?: ActionConnectionServiceNowBasicAuth;
 }
@@ -5632,13 +5961,217 @@ export class ActionConnectionServiceNowOutputReference extends cdktn.ComplexObje
     return this._basicAuth.internalValue;
   }
 }
+export interface ActionConnectionSplitApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    key: cdktn.stringToTerraform(struct!.key),
+    secret_id: cdktn.stringToTerraform(struct!.secretId),
+    version_id: cdktn.stringToTerraform(struct!.versionId),
+    version_stage: cdktn.stringToTerraform(struct!.versionStage),
+  }
+}
+
+
+export function actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    key: {
+      value: cdktn.stringToHclTerraform(struct!.key),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    secret_id: {
+      value: cdktn.stringToHclTerraform(struct!.secretId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    version_id: {
+      value: cdktn.stringToHclTerraform(struct!.versionId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    version_stage: {
+      value: cdktn.stringToHclTerraform(struct!.versionStage),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): ActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._key !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.key = this._key;
+    }
+    if (this._secretId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.secretId = this._secretId;
+    }
+    if (this._versionId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.versionId = this._versionId;
+    }
+    if (this._versionStage !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.versionStage = this._versionStage;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: ActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._key = undefined;
+      this._secretId = undefined;
+      this._versionId = undefined;
+      this._versionStage = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._key = value.key;
+      this._secretId = value.secretId;
+      this._versionId = value.versionId;
+      this._versionStage = value.versionStage;
+    }
+  }
+
+  // key - computed: false, optional: true, required: false
+  private _key?: string; 
+  public get key() {
+    return this.getStringAttribute('key');
+  }
+  public set key(value: string) {
+    this._key = value;
+  }
+  public resetKey() {
+    this._key = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get keyInput() {
+    return this._key;
+  }
+
+  // secret_id - computed: false, optional: false, required: true
+  private _secretId?: string; 
+  public get secretId() {
+    return this.getStringAttribute('secret_id');
+  }
+  public set secretId(value: string) {
+    this._secretId = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get secretIdInput() {
+    return this._secretId;
+  }
+
+  // version_id - computed: false, optional: true, required: false
+  private _versionId?: string; 
+  public get versionId() {
+    return this.getStringAttribute('version_id');
+  }
+  public set versionId(value: string) {
+    this._versionId = value;
+  }
+  public resetVersionId() {
+    this._versionId = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get versionIdInput() {
+    return this._versionId;
+  }
+
+  // version_stage - computed: false, optional: true, required: false
+  private _versionStage?: string; 
+  public get versionStage() {
+    return this.getStringAttribute('version_stage');
+  }
+  public set versionStage(value: string) {
+    this._versionStage = value;
+  }
+  public resetVersionStage() {
+    this._versionStage = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get versionStageInput() {
+    return this._versionStage;
+  }
+}
 export interface ActionConnectionSplitApiKey {
   /**
   * Split API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionSplitApiKeyApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionSplitApiKeyToTerraform(struct?: ActionConnectionSplitApiKey | cdktn.IResolvable): any {
@@ -5648,6 +6181,7 @@ export function actionConnectionSplitApiKeyToTerraform(struct?: ActionConnection
   }
   return {
     api_key: cdktn.stringToTerraform(struct!.apiKey),
+    api_key_aws_secrets_manager: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct!.apiKeyAwsSecretsManager),
   }
 }
 
@@ -5663,6 +6197,12 @@ export function actionConnectionSplitApiKeyToHclTerraform(struct?: ActionConnect
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    api_key_aws_secrets_manager: {
+      value: actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct!.apiKeyAwsSecretsManager),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "ActionConnectionSplitApiKeyApiKeyAwsSecretsManager",
     },
   };
 
@@ -5692,6 +6232,10 @@ export class ActionConnectionSplitApiKeyOutputReference extends cdktn.ComplexObj
       hasAnyValues = true;
       internalValueResult.apiKey = this._apiKey;
     }
+    if (this._apiKeyAwsSecretsManager?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.apiKeyAwsSecretsManager = this._apiKeyAwsSecretsManager?.internalValue;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -5700,6 +6244,7 @@ export class ActionConnectionSplitApiKeyOutputReference extends cdktn.ComplexObj
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._apiKey = undefined;
+      this._apiKeyAwsSecretsManager.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -5709,6 +6254,7 @@ export class ActionConnectionSplitApiKeyOutputReference extends cdktn.ComplexObj
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._apiKey = value.apiKey;
+      this._apiKeyAwsSecretsManager.internalValue = value.apiKeyAwsSecretsManager;
     }
   }
 
@@ -5727,12 +6273,28 @@ export class ActionConnectionSplitApiKeyOutputReference extends cdktn.ComplexObj
   public get apiKeyInput() {
     return this._apiKey;
   }
+
+  // api_key_aws_secrets_manager - computed: false, optional: true, required: false
+  private _apiKeyAwsSecretsManager = new ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_key_aws_secrets_manager");
+  public get apiKeyAwsSecretsManager() {
+    return this._apiKeyAwsSecretsManager;
+  }
+  public putApiKeyAwsSecretsManager(value: ActionConnectionSplitApiKeyApiKeyAwsSecretsManager) {
+    this._apiKeyAwsSecretsManager.internalValue = value;
+  }
+  public resetApiKeyAwsSecretsManager() {
+    this._apiKeyAwsSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get apiKeyAwsSecretsManagerInput() {
+    return this._apiKeyAwsSecretsManager.internalValue;
+  }
 }
 export interface ActionConnectionSplit {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionSplitApiKey;
 }
@@ -5824,393 +6386,153 @@ export class ActionConnectionSplitOutputReference extends cdktn.ComplexObject {
     return this._apiKey.internalValue;
   }
 }
+export interface ActionConnectionStatsigApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
+}
+
+export function actionConnectionStatsigApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionStatsigApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function actionConnectionStatsigApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionStatsigApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface ActionConnectionStatsigApiKey {
   /**
   * Statsig API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionStatsigApiKeyApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionStatsigApiKeyToTerraform(struct?: ActionConnectionStatsigApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: cdktn.stringToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionStatsigApiKeyToHclTerraform(struct?: ActionConnectionStatsigApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: cdktn.stringToHclTerraform(struct!.apiKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionStatsigApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionStatsigApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionStatsigApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey?: string; 
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
-  public set apiKey(value: string) {
-    this._apiKey = value;
-  }
-  public resetApiKey() {
-    this._apiKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey;
-  }
+  return actionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionStatsig {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionStatsigApiKey;
 }
 
 export function actionConnectionStatsigToTerraform(struct?: ActionConnectionStatsig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionStatsigApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitToTerraform(struct);
 }
-
 
 export function actionConnectionStatsigToHclTerraform(struct?: ActionConnectionStatsig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionStatsigApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionStatsigApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+  return actionConnectionSplitToHclTerraform(struct);
+}
+export interface ActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager {
+  /**
+  * Top-level JSON key to extract. Omit to use the entire secret string.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#key ActionConnection#key}
+  */
+  readonly key?: string;
+  /**
+  * Name or ARN of the secret. String length must be at least 1.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+  */
+  readonly secretId: string;
+  /**
+  * Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+  */
+  readonly versionId?: string;
+  /**
+  * Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+  */
+  readonly versionStage?: string;
 }
 
-export class ActionConnectionStatsigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function actionConnectionVirusTotalApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: ActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionStatsig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionStatsig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionStatsigApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionStatsigApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+export function actionConnectionVirusTotalApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: ActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return actionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface ActionConnectionVirusTotalApiKey {
   /**
   * VirusTotal API key. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: string;
+  /**
+  * AWS Secrets Manager reference for this field. To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+  */
+  readonly apiKeyAwsSecretsManager?: ActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager;
 }
 
 export function actionConnectionVirusTotalApiKeyToTerraform(struct?: ActionConnectionVirusTotalApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: cdktn.stringToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function actionConnectionVirusTotalApiKeyToHclTerraform(struct?: ActionConnectionVirusTotalApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: cdktn.stringToHclTerraform(struct!.apiKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionVirusTotalApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionVirusTotalApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionVirusTotalApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey?: string; 
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
-  public set apiKey(value: string) {
-    this._apiKey = value;
-  }
-  public resetApiKey() {
-    this._apiKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey;
-  }
+  return actionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface ActionConnectionVirusTotal {
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#api_key ActionConnection#api_key}
   */
   readonly apiKey?: ActionConnectionVirusTotalApiKey;
 }
 
 export function actionConnectionVirusTotalToTerraform(struct?: ActionConnectionVirusTotal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key: actionConnectionVirusTotalApiKeyToTerraform(struct!.apiKey),
-  }
+  return actionConnectionSplitToTerraform(struct);
 }
-
 
 export function actionConnectionVirusTotalToHclTerraform(struct?: ActionConnectionVirusTotal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key: {
-      value: actionConnectionVirusTotalApiKeyToHclTerraform(struct!.apiKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ActionConnectionVirusTotalApiKey",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ActionConnectionVirusTotalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ActionConnectionVirusTotal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKey = this._apiKey?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ActionConnectionVirusTotal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiKey.internalValue = value.apiKey;
-    }
-  }
-
-  // api_key - computed: false, optional: true, required: false
-  private _apiKey = new ActionConnectionVirusTotalApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
-  public putApiKey(value: ActionConnectionVirusTotalApiKey) {
-    this._apiKey.internalValue = value;
-  }
-  public resetApiKey() {
-    this._apiKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyInput() {
-    return this._apiKey.internalValue;
-  }
+  return actionConnectionSplitToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection datadog_action_connection}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection datadog_action_connection}
 */
 export class ActionConnection extends cdktn.TerraformResource {
 
@@ -6226,7 +6548,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ActionConnection resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ActionConnection to import
-  * @param importFromId The id of the existing ActionConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ActionConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ActionConnection to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -6238,7 +6560,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/action_connection datadog_action_connection} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/action_connection datadog_action_connection} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -6249,7 +6571,7 @@ export class ActionConnection extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_action_connection',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -6260,6 +6582,7 @@ export class ActionConnection extends cdktn.TerraformResource {
       connection: config.connection,
       forEach: config.forEach
     });
+    this._externalSecretsManager.internalValue = config.externalSecretsManager;
     this._name = config.name;
     this._tags = config.tags;
     this._anthropic.internalValue = config.anthropic;
@@ -6297,6 +6620,22 @@ export class ActionConnection extends cdktn.TerraformResource {
     return cdktn.Fn.tolist(this.getListAttribute('effective_tags'));
   }
 
+  // external_secrets_manager - computed: false, optional: true, required: false
+  private _externalSecretsManager = new ActionConnectionExternalSecretsManagerOutputReference(this, "external_secrets_manager");
+  public get externalSecretsManager() {
+    return this._externalSecretsManager;
+  }
+  public putExternalSecretsManager(value: ActionConnectionExternalSecretsManager) {
+    this._externalSecretsManager.internalValue = value;
+  }
+  public resetExternalSecretsManager() {
+    this._externalSecretsManager.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get externalSecretsManagerInput() {
+    return this._externalSecretsManager.internalValue;
+  }
+
   // id - computed: true, optional: false, required: false
   public get id() {
     return this.getStringAttribute('id');
@@ -6332,7 +6671,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // anthropic - computed: false, optional: true, required: false
-  private _anthropic = new ActionConnectionAnthropicOutputReference(this, "anthropic");
+  private _anthropic = new ActionConnectionGitlabOutputReference(this, "anthropic");
   public get anthropic() {
     return this._anthropic;
   }
@@ -6343,7 +6682,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._anthropic.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get anthropicInput() {
+  public get anthropicInput(): ActionConnectionAnthropic | cdktn.IResolvable | undefined {
     return this._anthropic.internalValue;
   }
 
@@ -6396,7 +6735,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // circle_ci - computed: false, optional: true, required: false
-  private _circleCi = new ActionConnectionCircleCiOutputReference(this, "circle_ci");
+  private _circleCi = new ActionConnectionGitlabOutputReference(this, "circle_ci");
   public get circleCi() {
     return this._circleCi;
   }
@@ -6407,12 +6746,12 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._circleCi.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get circleCiInput() {
+  public get circleCiInput(): ActionConnectionCircleCi | cdktn.IResolvable | undefined {
     return this._circleCi.internalValue;
   }
 
   // clickup - computed: false, optional: true, required: false
-  private _clickup = new ActionConnectionClickupOutputReference(this, "clickup");
+  private _clickup = new ActionConnectionGitlabOutputReference(this, "clickup");
   public get clickup() {
     return this._clickup;
   }
@@ -6423,7 +6762,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._clickup.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clickupInput() {
+  public get clickupInput(): ActionConnectionClickup | cdktn.IResolvable | undefined {
     return this._clickup.internalValue;
   }
 
@@ -6476,7 +6815,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // fastly - computed: false, optional: true, required: false
-  private _fastly = new ActionConnectionFastlyOutputReference(this, "fastly");
+  private _fastly = new ActionConnectionSplitOutputReference(this, "fastly");
   public get fastly() {
     return this._fastly;
   }
@@ -6487,7 +6826,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._fastly.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fastlyInput() {
+  public get fastlyInput(): ActionConnectionFastly | cdktn.IResolvable | undefined {
     return this._fastly.internalValue;
   }
 
@@ -6524,7 +6863,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // gemini - computed: false, optional: true, required: false
-  private _gemini = new ActionConnectionGeminiOutputReference(this, "gemini");
+  private _gemini = new ActionConnectionSplitOutputReference(this, "gemini");
   public get gemini() {
     return this._gemini;
   }
@@ -6535,7 +6874,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._gemini.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get geminiInput() {
+  public get geminiInput(): ActionConnectionGemini | cdktn.IResolvable | undefined {
     return this._gemini.internalValue;
   }
 
@@ -6556,7 +6895,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // grey_noise - computed: false, optional: true, required: false
-  private _greyNoise = new ActionConnectionGreyNoiseOutputReference(this, "grey_noise");
+  private _greyNoise = new ActionConnectionSplitOutputReference(this, "grey_noise");
   public get greyNoise() {
     return this._greyNoise;
   }
@@ -6567,7 +6906,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._greyNoise.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get greyNoiseInput() {
+  public get greyNoiseInput(): ActionConnectionGreyNoise | cdktn.IResolvable | undefined {
     return this._greyNoise.internalValue;
   }
 
@@ -6588,7 +6927,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // launch_darkly - computed: false, optional: true, required: false
-  private _launchDarkly = new ActionConnectionLaunchDarklyOutputReference(this, "launch_darkly");
+  private _launchDarkly = new ActionConnectionGitlabOutputReference(this, "launch_darkly");
   public get launchDarkly() {
     return this._launchDarkly;
   }
@@ -6599,12 +6938,12 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._launchDarkly.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get launchDarklyInput() {
+  public get launchDarklyInput(): ActionConnectionLaunchDarkly | cdktn.IResolvable | undefined {
     return this._launchDarkly.internalValue;
   }
 
   // notion - computed: false, optional: true, required: false
-  private _notion = new ActionConnectionNotionOutputReference(this, "notion");
+  private _notion = new ActionConnectionGitlabOutputReference(this, "notion");
   public get notion() {
     return this._notion;
   }
@@ -6615,7 +6954,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._notion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notionInput() {
+  public get notionInput(): ActionConnectionNotion | cdktn.IResolvable | undefined {
     return this._notion.internalValue;
   }
 
@@ -6636,7 +6975,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // openai - computed: false, optional: true, required: false
-  private _openai = new ActionConnectionOpenaiOutputReference(this, "openai");
+  private _openai = new ActionConnectionGitlabOutputReference(this, "openai");
   public get openai() {
     return this._openai;
   }
@@ -6647,7 +6986,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._openai.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get openaiInput() {
+  public get openaiInput(): ActionConnectionOpenai | cdktn.IResolvable | undefined {
     return this._openai.internalValue;
   }
 
@@ -6684,7 +7023,7 @@ export class ActionConnection extends cdktn.TerraformResource {
   }
 
   // statsig - computed: false, optional: true, required: false
-  private _statsig = new ActionConnectionStatsigOutputReference(this, "statsig");
+  private _statsig = new ActionConnectionSplitOutputReference(this, "statsig");
   public get statsig() {
     return this._statsig;
   }
@@ -6695,12 +7034,12 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._statsig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get statsigInput() {
+  public get statsigInput(): ActionConnectionStatsig | cdktn.IResolvable | undefined {
     return this._statsig.internalValue;
   }
 
   // virus_total - computed: false, optional: true, required: false
-  private _virusTotal = new ActionConnectionVirusTotalOutputReference(this, "virus_total");
+  private _virusTotal = new ActionConnectionSplitOutputReference(this, "virus_total");
   public get virusTotal() {
     return this._virusTotal;
   }
@@ -6711,7 +7050,7 @@ export class ActionConnection extends cdktn.TerraformResource {
     this._virusTotal.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get virusTotalInput() {
+  public get virusTotalInput(): ActionConnectionVirusTotal | cdktn.IResolvable | undefined {
     return this._virusTotal.internalValue;
   }
 
@@ -6721,37 +7060,44 @@ export class ActionConnection extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
+      external_secrets_manager: actionConnectionExternalSecretsManagerToTerraform(this._externalSecretsManager.internalValue),
       name: cdktn.stringToTerraform(this._name),
       tags: cdktn.listMapper(cdktn.stringToTerraform, false)(this._tags),
-      anthropic: actionConnectionAnthropicToTerraform(this._anthropic.internalValue),
+      anthropic: actionConnectionGitlabToTerraform(this._anthropic.internalValue),
       asana: actionConnectionAsanaToTerraform(this._asana.internalValue),
       aws: actionConnectionAwsToTerraform(this._aws.internalValue),
       azure: actionConnectionAzureToTerraform(this._azure.internalValue),
-      circle_ci: actionConnectionCircleCiToTerraform(this._circleCi.internalValue),
-      clickup: actionConnectionClickupToTerraform(this._clickup.internalValue),
+      circle_ci: actionConnectionGitlabToTerraform(this._circleCi.internalValue),
+      clickup: actionConnectionGitlabToTerraform(this._clickup.internalValue),
       cloudflare: actionConnectionCloudflareToTerraform(this._cloudflare.internalValue),
       config_cat: actionConnectionConfigCatToTerraform(this._configCat.internalValue),
       datadog: actionConnectionDatadogToTerraform(this._datadog.internalValue),
-      fastly: actionConnectionFastlyToTerraform(this._fastly.internalValue),
+      fastly: actionConnectionSplitToTerraform(this._fastly.internalValue),
       freshservice: actionConnectionFreshserviceToTerraform(this._freshservice.internalValue),
       gcp: actionConnectionGcpToTerraform(this._gcp.internalValue),
-      gemini: actionConnectionGeminiToTerraform(this._gemini.internalValue),
+      gemini: actionConnectionSplitToTerraform(this._gemini.internalValue),
       gitlab: actionConnectionGitlabToTerraform(this._gitlab.internalValue),
-      grey_noise: actionConnectionGreyNoiseToTerraform(this._greyNoise.internalValue),
+      grey_noise: actionConnectionSplitToTerraform(this._greyNoise.internalValue),
       http: actionConnectionHttpToTerraform(this._http.internalValue),
-      launch_darkly: actionConnectionLaunchDarklyToTerraform(this._launchDarkly.internalValue),
-      notion: actionConnectionNotionToTerraform(this._notion.internalValue),
+      launch_darkly: actionConnectionGitlabToTerraform(this._launchDarkly.internalValue),
+      notion: actionConnectionGitlabToTerraform(this._notion.internalValue),
       okta: actionConnectionOktaToTerraform(this._okta.internalValue),
-      openai: actionConnectionOpenaiToTerraform(this._openai.internalValue),
+      openai: actionConnectionGitlabToTerraform(this._openai.internalValue),
       service_now: actionConnectionServiceNowToTerraform(this._serviceNow.internalValue),
       split: actionConnectionSplitToTerraform(this._split.internalValue),
-      statsig: actionConnectionStatsigToTerraform(this._statsig.internalValue),
-      virus_total: actionConnectionVirusTotalToTerraform(this._virusTotal.internalValue),
+      statsig: actionConnectionSplitToTerraform(this._statsig.internalValue),
+      virus_total: actionConnectionSplitToTerraform(this._virusTotal.internalValue),
     };
   }
 
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
+      external_secrets_manager: {
+        value: actionConnectionExternalSecretsManagerToHclTerraform(this._externalSecretsManager.internalValue),
+        isBlock: true,
+        type: "struct",
+        storageClassType: "ActionConnectionExternalSecretsManager",
+      },
       name: {
         value: cdktn.stringToHclTerraform(this._name),
         isBlock: false,
@@ -6765,10 +7111,10 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "stringList",
       },
       anthropic: {
-        value: actionConnectionAnthropicToHclTerraform(this._anthropic.internalValue),
+        value: actionConnectionGitlabToHclTerraform(this._anthropic.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionAnthropic",
+        storageClassType: "ActionConnectionGitlab",
       },
       asana: {
         value: actionConnectionAsanaToHclTerraform(this._asana.internalValue),
@@ -6789,16 +7135,16 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionAzure",
       },
       circle_ci: {
-        value: actionConnectionCircleCiToHclTerraform(this._circleCi.internalValue),
+        value: actionConnectionGitlabToHclTerraform(this._circleCi.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionCircleCi",
+        storageClassType: "ActionConnectionGitlab",
       },
       clickup: {
-        value: actionConnectionClickupToHclTerraform(this._clickup.internalValue),
+        value: actionConnectionGitlabToHclTerraform(this._clickup.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionClickup",
+        storageClassType: "ActionConnectionGitlab",
       },
       cloudflare: {
         value: actionConnectionCloudflareToHclTerraform(this._cloudflare.internalValue),
@@ -6819,10 +7165,10 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionDatadog",
       },
       fastly: {
-        value: actionConnectionFastlyToHclTerraform(this._fastly.internalValue),
+        value: actionConnectionSplitToHclTerraform(this._fastly.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionFastly",
+        storageClassType: "ActionConnectionSplit",
       },
       freshservice: {
         value: actionConnectionFreshserviceToHclTerraform(this._freshservice.internalValue),
@@ -6837,10 +7183,10 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionGcp",
       },
       gemini: {
-        value: actionConnectionGeminiToHclTerraform(this._gemini.internalValue),
+        value: actionConnectionSplitToHclTerraform(this._gemini.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionGemini",
+        storageClassType: "ActionConnectionSplit",
       },
       gitlab: {
         value: actionConnectionGitlabToHclTerraform(this._gitlab.internalValue),
@@ -6849,10 +7195,10 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionGitlab",
       },
       grey_noise: {
-        value: actionConnectionGreyNoiseToHclTerraform(this._greyNoise.internalValue),
+        value: actionConnectionSplitToHclTerraform(this._greyNoise.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionGreyNoise",
+        storageClassType: "ActionConnectionSplit",
       },
       http: {
         value: actionConnectionHttpToHclTerraform(this._http.internalValue),
@@ -6861,16 +7207,16 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionHttp",
       },
       launch_darkly: {
-        value: actionConnectionLaunchDarklyToHclTerraform(this._launchDarkly.internalValue),
+        value: actionConnectionGitlabToHclTerraform(this._launchDarkly.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionLaunchDarkly",
+        storageClassType: "ActionConnectionGitlab",
       },
       notion: {
-        value: actionConnectionNotionToHclTerraform(this._notion.internalValue),
+        value: actionConnectionGitlabToHclTerraform(this._notion.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionNotion",
+        storageClassType: "ActionConnectionGitlab",
       },
       okta: {
         value: actionConnectionOktaToHclTerraform(this._okta.internalValue),
@@ -6879,10 +7225,10 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionOkta",
       },
       openai: {
-        value: actionConnectionOpenaiToHclTerraform(this._openai.internalValue),
+        value: actionConnectionGitlabToHclTerraform(this._openai.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionOpenai",
+        storageClassType: "ActionConnectionGitlab",
       },
       service_now: {
         value: actionConnectionServiceNowToHclTerraform(this._serviceNow.internalValue),
@@ -6897,16 +7243,16 @@ export class ActionConnection extends cdktn.TerraformResource {
         storageClassType: "ActionConnectionSplit",
       },
       statsig: {
-        value: actionConnectionStatsigToHclTerraform(this._statsig.internalValue),
+        value: actionConnectionSplitToHclTerraform(this._statsig.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionStatsig",
+        storageClassType: "ActionConnectionSplit",
       },
       virus_total: {
-        value: actionConnectionVirusTotalToHclTerraform(this._virusTotal.internalValue),
+        value: actionConnectionSplitToHclTerraform(this._virusTotal.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ActionConnectionVirusTotal",
+        storageClassType: "ActionConnectionSplit",
       },
     };
 

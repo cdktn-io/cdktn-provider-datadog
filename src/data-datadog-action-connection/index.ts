@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogActionConnectionConfig extends cdktn.TerraformMetaAr
   /**
   * ID for Connection.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#id DataDatadogActionConnection#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#id DataDatadogActionConnection#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -24,138 +24,108 @@ export interface DataDatadogActionConnectionConfig extends cdktn.TerraformMetaAr
   /**
   * http block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#http DataDatadogActionConnection#http}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#http DataDatadogActionConnection#http}
   */
   readonly http?: DataDatadogActionConnectionHttp;
+}
+export interface DataDatadogActionConnectionExternalSecretsManager {
+}
+
+export function dataDatadogActionConnectionExternalSecretsManagerToTerraform(struct?: DataDatadogActionConnectionExternalSecretsManager): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatadogActionConnectionExternalSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionExternalSecretsManager): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatadogActionConnectionExternalSecretsManagerOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatadogActionConnectionExternalSecretsManager | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatadogActionConnectionExternalSecretsManager | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // connection_id - computed: true, optional: false, required: false
+  public get connectionId() {
+    return this.getStringAttribute('connection_id');
+  }
+
+  // region - computed: true, optional: false, required: false
+  public get region() {
+    return this.getStringAttribute('region');
+  }
+}
+export interface DataDatadogActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionAnthropicApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionAnthropicApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionAnthropicApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionAnthropicApiKey {
 }
 
 export function dataDatadogActionConnectionAnthropicApiKeyToTerraform(struct?: DataDatadogActionConnectionAnthropicApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionAnthropicApiKeyToHclTerraform(struct?: DataDatadogActionConnectionAnthropicApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionAnthropicApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionAnthropicApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionAnthropicApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionAnthropic {
 }
 
 export function dataDatadogActionConnectionAnthropicToTerraform(struct?: DataDatadogActionConnectionAnthropic | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionAnthropicToHclTerraform(struct?: DataDatadogActionConnectionAnthropic | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionAnthropicOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionAnthropic | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionAnthropic | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionAnthropicApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionAsanaAccessTokenAccessTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionAsanaAccessToken {
 }
@@ -219,6 +189,12 @@ export class DataDatadogActionConnectionAsanaAccessTokenOutputReference extends 
   // access_token - computed: true, optional: false, required: false
   public get accessToken() {
     return this.getStringAttribute('access_token');
+  }
+
+  // access_token_aws_secrets_manager - computed: false, optional: false, required: false
+  private _accessTokenAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "access_token_aws_secrets_manager");
+  public get accessTokenAwsSecretsManager() {
+    return this._accessTokenAwsSecretsManager;
   }
 }
 export interface DataDatadogActionConnectionAsana {
@@ -574,327 +550,105 @@ export class DataDatadogActionConnectionAzureOutputReference extends cdktn.Compl
     return this._tenant;
   }
 }
+export interface DataDatadogActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionCircleCiApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionCircleCiApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionCircleCiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionCircleCiApiKey {
 }
 
 export function dataDatadogActionConnectionCircleCiApiKeyToTerraform(struct?: DataDatadogActionConnectionCircleCiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionCircleCiApiKeyToHclTerraform(struct?: DataDatadogActionConnectionCircleCiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionCircleCiApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionCircleCiApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionCircleCiApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionCircleCi {
 }
 
 export function dataDatadogActionConnectionCircleCiToTerraform(struct?: DataDatadogActionConnectionCircleCi | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionCircleCiToHclTerraform(struct?: DataDatadogActionConnectionCircleCi | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionClickupApiKeyApiTokenAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionCircleCiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionClickupApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionClickupApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionCircleCi | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionCircleCi | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionCircleCiApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionClickupApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionClickupApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionClickupApiKey {
 }
 
 export function dataDatadogActionConnectionClickupApiKeyToTerraform(struct?: DataDatadogActionConnectionClickupApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionClickupApiKeyToHclTerraform(struct?: DataDatadogActionConnectionClickupApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionClickupApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionClickupApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionClickupApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionClickup {
 }
 
 export function dataDatadogActionConnectionClickupToTerraform(struct?: DataDatadogActionConnectionClickup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionClickupToHclTerraform(struct?: DataDatadogActionConnectionClickup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionClickupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionCloudflareApiTokenApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionClickup | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionClickup | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionClickupApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionCloudflareApiTokenApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionCloudflareApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionCloudflareApiToken {
 }
 
 export function dataDatadogActionConnectionCloudflareApiTokenToTerraform(struct?: DataDatadogActionConnectionCloudflareApiToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionCloudflareApiTokenToHclTerraform(struct?: DataDatadogActionConnectionCloudflareApiToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionCloudflareApiTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+export function dataDatadogActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionCloudflareGlobalApiTokenAuthEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager {
+}
 
-  public get internalValue(): DataDatadogActionConnectionCloudflareApiToken | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function dataDatadogActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: DataDatadogActionConnectionCloudflareApiToken | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+export function dataDatadogActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionCloudflareGlobalApiTokenGlobalApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionCloudflareGlobalApiToken {
 }
@@ -964,6 +718,18 @@ export class DataDatadogActionConnectionCloudflareGlobalApiTokenOutputReference 
   public get globalApiKey() {
     return this.getStringAttribute('global_api_key');
   }
+
+  // auth_email_aws_secrets_manager - computed: false, optional: false, required: false
+  private _authEmailAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "auth_email_aws_secrets_manager");
+  public get authEmailAwsSecretsManager() {
+    return this._authEmailAwsSecretsManager;
+  }
+
+  // global_api_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _globalApiKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "global_api_key_aws_secrets_manager");
+  public get globalApiKeyAwsSecretsManager() {
+    return this._globalApiKeyAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionCloudflare {
 }
@@ -1025,7 +791,7 @@ export class DataDatadogActionConnectionCloudflareOutputReference extends cdktn.
   }
 
   // api_token - computed: false, optional: false, required: false
-  private _apiToken = new DataDatadogActionConnectionCloudflareApiTokenOutputReference(this, "api_token");
+  private _apiToken = new DataDatadogActionConnectionGitlabApiKeyOutputReference(this, "api_token");
   public get apiToken() {
     return this._apiToken;
   }
@@ -1035,6 +801,36 @@ export class DataDatadogActionConnectionCloudflareOutputReference extends cdktn.
   public get globalApiToken() {
     return this._globalApiToken;
   }
+}
+export interface DataDatadogActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionConfigCatSdkKeyApiPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionConfigCatSdkKeyApiUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionConfigCatSdkKeySdkKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionConfigCatSdkKey {
 }
@@ -1109,6 +905,24 @@ export class DataDatadogActionConnectionConfigCatSdkKeyOutputReference extends c
   public get sdkKey() {
     return this.getStringAttribute('sdk_key');
   }
+
+  // api_password_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiPasswordAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_password_aws_secrets_manager");
+  public get apiPasswordAwsSecretsManager() {
+    return this._apiPasswordAwsSecretsManager;
+  }
+
+  // api_username_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiUsernameAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_username_aws_secrets_manager");
+  public get apiUsernameAwsSecretsManager() {
+    return this._apiUsernameAwsSecretsManager;
+  }
+
+  // sdk_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _sdkKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "sdk_key_aws_secrets_manager");
+  public get sdkKeyAwsSecretsManager() {
+    return this._sdkKeyAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionConfigCat {
 }
@@ -1174,6 +988,46 @@ export class DataDatadogActionConnectionConfigCatOutputReference extends cdktn.C
   public get sdkKey() {
     return this._sdkKey;
   }
+}
+export interface DataDatadogActionConnectionDatadogApiKeyApiKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionDatadogApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionDatadogApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionDatadogApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionDatadogApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionDatadogApiKeyAppKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionDatadogApiKeyAppKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionDatadogApiKeyAppKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionDatadogApiKeyAppKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionDatadogApiKeyAppKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionDatadogApiKeyDatacenterAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionDatadogApiKeyDatacenterAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionDatadogApiKeyDatacenterAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionDatadogApiKeyDatacenterAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionDatadogApiKeyDatacenterAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionDatadogApiKeySubdomainAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionDatadogApiKeySubdomainAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionDatadogApiKeySubdomainAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionDatadogApiKeySubdomainAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionDatadogApiKeySubdomainAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionDatadogApiKey {
 }
@@ -1253,6 +1107,30 @@ export class DataDatadogActionConnectionDatadogApiKeyOutputReference extends cdk
   public get subdomain() {
     return this.getStringAttribute('subdomain');
   }
+
+  // api_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_key_aws_secrets_manager");
+  public get apiKeyAwsSecretsManager() {
+    return this._apiKeyAwsSecretsManager;
+  }
+
+  // app_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _appKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "app_key_aws_secrets_manager");
+  public get appKeyAwsSecretsManager() {
+    return this._appKeyAwsSecretsManager;
+  }
+
+  // datacenter_aws_secrets_manager - computed: false, optional: false, required: false
+  private _datacenterAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "datacenter_aws_secrets_manager");
+  public get datacenterAwsSecretsManager() {
+    return this._datacenterAwsSecretsManager;
+  }
+
+  // subdomain_aws_secrets_manager - computed: false, optional: false, required: false
+  private _subdomainAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "subdomain_aws_secrets_manager");
+  public get subdomainAwsSecretsManager() {
+    return this._subdomainAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionDatadog {
 }
@@ -1319,134 +1197,55 @@ export class DataDatadogActionConnectionDatadogOutputReference extends cdktn.Com
     return this._apiKey;
   }
 }
+export interface DataDatadogActionConnectionFastlyApiKeyApiKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionFastlyApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionFastlyApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionFastlyApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionFastlyApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionFastlyApiKey {
 }
 
 export function dataDatadogActionConnectionFastlyApiKeyToTerraform(struct?: DataDatadogActionConnectionFastlyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionFastlyApiKeyToHclTerraform(struct?: DataDatadogActionConnectionFastlyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionFastlyApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionFastlyApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionFastlyApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: true, optional: false, required: false
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
+  return dataDatadogActionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionFastly {
 }
 
 export function dataDatadogActionConnectionFastlyToTerraform(struct?: DataDatadogActionConnectionFastly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionFastlyToHclTerraform(struct?: DataDatadogActionConnectionFastly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionSplitToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionFastlyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+export function dataDatadogActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionFreshserviceApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionFreshserviceApiKeyDomainAwsSecretsManager {
+}
 
-  public get internalValue(): DataDatadogActionConnectionFastly | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function dataDatadogActionConnectionFreshserviceApiKeyDomainAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionFreshserviceApiKeyDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: DataDatadogActionConnectionFastly | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionFastlyApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionFreshserviceApiKeyDomainAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionFreshserviceApiKeyDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionFreshserviceApiKey {
 }
@@ -1516,6 +1315,18 @@ export class DataDatadogActionConnectionFreshserviceApiKeyOutputReference extend
   public get domain() {
     return this.getStringAttribute('domain');
   }
+
+  // api_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_key_aws_secrets_manager");
+  public get apiKeyAwsSecretsManager() {
+    return this._apiKeyAwsSecretsManager;
+  }
+
+  // domain_aws_secrets_manager - computed: false, optional: false, required: false
+  private _domainAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "domain_aws_secrets_manager");
+  public get domainAwsSecretsManager() {
+    return this._domainAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionFreshservice {
 }
@@ -1581,6 +1392,26 @@ export class DataDatadogActionConnectionFreshserviceOutputReference extends cdkt
   public get apiKey() {
     return this._apiKey;
   }
+}
+export interface DataDatadogActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionGcpServiceAccountPrivateKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionGcpServiceAccountServiceAccountEmailAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionGcpServiceAccount {
 }
@@ -1650,6 +1481,18 @@ export class DataDatadogActionConnectionGcpServiceAccountOutputReference extends
   public get serviceAccountEmail() {
     return this.getStringAttribute('service_account_email');
   }
+
+  // private_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _privateKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "private_key_aws_secrets_manager");
+  public get privateKeyAwsSecretsManager() {
+    return this._privateKeyAwsSecretsManager;
+  }
+
+  // service_account_email_aws_secrets_manager - computed: false, optional: false, required: false
+  private _serviceAccountEmailAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "service_account_email_aws_secrets_manager");
+  public get serviceAccountEmailAwsSecretsManager() {
+    return this._serviceAccountEmailAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionGcp {
 }
@@ -1716,134 +1559,45 @@ export class DataDatadogActionConnectionGcpOutputReference extends cdktn.Complex
     return this._serviceAccount;
   }
 }
+export interface DataDatadogActionConnectionGeminiApiKeyApiKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionGeminiApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionGeminiApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionGeminiApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionGeminiApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionGeminiApiKey {
 }
 
 export function dataDatadogActionConnectionGeminiApiKeyToTerraform(struct?: DataDatadogActionConnectionGeminiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionGeminiApiKeyToHclTerraform(struct?: DataDatadogActionConnectionGeminiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionGeminiApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionGeminiApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionGeminiApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: true, optional: false, required: false
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
+  return dataDatadogActionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionGemini {
 }
 
 export function dataDatadogActionConnectionGeminiToTerraform(struct?: DataDatadogActionConnectionGemini | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionGeminiToHclTerraform(struct?: DataDatadogActionConnectionGemini | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionSplitToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionGitlabApiKeyApiTokenAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionGeminiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionGitlabApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionGitlabApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionGemini | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionGemini | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionGeminiApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionGitlabApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionGitlabApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionGitlabApiKey {
 }
@@ -1907,6 +1661,12 @@ export class DataDatadogActionConnectionGitlabApiKeyOutputReference extends cdkt
   // api_token - computed: true, optional: false, required: false
   public get apiToken() {
     return this.getStringAttribute('api_token');
+  }
+
+  // api_token_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiTokenAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_token_aws_secrets_manager");
+  public get apiTokenAwsSecretsManager() {
+    return this._apiTokenAwsSecretsManager;
   }
 }
 export interface DataDatadogActionConnectionGitlab {
@@ -1974,134 +1734,35 @@ export class DataDatadogActionConnectionGitlabOutputReference extends cdktn.Comp
     return this._apiKey;
   }
 }
+export interface DataDatadogActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionGreyNoiseApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionGreyNoiseApiKey {
 }
 
 export function dataDatadogActionConnectionGreyNoiseApiKeyToTerraform(struct?: DataDatadogActionConnectionGreyNoiseApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionGreyNoiseApiKeyToHclTerraform(struct?: DataDatadogActionConnectionGreyNoiseApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionGreyNoiseApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionGreyNoiseApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionGreyNoiseApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: true, optional: false, required: false
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
+  return dataDatadogActionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionGreyNoise {
 }
 
 export function dataDatadogActionConnectionGreyNoiseToTerraform(struct?: DataDatadogActionConnectionGreyNoise | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionGreyNoiseToHclTerraform(struct?: DataDatadogActionConnectionGreyNoise | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionGreyNoiseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionGreyNoise | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionGreyNoise | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionGreyNoiseApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+  return dataDatadogActionConnectionSplitToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionHttpTokenAuthBody {
 }
@@ -2263,6 +1924,16 @@ export class DataDatadogActionConnectionHttpTokenAuthHeaderList extends cdktn.Co
     return new DataDatadogActionConnectionHttpTokenAuthHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface DataDatadogActionConnectionHttpTokenAuthTokenValueAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionHttpTokenAuthTokenValueAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionHttpTokenAuthTokenValueAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionHttpTokenAuthTokenValueAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionHttpTokenAuthTokenValueAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionHttpTokenAuthToken {
 }
 
@@ -2338,6 +2009,12 @@ export class DataDatadogActionConnectionHttpTokenAuthTokenOutputReference extend
   public get value() {
     return this.getStringAttribute('value');
   }
+
+  // value_aws_secrets_manager - computed: false, optional: false, required: false
+  private _valueAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "value_aws_secrets_manager");
+  public get valueAwsSecretsManager() {
+    return this._valueAwsSecretsManager;
+  }
 }
 
 export class DataDatadogActionConnectionHttpTokenAuthTokenList extends cdktn.ComplexList {
@@ -2363,110 +2040,29 @@ export interface DataDatadogActionConnectionHttpTokenAuthUrlParameter {
 }
 
 export function dataDatadogActionConnectionHttpTokenAuthUrlParameterToTerraform(struct?: DataDatadogActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionHttpTokenAuthHeaderToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionHttpTokenAuthUrlParameterToHclTerraform(struct?: DataDatadogActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionHttpTokenAuthUrlParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionHttpTokenAuthUrlParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataDatadogActionConnectionHttpTokenAuthUrlParameterList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogActionConnectionHttpTokenAuthUrlParameter[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogActionConnectionHttpTokenAuthUrlParameterOutputReference {
-    return new DataDatadogActionConnectionHttpTokenAuthUrlParameterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogActionConnectionHttpTokenAuthHeaderToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionHttpTokenAuth {
   /**
   * header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#header DataDatadogActionConnection#header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#header DataDatadogActionConnection#header}
   */
   readonly header?: DataDatadogActionConnectionHttpTokenAuthHeader[] | cdktn.IResolvable;
   /**
   * token block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#token DataDatadogActionConnection#token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#token DataDatadogActionConnection#token}
   */
   readonly token?: DataDatadogActionConnectionHttpTokenAuthToken[] | cdktn.IResolvable;
   /**
   * url_parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#url_parameter DataDatadogActionConnection#url_parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#url_parameter DataDatadogActionConnection#url_parameter}
   */
   readonly urlParameter?: DataDatadogActionConnectionHttpTokenAuthUrlParameter[] | cdktn.IResolvable;
 }
@@ -2479,7 +2075,7 @@ export function dataDatadogActionConnectionHttpTokenAuthToTerraform(struct?: Dat
   return {
     header: cdktn.listMapper(dataDatadogActionConnectionHttpTokenAuthHeaderToTerraform, true)(struct!.header),
     token: cdktn.listMapper(dataDatadogActionConnectionHttpTokenAuthTokenToTerraform, true)(struct!.token),
-    url_parameter: cdktn.listMapper(dataDatadogActionConnectionHttpTokenAuthUrlParameterToTerraform, true)(struct!.urlParameter),
+    url_parameter: cdktn.listMapper(dataDatadogActionConnectionHttpTokenAuthHeaderToTerraform, true)(struct!.urlParameter),
   }
 }
 
@@ -2503,10 +2099,10 @@ export function dataDatadogActionConnectionHttpTokenAuthToHclTerraform(struct?: 
       storageClassType: "DataDatadogActionConnectionHttpTokenAuthTokenList",
     },
     url_parameter: {
-      value: cdktn.listMapperHcl(dataDatadogActionConnectionHttpTokenAuthUrlParameterToHclTerraform, true)(struct!.urlParameter),
+      value: cdktn.listMapperHcl(dataDatadogActionConnectionHttpTokenAuthHeaderToHclTerraform, true)(struct!.urlParameter),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogActionConnectionHttpTokenAuthUrlParameterList",
+      storageClassType: "DataDatadogActionConnectionHttpTokenAuthHeaderList",
     },
   };
 
@@ -2607,7 +2203,7 @@ export class DataDatadogActionConnectionHttpTokenAuthOutputReference extends cdk
   }
 
   // url_parameter - computed: false, optional: true, required: false
-  private _urlParameter = new DataDatadogActionConnectionHttpTokenAuthUrlParameterList(this, "url_parameter", false);
+  private _urlParameter = new DataDatadogActionConnectionHttpTokenAuthHeaderList(this, "url_parameter", false);
   public get urlParameter() {
     return this._urlParameter;
   }
@@ -2618,7 +2214,7 @@ export class DataDatadogActionConnectionHttpTokenAuthOutputReference extends cdk
     this._urlParameter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get urlParameterInput() {
+  public get urlParameterInput(): DataDatadogActionConnectionHttpTokenAuthUrlParameter[] | cdktn.IResolvable | undefined {
     return this._urlParameter.internalValue;
   }
 }
@@ -2626,7 +2222,7 @@ export interface DataDatadogActionConnectionHttp {
   /**
   * token_auth block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#token_auth DataDatadogActionConnection#token_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#token_auth DataDatadogActionConnection#token_auth}
   */
   readonly tokenAuth?: DataDatadogActionConnectionHttpTokenAuth;
 }
@@ -2723,263 +2319,85 @@ export class DataDatadogActionConnectionHttpOutputReference extends cdktn.Comple
     return this._tokenAuth.internalValue;
   }
 }
+export interface DataDatadogActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionLaunchDarklyApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionLaunchDarklyApiKey {
 }
 
 export function dataDatadogActionConnectionLaunchDarklyApiKeyToTerraform(struct?: DataDatadogActionConnectionLaunchDarklyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionLaunchDarklyApiKeyToHclTerraform(struct?: DataDatadogActionConnectionLaunchDarklyApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionLaunchDarklyApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionLaunchDarklyApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionLaunchDarklyApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionLaunchDarkly {
 }
 
 export function dataDatadogActionConnectionLaunchDarklyToTerraform(struct?: DataDatadogActionConnectionLaunchDarkly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionLaunchDarklyToHclTerraform(struct?: DataDatadogActionConnectionLaunchDarkly | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionNotionApiKeyApiTokenAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionLaunchDarklyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionNotionApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionNotionApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionLaunchDarkly | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionLaunchDarkly | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionLaunchDarklyApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionNotionApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionNotionApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionNotionApiKey {
 }
 
 export function dataDatadogActionConnectionNotionApiKeyToTerraform(struct?: DataDatadogActionConnectionNotionApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionNotionApiKeyToHclTerraform(struct?: DataDatadogActionConnectionNotionApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionNotionApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionNotionApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionNotionApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionNotion {
 }
 
 export function dataDatadogActionConnectionNotionToTerraform(struct?: DataDatadogActionConnectionNotion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionNotionToHclTerraform(struct?: DataDatadogActionConnectionNotion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionOktaApiTokenApiTokenAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionNotionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionOktaApiTokenApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionOktaApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+export function dataDatadogActionConnectionOktaApiTokenApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionOktaApiTokenApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionOktaApiTokenDomainAwsSecretsManager {
+}
 
-  public get internalValue(): DataDatadogActionConnectionNotion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function dataDatadogActionConnectionOktaApiTokenDomainAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionOktaApiTokenDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: DataDatadogActionConnectionNotion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionNotionApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionOktaApiTokenDomainAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionOktaApiTokenDomainAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionOktaApiToken {
 }
@@ -3049,6 +2467,18 @@ export class DataDatadogActionConnectionOktaApiTokenOutputReference extends cdkt
   public get domain() {
     return this.getStringAttribute('domain');
   }
+
+  // api_token_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiTokenAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_token_aws_secrets_manager");
+  public get apiTokenAwsSecretsManager() {
+    return this._apiTokenAwsSecretsManager;
+  }
+
+  // domain_aws_secrets_manager - computed: false, optional: false, required: false
+  private _domainAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "domain_aws_secrets_manager");
+  public get domainAwsSecretsManager() {
+    return this._domainAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionOkta {
 }
@@ -3115,134 +2545,65 @@ export class DataDatadogActionConnectionOktaOutputReference extends cdktn.Comple
     return this._apiToken;
   }
 }
+export interface DataDatadogActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionOpenaiApiKeyApiTokenAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionOpenaiApiKeyApiTokenAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionOpenaiApiKeyApiTokenAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionOpenaiApiKey {
 }
 
 export function dataDatadogActionConnectionOpenaiApiKeyToTerraform(struct?: DataDatadogActionConnectionOpenaiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionOpenaiApiKeyToHclTerraform(struct?: DataDatadogActionConnectionOpenaiApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionOpenaiApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionOpenaiApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionOpenaiApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_token - computed: true, optional: false, required: false
-  public get apiToken() {
-    return this.getStringAttribute('api_token');
-  }
+  return dataDatadogActionConnectionGitlabApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionOpenai {
 }
 
 export function dataDatadogActionConnectionOpenaiToTerraform(struct?: DataDatadogActionConnectionOpenai | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionGitlabToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionOpenaiToHclTerraform(struct?: DataDatadogActionConnectionOpenai | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionGitlabToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionOpenaiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionServiceNowBasicAuthInstanceAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
+export function dataDatadogActionConnectionServiceNowBasicAuthInstanceAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionServiceNowBasicAuthInstanceAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager {
+}
 
-  public get internalValue(): DataDatadogActionConnectionOpenai | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
+export function dataDatadogActionConnectionServiceNowBasicAuthPasswordAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  public set internalValue(value: DataDatadogActionConnectionOpenai | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
+export function dataDatadogActionConnectionServiceNowBasicAuthPasswordAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionServiceNowBasicAuthPasswordAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager {
+}
 
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionOpenaiApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionServiceNowBasicAuthUsernameAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionServiceNowBasicAuthUsernameAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionServiceNowBasicAuthUsernameAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionServiceNowBasicAuth {
 }
@@ -3317,6 +2678,24 @@ export class DataDatadogActionConnectionServiceNowBasicAuthOutputReference exten
   public get username() {
     return this.getStringAttribute('username');
   }
+
+  // instance_aws_secrets_manager - computed: false, optional: false, required: false
+  private _instanceAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "instance_aws_secrets_manager");
+  public get instanceAwsSecretsManager() {
+    return this._instanceAwsSecretsManager;
+  }
+
+  // password_aws_secrets_manager - computed: false, optional: false, required: false
+  private _passwordAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "password_aws_secrets_manager");
+  public get passwordAwsSecretsManager() {
+    return this._passwordAwsSecretsManager;
+  }
+
+  // username_aws_secrets_manager - computed: false, optional: false, required: false
+  private _usernameAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "username_aws_secrets_manager");
+  public get usernameAwsSecretsManager() {
+    return this._usernameAwsSecretsManager;
+  }
 }
 export interface DataDatadogActionConnectionServiceNow {
 }
@@ -3383,6 +2762,85 @@ export class DataDatadogActionConnectionServiceNowOutputReference extends cdktn.
     return this._basicAuth;
   }
 }
+export interface DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+    }
+  }
+
+  // key - computed: true, optional: false, required: false
+  public get key() {
+    return this.getStringAttribute('key');
+  }
+
+  // secret_id - computed: true, optional: false, required: false
+  public get secretId() {
+    return this.getStringAttribute('secret_id');
+  }
+
+  // version_id - computed: true, optional: false, required: false
+  public get versionId() {
+    return this.getStringAttribute('version_id');
+  }
+
+  // version_stage - computed: true, optional: false, required: false
+  public get versionStage() {
+    return this.getStringAttribute('version_stage');
+  }
+}
 export interface DataDatadogActionConnectionSplitApiKey {
 }
 
@@ -3445,6 +2903,12 @@ export class DataDatadogActionConnectionSplitApiKeyOutputReference extends cdktn
   // api_key - computed: true, optional: false, required: false
   public get apiKey() {
     return this.getStringAttribute('api_key');
+  }
+
+  // api_key_aws_secrets_manager - computed: false, optional: false, required: false
+  private _apiKeyAwsSecretsManager = new DataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference(this, "api_key_aws_secrets_manager");
+  public get apiKeyAwsSecretsManager() {
+    return this._apiKeyAwsSecretsManager;
   }
 }
 export interface DataDatadogActionConnectionSplit {
@@ -3512,267 +2976,69 @@ export class DataDatadogActionConnectionSplitOutputReference extends cdktn.Compl
     return this._apiKey;
   }
 }
+export interface DataDatadogActionConnectionStatsigApiKeyApiKeyAwsSecretsManager {
+}
+
+export function dataDatadogActionConnectionStatsigApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionStatsigApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
+
+export function dataDatadogActionConnectionStatsigApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionStatsigApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
+}
 export interface DataDatadogActionConnectionStatsigApiKey {
 }
 
 export function dataDatadogActionConnectionStatsigApiKeyToTerraform(struct?: DataDatadogActionConnectionStatsigApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionStatsigApiKeyToHclTerraform(struct?: DataDatadogActionConnectionStatsigApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionStatsigApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionStatsigApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionStatsigApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: true, optional: false, required: false
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
+  return dataDatadogActionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionStatsig {
 }
 
 export function dataDatadogActionConnectionStatsigToTerraform(struct?: DataDatadogActionConnectionStatsig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionStatsigToHclTerraform(struct?: DataDatadogActionConnectionStatsig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
+  return dataDatadogActionConnectionSplitToHclTerraform(struct);
+}
+export interface DataDatadogActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager {
 }
 
-export class DataDatadogActionConnectionStatsigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
+export function dataDatadogActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManagerToTerraform(struct?: DataDatadogActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToTerraform(struct);
+}
 
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionStatsig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionStatsig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionStatsigApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+export function dataDatadogActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct?: DataDatadogActionConnectionVirusTotalApiKeyApiKeyAwsSecretsManager | cdktn.IResolvable): any {
+  return dataDatadogActionConnectionSplitApiKeyApiKeyAwsSecretsManagerToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionVirusTotalApiKey {
 }
 
 export function dataDatadogActionConnectionVirusTotalApiKeyToTerraform(struct?: DataDatadogActionConnectionVirusTotalApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitApiKeyToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionVirusTotalApiKeyToHclTerraform(struct?: DataDatadogActionConnectionVirusTotalApiKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionVirusTotalApiKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionVirusTotalApiKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionVirusTotalApiKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: true, optional: false, required: false
-  public get apiKey() {
-    return this.getStringAttribute('api_key');
-  }
+  return dataDatadogActionConnectionSplitApiKeyToHclTerraform(struct);
 }
 export interface DataDatadogActionConnectionVirusTotal {
 }
 
 export function dataDatadogActionConnectionVirusTotalToTerraform(struct?: DataDatadogActionConnectionVirusTotal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogActionConnectionSplitToTerraform(struct);
 }
-
 
 export function dataDatadogActionConnectionVirusTotalToHclTerraform(struct?: DataDatadogActionConnectionVirusTotal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogActionConnectionVirusTotalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataDatadogActionConnectionVirusTotal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogActionConnectionVirusTotal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // api_key - computed: false, optional: false, required: false
-  private _apiKey = new DataDatadogActionConnectionVirusTotalApiKeyOutputReference(this, "api_key");
-  public get apiKey() {
-    return this._apiKey;
-  }
+  return dataDatadogActionConnectionSplitToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection datadog_action_connection}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection datadog_action_connection}
 */
 export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
 
@@ -3788,7 +3054,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogActionConnection resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogActionConnection to import
-  * @param importFromId The id of the existing DataDatadogActionConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogActionConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogActionConnection to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3800,7 +3066,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/action_connection datadog_action_connection} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/action_connection datadog_action_connection} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3811,7 +3077,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_action_connection',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -3829,6 +3095,12 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   // ==========
   // ATTRIBUTES
   // ==========
+
+  // external_secrets_manager - computed: true, optional: false, required: false
+  private _externalSecretsManager = new DataDatadogActionConnectionExternalSecretsManagerOutputReference(this, "external_secrets_manager");
+  public get externalSecretsManager() {
+    return this._externalSecretsManager;
+  }
 
   // id - computed: false, optional: false, required: true
   private _id?: string; 
@@ -3854,7 +3126,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // anthropic - computed: false, optional: false, required: false
-  private _anthropic = new DataDatadogActionConnectionAnthropicOutputReference(this, "anthropic");
+  private _anthropic = new DataDatadogActionConnectionGitlabOutputReference(this, "anthropic");
   public get anthropic() {
     return this._anthropic;
   }
@@ -3878,13 +3150,13 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // circle_ci - computed: false, optional: false, required: false
-  private _circleCi = new DataDatadogActionConnectionCircleCiOutputReference(this, "circle_ci");
+  private _circleCi = new DataDatadogActionConnectionGitlabOutputReference(this, "circle_ci");
   public get circleCi() {
     return this._circleCi;
   }
 
   // clickup - computed: false, optional: false, required: false
-  private _clickup = new DataDatadogActionConnectionClickupOutputReference(this, "clickup");
+  private _clickup = new DataDatadogActionConnectionGitlabOutputReference(this, "clickup");
   public get clickup() {
     return this._clickup;
   }
@@ -3908,7 +3180,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // fastly - computed: false, optional: false, required: false
-  private _fastly = new DataDatadogActionConnectionFastlyOutputReference(this, "fastly");
+  private _fastly = new DataDatadogActionConnectionSplitOutputReference(this, "fastly");
   public get fastly() {
     return this._fastly;
   }
@@ -3926,7 +3198,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // gemini - computed: false, optional: false, required: false
-  private _gemini = new DataDatadogActionConnectionGeminiOutputReference(this, "gemini");
+  private _gemini = new DataDatadogActionConnectionSplitOutputReference(this, "gemini");
   public get gemini() {
     return this._gemini;
   }
@@ -3938,7 +3210,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // grey_noise - computed: false, optional: false, required: false
-  private _greyNoise = new DataDatadogActionConnectionGreyNoiseOutputReference(this, "grey_noise");
+  private _greyNoise = new DataDatadogActionConnectionSplitOutputReference(this, "grey_noise");
   public get greyNoise() {
     return this._greyNoise;
   }
@@ -3960,13 +3232,13 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // launch_darkly - computed: false, optional: false, required: false
-  private _launchDarkly = new DataDatadogActionConnectionLaunchDarklyOutputReference(this, "launch_darkly");
+  private _launchDarkly = new DataDatadogActionConnectionGitlabOutputReference(this, "launch_darkly");
   public get launchDarkly() {
     return this._launchDarkly;
   }
 
   // notion - computed: false, optional: false, required: false
-  private _notion = new DataDatadogActionConnectionNotionOutputReference(this, "notion");
+  private _notion = new DataDatadogActionConnectionGitlabOutputReference(this, "notion");
   public get notion() {
     return this._notion;
   }
@@ -3978,7 +3250,7 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // openai - computed: false, optional: false, required: false
-  private _openai = new DataDatadogActionConnectionOpenaiOutputReference(this, "openai");
+  private _openai = new DataDatadogActionConnectionGitlabOutputReference(this, "openai");
   public get openai() {
     return this._openai;
   }
@@ -3996,13 +3268,13 @@ export class DataDatadogActionConnection extends cdktn.TerraformDataSource {
   }
 
   // statsig - computed: false, optional: false, required: false
-  private _statsig = new DataDatadogActionConnectionStatsigOutputReference(this, "statsig");
+  private _statsig = new DataDatadogActionConnectionSplitOutputReference(this, "statsig");
   public get statsig() {
     return this._statsig;
   }
 
   // virus_total - computed: false, optional: false, required: false
-  private _virusTotal = new DataDatadogActionConnectionVirusTotalOutputReference(this, "virus_total");
+  private _virusTotal = new DataDatadogActionConnectionSplitOutputReference(this, "virus_total");
   public get virusTotal() {
     return this._virusTotal;
   }

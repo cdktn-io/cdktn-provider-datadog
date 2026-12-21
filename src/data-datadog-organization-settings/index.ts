@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogOrganizationSettingsConfig extends cdktn.TerraformMe
   /**
   * settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings#settings DataDatadogOrganizationSettings#settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings#settings DataDatadogOrganizationSettings#settings}
   */
   readonly settings?: DataDatadogOrganizationSettingsSettings[] | cdktn.IResolvable;
 }
@@ -200,197 +200,45 @@ export interface DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin {
 }
 
 export function dataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginToTerraform(struct?: DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogOrganizationSettingsSettingsSamlToTerraform(struct);
 }
-
 
 export function dataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginToHclTerraform(struct?: DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-}
-
-export class DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginOutputReference {
-    return new DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogOrganizationSettingsSettingsSamlToHclTerraform(struct);
 }
 export interface DataDatadogOrganizationSettingsSettingsSamlStrictMode {
 }
 
 export function dataDatadogOrganizationSettingsSettingsSamlStrictModeToTerraform(struct?: DataDatadogOrganizationSettingsSettingsSamlStrictMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogOrganizationSettingsSettingsSamlToTerraform(struct);
 }
-
 
 export function dataDatadogOrganizationSettingsSettingsSamlStrictModeToHclTerraform(struct?: DataDatadogOrganizationSettingsSettingsSamlStrictMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogOrganizationSettingsSettingsSamlStrictModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogOrganizationSettingsSettingsSamlStrictMode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogOrganizationSettingsSettingsSamlStrictMode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-}
-
-export class DataDatadogOrganizationSettingsSettingsSamlStrictModeList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogOrganizationSettingsSettingsSamlStrictMode[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogOrganizationSettingsSettingsSamlStrictModeOutputReference {
-    return new DataDatadogOrganizationSettingsSettingsSamlStrictModeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogOrganizationSettingsSettingsSamlToHclTerraform(struct);
 }
 export interface DataDatadogOrganizationSettingsSettings {
   /**
   * saml block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings#saml DataDatadogOrganizationSettings#saml}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings#saml DataDatadogOrganizationSettings#saml}
   */
   readonly saml?: DataDatadogOrganizationSettingsSettingsSaml[] | cdktn.IResolvable;
   /**
   * saml_autocreate_users_domains block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings#saml_autocreate_users_domains DataDatadogOrganizationSettings#saml_autocreate_users_domains}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings#saml_autocreate_users_domains DataDatadogOrganizationSettings#saml_autocreate_users_domains}
   */
   readonly samlAutocreateUsersDomains?: DataDatadogOrganizationSettingsSettingsSamlAutocreateUsersDomains[] | cdktn.IResolvable;
   /**
   * saml_idp_initiated_login block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings#saml_idp_initiated_login DataDatadogOrganizationSettings#saml_idp_initiated_login}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings#saml_idp_initiated_login DataDatadogOrganizationSettings#saml_idp_initiated_login}
   */
   readonly samlIdpInitiatedLogin?: DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin[] | cdktn.IResolvable;
   /**
   * saml_strict_mode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings#saml_strict_mode DataDatadogOrganizationSettings#saml_strict_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings#saml_strict_mode DataDatadogOrganizationSettings#saml_strict_mode}
   */
   readonly samlStrictMode?: DataDatadogOrganizationSettingsSettingsSamlStrictMode[] | cdktn.IResolvable;
 }
@@ -403,8 +251,8 @@ export function dataDatadogOrganizationSettingsSettingsToTerraform(struct?: Data
   return {
     saml: cdktn.listMapper(dataDatadogOrganizationSettingsSettingsSamlToTerraform, true)(struct!.saml),
     saml_autocreate_users_domains: cdktn.listMapper(dataDatadogOrganizationSettingsSettingsSamlAutocreateUsersDomainsToTerraform, true)(struct!.samlAutocreateUsersDomains),
-    saml_idp_initiated_login: cdktn.listMapper(dataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginToTerraform, true)(struct!.samlIdpInitiatedLogin),
-    saml_strict_mode: cdktn.listMapper(dataDatadogOrganizationSettingsSettingsSamlStrictModeToTerraform, true)(struct!.samlStrictMode),
+    saml_idp_initiated_login: cdktn.listMapper(dataDatadogOrganizationSettingsSettingsSamlToTerraform, true)(struct!.samlIdpInitiatedLogin),
+    saml_strict_mode: cdktn.listMapper(dataDatadogOrganizationSettingsSettingsSamlToTerraform, true)(struct!.samlStrictMode),
   }
 }
 
@@ -428,16 +276,16 @@ export function dataDatadogOrganizationSettingsSettingsToHclTerraform(struct?: D
       storageClassType: "DataDatadogOrganizationSettingsSettingsSamlAutocreateUsersDomainsList",
     },
     saml_idp_initiated_login: {
-      value: cdktn.listMapperHcl(dataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginToHclTerraform, true)(struct!.samlIdpInitiatedLogin),
+      value: cdktn.listMapperHcl(dataDatadogOrganizationSettingsSettingsSamlToHclTerraform, true)(struct!.samlIdpInitiatedLogin),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginList",
+      storageClassType: "DataDatadogOrganizationSettingsSettingsSamlList",
     },
     saml_strict_mode: {
-      value: cdktn.listMapperHcl(dataDatadogOrganizationSettingsSettingsSamlStrictModeToHclTerraform, true)(struct!.samlStrictMode),
+      value: cdktn.listMapperHcl(dataDatadogOrganizationSettingsSettingsSamlToHclTerraform, true)(struct!.samlStrictMode),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogOrganizationSettingsSettingsSamlStrictModeList",
+      storageClassType: "DataDatadogOrganizationSettingsSettingsSamlList",
     },
   };
 
@@ -570,7 +418,7 @@ export class DataDatadogOrganizationSettingsSettingsOutputReference extends cdkt
   }
 
   // saml_idp_initiated_login - computed: false, optional: true, required: false
-  private _samlIdpInitiatedLogin = new DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLoginList(this, "saml_idp_initiated_login", false);
+  private _samlIdpInitiatedLogin = new DataDatadogOrganizationSettingsSettingsSamlList(this, "saml_idp_initiated_login", false);
   public get samlIdpInitiatedLogin() {
     return this._samlIdpInitiatedLogin;
   }
@@ -581,12 +429,12 @@ export class DataDatadogOrganizationSettingsSettingsOutputReference extends cdkt
     this._samlIdpInitiatedLogin.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get samlIdpInitiatedLoginInput() {
+  public get samlIdpInitiatedLoginInput(): DataDatadogOrganizationSettingsSettingsSamlIdpInitiatedLogin[] | cdktn.IResolvable | undefined {
     return this._samlIdpInitiatedLogin.internalValue;
   }
 
   // saml_strict_mode - computed: false, optional: true, required: false
-  private _samlStrictMode = new DataDatadogOrganizationSettingsSettingsSamlStrictModeList(this, "saml_strict_mode", false);
+  private _samlStrictMode = new DataDatadogOrganizationSettingsSettingsSamlList(this, "saml_strict_mode", false);
   public get samlStrictMode() {
     return this._samlStrictMode;
   }
@@ -597,7 +445,7 @@ export class DataDatadogOrganizationSettingsSettingsOutputReference extends cdkt
     this._samlStrictMode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get samlStrictModeInput() {
+  public get samlStrictModeInput(): DataDatadogOrganizationSettingsSettingsSamlStrictMode[] | cdktn.IResolvable | undefined {
     return this._samlStrictMode.internalValue;
   }
 }
@@ -623,7 +471,7 @@ export class DataDatadogOrganizationSettingsSettingsList extends cdktn.ComplexLi
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings datadog_organization_settings}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings datadog_organization_settings}
 */
 export class DataDatadogOrganizationSettings extends cdktn.TerraformDataSource {
 
@@ -639,7 +487,7 @@ export class DataDatadogOrganizationSettings extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogOrganizationSettings resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogOrganizationSettings to import
-  * @param importFromId The id of the existing DataDatadogOrganizationSettings that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogOrganizationSettings that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogOrganizationSettings to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -651,7 +499,7 @@ export class DataDatadogOrganizationSettings extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/organization_settings datadog_organization_settings} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/organization_settings datadog_organization_settings} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -662,7 +510,7 @@ export class DataDatadogOrganizationSettings extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_organization_settings',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

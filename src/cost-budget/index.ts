@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,13 +15,13 @@ export interface CostBudgetConfig extends cdktn.TerraformMetaArguments {
   /**
   * The month when the budget ends (YYYYMM).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#end_month CostBudget#end_month}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#end_month CostBudget#end_month}
   */
   readonly endMonth: number;
   /**
   * The ID of the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#id CostBudget#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#id CostBudget#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,31 +30,31 @@ export interface CostBudgetConfig extends cdktn.TerraformMetaArguments {
   /**
   * The cost query used to track against the budget. **Note:** For hierarchical budgets using `by {tag1,tag2}`, the order of tags determines the UI hierarchy (parent, child).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#metrics_query CostBudget#metrics_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#metrics_query CostBudget#metrics_query}
   */
   readonly metricsQuery: string;
   /**
   * The name of the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#name CostBudget#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#name CostBudget#name}
   */
   readonly name: string;
   /**
   * The month when the budget starts (YYYYMM).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#start_month CostBudget#start_month}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#start_month CostBudget#start_month}
   */
   readonly startMonth: number;
   /**
   * budget_line block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#budget_line CostBudget#budget_line}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#budget_line CostBudget#budget_line}
   */
   readonly budgetLine?: CostBudgetBudgetLine[] | cdktn.IResolvable;
   /**
   * entries block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#entries CostBudget#entries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#entries CostBudget#entries}
   */
   readonly entries?: CostBudgetEntries[] | cdktn.IResolvable;
 }
@@ -62,460 +62,85 @@ export interface CostBudgetBudgetLineChildTagFilters {
   /**
   * Must be one of the tags from the `metrics_query`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
   */
   readonly tagValue: string;
 }
 
 export function costBudgetBudgetLineChildTagFiltersToTerraform(struct?: CostBudgetBudgetLineChildTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tag_key: cdktn.stringToTerraform(struct!.tagKey),
-    tag_value: cdktn.stringToTerraform(struct!.tagValue),
-  }
+  return costBudgetEntriesTagFiltersToTerraform(struct);
 }
-
 
 export function costBudgetBudgetLineChildTagFiltersToHclTerraform(struct?: CostBudgetBudgetLineChildTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tag_key: {
-      value: cdktn.stringToHclTerraform(struct!.tagKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tag_value: {
-      value: cdktn.stringToHclTerraform(struct!.tagValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CostBudgetBudgetLineChildTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CostBudgetBudgetLineChildTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tagKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagKey = this._tagKey;
-    }
-    if (this._tagValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagValue = this._tagValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CostBudgetBudgetLineChildTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._tagKey = undefined;
-      this._tagValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._tagKey = value.tagKey;
-      this._tagValue = value.tagValue;
-    }
-  }
-
-  // tag_key - computed: false, optional: false, required: true
-  private _tagKey?: string; 
-  public get tagKey() {
-    return this.getStringAttribute('tag_key');
-  }
-  public set tagKey(value: string) {
-    this._tagKey = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagKeyInput() {
-    return this._tagKey;
-  }
-
-  // tag_value - computed: false, optional: false, required: true
-  private _tagValue?: string; 
-  public get tagValue() {
-    return this.getStringAttribute('tag_value');
-  }
-  public set tagValue(value: string) {
-    this._tagValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagValueInput() {
-    return this._tagValue;
-  }
-}
-
-export class CostBudgetBudgetLineChildTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : CostBudgetBudgetLineChildTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CostBudgetBudgetLineChildTagFiltersOutputReference {
-    return new CostBudgetBudgetLineChildTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return costBudgetEntriesTagFiltersToHclTerraform(struct);
 }
 export interface CostBudgetBudgetLineParentTagFilters {
   /**
   * Must be one of the tags from the `metrics_query`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
   */
   readonly tagValue: string;
 }
 
 export function costBudgetBudgetLineParentTagFiltersToTerraform(struct?: CostBudgetBudgetLineParentTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tag_key: cdktn.stringToTerraform(struct!.tagKey),
-    tag_value: cdktn.stringToTerraform(struct!.tagValue),
-  }
+  return costBudgetEntriesTagFiltersToTerraform(struct);
 }
-
 
 export function costBudgetBudgetLineParentTagFiltersToHclTerraform(struct?: CostBudgetBudgetLineParentTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tag_key: {
-      value: cdktn.stringToHclTerraform(struct!.tagKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tag_value: {
-      value: cdktn.stringToHclTerraform(struct!.tagValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CostBudgetBudgetLineParentTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CostBudgetBudgetLineParentTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tagKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagKey = this._tagKey;
-    }
-    if (this._tagValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagValue = this._tagValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CostBudgetBudgetLineParentTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._tagKey = undefined;
-      this._tagValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._tagKey = value.tagKey;
-      this._tagValue = value.tagValue;
-    }
-  }
-
-  // tag_key - computed: false, optional: false, required: true
-  private _tagKey?: string; 
-  public get tagKey() {
-    return this.getStringAttribute('tag_key');
-  }
-  public set tagKey(value: string) {
-    this._tagKey = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagKeyInput() {
-    return this._tagKey;
-  }
-
-  // tag_value - computed: false, optional: false, required: true
-  private _tagValue?: string; 
-  public get tagValue() {
-    return this.getStringAttribute('tag_value');
-  }
-  public set tagValue(value: string) {
-    this._tagValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagValueInput() {
-    return this._tagValue;
-  }
-}
-
-export class CostBudgetBudgetLineParentTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : CostBudgetBudgetLineParentTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CostBudgetBudgetLineParentTagFiltersOutputReference {
-    return new CostBudgetBudgetLineParentTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return costBudgetEntriesTagFiltersToHclTerraform(struct);
 }
 export interface CostBudgetBudgetLineTagFilters {
   /**
   * Must be one of the tags from the `metrics_query`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
   */
   readonly tagValue: string;
 }
 
 export function costBudgetBudgetLineTagFiltersToTerraform(struct?: CostBudgetBudgetLineTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tag_key: cdktn.stringToTerraform(struct!.tagKey),
-    tag_value: cdktn.stringToTerraform(struct!.tagValue),
-  }
+  return costBudgetEntriesTagFiltersToTerraform(struct);
 }
-
 
 export function costBudgetBudgetLineTagFiltersToHclTerraform(struct?: CostBudgetBudgetLineTagFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tag_key: {
-      value: cdktn.stringToHclTerraform(struct!.tagKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tag_value: {
-      value: cdktn.stringToHclTerraform(struct!.tagValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CostBudgetBudgetLineTagFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CostBudgetBudgetLineTagFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tagKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagKey = this._tagKey;
-    }
-    if (this._tagValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagValue = this._tagValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CostBudgetBudgetLineTagFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._tagKey = undefined;
-      this._tagValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._tagKey = value.tagKey;
-      this._tagValue = value.tagValue;
-    }
-  }
-
-  // tag_key - computed: false, optional: false, required: true
-  private _tagKey?: string; 
-  public get tagKey() {
-    return this.getStringAttribute('tag_key');
-  }
-  public set tagKey(value: string) {
-    this._tagKey = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagKeyInput() {
-    return this._tagKey;
-  }
-
-  // tag_value - computed: false, optional: false, required: true
-  private _tagValue?: string; 
-  public get tagValue() {
-    return this.getStringAttribute('tag_value');
-  }
-  public set tagValue(value: string) {
-    this._tagValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagValueInput() {
-    return this._tagValue;
-  }
-}
-
-export class CostBudgetBudgetLineTagFiltersList extends cdktn.ComplexList {
-  public internalValue? : CostBudgetBudgetLineTagFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CostBudgetBudgetLineTagFiltersOutputReference {
-    return new CostBudgetBudgetLineTagFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return costBudgetEntriesTagFiltersToHclTerraform(struct);
 }
 export interface CostBudgetBudgetLine {
   /**
   * Map of month (YYYYMM) to budget amount. Example: {"202601": 1000.0, "202602": 1200.0}
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#amounts CostBudget#amounts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#amounts CostBudget#amounts}
   */
   readonly amounts: { [key: string]: number };
   /**
   * child_tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#child_tag_filters CostBudget#child_tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#child_tag_filters CostBudget#child_tag_filters}
   */
   readonly childTagFilters?: CostBudgetBudgetLineChildTagFilters[] | cdktn.IResolvable;
   /**
   * parent_tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#parent_tag_filters CostBudget#parent_tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#parent_tag_filters CostBudget#parent_tag_filters}
   */
   readonly parentTagFilters?: CostBudgetBudgetLineParentTagFilters[] | cdktn.IResolvable;
   /**
   * tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_filters CostBudget#tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_filters CostBudget#tag_filters}
   */
   readonly tagFilters?: CostBudgetBudgetLineTagFilters[] | cdktn.IResolvable;
 }
@@ -527,9 +152,9 @@ export function costBudgetBudgetLineToTerraform(struct?: CostBudgetBudgetLine | 
   }
   return {
     amounts: cdktn.hashMapper(cdktn.numberToTerraform)(struct!.amounts),
-    child_tag_filters: cdktn.listMapper(costBudgetBudgetLineChildTagFiltersToTerraform, true)(struct!.childTagFilters),
-    parent_tag_filters: cdktn.listMapper(costBudgetBudgetLineParentTagFiltersToTerraform, true)(struct!.parentTagFilters),
-    tag_filters: cdktn.listMapper(costBudgetBudgetLineTagFiltersToTerraform, true)(struct!.tagFilters),
+    child_tag_filters: cdktn.listMapper(costBudgetEntriesTagFiltersToTerraform, true)(struct!.childTagFilters),
+    parent_tag_filters: cdktn.listMapper(costBudgetEntriesTagFiltersToTerraform, true)(struct!.parentTagFilters),
+    tag_filters: cdktn.listMapper(costBudgetEntriesTagFiltersToTerraform, true)(struct!.tagFilters),
   }
 }
 
@@ -547,22 +172,22 @@ export function costBudgetBudgetLineToHclTerraform(struct?: CostBudgetBudgetLine
       storageClassType: "numberMap",
     },
     child_tag_filters: {
-      value: cdktn.listMapperHcl(costBudgetBudgetLineChildTagFiltersToHclTerraform, true)(struct!.childTagFilters),
+      value: cdktn.listMapperHcl(costBudgetEntriesTagFiltersToHclTerraform, true)(struct!.childTagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "CostBudgetBudgetLineChildTagFiltersList",
+      storageClassType: "CostBudgetEntriesTagFiltersList",
     },
     parent_tag_filters: {
-      value: cdktn.listMapperHcl(costBudgetBudgetLineParentTagFiltersToHclTerraform, true)(struct!.parentTagFilters),
+      value: cdktn.listMapperHcl(costBudgetEntriesTagFiltersToHclTerraform, true)(struct!.parentTagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "CostBudgetBudgetLineParentTagFiltersList",
+      storageClassType: "CostBudgetEntriesTagFiltersList",
     },
     tag_filters: {
-      value: cdktn.listMapperHcl(costBudgetBudgetLineTagFiltersToHclTerraform, true)(struct!.tagFilters),
+      value: cdktn.listMapperHcl(costBudgetEntriesTagFiltersToHclTerraform, true)(struct!.tagFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "CostBudgetBudgetLineTagFiltersList",
+      storageClassType: "CostBudgetEntriesTagFiltersList",
     },
   };
 
@@ -646,7 +271,7 @@ export class CostBudgetBudgetLineOutputReference extends cdktn.ComplexObject {
   }
 
   // child_tag_filters - computed: false, optional: true, required: false
-  private _childTagFilters = new CostBudgetBudgetLineChildTagFiltersList(this, "child_tag_filters", false);
+  private _childTagFilters = new CostBudgetEntriesTagFiltersList(this, "child_tag_filters", false);
   public get childTagFilters() {
     return this._childTagFilters;
   }
@@ -657,12 +282,12 @@ export class CostBudgetBudgetLineOutputReference extends cdktn.ComplexObject {
     this._childTagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get childTagFiltersInput() {
+  public get childTagFiltersInput(): CostBudgetBudgetLineChildTagFilters[] | cdktn.IResolvable | undefined {
     return this._childTagFilters.internalValue;
   }
 
   // parent_tag_filters - computed: false, optional: true, required: false
-  private _parentTagFilters = new CostBudgetBudgetLineParentTagFiltersList(this, "parent_tag_filters", false);
+  private _parentTagFilters = new CostBudgetEntriesTagFiltersList(this, "parent_tag_filters", false);
   public get parentTagFilters() {
     return this._parentTagFilters;
   }
@@ -673,12 +298,12 @@ export class CostBudgetBudgetLineOutputReference extends cdktn.ComplexObject {
     this._parentTagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parentTagFiltersInput() {
+  public get parentTagFiltersInput(): CostBudgetBudgetLineParentTagFilters[] | cdktn.IResolvable | undefined {
     return this._parentTagFilters.internalValue;
   }
 
   // tag_filters - computed: false, optional: true, required: false
-  private _tagFilters = new CostBudgetBudgetLineTagFiltersList(this, "tag_filters", false);
+  private _tagFilters = new CostBudgetEntriesTagFiltersList(this, "tag_filters", false);
   public get tagFilters() {
     return this._tagFilters;
   }
@@ -689,7 +314,7 @@ export class CostBudgetBudgetLineOutputReference extends cdktn.ComplexObject {
     this._tagFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagFiltersInput() {
+  public get tagFiltersInput(): CostBudgetBudgetLineTagFilters[] | cdktn.IResolvable | undefined {
     return this._tagFilters.internalValue;
   }
 }
@@ -717,11 +342,11 @@ export interface CostBudgetEntriesTagFilters {
   /**
   * **Note:** Must be one of the tags from the `metrics_query`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_key CostBudget#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_value CostBudget#tag_value}
   */
   readonly tagValue: string;
 }
@@ -860,17 +485,17 @@ export class CostBudgetEntriesTagFiltersList extends cdktn.ComplexList {
 }
 export interface CostBudgetEntries {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#amount CostBudget#amount}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#amount CostBudget#amount}
   */
   readonly amount: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#month CostBudget#month}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#month CostBudget#month}
   */
   readonly month: number;
   /**
   * tag_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#tag_filters CostBudget#tag_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#tag_filters CostBudget#tag_filters}
   */
   readonly tagFilters?: CostBudgetEntriesTagFilters[] | cdktn.IResolvable;
 }
@@ -1038,7 +663,7 @@ export class CostBudgetEntriesList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget datadog_cost_budget}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget datadog_cost_budget}
 */
 export class CostBudget extends cdktn.TerraformResource {
 
@@ -1054,7 +679,7 @@ export class CostBudget extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CostBudget resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CostBudget to import
-  * @param importFromId The id of the existing CostBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CostBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CostBudget to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1066,7 +691,7 @@ export class CostBudget extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/cost_budget datadog_cost_budget} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/cost_budget datadog_cost_budget} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1077,7 +702,7 @@ export class CostBudget extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_cost_budget',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

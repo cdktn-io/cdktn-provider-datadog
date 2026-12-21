@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,38 +13,38 @@ import * as cdktn from 'cdktn';
 
 export interface LogsCustomPipelineConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#description LogsCustomPipeline#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#description LogsCustomPipeline#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#tags LogsCustomPipeline#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#tags LogsCustomPipeline#tags}
   */
   readonly tags?: string[];
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineFilter[] | cdktn.IResolvable;
   /**
   * processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#processor LogsCustomPipeline#processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#processor LogsCustomPipeline#processor}
   */
   readonly processor?: LogsCustomPipelineProcessor[] | cdktn.IResolvable;
 }
@@ -52,7 +52,7 @@ export interface LogsCustomPipelineFilter {
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
@@ -167,31 +167,31 @@ export interface LogsCustomPipelineProcessorArithmeticProcessor {
   /**
   * Arithmetic operation between one or more log attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
   */
   readonly expression: string;
   /**
   * Boolean value to enable your pipeline.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * If true, it replaces all missing attributes of expression by 0, false skips the operation if an attribute is missing.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * Your pipeline name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the attribute that contains the result of the arithmetic operation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -387,25 +387,25 @@ export interface LogsCustomPipelineProcessorArrayMapProcessorProcessorsArithmeti
   /**
   * Arithmetic formula.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
   */
   readonly expression: string;
   /**
   * Replace missing attributes with `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Target attribute path for the result.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -572,37 +572,37 @@ export interface LogsCustomPipelineProcessorArrayMapProcessorProcessorsAttribute
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Override the target element if already set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Remove or preserve the remapped source element. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Target attribute path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * If the target type is an attribute, cast the value to a new type (auto, string, integer, double).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
   */
   readonly targetFormat?: string;
 }
@@ -827,249 +827,57 @@ export interface LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryP
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
 
-export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._query = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
+export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToHclTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory {
   /**
   * Name of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter;
 }
 
 export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    filter: logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToTerraform(struct!.filter),
-  }
+  return logsCustomPipelineProcessorCategoryProcessorCategoryToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter: {
-      value: logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToHclTerraform(struct!.filter),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._filter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._filter.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._filter.internalValue = value.filter;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // filter - computed: false, optional: false, required: true
-  private _filter = new LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference(this, "filter");
-  public get filter() {
-    return this._filter;
-  }
-  public putFilter(value: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter) {
-    this._filter.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryOutputReference {
-    return new LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorCategoryProcessorCategoryToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor {
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Target attribute path for the category value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
   */
   readonly category: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory[] | cdktn.IResolvable;
 }
@@ -1082,7 +890,7 @@ export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryPr
   return {
     name: cdktn.stringToTerraform(struct!.name),
     target: cdktn.stringToTerraform(struct!.target),
-    category: cdktn.listMapper(logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToTerraform, true)(struct!.category),
+    category: cdktn.listMapper(logsCustomPipelineProcessorCategoryProcessorCategoryToTerraform, true)(struct!.category),
   }
 }
 
@@ -1106,10 +914,10 @@ export function logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryPr
       storageClassType: "string",
     },
     category: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToHclTerraform, true)(struct!.category),
+      value: cdktn.listMapperHcl(logsCustomPipelineProcessorCategoryProcessorCategoryToHclTerraform, true)(struct!.category),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList",
+      storageClassType: "LogsCustomPipelineProcessorCategoryProcessorCategoryList",
     },
   };
 
@@ -1191,7 +999,7 @@ export class LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProce
   }
 
   // category - computed: false, optional: false, required: true
-  private _category = new LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList(this, "category", false);
+  private _category = new LogsCustomPipelineProcessorCategoryProcessorCategoryList(this, "category", false);
   public get category() {
     return this._category;
   }
@@ -1199,7 +1007,7 @@ export class LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProce
     this._category.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
+  public get categoryInput(): LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory[] | cdktn.IResolvable | undefined {
     return this._category.internalValue;
   }
 }
@@ -1207,25 +1015,25 @@ export interface LogsCustomPipelineProcessorArrayMapProcessorProcessorsStringBui
   /**
   * Replace missing attributes with an empty string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Target attribute path for the result.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * Formula with one or more attributes and raw text.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
   */
   readonly template: string;
 }
@@ -1392,25 +1200,25 @@ export interface LogsCustomPipelineProcessorArrayMapProcessorProcessors {
   /**
   * arithmetic_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
   */
   readonly arithmeticProcessor?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor;
   /**
   * attribute_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
   */
   readonly attributeRemapper?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper;
   /**
   * category_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
   */
   readonly categoryProcessor?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor;
   /**
   * string_builder_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
   */
   readonly stringBuilderProcessor?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor;
 }
@@ -1615,37 +1423,37 @@ export interface LogsCustomPipelineProcessorArrayMapProcessor {
   /**
   * If the processor is enabled.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Remove or preserve the source array after processing. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Attribute path of the source array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute path of the output array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * processors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#processors LogsCustomPipeline#processors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#processors LogsCustomPipeline#processors}
   */
   readonly processors: LogsCustomPipelineProcessorArrayMapProcessorProcessors[] | cdktn.IResolvable;
 }
@@ -1867,19 +1675,19 @@ export interface LogsCustomPipelineProcessorArrayProcessorOperationAppend {
   /**
   * Remove or preserve the remapped source element. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Attribute path containing the value to append.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute path of the array to append to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -2017,31 +1825,31 @@ export interface LogsCustomPipelineProcessorArrayProcessorOperationKeyValue {
   /**
   * Key of the attribute in each array element that holds the name to use for the extracted attribute.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#key_to_extract LogsCustomPipeline#key_to_extract}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#key_to_extract LogsCustomPipeline#key_to_extract}
   */
   readonly keyToExtract: string;
   /**
   * Whether to override the target element if it's already set. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Attribute path of the array to extract key-value pairs from.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute that receives the extracted key-value pairs. If not specified, the extracted attributes are added at the root level of the log.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target?: string;
   /**
   * Key of the attribute in each array element that holds the value to use for the extracted attribute.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
   */
   readonly valueToExtract: string;
 }
@@ -2234,13 +2042,13 @@ export interface LogsCustomPipelineProcessorArrayProcessorOperationLength {
   /**
   * Attribute path of the array to compute the length of.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute that receives the computed length.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -2349,25 +2157,25 @@ export interface LogsCustomPipelineProcessorArrayProcessorOperationSelect {
   /**
   * Filter expression (e.g. key1:value1 OR key2:value2) used to find the matching element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: string;
   /**
   * Attribute path of the array to search into.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute that receives the extracted value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * Attribute key from the matching object that should be extracted.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
   */
   readonly valueToExtract: string;
 }
@@ -2528,25 +2336,25 @@ export interface LogsCustomPipelineProcessorArrayProcessorOperation {
   /**
   * append block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#append LogsCustomPipeline#append}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#append LogsCustomPipeline#append}
   */
   readonly append?: LogsCustomPipelineProcessorArrayProcessorOperationAppend;
   /**
   * key_value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#key_value LogsCustomPipeline#key_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#key_value LogsCustomPipeline#key_value}
   */
   readonly keyValue?: LogsCustomPipelineProcessorArrayProcessorOperationKeyValue;
   /**
   * length block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#length LogsCustomPipeline#length}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#length LogsCustomPipeline#length}
   */
   readonly length?: LogsCustomPipelineProcessorArrayProcessorOperationLength;
   /**
   * select block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#select LogsCustomPipeline#select}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#select LogsCustomPipeline#select}
   */
   readonly select?: LogsCustomPipelineProcessorArrayProcessorOperationSelect;
 }
@@ -2719,19 +2527,19 @@ export interface LogsCustomPipelineProcessorArrayProcessor {
   /**
   * Boolean value to enable your processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Your processor name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#operation LogsCustomPipeline#operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#operation LogsCustomPipeline#operation}
   */
   readonly operation: LogsCustomPipelineProcessorArrayProcessorOperation;
 }
@@ -2872,55 +2680,55 @@ export interface LogsCustomPipelineProcessorAttributeRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Override the target element if already set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Remove or preserve the remapped source element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Defines where the sources are from (log `attribute` or `tag`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source_type LogsCustomPipeline#source_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source_type LogsCustomPipeline#source_type}
   */
   readonly sourceType: string;
   /**
   * List of source attributes or tags.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Final attribute or tag name to remap the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * If the `target_type` of the remapper is `attribute`, try to cast the value to a new specific type. If the cast is not possible, the original type is kept. `string`, `integer`, or `double` are the possible types. If the `target_type` is `tag`, this parameter may not be specified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
   */
   readonly targetFormat?: string;
   /**
   * Defines if the target is a log `attribute` or `tag`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_type LogsCustomPipeline#target_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_type LogsCustomPipeline#target_type}
   */
   readonly targetType: string;
 }
@@ -3226,7 +3034,7 @@ export interface LogsCustomPipelineProcessorCategoryProcessorCategoryFilter {
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
@@ -3307,13 +3115,13 @@ export class LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputRef
 }
 export interface LogsCustomPipelineProcessorCategoryProcessorCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorCategoryProcessorCategoryFilter;
 }
@@ -3454,25 +3262,25 @@ export interface LogsCustomPipelineProcessorCategoryProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the category
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the target attribute whose value is defined by the matching category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
   */
   readonly category: LogsCustomPipelineProcessorCategoryProcessorCategory[] | cdktn.IResolvable;
 }
@@ -3639,19 +3447,19 @@ export interface LogsCustomPipelineProcessorDateRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
@@ -3792,37 +3600,37 @@ export interface LogsCustomPipelineProcessorDecoderProcessor {
   /**
   * Encoding type: base64 or base16
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#binary_to_text_encoding LogsCustomPipeline#binary_to_text_encoding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#binary_to_text_encoding LogsCustomPipeline#binary_to_text_encoding}
   */
   readonly binaryToTextEncoding: string;
   /**
   * Input representation: utf-8 or integer
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#input_representation LogsCustomPipeline#input_representation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#input_representation LogsCustomPipeline#input_representation}
   */
   readonly inputRepresentation: string;
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Encoded message
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Decoded message
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -4041,19 +3849,19 @@ export interface LogsCustomPipelineProcessorExcludeAttributeProcessor {
   /**
   * Name of the log attribute to remove from the log event.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#attribute_to_exclude LogsCustomPipeline#attribute_to_exclude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#attribute_to_exclude LogsCustomPipeline#attribute_to_exclude}
   */
   readonly attributeToExclude: string;
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
 }
@@ -4194,25 +4002,25 @@ export interface LogsCustomPipelineProcessorGeoIpParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Name of the parent attribute that contains all the extracted details from the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -4379,13 +4187,13 @@ export interface LogsCustomPipelineProcessorGrokParserGrok {
   /**
   * Match rules for your grok parser.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#match_rules LogsCustomPipeline#match_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#match_rules LogsCustomPipeline#match_rules}
   */
   readonly matchRules: string;
   /**
   * Support rules for your grok parser.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#support_rules LogsCustomPipeline#support_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#support_rules LogsCustomPipeline#support_rules}
   */
   readonly supportRules: string;
 }
@@ -4494,31 +4302,31 @@ export interface LogsCustomPipelineProcessorGrokParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of sample logs for this parser. It can save up to 5 samples. Each sample takes up to 5000 characters.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#samples LogsCustomPipeline#samples}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#samples LogsCustomPipeline#samples}
   */
   readonly samples?: string[];
   /**
   * Name of the log attribute to parse.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * grok block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#grok LogsCustomPipeline#grok}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#grok LogsCustomPipeline#grok}
   */
   readonly grok: LogsCustomPipelineProcessorGrokParserGrok;
 }
@@ -4714,37 +4522,37 @@ export interface LogsCustomPipelineProcessorLookupProcessor {
   /**
   * Default lookup value to use if there is no entry in the lookup table for the value of the source attribute.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#default_lookup LogsCustomPipeline#default_lookup}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#default_lookup LogsCustomPipeline#default_lookup}
   */
   readonly defaultLookup?: string;
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * List of entries of the lookup table using `key,value` format.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#lookup_table LogsCustomPipeline#lookup_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#lookup_table LogsCustomPipeline#lookup_table}
   */
   readonly lookupTable: string[];
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the source attribute used to do the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Name of the attribute that contains the result of the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -4966,5527 +4774,999 @@ export interface LogsCustomPipelineProcessorMessageRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorMessageRemapperToTerraform(struct?: LogsCustomPipelineProcessorMessageRemapperOutputReference | LogsCustomPipelineProcessorMessageRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorMessageRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorMessageRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorMessageRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorMessageRemapperOutputReference | LogsCustomPipelineProcessorMessageRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorMessageRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorMessageRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorMessageRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorMessageRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorMessageRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineFilter {
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
 
 export function logsCustomPipelineProcessorPipelineFilterToTerraform(struct?: LogsCustomPipelineProcessorPipelineFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+  return logsCustomPipelineFilterToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineFilterToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._query = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineFilterList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineFilter[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineFilterOutputReference {
-    return new LogsCustomPipelineProcessorPipelineFilterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineFilterToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor {
   /**
   * Arithmetic operation between one or more log attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
   */
   readonly expression: string;
   /**
   * Boolean value to enable your pipeline.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * If true, it replaces all missing attributes of expression by 0, false skips the operation if an attribute is missing.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * Your pipeline name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the attribute that contains the result of the arithmetic operation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArithmeticProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    expression: cdktn.stringToTerraform(struct!.expression),
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    is_replace_missing: cdktn.booleanToTerraform(struct!.isReplaceMissing),
-    name: cdktn.stringToTerraform(struct!.name),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArithmeticProcessorToTerraform(struct?: LogsCustomPipelineProcessorArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor): any {
+  return logsCustomPipelineProcessorArithmeticProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArithmeticProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    expression: {
-      value: cdktn.stringToHclTerraform(struct!.expression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    is_replace_missing: {
-      value: cdktn.booleanToHclTerraform(struct!.isReplaceMissing),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._expression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expression = this._expression;
-    }
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._isReplaceMissing !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isReplaceMissing = this._isReplaceMissing;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._expression = undefined;
-      this._isEnabled = undefined;
-      this._isReplaceMissing = undefined;
-      this._name = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._expression = value.expression;
-      this._isEnabled = value.isEnabled;
-      this._isReplaceMissing = value.isReplaceMissing;
-      this._name = value.name;
-      this._target = value.target;
-    }
-  }
-
-  // expression - computed: false, optional: false, required: true
-  private _expression?: string; 
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-  public set expression(value: string) {
-    this._expression = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expressionInput() {
-    return this._expression;
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // is_replace_missing - computed: false, optional: true, required: false
-  private _isReplaceMissing?: boolean | cdktn.IResolvable; 
-  public get isReplaceMissing() {
-    return this.getBooleanAttribute('is_replace_missing');
-  }
-  public set isReplaceMissing(value: boolean | cdktn.IResolvable) {
-    this._isReplaceMissing = value;
-  }
-  public resetIsReplaceMissing() {
-    this._isReplaceMissing = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isReplaceMissingInput() {
-    return this._isReplaceMissing;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArithmeticProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor): any {
+  return logsCustomPipelineProcessorArithmeticProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor {
   /**
   * Arithmetic formula.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#expression LogsCustomPipeline#expression}
   */
   readonly expression: string;
   /**
   * Replace missing attributes with `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Target attribute path for the result.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    expression: cdktn.stringToTerraform(struct!.expression),
-    is_replace_missing: cdktn.booleanToTerraform(struct!.isReplaceMissing),
-    name: cdktn.stringToTerraform(struct!.name),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    expression: {
-      value: cdktn.stringToHclTerraform(struct!.expression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_replace_missing: {
-      value: cdktn.booleanToHclTerraform(struct!.isReplaceMissing),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._expression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expression = this._expression;
-    }
-    if (this._isReplaceMissing !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isReplaceMissing = this._isReplaceMissing;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._expression = undefined;
-      this._isReplaceMissing = undefined;
-      this._name = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._expression = value.expression;
-      this._isReplaceMissing = value.isReplaceMissing;
-      this._name = value.name;
-      this._target = value.target;
-    }
-  }
-
-  // expression - computed: false, optional: false, required: true
-  private _expression?: string; 
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-  public set expression(value: string) {
-    this._expression = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expressionInput() {
-    return this._expression;
-  }
-
-  // is_replace_missing - computed: false, optional: true, required: false
-  private _isReplaceMissing?: boolean | cdktn.IResolvable; 
-  public get isReplaceMissing() {
-    return this.getBooleanAttribute('is_replace_missing');
-  }
-  public set isReplaceMissing(value: boolean | cdktn.IResolvable) {
-    this._isReplaceMissing = value;
-  }
-  public resetIsReplaceMissing() {
-    this._isReplaceMissing = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isReplaceMissingInput() {
-    return this._isReplaceMissing;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper {
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Override the target element if already set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Remove or preserve the remapped source element. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Target attribute path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * If the target type is an attribute, cast the value to a new type (auto, string, integer, double).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
   */
   readonly targetFormat?: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    override_on_conflict: cdktn.booleanToTerraform(struct!.overrideOnConflict),
-    preserve_source: cdktn.booleanToTerraform(struct!.preserveSource),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-    target: cdktn.stringToTerraform(struct!.target),
-    target_format: cdktn.stringToTerraform(struct!.targetFormat),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    override_on_conflict: {
-      value: cdktn.booleanToHclTerraform(struct!.overrideOnConflict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    preserve_source: {
-      value: cdktn.booleanToHclTerraform(struct!.preserveSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_format: {
-      value: cdktn.stringToHclTerraform(struct!.targetFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._overrideOnConflict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overrideOnConflict = this._overrideOnConflict;
-    }
-    if (this._preserveSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.preserveSource = this._preserveSource;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._targetFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetFormat = this._targetFormat;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._overrideOnConflict = undefined;
-      this._preserveSource = undefined;
-      this._sources = undefined;
-      this._target = undefined;
-      this._targetFormat = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._overrideOnConflict = value.overrideOnConflict;
-      this._preserveSource = value.preserveSource;
-      this._sources = value.sources;
-      this._target = value.target;
-      this._targetFormat = value.targetFormat;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // override_on_conflict - computed: false, optional: true, required: false
-  private _overrideOnConflict?: boolean | cdktn.IResolvable; 
-  public get overrideOnConflict() {
-    return this.getBooleanAttribute('override_on_conflict');
-  }
-  public set overrideOnConflict(value: boolean | cdktn.IResolvable) {
-    this._overrideOnConflict = value;
-  }
-  public resetOverrideOnConflict() {
-    this._overrideOnConflict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overrideOnConflictInput() {
-    return this._overrideOnConflict;
-  }
-
-  // preserve_source - computed: false, optional: true, required: false
-  private _preserveSource?: boolean | cdktn.IResolvable; 
-  public get preserveSource() {
-    return this.getBooleanAttribute('preserve_source');
-  }
-  public set preserveSource(value: boolean | cdktn.IResolvable) {
-    this._preserveSource = value;
-  }
-  public resetPreserveSource() {
-    this._preserveSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preserveSourceInput() {
-    return this._preserveSource;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // target_format - computed: false, optional: true, required: false
-  private _targetFormat?: string; 
-  public get targetFormat() {
-    return this.getStringAttribute('target_format');
-  }
-  public set targetFormat(value: string) {
-    this._targetFormat = value;
-  }
-  public resetTargetFormat() {
-    this._targetFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetFormatInput() {
-    return this._targetFormat;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter {
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._query = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToHclTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory {
   /**
   * Name of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    filter: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToTerraform(struct!.filter),
-  }
+  return logsCustomPipelineProcessorCategoryProcessorCategoryToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterToHclTerraform(struct!.filter),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._filter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._filter.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._filter.internalValue = value.filter;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // filter - computed: false, optional: false, required: true
-  private _filter = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilterOutputReference(this, "filter");
-  public get filter() {
-    return this._filter;
-  }
-  public putFilter(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryFilter) {
-    this._filter.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorCategoryProcessorCategoryToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor {
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Target attribute path for the category value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
   */
   readonly category: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory[] | cdktn.IResolvable;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    target: cdktn.stringToTerraform(struct!.target),
-    category: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToTerraform, true)(struct!.category),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    category: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryToHclTerraform, true)(struct!.category),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._category?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._target = undefined;
-      this._category.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._target = value.target;
-      this._category.internalValue = value.category;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // category - computed: false, optional: false, required: true
-  private _category = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategoryList(this, "category", false);
-  public get category() {
-    return this._category;
-  }
-  public putCategory(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorCategory[] | cdktn.IResolvable) {
-    this._category.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor {
   /**
   * Replace missing attributes with an empty string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * Name of the sub-processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Target attribute path for the result.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * Formula with one or more attributes and raw text.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
   */
   readonly template: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_replace_missing: cdktn.booleanToTerraform(struct!.isReplaceMissing),
-    name: cdktn.stringToTerraform(struct!.name),
-    target: cdktn.stringToTerraform(struct!.target),
-    template: cdktn.stringToTerraform(struct!.template),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_replace_missing: {
-      value: cdktn.booleanToHclTerraform(struct!.isReplaceMissing),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    template: {
-      value: cdktn.stringToHclTerraform(struct!.template),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isReplaceMissing !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isReplaceMissing = this._isReplaceMissing;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._template !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.template = this._template;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isReplaceMissing = undefined;
-      this._name = undefined;
-      this._target = undefined;
-      this._template = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isReplaceMissing = value.isReplaceMissing;
-      this._name = value.name;
-      this._target = value.target;
-      this._template = value.template;
-    }
-  }
-
-  // is_replace_missing - computed: false, optional: true, required: false
-  private _isReplaceMissing?: boolean | cdktn.IResolvable; 
-  public get isReplaceMissing() {
-    return this.getBooleanAttribute('is_replace_missing');
-  }
-  public set isReplaceMissing(value: boolean | cdktn.IResolvable) {
-    this._isReplaceMissing = value;
-  }
-  public resetIsReplaceMissing() {
-    this._isReplaceMissing = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isReplaceMissingInput() {
-    return this._isReplaceMissing;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // template - computed: false, optional: false, required: true
-  private _template?: string; 
-  public get template() {
-    return this.getStringAttribute('template');
-  }
-  public set template(value: string) {
-    this._template = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get templateInput() {
-    return this._template;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors {
   /**
   * arithmetic_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
   */
   readonly arithmeticProcessor?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor;
   /**
   * attribute_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
   */
   readonly attributeRemapper?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper;
   /**
   * category_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
   */
   readonly categoryProcessor?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor;
   /**
   * string_builder_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
   */
   readonly stringBuilderProcessor?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arithmetic_processor: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToTerraform(struct!.arithmeticProcessor),
-    attribute_remapper: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToTerraform(struct!.attributeRemapper),
-    category_processor: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToTerraform(struct!.categoryProcessor),
-    string_builder_processor: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToTerraform(struct!.stringBuilderProcessor),
-  }
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arithmetic_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorToHclTerraform(struct!.arithmeticProcessor),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorList",
-    },
-    attribute_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperToHclTerraform(struct!.attributeRemapper),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperList",
-    },
-    category_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorToHclTerraform(struct!.categoryProcessor),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorList",
-    },
-    string_builder_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorToHclTerraform(struct!.stringBuilderProcessor),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arithmeticProcessor?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arithmeticProcessor = this._arithmeticProcessor?.internalValue;
-    }
-    if (this._attributeRemapper?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeRemapper = this._attributeRemapper?.internalValue;
-    }
-    if (this._categoryProcessor?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.categoryProcessor = this._categoryProcessor?.internalValue;
-    }
-    if (this._stringBuilderProcessor?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringBuilderProcessor = this._stringBuilderProcessor?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arithmeticProcessor.internalValue = undefined;
-      this._attributeRemapper.internalValue = undefined;
-      this._categoryProcessor.internalValue = undefined;
-      this._stringBuilderProcessor.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arithmeticProcessor.internalValue = value.arithmeticProcessor;
-      this._attributeRemapper.internalValue = value.attributeRemapper;
-      this._categoryProcessor.internalValue = value.categoryProcessor;
-      this._stringBuilderProcessor.internalValue = value.stringBuilderProcessor;
-    }
-  }
-
-  // arithmetic_processor - computed: false, optional: true, required: false
-  private _arithmeticProcessor = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessorOutputReference(this, "arithmetic_processor");
-  public get arithmeticProcessor() {
-    return this._arithmeticProcessor;
-  }
-  public putArithmeticProcessor(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsArithmeticProcessor) {
-    this._arithmeticProcessor.internalValue = value;
-  }
-  public resetArithmeticProcessor() {
-    this._arithmeticProcessor.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arithmeticProcessorInput() {
-    return this._arithmeticProcessor.internalValue;
-  }
-
-  // attribute_remapper - computed: false, optional: true, required: false
-  private _attributeRemapper = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapperOutputReference(this, "attribute_remapper");
-  public get attributeRemapper() {
-    return this._attributeRemapper;
-  }
-  public putAttributeRemapper(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsAttributeRemapper) {
-    this._attributeRemapper.internalValue = value;
-  }
-  public resetAttributeRemapper() {
-    this._attributeRemapper.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeRemapperInput() {
-    return this._attributeRemapper.internalValue;
-  }
-
-  // category_processor - computed: false, optional: true, required: false
-  private _categoryProcessor = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessorOutputReference(this, "category_processor");
-  public get categoryProcessor() {
-    return this._categoryProcessor;
-  }
-  public putCategoryProcessor(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsCategoryProcessor) {
-    this._categoryProcessor.internalValue = value;
-  }
-  public resetCategoryProcessor() {
-    this._categoryProcessor.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryProcessorInput() {
-    return this._categoryProcessor.internalValue;
-  }
-
-  // string_builder_processor - computed: false, optional: true, required: false
-  private _stringBuilderProcessor = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessorOutputReference(this, "string_builder_processor");
-  public get stringBuilderProcessor() {
-    return this._stringBuilderProcessor;
-  }
-  public putStringBuilderProcessor(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsStringBuilderProcessor) {
-    this._stringBuilderProcessor.internalValue = value;
-  }
-  public resetStringBuilderProcessor() {
-    this._stringBuilderProcessor.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringBuilderProcessorInput() {
-    return this._stringBuilderProcessor.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorArrayMapProcessorProcessorsToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor {
   /**
   * If the processor is enabled.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Remove or preserve the source array after processing. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Attribute path of the source array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute path of the output array.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * processors block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#processors LogsCustomPipeline#processors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#processors LogsCustomPipeline#processors}
   */
   readonly processors: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors[] | cdktn.IResolvable;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    preserve_source: cdktn.booleanToTerraform(struct!.preserveSource),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-    processors: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsToTerraform, true)(struct!.processors),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorToTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    preserve_source: {
-      value: cdktn.booleanToHclTerraform(struct!.preserveSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsToHclTerraform, true)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._preserveSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.preserveSource = this._preserveSource;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._preserveSource = undefined;
-      this._source = undefined;
-      this._target = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._preserveSource = value.preserveSource;
-      this._source = value.source;
-      this._target = value.target;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // preserve_source - computed: false, optional: true, required: false
-  private _preserveSource?: boolean | cdktn.IResolvable; 
-  public get preserveSource() {
-    return this.getBooleanAttribute('preserve_source');
-  }
-  public set preserveSource(value: boolean | cdktn.IResolvable) {
-    this._preserveSource = value;
-  }
-  public resetPreserveSource() {
-    this._preserveSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preserveSourceInput() {
-    return this._preserveSource;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // processors - computed: false, optional: false, required: true
-  private _processors = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorArrayMapProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor): any {
+  return logsCustomPipelineProcessorArrayMapProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend {
   /**
   * Remove or preserve the remapped source element. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Attribute path containing the value to append.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute path of the array to append to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    preserve_source: cdktn.booleanToTerraform(struct!.preserveSource),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendToTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationAppendOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationAppendToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    preserve_source: {
-      value: cdktn.booleanToHclTerraform(struct!.preserveSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._preserveSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.preserveSource = this._preserveSource;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._preserveSource = undefined;
-      this._source = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._preserveSource = value.preserveSource;
-      this._source = value.source;
-      this._target = value.target;
-    }
-  }
-
-  // preserve_source - computed: false, optional: true, required: false
-  private _preserveSource?: boolean | cdktn.IResolvable; 
-  public get preserveSource() {
-    return this.getBooleanAttribute('preserve_source');
-  }
-  public set preserveSource(value: boolean | cdktn.IResolvable) {
-    this._preserveSource = value;
-  }
-  public resetPreserveSource() {
-    this._preserveSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preserveSourceInput() {
-    return this._preserveSource;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendToHclTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationAppendOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationAppendToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue {
   /**
   * Key of the attribute in each array element that holds the name to use for the extracted attribute.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#key_to_extract LogsCustomPipeline#key_to_extract}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#key_to_extract LogsCustomPipeline#key_to_extract}
   */
   readonly keyToExtract: string;
   /**
   * Whether to override the target element if it's already set. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Attribute path of the array to extract key-value pairs from.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute that receives the extracted key-value pairs. If not specified, the extracted attributes are added at the root level of the log.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target?: string;
   /**
   * Key of the attribute in each array element that holds the value to use for the extracted attribute.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
   */
   readonly valueToExtract: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_to_extract: cdktn.stringToTerraform(struct!.keyToExtract),
-    override_on_conflict: cdktn.booleanToTerraform(struct!.overrideOnConflict),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-    value_to_extract: cdktn.stringToTerraform(struct!.valueToExtract),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueToTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationKeyValueOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationKeyValueToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_to_extract: {
-      value: cdktn.stringToHclTerraform(struct!.keyToExtract),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    override_on_conflict: {
-      value: cdktn.booleanToHclTerraform(struct!.overrideOnConflict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value_to_extract: {
-      value: cdktn.stringToHclTerraform(struct!.valueToExtract),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyToExtract !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyToExtract = this._keyToExtract;
-    }
-    if (this._overrideOnConflict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overrideOnConflict = this._overrideOnConflict;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._valueToExtract !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.valueToExtract = this._valueToExtract;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._keyToExtract = undefined;
-      this._overrideOnConflict = undefined;
-      this._source = undefined;
-      this._target = undefined;
-      this._valueToExtract = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._keyToExtract = value.keyToExtract;
-      this._overrideOnConflict = value.overrideOnConflict;
-      this._source = value.source;
-      this._target = value.target;
-      this._valueToExtract = value.valueToExtract;
-    }
-  }
-
-  // key_to_extract - computed: false, optional: false, required: true
-  private _keyToExtract?: string; 
-  public get keyToExtract() {
-    return this.getStringAttribute('key_to_extract');
-  }
-  public set keyToExtract(value: string) {
-    this._keyToExtract = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyToExtractInput() {
-    return this._keyToExtract;
-  }
-
-  // override_on_conflict - computed: false, optional: true, required: false
-  private _overrideOnConflict?: boolean | cdktn.IResolvable; 
-  public get overrideOnConflict() {
-    return this.getBooleanAttribute('override_on_conflict');
-  }
-  public set overrideOnConflict(value: boolean | cdktn.IResolvable) {
-    this._overrideOnConflict = value;
-  }
-  public resetOverrideOnConflict() {
-    this._overrideOnConflict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overrideOnConflictInput() {
-    return this._overrideOnConflict;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: true, required: false
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  public resetTarget() {
-    this._target = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // value_to_extract - computed: false, optional: false, required: true
-  private _valueToExtract?: string; 
-  public get valueToExtract() {
-    return this.getStringAttribute('value_to_extract');
-  }
-  public set valueToExtract(value: string) {
-    this._valueToExtract = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueToExtractInput() {
-    return this._valueToExtract;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueToHclTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationKeyValueOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationKeyValueToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength {
   /**
   * Attribute path of the array to compute the length of.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute that receives the computed length.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthToTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationLengthOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationLengthToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._source = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._source = value.source;
-      this._target = value.target;
-    }
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthToHclTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationLengthOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationLengthToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect {
   /**
   * Filter expression (e.g. key1:value1 OR key2:value2) used to find the matching element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: string;
   /**
   * Attribute path of the array to search into.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Attribute that receives the extracted value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * Attribute key from the matching object that should be extracted.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#value_to_extract LogsCustomPipeline#value_to_extract}
   */
   readonly valueToExtract: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter: cdktn.stringToTerraform(struct!.filter),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-    value_to_extract: cdktn.stringToTerraform(struct!.valueToExtract),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectToTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationSelectOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationSelectToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter: {
-      value: cdktn.stringToHclTerraform(struct!.filter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value_to_extract: {
-      value: cdktn.stringToHclTerraform(struct!.valueToExtract),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._valueToExtract !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.valueToExtract = this._valueToExtract;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._filter = undefined;
-      this._source = undefined;
-      this._target = undefined;
-      this._valueToExtract = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._filter = value.filter;
-      this._source = value.source;
-      this._target = value.target;
-      this._valueToExtract = value.valueToExtract;
-    }
-  }
-
-  // filter - computed: false, optional: false, required: true
-  private _filter?: string; 
-  public get filter() {
-    return this.getStringAttribute('filter');
-  }
-  public set filter(value: string) {
-    this._filter = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // value_to_extract - computed: false, optional: false, required: true
-  private _valueToExtract?: string; 
-  public get valueToExtract() {
-    return this.getStringAttribute('value_to_extract');
-  }
-  public set valueToExtract(value: string) {
-    this._valueToExtract = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueToExtractInput() {
-    return this._valueToExtract;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectToHclTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationSelectOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationSelectToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation {
   /**
   * append block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#append LogsCustomPipeline#append}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#append LogsCustomPipeline#append}
   */
   readonly append?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend;
   /**
   * key_value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#key_value LogsCustomPipeline#key_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#key_value LogsCustomPipeline#key_value}
   */
   readonly keyValue?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue;
   /**
   * length block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#length LogsCustomPipeline#length}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#length LogsCustomPipeline#length}
   */
   readonly length?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength;
   /**
   * select block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#select LogsCustomPipeline#select}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#select LogsCustomPipeline#select}
   */
   readonly select?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    append: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendToTerraform(struct!.append),
-    key_value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueToTerraform(struct!.keyValue),
-    length: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthToTerraform(struct!.length),
-    select: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectToTerraform(struct!.select),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationToTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    append: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendToHclTerraform(struct!.append),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendList",
-    },
-    key_value: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueToHclTerraform(struct!.keyValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueList",
-    },
-    length: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthToHclTerraform(struct!.length),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthList",
-    },
-    select: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectToHclTerraform(struct!.select),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._append?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.append = this._append?.internalValue;
-    }
-    if (this._keyValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyValue = this._keyValue?.internalValue;
-    }
-    if (this._length?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.length = this._length?.internalValue;
-    }
-    if (this._select?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.select = this._select?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._append.internalValue = undefined;
-      this._keyValue.internalValue = undefined;
-      this._length.internalValue = undefined;
-      this._select.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._append.internalValue = value.append;
-      this._keyValue.internalValue = value.keyValue;
-      this._length.internalValue = value.length;
-      this._select.internalValue = value.select;
-    }
-  }
-
-  // append - computed: false, optional: true, required: false
-  private _append = new LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppendOutputReference(this, "append");
-  public get append() {
-    return this._append;
-  }
-  public putAppend(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationAppend) {
-    this._append.internalValue = value;
-  }
-  public resetAppend() {
-    this._append.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appendInput() {
-    return this._append.internalValue;
-  }
-
-  // key_value - computed: false, optional: true, required: false
-  private _keyValue = new LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValueOutputReference(this, "key_value");
-  public get keyValue() {
-    return this._keyValue;
-  }
-  public putKeyValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationKeyValue) {
-    this._keyValue.internalValue = value;
-  }
-  public resetKeyValue() {
-    this._keyValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyValueInput() {
-    return this._keyValue.internalValue;
-  }
-
-  // length - computed: false, optional: true, required: false
-  private _length = new LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLengthOutputReference(this, "length");
-  public get length() {
-    return this._length;
-  }
-  public putLength(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationLength) {
-    this._length.internalValue = value;
-  }
-  public resetLength() {
-    this._length.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lengthInput() {
-    return this._length.internalValue;
-  }
-
-  // select - computed: false, optional: true, required: false
-  private _select = new LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelectOutputReference(this, "select");
-  public get select() {
-    return this._select;
-  }
-  public putSelect(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationSelect) {
-    this._select.internalValue = value;
-  }
-  public resetSelect() {
-    this._select.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get selectInput() {
-    return this._select.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationToHclTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOperationOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation): any {
+  return logsCustomPipelineProcessorArrayProcessorOperationToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorArrayProcessor {
   /**
   * Boolean value to enable your processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Your processor name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#operation LogsCustomPipeline#operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#operation LogsCustomPipeline#operation}
   */
   readonly operation: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    operation: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationToTerraform(struct!.operation),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorToTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessor): any {
+  return logsCustomPipelineProcessorArrayProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operation: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationToHclTerraform(struct!.operation),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._operation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operation = this._operation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._operation.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._operation.internalValue = value.operation;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // operation - computed: false, optional: false, required: true
-  private _operation = new LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperationOutputReference(this, "operation");
-  public get operation() {
-    return this._operation;
-  }
-  public putOperation(value: LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOperation) {
-    this._operation.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operationInput() {
-    return this._operation.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorArrayProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorArrayProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorArrayProcessor): any {
+  return logsCustomPipelineProcessorArrayProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Override the target element if already set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Remove or preserve the remapped source element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Defines where the sources are from (log `attribute` or `tag`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source_type LogsCustomPipeline#source_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source_type LogsCustomPipeline#source_type}
   */
   readonly sourceType: string;
   /**
   * List of source attributes or tags.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Final attribute or tag name to remap the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * If the `target_type` of the remapper is `attribute`, try to cast the value to a new specific type. If the cast is not possible, the original type is kept. `string`, `integer`, or `double` are the possible types. If the `target_type` is `tag`, this parameter may not be specified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
   */
   readonly targetFormat?: string;
   /**
   * Defines if the target is a log `attribute` or `tag`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_type LogsCustomPipeline#target_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_type LogsCustomPipeline#target_type}
   */
   readonly targetType: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorAttributeRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    override_on_conflict: cdktn.booleanToTerraform(struct!.overrideOnConflict),
-    preserve_source: cdktn.booleanToTerraform(struct!.preserveSource),
-    source_type: cdktn.stringToTerraform(struct!.sourceType),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-    target: cdktn.stringToTerraform(struct!.target),
-    target_format: cdktn.stringToTerraform(struct!.targetFormat),
-    target_type: cdktn.stringToTerraform(struct!.targetType),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorAttributeRemapperToTerraform(struct?: LogsCustomPipelineProcessorAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper): any {
+  return logsCustomPipelineProcessorAttributeRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorAttributeRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    override_on_conflict: {
-      value: cdktn.booleanToHclTerraform(struct!.overrideOnConflict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    preserve_source: {
-      value: cdktn.booleanToHclTerraform(struct!.preserveSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    source_type: {
-      value: cdktn.stringToHclTerraform(struct!.sourceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_format: {
-      value: cdktn.stringToHclTerraform(struct!.targetFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_type: {
-      value: cdktn.stringToHclTerraform(struct!.targetType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._overrideOnConflict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overrideOnConflict = this._overrideOnConflict;
-    }
-    if (this._preserveSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.preserveSource = this._preserveSource;
-    }
-    if (this._sourceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceType = this._sourceType;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._targetFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetFormat = this._targetFormat;
-    }
-    if (this._targetType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetType = this._targetType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._overrideOnConflict = undefined;
-      this._preserveSource = undefined;
-      this._sourceType = undefined;
-      this._sources = undefined;
-      this._target = undefined;
-      this._targetFormat = undefined;
-      this._targetType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._overrideOnConflict = value.overrideOnConflict;
-      this._preserveSource = value.preserveSource;
-      this._sourceType = value.sourceType;
-      this._sources = value.sources;
-      this._target = value.target;
-      this._targetFormat = value.targetFormat;
-      this._targetType = value.targetType;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // override_on_conflict - computed: false, optional: true, required: false
-  private _overrideOnConflict?: boolean | cdktn.IResolvable; 
-  public get overrideOnConflict() {
-    return this.getBooleanAttribute('override_on_conflict');
-  }
-  public set overrideOnConflict(value: boolean | cdktn.IResolvable) {
-    this._overrideOnConflict = value;
-  }
-  public resetOverrideOnConflict() {
-    this._overrideOnConflict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overrideOnConflictInput() {
-    return this._overrideOnConflict;
-  }
-
-  // preserve_source - computed: false, optional: true, required: false
-  private _preserveSource?: boolean | cdktn.IResolvable; 
-  public get preserveSource() {
-    return this.getBooleanAttribute('preserve_source');
-  }
-  public set preserveSource(value: boolean | cdktn.IResolvable) {
-    this._preserveSource = value;
-  }
-  public resetPreserveSource() {
-    this._preserveSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preserveSourceInput() {
-    return this._preserveSource;
-  }
-
-  // source_type - computed: false, optional: false, required: true
-  private _sourceType?: string; 
-  public get sourceType() {
-    return this.getStringAttribute('source_type');
-  }
-  public set sourceType(value: string) {
-    this._sourceType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceTypeInput() {
-    return this._sourceType;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // target_format - computed: false, optional: true, required: false
-  private _targetFormat?: string; 
-  public get targetFormat() {
-    return this.getStringAttribute('target_format');
-  }
-  public set targetFormat(value: string) {
-    this._targetFormat = value;
-  }
-  public resetTargetFormat() {
-    this._targetFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetFormatInput() {
-    return this._targetFormat;
-  }
-
-  // target_type - computed: false, optional: false, required: true
-  private _targetType?: string; 
-  public get targetType() {
-    return this.getStringAttribute('target_type');
-  }
-  public set targetType(value: string) {
-    this._targetType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetTypeInput() {
-    return this._targetType;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorAttributeRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorAttributeRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper): any {
+  return logsCustomPipelineProcessorAttributeRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter {
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._query = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    filter: logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct!.filter),
-  }
+  return logsCustomPipelineProcessorCategoryProcessorCategoryToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter: {
-      value: logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct!.filter),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._filter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._filter.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._filter.internalValue = value.filter;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // filter - computed: false, optional: false, required: true
-  private _filter = new LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilterOutputReference(this, "filter");
-  public get filter() {
-    return this._filter;
-  }
-  public putFilter(value: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryFilter) {
-    this._filter.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorCategoryProcessorCategoryToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the category
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the target attribute whose value is defined by the matching category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category LogsCustomPipeline#category}
   */
   readonly category: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory[] | cdktn.IResolvable;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    target: cdktn.stringToTerraform(struct!.target),
-    category: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryToTerraform, true)(struct!.category),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorToTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor): any {
+  return logsCustomPipelineProcessorCategoryProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    category: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryToHclTerraform, true)(struct!.category),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._category?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._target = undefined;
-      this._category.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._target = value.target;
-      this._category.internalValue = value.category;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // category - computed: false, optional: false, required: true
-  private _category = new LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategoryList(this, "category", false);
-  public get category() {
-    return this._category;
-  }
-  public putCategory(value: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorCategory[] | cdktn.IResolvable) {
-    this._category.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorCategoryProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor): any {
+  return logsCustomPipelineProcessorCategoryProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorDateRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorDateRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorDateRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorDateRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorDateRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorDateRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorDateRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorDateRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorDateRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorDateRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorDateRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor {
   /**
   * Encoding type: base64 or base16
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#binary_to_text_encoding LogsCustomPipeline#binary_to_text_encoding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#binary_to_text_encoding LogsCustomPipeline#binary_to_text_encoding}
   */
   readonly binaryToTextEncoding: string;
   /**
   * Input representation: utf-8 or integer
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#input_representation LogsCustomPipeline#input_representation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#input_representation LogsCustomPipeline#input_representation}
   */
   readonly inputRepresentation: string;
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Encoded message
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Decoded message
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorDecoderProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    binary_to_text_encoding: cdktn.stringToTerraform(struct!.binaryToTextEncoding),
-    input_representation: cdktn.stringToTerraform(struct!.inputRepresentation),
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorDecoderProcessorToTerraform(struct?: LogsCustomPipelineProcessorDecoderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor): any {
+  return logsCustomPipelineProcessorDecoderProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorDecoderProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    binary_to_text_encoding: {
-      value: cdktn.stringToHclTerraform(struct!.binaryToTextEncoding),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    input_representation: {
-      value: cdktn.stringToHclTerraform(struct!.inputRepresentation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._binaryToTextEncoding !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.binaryToTextEncoding = this._binaryToTextEncoding;
-    }
-    if (this._inputRepresentation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputRepresentation = this._inputRepresentation;
-    }
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._binaryToTextEncoding = undefined;
-      this._inputRepresentation = undefined;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._source = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._binaryToTextEncoding = value.binaryToTextEncoding;
-      this._inputRepresentation = value.inputRepresentation;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._source = value.source;
-      this._target = value.target;
-    }
-  }
-
-  // binary_to_text_encoding - computed: false, optional: false, required: true
-  private _binaryToTextEncoding?: string; 
-  public get binaryToTextEncoding() {
-    return this.getStringAttribute('binary_to_text_encoding');
-  }
-  public set binaryToTextEncoding(value: string) {
-    this._binaryToTextEncoding = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get binaryToTextEncodingInput() {
-    return this._binaryToTextEncoding;
-  }
-
-  // input_representation - computed: false, optional: false, required: true
-  private _inputRepresentation?: string; 
-  public get inputRepresentation() {
-    return this.getStringAttribute('input_representation');
-  }
-  public set inputRepresentation(value: string) {
-    this._inputRepresentation = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputRepresentationInput() {
-    return this._inputRepresentation;
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorDecoderProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorDecoderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor): any {
+  return logsCustomPipelineProcessorDecoderProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor {
   /**
   * Name of the log attribute to remove from the log event.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#attribute_to_exclude LogsCustomPipeline#attribute_to_exclude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#attribute_to_exclude LogsCustomPipeline#attribute_to_exclude}
   */
   readonly attributeToExclude: string;
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute_to_exclude: cdktn.stringToTerraform(struct!.attributeToExclude),
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorToTerraform(struct?: LogsCustomPipelineProcessorExcludeAttributeProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor): any {
+  return logsCustomPipelineProcessorExcludeAttributeProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute_to_exclude: {
-      value: cdktn.stringToHclTerraform(struct!.attributeToExclude),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributeToExclude !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeToExclude = this._attributeToExclude;
-    }
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attributeToExclude = undefined;
-      this._isEnabled = undefined;
-      this._name = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attributeToExclude = value.attributeToExclude;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-    }
-  }
-
-  // attribute_to_exclude - computed: false, optional: false, required: true
-  private _attributeToExclude?: string; 
-  public get attributeToExclude() {
-    return this.getStringAttribute('attribute_to_exclude');
-  }
-  public set attributeToExclude(value: string) {
-    this._attributeToExclude = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeToExcludeInput() {
-    return this._attributeToExclude;
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorExcludeAttributeProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor): any {
+  return logsCustomPipelineProcessorExcludeAttributeProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorGeoIpParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Name of the parent attribute that contains all the extracted details from the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorGeoIpParserToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGeoIpParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorGeoIpParserToTerraform(struct?: LogsCustomPipelineProcessorGeoIpParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGeoIpParser): any {
+  return logsCustomPipelineProcessorGeoIpParserToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorGeoIpParserToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGeoIpParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorGeoIpParser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorGeoIpParser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-      this._target = value.target;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorGeoIpParserToHclTerraform(struct?: LogsCustomPipelineProcessorGeoIpParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGeoIpParser): any {
+  return logsCustomPipelineProcessorGeoIpParserToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok {
   /**
   * Match rules for your grok parser.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#match_rules LogsCustomPipeline#match_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#match_rules LogsCustomPipeline#match_rules}
   */
   readonly matchRules: string;
   /**
   * Support rules for your grok parser.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#support_rules LogsCustomPipeline#support_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#support_rules LogsCustomPipeline#support_rules}
   */
   readonly supportRules: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorGrokParserGrokToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorGrokParserGrokOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    match_rules: cdktn.stringToTerraform(struct!.matchRules),
-    support_rules: cdktn.stringToTerraform(struct!.supportRules),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorGrokParserGrokToTerraform(struct?: LogsCustomPipelineProcessorGrokParserGrokOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok): any {
+  return logsCustomPipelineProcessorGrokParserGrokToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorGrokParserGrokToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorGrokParserGrokOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    match_rules: {
-      value: cdktn.stringToHclTerraform(struct!.matchRules),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    support_rules: {
-      value: cdktn.stringToHclTerraform(struct!.supportRules),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorGrokParserGrokOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._matchRules !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchRules = this._matchRules;
-    }
-    if (this._supportRules !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.supportRules = this._supportRules;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._matchRules = undefined;
-      this._supportRules = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._matchRules = value.matchRules;
-      this._supportRules = value.supportRules;
-    }
-  }
-
-  // match_rules - computed: false, optional: false, required: true
-  private _matchRules?: string; 
-  public get matchRules() {
-    return this.getStringAttribute('match_rules');
-  }
-  public set matchRules(value: string) {
-    this._matchRules = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchRulesInput() {
-    return this._matchRules;
-  }
-
-  // support_rules - computed: false, optional: false, required: true
-  private _supportRules?: string; 
-  public get supportRules() {
-    return this.getStringAttribute('support_rules');
-  }
-  public set supportRules(value: string) {
-    this._supportRules = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get supportRulesInput() {
-    return this._supportRules;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorGrokParserGrokToHclTerraform(struct?: LogsCustomPipelineProcessorGrokParserGrokOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok): any {
+  return logsCustomPipelineProcessorGrokParserGrokToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorGrokParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of sample logs for this parser. It can save up to 5 samples. Each sample takes up to 5000 characters.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#samples LogsCustomPipeline#samples}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#samples LogsCustomPipeline#samples}
   */
   readonly samples?: string[];
   /**
   * Name of the log attribute to parse.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * grok block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#grok LogsCustomPipeline#grok}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#grok LogsCustomPipeline#grok}
   */
   readonly grok: LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorGrokParserToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    samples: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.samples),
-    source: cdktn.stringToTerraform(struct!.source),
-    grok: logsCustomPipelineProcessorPipelineProcessorGrokParserGrokToTerraform(struct!.grok),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorGrokParserToTerraform(struct?: LogsCustomPipelineProcessorGrokParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParser): any {
+  return logsCustomPipelineProcessorGrokParserToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorGrokParserToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    samples: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.samples),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    grok: {
-      value: logsCustomPipelineProcessorPipelineProcessorGrokParserGrokToHclTerraform(struct!.grok),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorGrokParserGrokList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorGrokParser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._samples !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.samples = this._samples;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._grok?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.grok = this._grok?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorGrokParser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._samples = undefined;
-      this._source = undefined;
-      this._grok.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._samples = value.samples;
-      this._source = value.source;
-      this._grok.internalValue = value.grok;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // samples - computed: false, optional: true, required: false
-  private _samples?: string[]; 
-  public get samples() {
-    return this.getListAttribute('samples');
-  }
-  public set samples(value: string[]) {
-    this._samples = value;
-  }
-  public resetSamples() {
-    this._samples = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get samplesInput() {
-    return this._samples;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // grok - computed: false, optional: false, required: true
-  private _grok = new LogsCustomPipelineProcessorPipelineProcessorGrokParserGrokOutputReference(this, "grok");
-  public get grok() {
-    return this._grok;
-  }
-  public putGrok(value: LogsCustomPipelineProcessorPipelineProcessorGrokParserGrok) {
-    this._grok.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get grokInput() {
-    return this._grok.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorGrokParserToHclTerraform(struct?: LogsCustomPipelineProcessorGrokParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorGrokParser): any {
+  return logsCustomPipelineProcessorGrokParserToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorLookupProcessor {
   /**
   * Default lookup value to use if there is no entry in the lookup table for the value of the source attribute.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#default_lookup LogsCustomPipeline#default_lookup}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#default_lookup LogsCustomPipeline#default_lookup}
   */
   readonly defaultLookup?: string;
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * List of entries of the lookup table using `key,value` format.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#lookup_table LogsCustomPipeline#lookup_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#lookup_table LogsCustomPipeline#lookup_table}
   */
   readonly lookupTable: string[];
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the source attribute used to do the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Name of the attribute that contains the result of the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorLookupProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorLookupProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_lookup: cdktn.stringToTerraform(struct!.defaultLookup),
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    lookup_table: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lookupTable),
-    name: cdktn.stringToTerraform(struct!.name),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorLookupProcessorToTerraform(struct?: LogsCustomPipelineProcessorLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorLookupProcessor): any {
+  return logsCustomPipelineProcessorLookupProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorLookupProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorLookupProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_lookup: {
-      value: cdktn.stringToHclTerraform(struct!.defaultLookup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    lookup_table: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.lookupTable),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorLookupProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultLookup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultLookup = this._defaultLookup;
-    }
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._lookupTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lookupTable = this._lookupTable;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorLookupProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultLookup = undefined;
-      this._isEnabled = undefined;
-      this._lookupTable = undefined;
-      this._name = undefined;
-      this._source = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultLookup = value.defaultLookup;
-      this._isEnabled = value.isEnabled;
-      this._lookupTable = value.lookupTable;
-      this._name = value.name;
-      this._source = value.source;
-      this._target = value.target;
-    }
-  }
-
-  // default_lookup - computed: false, optional: true, required: false
-  private _defaultLookup?: string; 
-  public get defaultLookup() {
-    return this.getStringAttribute('default_lookup');
-  }
-  public set defaultLookup(value: string) {
-    this._defaultLookup = value;
-  }
-  public resetDefaultLookup() {
-    this._defaultLookup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultLookupInput() {
-    return this._defaultLookup;
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // lookup_table - computed: false, optional: false, required: true
-  private _lookupTable?: string[]; 
-  public get lookupTable() {
-    return this.getListAttribute('lookup_table');
-  }
-  public set lookupTable(value: string[]) {
-    this._lookupTable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lookupTableInput() {
-    return this._lookupTable;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorLookupProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorLookupProcessor): any {
+  return logsCustomPipelineProcessorLookupProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorMessageRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorMessageRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorMessageRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorMessageRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorMessageRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorMessageRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorMessageRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorMessageRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorMessageRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorMessageRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorMessageRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the Reference Table for the source attribute and their associated target attribute values.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#lookup_enrichment_table LogsCustomPipeline#lookup_enrichment_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#lookup_enrichment_table LogsCustomPipeline#lookup_enrichment_table}
   */
   readonly lookupEnrichmentTable: string;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the source attribute used to do the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Name of the attribute that contains the result of the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    lookup_enrichment_table: cdktn.stringToTerraform(struct!.lookupEnrichmentTable),
-    name: cdktn.stringToTerraform(struct!.name),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorToTerraform(struct?: LogsCustomPipelineProcessorReferenceTableLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor): any {
+  return logsCustomPipelineProcessorReferenceTableLookupProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    lookup_enrichment_table: {
-      value: cdktn.stringToHclTerraform(struct!.lookupEnrichmentTable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._lookupEnrichmentTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lookupEnrichmentTable = this._lookupEnrichmentTable;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._lookupEnrichmentTable = undefined;
-      this._name = undefined;
-      this._source = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._lookupEnrichmentTable = value.lookupEnrichmentTable;
-      this._name = value.name;
-      this._source = value.source;
-      this._target = value.target;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // lookup_enrichment_table - computed: false, optional: false, required: true
-  private _lookupEnrichmentTable?: string; 
-  public get lookupEnrichmentTable() {
-    return this.getStringAttribute('lookup_enrichment_table');
-  }
-  public set lookupEnrichmentTable(value: string) {
-    this._lookupEnrichmentTable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lookupEnrichmentTableInput() {
-    return this._lookupEnrichmentTable;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorReferenceTableLookupProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor): any {
+  return logsCustomPipelineProcessorReferenceTableLookupProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter {
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._query = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToHclTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories {
   /**
   * ID to inject into the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -10495,301 +5775,51 @@ export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMapp
   /**
   * Value to assign to target schema field.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.numberToTerraform(struct!.id),
-    name: cdktn.stringToTerraform(struct!.name),
-    filter: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToTerraform(struct!.filter),
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.numberToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter: {
-      value: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToHclTerraform(struct!.filter),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._filter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-      this._name = undefined;
-      this._filter.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-      this._name = value.name;
-      this._filter.internalValue = value.filter;
-    }
-  }
-
-  // id - computed: false, optional: false, required: true
-  private _id?: number; 
-  public get id() {
-    return this.getNumberAttribute('id');
-  }
-  public set id(value: number) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // filter - computed: false, optional: false, required: true
-  private _filter = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference(this, "filter");
-  public get filter() {
-    return this._filter;
-  }
-  public putFilter(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter) {
-    this._filter.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback {
   /**
   * Fallback sources used to populate value of field.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources?: { [key: string]: string };
   /**
   * Values that define when the fallback is used.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#values LogsCustomPipeline#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#values LogsCustomPipeline#values}
   */
   readonly values?: { [key: string]: string };
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sources: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.sources),
-    values: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.values),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback): any {
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sources: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.sources),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    values: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.values),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sources = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sources = value.sources;
-      this._values = value.values;
-    }
-  }
-
-  // sources - computed: false, optional: true, required: false
-  private _sources?: { [key: string]: string }; 
-  public get sources() {
-    return this.getStringMapAttribute('sources');
-  }
-  public set sources(value: { [key: string]: string }) {
-    this._sources = value;
-  }
-  public resetSources() {
-    this._sources = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: { [key: string]: string }; 
-  public get values() {
-    return this.getStringMapAttribute('values');
-  }
-  public set values(value: { [key: string]: string }) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToHclTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback): any {
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets {
   /**
   * ID of the field to map log attributes to
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -10798,2599 +5828,557 @@ export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMapp
   /**
   * Name of the field to map log attributes to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets): any {
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._id = undefined;
-      this._name = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._id = value.id;
-      this._name = value.name;
-    }
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToHclTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets): any {
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper {
   /**
   * Name of the logs schema category mapper.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * categories block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#categories LogsCustomPipeline#categories}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#categories LogsCustomPipeline#categories}
   */
   readonly categories: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories[] | cdktn.IResolvable;
   /**
   * fallback block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#fallback LogsCustomPipeline#fallback}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#fallback LogsCustomPipeline#fallback}
   */
   readonly fallback?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback;
   /**
   * targets block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#targets LogsCustomPipeline#targets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#targets LogsCustomPipeline#targets}
   */
   readonly targets: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    categories: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesToTerraform, true)(struct!.categories),
-    fallback: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToTerraform(struct!.fallback),
-    targets: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToTerraform(struct!.targets),
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    categories: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesToHclTerraform, true)(struct!.categories),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesList",
-    },
-    fallback: {
-      value: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackToHclTerraform(struct!.fallback),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackList",
-    },
-    targets: {
-      value: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsToHclTerraform(struct!.targets),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._categories?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.categories = this._categories?.internalValue;
-    }
-    if (this._fallback?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fallback = this._fallback?.internalValue;
-    }
-    if (this._targets?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targets = this._targets?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._categories.internalValue = undefined;
-      this._fallback.internalValue = undefined;
-      this._targets.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._categories.internalValue = value.categories;
-      this._fallback.internalValue = value.fallback;
-      this._targets.internalValue = value.targets;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // categories - computed: false, optional: false, required: true
-  private _categories = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesList(this, "categories", false);
-  public get categories() {
-    return this._categories;
-  }
-  public putCategories(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories[] | cdktn.IResolvable) {
-    this._categories.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoriesInput() {
-    return this._categories.internalValue;
-  }
-
-  // fallback - computed: false, optional: true, required: false
-  private _fallback = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallbackOutputReference(this, "fallback");
-  public get fallback() {
-    return this._fallback;
-  }
-  public putFallback(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback) {
-    this._fallback.internalValue = value;
-  }
-  public resetFallback() {
-    this._fallback.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fallbackInput() {
-    return this._fallback.internalValue;
-  }
-
-  // targets - computed: false, optional: false, required: true
-  private _targets = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargetsOutputReference(this, "targets");
-  public get targets() {
-    return this._targets;
-  }
-  public putTargets(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets) {
-    this._targets.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetsInput() {
-    return this._targets.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper {
   /**
   * Name of the logs schema remapper.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * Override or not the target element if already set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Remove or preserve the remapped source element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Array of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Target field to map log source field to
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * If the `target_type` of the remapper is `attribute`, try to cast the value to a new specific type. If the cast is not possible, the original type is kept. `string`, `integer`, or `double` are the possible types. If the `target_type` is `tag`, this parameter may not be specified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
   */
   readonly targetFormat?: string;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    override_on_conflict: cdktn.booleanToTerraform(struct!.overrideOnConflict),
-    preserve_source: cdktn.booleanToTerraform(struct!.preserveSource),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-    target: cdktn.stringToTerraform(struct!.target),
-    target_format: cdktn.stringToTerraform(struct!.targetFormat),
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaRemapperToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    override_on_conflict: {
-      value: cdktn.booleanToHclTerraform(struct!.overrideOnConflict),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    preserve_source: {
-      value: cdktn.booleanToHclTerraform(struct!.preserveSource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_format: {
-      value: cdktn.stringToHclTerraform(struct!.targetFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._overrideOnConflict !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overrideOnConflict = this._overrideOnConflict;
-    }
-    if (this._preserveSource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.preserveSource = this._preserveSource;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._targetFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetFormat = this._targetFormat;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._overrideOnConflict = undefined;
-      this._preserveSource = undefined;
-      this._sources = undefined;
-      this._target = undefined;
-      this._targetFormat = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._overrideOnConflict = value.overrideOnConflict;
-      this._preserveSource = value.preserveSource;
-      this._sources = value.sources;
-      this._target = value.target;
-      this._targetFormat = value.targetFormat;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // override_on_conflict - computed: false, optional: true, required: false
-  private _overrideOnConflict?: boolean | cdktn.IResolvable; 
-  public get overrideOnConflict() {
-    return this.getBooleanAttribute('override_on_conflict');
-  }
-  public set overrideOnConflict(value: boolean | cdktn.IResolvable) {
-    this._overrideOnConflict = value;
-  }
-  public resetOverrideOnConflict() {
-    this._overrideOnConflict = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overrideOnConflictInput() {
-    return this._overrideOnConflict;
-  }
-
-  // preserve_source - computed: false, optional: true, required: false
-  private _preserveSource?: boolean | cdktn.IResolvable; 
-  public get preserveSource() {
-    return this.getBooleanAttribute('preserve_source');
-  }
-  public set preserveSource(value: boolean | cdktn.IResolvable) {
-    this._preserveSource = value;
-  }
-  public resetPreserveSource() {
-    this._preserveSource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preserveSourceInput() {
-    return this._preserveSource;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // target_format - computed: false, optional: true, required: false
-  private _targetFormat?: string; 
-  public get targetFormat() {
-    return this.getStringAttribute('target_format');
-  }
-  public set targetFormat(value: string) {
-    this._targetFormat = value;
-  }
-  public resetTargetFormat() {
-    this._targetFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetFormatInput() {
-    return this._targetFormat;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersSchemaRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers {
   /**
   * schema_category_mapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_category_mapper LogsCustomPipeline#schema_category_mapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_category_mapper LogsCustomPipeline#schema_category_mapper}
   */
   readonly schemaCategoryMapper?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper[] | cdktn.IResolvable;
   /**
   * schema_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_remapper LogsCustomPipeline#schema_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_remapper LogsCustomPipeline#schema_remapper}
   */
   readonly schemaRemapper?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper[] | cdktn.IResolvable;
 }
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    schema_category_mapper: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperToTerraform, true)(struct!.schemaCategoryMapper),
-    schema_remapper: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperToTerraform, true)(struct!.schemaRemapper),
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersToTerraform(struct);
 }
-
 
 export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    schema_category_mapper: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperToHclTerraform, true)(struct!.schemaCategoryMapper),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperList",
-    },
-    schema_remapper: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperToHclTerraform, true)(struct!.schemaRemapper),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._schemaCategoryMapper?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaCategoryMapper = this._schemaCategoryMapper?.internalValue;
-    }
-    if (this._schemaRemapper?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaRemapper = this._schemaRemapper?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._schemaCategoryMapper.internalValue = undefined;
-      this._schemaRemapper.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._schemaCategoryMapper.internalValue = value.schemaCategoryMapper;
-      this._schemaRemapper.internalValue = value.schemaRemapper;
-    }
-  }
-
-  // schema_category_mapper - computed: false, optional: true, required: false
-  private _schemaCategoryMapper = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperList(this, "schema_category_mapper", false);
-  public get schemaCategoryMapper() {
-    return this._schemaCategoryMapper;
-  }
-  public putSchemaCategoryMapper(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper[] | cdktn.IResolvable) {
-    this._schemaCategoryMapper.internalValue = value;
-  }
-  public resetSchemaCategoryMapper() {
-    this._schemaCategoryMapper.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaCategoryMapperInput() {
-    return this._schemaCategoryMapper.internalValue;
-  }
-
-  // schema_remapper - computed: false, optional: true, required: false
-  private _schemaRemapper = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapperList(this, "schema_remapper", false);
-  public get schemaRemapper() {
-    return this._schemaRemapper;
-  }
-  public putSchemaRemapper(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersSchemaRemapper[] | cdktn.IResolvable) {
-    this._schemaRemapper.internalValue = value;
-  }
-  public resetSchemaRemapper() {
-    this._schemaRemapper.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaRemapperInput() {
-    return this._schemaRemapper.internalValue;
-  }
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersList extends cdktn.ComplexList {
-  public internalValue? : LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersOutputReference {
-    return new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return logsCustomPipelineProcessorSchemaProcessorMappersToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema {
   /**
   * Class name of the schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#class_name LogsCustomPipeline#class_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#class_name LogsCustomPipeline#class_name}
   */
   readonly className: string;
   /**
   * Class UID of the schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#class_uid LogsCustomPipeline#class_uid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#class_uid LogsCustomPipeline#class_uid}
   */
   readonly classUid: number;
   /**
   * Optional list of extensions to modify the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#extensions LogsCustomPipeline#extensions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#extensions LogsCustomPipeline#extensions}
   */
   readonly extensions?: string[];
   /**
   * Optional list of profiles to modify the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#profiles LogsCustomPipeline#profiles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#profiles LogsCustomPipeline#profiles}
   */
   readonly profiles?: string[];
   /**
   * Type of schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_type LogsCustomPipeline#schema_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_type LogsCustomPipeline#schema_type}
   */
   readonly schemaType: string;
   /**
   * Version of the schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#version LogsCustomPipeline#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#version LogsCustomPipeline#version}
   */
   readonly version: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    class_name: cdktn.stringToTerraform(struct!.className),
-    class_uid: cdktn.numberToTerraform(struct!.classUid),
-    extensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.extensions),
-    profiles: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.profiles),
-    schema_type: cdktn.stringToTerraform(struct!.schemaType),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaToTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorSchemaOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema): any {
+  return logsCustomPipelineProcessorSchemaProcessorSchemaToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    class_name: {
-      value: cdktn.stringToHclTerraform(struct!.className),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    class_uid: {
-      value: cdktn.numberToHclTerraform(struct!.classUid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    extensions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.extensions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    profiles: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.profiles),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    schema_type: {
-      value: cdktn.stringToHclTerraform(struct!.schemaType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._className !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.className = this._className;
-    }
-    if (this._classUid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.classUid = this._classUid;
-    }
-    if (this._extensions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extensions = this._extensions;
-    }
-    if (this._profiles !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.profiles = this._profiles;
-    }
-    if (this._schemaType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaType = this._schemaType;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._className = undefined;
-      this._classUid = undefined;
-      this._extensions = undefined;
-      this._profiles = undefined;
-      this._schemaType = undefined;
-      this._version = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._className = value.className;
-      this._classUid = value.classUid;
-      this._extensions = value.extensions;
-      this._profiles = value.profiles;
-      this._schemaType = value.schemaType;
-      this._version = value.version;
-    }
-  }
-
-  // class_name - computed: false, optional: false, required: true
-  private _className?: string; 
-  public get className() {
-    return this.getStringAttribute('class_name');
-  }
-  public set className(value: string) {
-    this._className = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get classNameInput() {
-    return this._className;
-  }
-
-  // class_uid - computed: false, optional: false, required: true
-  private _classUid?: number; 
-  public get classUid() {
-    return this.getNumberAttribute('class_uid');
-  }
-  public set classUid(value: number) {
-    this._classUid = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get classUidInput() {
-    return this._classUid;
-  }
-
-  // extensions - computed: false, optional: true, required: false
-  private _extensions?: string[]; 
-  public get extensions() {
-    return this.getListAttribute('extensions');
-  }
-  public set extensions(value: string[]) {
-    this._extensions = value;
-  }
-  public resetExtensions() {
-    this._extensions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extensionsInput() {
-    return this._extensions;
-  }
-
-  // profiles - computed: false, optional: true, required: false
-  private _profiles?: string[]; 
-  public get profiles() {
-    return this.getListAttribute('profiles');
-  }
-  public set profiles(value: string[]) {
-    this._profiles = value;
-  }
-  public resetProfiles() {
-    this._profiles = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get profilesInput() {
-    return this._profiles;
-  }
-
-  // schema_type - computed: false, optional: false, required: true
-  private _schemaType?: string; 
-  public get schemaType() {
-    return this.getStringAttribute('schema_type');
-  }
-  public set schemaType(value: string) {
-    this._schemaType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaTypeInput() {
-    return this._schemaType;
-  }
-
-  // version - computed: false, optional: false, required: true
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaToHclTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorSchemaOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema): any {
+  return logsCustomPipelineProcessorSchemaProcessorSchemaToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * The name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * mappers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#mappers LogsCustomPipeline#mappers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#mappers LogsCustomPipeline#mappers}
   */
   readonly mappers: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers[] | cdktn.IResolvable;
   /**
   * schema block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema LogsCustomPipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema LogsCustomPipeline#schema}
   */
   readonly schema: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    mappers: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersToTerraform, true)(struct!.mappers),
-    schema: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaToTerraform(struct!.schema),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorToTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor): any {
+  return logsCustomPipelineProcessorSchemaProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mappers: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersToHclTerraform, true)(struct!.mappers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersList",
-    },
-    schema: {
-      value: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaToHclTerraform(struct!.schema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._mappers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mappers = this._mappers?.internalValue;
-    }
-    if (this._schema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schema = this._schema?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._mappers.internalValue = undefined;
-      this._schema.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._mappers.internalValue = value.mappers;
-      this._schema.internalValue = value.schema;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // mappers - computed: false, optional: false, required: true
-  private _mappers = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappersList(this, "mappers", false);
-  public get mappers() {
-    return this._mappers;
-  }
-  public putMappers(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorMappers[] | cdktn.IResolvable) {
-    this._mappers.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mappersInput() {
-    return this._mappers.internalValue;
-  }
-
-  // schema - computed: false, optional: false, required: true
-  private _schema = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchemaOutputReference(this, "schema");
-  public get schema() {
-    return this._schema;
-  }
-  public putSchema(value: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorSchema) {
-    this._schema.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaInput() {
-    return this._schema.internalValue;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSchemaProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor): any {
+  return logsCustomPipelineProcessorSchemaProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorServiceRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorServiceRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorServiceRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorServiceRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorServiceRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorServiceRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorServiceRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorServiceRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorServiceRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorServiceRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorServiceRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorSpanIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSpanIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorSpanIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorSpanIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorStatusRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorStatusRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorStatusRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorStatusRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorStatusRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorStatusRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorStatusRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorStatusRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorStatusRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorStatusRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorStatusRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * If it replaces all missing attributes of template by an empty string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * The name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * The name of the attribute that contains the result of the template.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * The formula with one or more attributes and raw text.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
   */
   readonly template: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    is_replace_missing: cdktn.booleanToTerraform(struct!.isReplaceMissing),
-    name: cdktn.stringToTerraform(struct!.name),
-    target: cdktn.stringToTerraform(struct!.target),
-    template: cdktn.stringToTerraform(struct!.template),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorToTerraform(struct?: LogsCustomPipelineProcessorStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor): any {
+  return logsCustomPipelineProcessorStringBuilderProcessorToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    is_replace_missing: {
-      value: cdktn.booleanToHclTerraform(struct!.isReplaceMissing),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    template: {
-      value: cdktn.stringToHclTerraform(struct!.template),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._isReplaceMissing !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isReplaceMissing = this._isReplaceMissing;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._template !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.template = this._template;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._isReplaceMissing = undefined;
-      this._name = undefined;
-      this._target = undefined;
-      this._template = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._isReplaceMissing = value.isReplaceMissing;
-      this._name = value.name;
-      this._target = value.target;
-      this._template = value.template;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // is_replace_missing - computed: false, optional: true, required: false
-  private _isReplaceMissing?: boolean | cdktn.IResolvable; 
-  public get isReplaceMissing() {
-    return this.getBooleanAttribute('is_replace_missing');
-  }
-  public set isReplaceMissing(value: boolean | cdktn.IResolvable) {
-    this._isReplaceMissing = value;
-  }
-  public resetIsReplaceMissing() {
-    this._isReplaceMissing = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isReplaceMissingInput() {
-    return this._isReplaceMissing;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // template - computed: false, optional: false, required: true
-  private _template?: string; 
-  public get template() {
-    return this.getStringAttribute('template');
-  }
-  public set template(value: string) {
-    this._template = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get templateInput() {
-    return this._template;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorToHclTerraform(struct?: LogsCustomPipelineProcessorStringBuilderProcessorOutputReference | LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor): any {
+  return logsCustomPipelineProcessorStringBuilderProcessorToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorTraceIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorTraceIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorTraceIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorTraceIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorUrlParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Normalize the ending slashes or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#normalize_ending_slashes LogsCustomPipeline#normalize_ending_slashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#normalize_ending_slashes LogsCustomPipeline#normalize_ending_slashes}
   */
   readonly normalizeEndingSlashes?: boolean | cdktn.IResolvable;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Name of the parent attribute that contains all the extracted details from the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorUrlParserToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUrlParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    normalize_ending_slashes: cdktn.booleanToTerraform(struct!.normalizeEndingSlashes),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorUrlParserToTerraform(struct?: LogsCustomPipelineProcessorUrlParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUrlParser): any {
+  return logsCustomPipelineProcessorUrlParserToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorUrlParserToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUrlParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    normalize_ending_slashes: {
-      value: cdktn.booleanToHclTerraform(struct!.normalizeEndingSlashes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorUrlParser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._normalizeEndingSlashes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.normalizeEndingSlashes = this._normalizeEndingSlashes;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorUrlParser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._normalizeEndingSlashes = undefined;
-      this._sources = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._normalizeEndingSlashes = value.normalizeEndingSlashes;
-      this._sources = value.sources;
-      this._target = value.target;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // normalize_ending_slashes - computed: false, optional: true, required: false
-  private _normalizeEndingSlashes?: boolean | cdktn.IResolvable; 
-  public get normalizeEndingSlashes() {
-    return this.getBooleanAttribute('normalize_ending_slashes');
-  }
-  public set normalizeEndingSlashes(value: boolean | cdktn.IResolvable) {
-    this._normalizeEndingSlashes = value;
-  }
-  public resetNormalizeEndingSlashes() {
-    this._normalizeEndingSlashes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get normalizeEndingSlashesInput() {
-    return this._normalizeEndingSlashes;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorUrlParserToHclTerraform(struct?: LogsCustomPipelineProcessorUrlParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUrlParser): any {
+  return logsCustomPipelineProcessorUrlParserToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessorUserAgentParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * If the source attribute is URL encoded or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_encoded LogsCustomPipeline#is_encoded}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_encoded LogsCustomPipeline#is_encoded}
   */
   readonly isEncoded?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Name of the parent attribute that contains all the extracted details from the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
 
-export function logsCustomPipelineProcessorPipelineProcessorUserAgentParserToTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUserAgentParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    is_encoded: cdktn.booleanToTerraform(struct!.isEncoded),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+export function logsCustomPipelineProcessorPipelineProcessorUserAgentParserToTerraform(struct?: LogsCustomPipelineProcessorUserAgentParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUserAgentParser): any {
+  return logsCustomPipelineProcessorUserAgentParserToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorPipelineProcessorUserAgentParserToHclTerraform(struct?: LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUserAgentParser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    is_encoded: {
-      value: cdktn.booleanToHclTerraform(struct!.isEncoded),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorPipelineProcessorUserAgentParser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._isEncoded !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEncoded = this._isEncoded;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorPipelineProcessorUserAgentParser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._isEncoded = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-      this._target = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._isEncoded = value.isEncoded;
-      this._name = value.name;
-      this._sources = value.sources;
-      this._target = value.target;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // is_encoded - computed: false, optional: true, required: false
-  private _isEncoded?: boolean | cdktn.IResolvable; 
-  public get isEncoded() {
-    return this.getBooleanAttribute('is_encoded');
-  }
-  public set isEncoded(value: boolean | cdktn.IResolvable) {
-    this._isEncoded = value;
-  }
-  public resetIsEncoded() {
-    this._isEncoded = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEncodedInput() {
-    return this._isEncoded;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
+export function logsCustomPipelineProcessorPipelineProcessorUserAgentParserToHclTerraform(struct?: LogsCustomPipelineProcessorUserAgentParserOutputReference | LogsCustomPipelineProcessorPipelineProcessorUserAgentParser): any {
+  return logsCustomPipelineProcessorUserAgentParserToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorPipelineProcessor {
   /**
   * arithmetic_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
   */
   readonly arithmeticProcessor?: LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor;
   /**
   * array_map_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#array_map_processor LogsCustomPipeline#array_map_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#array_map_processor LogsCustomPipeline#array_map_processor}
   */
   readonly arrayMapProcessor?: LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor;
   /**
   * array_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#array_processor LogsCustomPipeline#array_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#array_processor LogsCustomPipeline#array_processor}
   */
   readonly arrayProcessor?: LogsCustomPipelineProcessorPipelineProcessorArrayProcessor;
   /**
   * attribute_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
   */
   readonly attributeRemapper?: LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper;
   /**
   * category_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
   */
   readonly categoryProcessor?: LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor;
   /**
   * date_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#date_remapper LogsCustomPipeline#date_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#date_remapper LogsCustomPipeline#date_remapper}
   */
   readonly dateRemapper?: LogsCustomPipelineProcessorPipelineProcessorDateRemapper;
   /**
   * decoder_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#decoder_processor LogsCustomPipeline#decoder_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#decoder_processor LogsCustomPipeline#decoder_processor}
   */
   readonly decoderProcessor?: LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor;
   /**
   * exclude_attribute_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#exclude_attribute_processor LogsCustomPipeline#exclude_attribute_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#exclude_attribute_processor LogsCustomPipeline#exclude_attribute_processor}
   */
   readonly excludeAttributeProcessor?: LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor;
   /**
   * geo_ip_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#geo_ip_parser LogsCustomPipeline#geo_ip_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#geo_ip_parser LogsCustomPipeline#geo_ip_parser}
   */
   readonly geoIpParser?: LogsCustomPipelineProcessorPipelineProcessorGeoIpParser;
   /**
   * grok_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#grok_parser LogsCustomPipeline#grok_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#grok_parser LogsCustomPipeline#grok_parser}
   */
   readonly grokParser?: LogsCustomPipelineProcessorPipelineProcessorGrokParser;
   /**
   * lookup_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#lookup_processor LogsCustomPipeline#lookup_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#lookup_processor LogsCustomPipeline#lookup_processor}
   */
   readonly lookupProcessor?: LogsCustomPipelineProcessorPipelineProcessorLookupProcessor;
   /**
   * message_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#message_remapper LogsCustomPipeline#message_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#message_remapper LogsCustomPipeline#message_remapper}
   */
   readonly messageRemapper?: LogsCustomPipelineProcessorPipelineProcessorMessageRemapper;
   /**
   * reference_table_lookup_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#reference_table_lookup_processor LogsCustomPipeline#reference_table_lookup_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#reference_table_lookup_processor LogsCustomPipeline#reference_table_lookup_processor}
   */
   readonly referenceTableLookupProcessor?: LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor;
   /**
   * schema_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_processor LogsCustomPipeline#schema_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_processor LogsCustomPipeline#schema_processor}
   */
   readonly schemaProcessor?: LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor;
   /**
   * service_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#service_remapper LogsCustomPipeline#service_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#service_remapper LogsCustomPipeline#service_remapper}
   */
   readonly serviceRemapper?: LogsCustomPipelineProcessorPipelineProcessorServiceRemapper;
   /**
   * span_id_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#span_id_remapper LogsCustomPipeline#span_id_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#span_id_remapper LogsCustomPipeline#span_id_remapper}
   */
   readonly spanIdRemapper?: LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper;
   /**
   * status_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#status_remapper LogsCustomPipeline#status_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#status_remapper LogsCustomPipeline#status_remapper}
   */
   readonly statusRemapper?: LogsCustomPipelineProcessorPipelineProcessorStatusRemapper;
   /**
   * string_builder_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
   */
   readonly stringBuilderProcessor?: LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor;
   /**
   * trace_id_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#trace_id_remapper LogsCustomPipeline#trace_id_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#trace_id_remapper LogsCustomPipeline#trace_id_remapper}
   */
   readonly traceIdRemapper?: LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper;
   /**
   * url_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#url_parser LogsCustomPipeline#url_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#url_parser LogsCustomPipeline#url_parser}
   */
   readonly urlParser?: LogsCustomPipelineProcessorPipelineProcessorUrlParser;
   /**
   * user_agent_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#user_agent_parser LogsCustomPipeline#user_agent_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#user_agent_parser LogsCustomPipeline#user_agent_parser}
   */
   readonly userAgentParser?: LogsCustomPipelineProcessorPipelineProcessorUserAgentParser;
 }
@@ -13401,27 +6389,27 @@ export function logsCustomPipelineProcessorPipelineProcessorToTerraform(struct?:
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    arithmetic_processor: logsCustomPipelineProcessorPipelineProcessorArithmeticProcessorToTerraform(struct!.arithmeticProcessor),
-    array_map_processor: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorToTerraform(struct!.arrayMapProcessor),
-    array_processor: logsCustomPipelineProcessorPipelineProcessorArrayProcessorToTerraform(struct!.arrayProcessor),
-    attribute_remapper: logsCustomPipelineProcessorPipelineProcessorAttributeRemapperToTerraform(struct!.attributeRemapper),
-    category_processor: logsCustomPipelineProcessorPipelineProcessorCategoryProcessorToTerraform(struct!.categoryProcessor),
-    date_remapper: logsCustomPipelineProcessorPipelineProcessorDateRemapperToTerraform(struct!.dateRemapper),
-    decoder_processor: logsCustomPipelineProcessorPipelineProcessorDecoderProcessorToTerraform(struct!.decoderProcessor),
-    exclude_attribute_processor: logsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorToTerraform(struct!.excludeAttributeProcessor),
-    geo_ip_parser: logsCustomPipelineProcessorPipelineProcessorGeoIpParserToTerraform(struct!.geoIpParser),
-    grok_parser: logsCustomPipelineProcessorPipelineProcessorGrokParserToTerraform(struct!.grokParser),
-    lookup_processor: logsCustomPipelineProcessorPipelineProcessorLookupProcessorToTerraform(struct!.lookupProcessor),
-    message_remapper: logsCustomPipelineProcessorPipelineProcessorMessageRemapperToTerraform(struct!.messageRemapper),
-    reference_table_lookup_processor: logsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorToTerraform(struct!.referenceTableLookupProcessor),
-    schema_processor: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorToTerraform(struct!.schemaProcessor),
-    service_remapper: logsCustomPipelineProcessorPipelineProcessorServiceRemapperToTerraform(struct!.serviceRemapper),
-    span_id_remapper: logsCustomPipelineProcessorPipelineProcessorSpanIdRemapperToTerraform(struct!.spanIdRemapper),
-    status_remapper: logsCustomPipelineProcessorPipelineProcessorStatusRemapperToTerraform(struct!.statusRemapper),
-    string_builder_processor: logsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorToTerraform(struct!.stringBuilderProcessor),
-    trace_id_remapper: logsCustomPipelineProcessorPipelineProcessorTraceIdRemapperToTerraform(struct!.traceIdRemapper),
-    url_parser: logsCustomPipelineProcessorPipelineProcessorUrlParserToTerraform(struct!.urlParser),
-    user_agent_parser: logsCustomPipelineProcessorPipelineProcessorUserAgentParserToTerraform(struct!.userAgentParser),
+    arithmetic_processor: logsCustomPipelineProcessorArithmeticProcessorToTerraform(struct!.arithmeticProcessor),
+    array_map_processor: logsCustomPipelineProcessorArrayMapProcessorToTerraform(struct!.arrayMapProcessor),
+    array_processor: logsCustomPipelineProcessorArrayProcessorToTerraform(struct!.arrayProcessor),
+    attribute_remapper: logsCustomPipelineProcessorAttributeRemapperToTerraform(struct!.attributeRemapper),
+    category_processor: logsCustomPipelineProcessorCategoryProcessorToTerraform(struct!.categoryProcessor),
+    date_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.dateRemapper),
+    decoder_processor: logsCustomPipelineProcessorDecoderProcessorToTerraform(struct!.decoderProcessor),
+    exclude_attribute_processor: logsCustomPipelineProcessorExcludeAttributeProcessorToTerraform(struct!.excludeAttributeProcessor),
+    geo_ip_parser: logsCustomPipelineProcessorGeoIpParserToTerraform(struct!.geoIpParser),
+    grok_parser: logsCustomPipelineProcessorGrokParserToTerraform(struct!.grokParser),
+    lookup_processor: logsCustomPipelineProcessorLookupProcessorToTerraform(struct!.lookupProcessor),
+    message_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.messageRemapper),
+    reference_table_lookup_processor: logsCustomPipelineProcessorReferenceTableLookupProcessorToTerraform(struct!.referenceTableLookupProcessor),
+    schema_processor: logsCustomPipelineProcessorSchemaProcessorToTerraform(struct!.schemaProcessor),
+    service_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.serviceRemapper),
+    span_id_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.spanIdRemapper),
+    status_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.statusRemapper),
+    string_builder_processor: logsCustomPipelineProcessorStringBuilderProcessorToTerraform(struct!.stringBuilderProcessor),
+    trace_id_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.traceIdRemapper),
+    url_parser: logsCustomPipelineProcessorUrlParserToTerraform(struct!.urlParser),
+    user_agent_parser: logsCustomPipelineProcessorUserAgentParserToTerraform(struct!.userAgentParser),
   }
 }
 
@@ -13433,130 +6421,130 @@ export function logsCustomPipelineProcessorPipelineProcessorToHclTerraform(struc
   }
   const attrs = {
     arithmetic_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorArithmeticProcessorToHclTerraform(struct!.arithmeticProcessor),
+      value: logsCustomPipelineProcessorArithmeticProcessorToHclTerraform(struct!.arithmeticProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorArithmeticProcessorList",
     },
     array_map_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayMapProcessorToHclTerraform(struct!.arrayMapProcessor),
+      value: logsCustomPipelineProcessorArrayMapProcessorToHclTerraform(struct!.arrayMapProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorArrayMapProcessorList",
     },
     array_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorArrayProcessorToHclTerraform(struct!.arrayProcessor),
+      value: logsCustomPipelineProcessorArrayProcessorToHclTerraform(struct!.arrayProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorArrayProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorArrayProcessorList",
     },
     attribute_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorAttributeRemapperToHclTerraform(struct!.attributeRemapper),
+      value: logsCustomPipelineProcessorAttributeRemapperToHclTerraform(struct!.attributeRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorAttributeRemapperList",
     },
     category_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorCategoryProcessorToHclTerraform(struct!.categoryProcessor),
+      value: logsCustomPipelineProcessorCategoryProcessorToHclTerraform(struct!.categoryProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorCategoryProcessorList",
     },
     date_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorDateRemapperToHclTerraform(struct!.dateRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.dateRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorDateRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     decoder_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorDecoderProcessorToHclTerraform(struct!.decoderProcessor),
+      value: logsCustomPipelineProcessorDecoderProcessorToHclTerraform(struct!.decoderProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorDecoderProcessorList",
     },
     exclude_attribute_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorToHclTerraform(struct!.excludeAttributeProcessor),
+      value: logsCustomPipelineProcessorExcludeAttributeProcessorToHclTerraform(struct!.excludeAttributeProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorExcludeAttributeProcessorList",
     },
     geo_ip_parser: {
-      value: logsCustomPipelineProcessorPipelineProcessorGeoIpParserToHclTerraform(struct!.geoIpParser),
+      value: logsCustomPipelineProcessorGeoIpParserToHclTerraform(struct!.geoIpParser),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorGeoIpParserList",
+      storageClassType: "LogsCustomPipelineProcessorGeoIpParserList",
     },
     grok_parser: {
-      value: logsCustomPipelineProcessorPipelineProcessorGrokParserToHclTerraform(struct!.grokParser),
+      value: logsCustomPipelineProcessorGrokParserToHclTerraform(struct!.grokParser),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorGrokParserList",
+      storageClassType: "LogsCustomPipelineProcessorGrokParserList",
     },
     lookup_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorLookupProcessorToHclTerraform(struct!.lookupProcessor),
+      value: logsCustomPipelineProcessorLookupProcessorToHclTerraform(struct!.lookupProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorLookupProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorLookupProcessorList",
     },
     message_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorMessageRemapperToHclTerraform(struct!.messageRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.messageRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorMessageRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     reference_table_lookup_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorToHclTerraform(struct!.referenceTableLookupProcessor),
+      value: logsCustomPipelineProcessorReferenceTableLookupProcessorToHclTerraform(struct!.referenceTableLookupProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorReferenceTableLookupProcessorList",
     },
     schema_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorSchemaProcessorToHclTerraform(struct!.schemaProcessor),
+      value: logsCustomPipelineProcessorSchemaProcessorToHclTerraform(struct!.schemaProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorSchemaProcessorList",
     },
     service_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorServiceRemapperToHclTerraform(struct!.serviceRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.serviceRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorServiceRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     span_id_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorSpanIdRemapperToHclTerraform(struct!.spanIdRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.spanIdRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     status_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorStatusRemapperToHclTerraform(struct!.statusRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.statusRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorStatusRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     string_builder_processor: {
-      value: logsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorToHclTerraform(struct!.stringBuilderProcessor),
+      value: logsCustomPipelineProcessorStringBuilderProcessorToHclTerraform(struct!.stringBuilderProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorList",
+      storageClassType: "LogsCustomPipelineProcessorStringBuilderProcessorList",
     },
     trace_id_remapper: {
-      value: logsCustomPipelineProcessorPipelineProcessorTraceIdRemapperToHclTerraform(struct!.traceIdRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.traceIdRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     url_parser: {
-      value: logsCustomPipelineProcessorPipelineProcessorUrlParserToHclTerraform(struct!.urlParser),
+      value: logsCustomPipelineProcessorUrlParserToHclTerraform(struct!.urlParser),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorUrlParserList",
+      storageClassType: "LogsCustomPipelineProcessorUrlParserList",
     },
     user_agent_parser: {
-      value: logsCustomPipelineProcessorPipelineProcessorUserAgentParserToHclTerraform(struct!.userAgentParser),
+      value: logsCustomPipelineProcessorUserAgentParserToHclTerraform(struct!.userAgentParser),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineProcessorUserAgentParserList",
+      storageClassType: "LogsCustomPipelineProcessorUserAgentParserList",
     },
   };
 
@@ -13729,7 +6717,7 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
   }
 
   // arithmetic_processor - computed: false, optional: true, required: false
-  private _arithmeticProcessor = new LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessorOutputReference(this, "arithmetic_processor");
+  private _arithmeticProcessor = new LogsCustomPipelineProcessorArithmeticProcessorOutputReference(this, "arithmetic_processor");
   public get arithmeticProcessor() {
     return this._arithmeticProcessor;
   }
@@ -13740,12 +6728,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._arithmeticProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get arithmeticProcessorInput() {
+  public get arithmeticProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorArithmeticProcessor | undefined {
     return this._arithmeticProcessor.internalValue;
   }
 
   // array_map_processor - computed: false, optional: true, required: false
-  private _arrayMapProcessor = new LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessorOutputReference(this, "array_map_processor");
+  private _arrayMapProcessor = new LogsCustomPipelineProcessorArrayMapProcessorOutputReference(this, "array_map_processor");
   public get arrayMapProcessor() {
     return this._arrayMapProcessor;
   }
@@ -13756,12 +6744,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._arrayMapProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get arrayMapProcessorInput() {
+  public get arrayMapProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorArrayMapProcessor | undefined {
     return this._arrayMapProcessor.internalValue;
   }
 
   // array_processor - computed: false, optional: true, required: false
-  private _arrayProcessor = new LogsCustomPipelineProcessorPipelineProcessorArrayProcessorOutputReference(this, "array_processor");
+  private _arrayProcessor = new LogsCustomPipelineProcessorArrayProcessorOutputReference(this, "array_processor");
   public get arrayProcessor() {
     return this._arrayProcessor;
   }
@@ -13772,12 +6760,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._arrayProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get arrayProcessorInput() {
+  public get arrayProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorArrayProcessor | undefined {
     return this._arrayProcessor.internalValue;
   }
 
   // attribute_remapper - computed: false, optional: true, required: false
-  private _attributeRemapper = new LogsCustomPipelineProcessorPipelineProcessorAttributeRemapperOutputReference(this, "attribute_remapper");
+  private _attributeRemapper = new LogsCustomPipelineProcessorAttributeRemapperOutputReference(this, "attribute_remapper");
   public get attributeRemapper() {
     return this._attributeRemapper;
   }
@@ -13788,12 +6776,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._attributeRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attributeRemapperInput() {
+  public get attributeRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorAttributeRemapper | undefined {
     return this._attributeRemapper.internalValue;
   }
 
   // category_processor - computed: false, optional: true, required: false
-  private _categoryProcessor = new LogsCustomPipelineProcessorPipelineProcessorCategoryProcessorOutputReference(this, "category_processor");
+  private _categoryProcessor = new LogsCustomPipelineProcessorCategoryProcessorOutputReference(this, "category_processor");
   public get categoryProcessor() {
     return this._categoryProcessor;
   }
@@ -13804,12 +6792,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._categoryProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoryProcessorInput() {
+  public get categoryProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorCategoryProcessor | undefined {
     return this._categoryProcessor.internalValue;
   }
 
   // date_remapper - computed: false, optional: true, required: false
-  private _dateRemapper = new LogsCustomPipelineProcessorPipelineProcessorDateRemapperOutputReference(this, "date_remapper");
+  private _dateRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "date_remapper");
   public get dateRemapper() {
     return this._dateRemapper;
   }
@@ -13820,12 +6808,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._dateRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dateRemapperInput() {
+  public get dateRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorDateRemapper | undefined {
     return this._dateRemapper.internalValue;
   }
 
   // decoder_processor - computed: false, optional: true, required: false
-  private _decoderProcessor = new LogsCustomPipelineProcessorPipelineProcessorDecoderProcessorOutputReference(this, "decoder_processor");
+  private _decoderProcessor = new LogsCustomPipelineProcessorDecoderProcessorOutputReference(this, "decoder_processor");
   public get decoderProcessor() {
     return this._decoderProcessor;
   }
@@ -13836,12 +6824,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._decoderProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get decoderProcessorInput() {
+  public get decoderProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorDecoderProcessor | undefined {
     return this._decoderProcessor.internalValue;
   }
 
   // exclude_attribute_processor - computed: false, optional: true, required: false
-  private _excludeAttributeProcessor = new LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessorOutputReference(this, "exclude_attribute_processor");
+  private _excludeAttributeProcessor = new LogsCustomPipelineProcessorExcludeAttributeProcessorOutputReference(this, "exclude_attribute_processor");
   public get excludeAttributeProcessor() {
     return this._excludeAttributeProcessor;
   }
@@ -13852,12 +6840,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._excludeAttributeProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get excludeAttributeProcessorInput() {
+  public get excludeAttributeProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorExcludeAttributeProcessor | undefined {
     return this._excludeAttributeProcessor.internalValue;
   }
 
   // geo_ip_parser - computed: false, optional: true, required: false
-  private _geoIpParser = new LogsCustomPipelineProcessorPipelineProcessorGeoIpParserOutputReference(this, "geo_ip_parser");
+  private _geoIpParser = new LogsCustomPipelineProcessorGeoIpParserOutputReference(this, "geo_ip_parser");
   public get geoIpParser() {
     return this._geoIpParser;
   }
@@ -13868,12 +6856,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._geoIpParser.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get geoIpParserInput() {
+  public get geoIpParserInput(): LogsCustomPipelineProcessorPipelineProcessorGeoIpParser | undefined {
     return this._geoIpParser.internalValue;
   }
 
   // grok_parser - computed: false, optional: true, required: false
-  private _grokParser = new LogsCustomPipelineProcessorPipelineProcessorGrokParserOutputReference(this, "grok_parser");
+  private _grokParser = new LogsCustomPipelineProcessorGrokParserOutputReference(this, "grok_parser");
   public get grokParser() {
     return this._grokParser;
   }
@@ -13884,12 +6872,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._grokParser.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get grokParserInput() {
+  public get grokParserInput(): LogsCustomPipelineProcessorPipelineProcessorGrokParser | undefined {
     return this._grokParser.internalValue;
   }
 
   // lookup_processor - computed: false, optional: true, required: false
-  private _lookupProcessor = new LogsCustomPipelineProcessorPipelineProcessorLookupProcessorOutputReference(this, "lookup_processor");
+  private _lookupProcessor = new LogsCustomPipelineProcessorLookupProcessorOutputReference(this, "lookup_processor");
   public get lookupProcessor() {
     return this._lookupProcessor;
   }
@@ -13900,12 +6888,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._lookupProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lookupProcessorInput() {
+  public get lookupProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorLookupProcessor | undefined {
     return this._lookupProcessor.internalValue;
   }
 
   // message_remapper - computed: false, optional: true, required: false
-  private _messageRemapper = new LogsCustomPipelineProcessorPipelineProcessorMessageRemapperOutputReference(this, "message_remapper");
+  private _messageRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "message_remapper");
   public get messageRemapper() {
     return this._messageRemapper;
   }
@@ -13916,12 +6904,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._messageRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get messageRemapperInput() {
+  public get messageRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorMessageRemapper | undefined {
     return this._messageRemapper.internalValue;
   }
 
   // reference_table_lookup_processor - computed: false, optional: true, required: false
-  private _referenceTableLookupProcessor = new LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessorOutputReference(this, "reference_table_lookup_processor");
+  private _referenceTableLookupProcessor = new LogsCustomPipelineProcessorReferenceTableLookupProcessorOutputReference(this, "reference_table_lookup_processor");
   public get referenceTableLookupProcessor() {
     return this._referenceTableLookupProcessor;
   }
@@ -13932,12 +6920,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._referenceTableLookupProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get referenceTableLookupProcessorInput() {
+  public get referenceTableLookupProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorReferenceTableLookupProcessor | undefined {
     return this._referenceTableLookupProcessor.internalValue;
   }
 
   // schema_processor - computed: false, optional: true, required: false
-  private _schemaProcessor = new LogsCustomPipelineProcessorPipelineProcessorSchemaProcessorOutputReference(this, "schema_processor");
+  private _schemaProcessor = new LogsCustomPipelineProcessorSchemaProcessorOutputReference(this, "schema_processor");
   public get schemaProcessor() {
     return this._schemaProcessor;
   }
@@ -13948,12 +6936,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._schemaProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get schemaProcessorInput() {
+  public get schemaProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorSchemaProcessor | undefined {
     return this._schemaProcessor.internalValue;
   }
 
   // service_remapper - computed: false, optional: true, required: false
-  private _serviceRemapper = new LogsCustomPipelineProcessorPipelineProcessorServiceRemapperOutputReference(this, "service_remapper");
+  private _serviceRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "service_remapper");
   public get serviceRemapper() {
     return this._serviceRemapper;
   }
@@ -13964,12 +6952,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._serviceRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceRemapperInput() {
+  public get serviceRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorServiceRemapper | undefined {
     return this._serviceRemapper.internalValue;
   }
 
   // span_id_remapper - computed: false, optional: true, required: false
-  private _spanIdRemapper = new LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapperOutputReference(this, "span_id_remapper");
+  private _spanIdRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "span_id_remapper");
   public get spanIdRemapper() {
     return this._spanIdRemapper;
   }
@@ -13980,12 +6968,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._spanIdRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get spanIdRemapperInput() {
+  public get spanIdRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorSpanIdRemapper | undefined {
     return this._spanIdRemapper.internalValue;
   }
 
   // status_remapper - computed: false, optional: true, required: false
-  private _statusRemapper = new LogsCustomPipelineProcessorPipelineProcessorStatusRemapperOutputReference(this, "status_remapper");
+  private _statusRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "status_remapper");
   public get statusRemapper() {
     return this._statusRemapper;
   }
@@ -13996,12 +6984,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._statusRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get statusRemapperInput() {
+  public get statusRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorStatusRemapper | undefined {
     return this._statusRemapper.internalValue;
   }
 
   // string_builder_processor - computed: false, optional: true, required: false
-  private _stringBuilderProcessor = new LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessorOutputReference(this, "string_builder_processor");
+  private _stringBuilderProcessor = new LogsCustomPipelineProcessorStringBuilderProcessorOutputReference(this, "string_builder_processor");
   public get stringBuilderProcessor() {
     return this._stringBuilderProcessor;
   }
@@ -14012,12 +7000,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._stringBuilderProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringBuilderProcessorInput() {
+  public get stringBuilderProcessorInput(): LogsCustomPipelineProcessorPipelineProcessorStringBuilderProcessor | undefined {
     return this._stringBuilderProcessor.internalValue;
   }
 
   // trace_id_remapper - computed: false, optional: true, required: false
-  private _traceIdRemapper = new LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapperOutputReference(this, "trace_id_remapper");
+  private _traceIdRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "trace_id_remapper");
   public get traceIdRemapper() {
     return this._traceIdRemapper;
   }
@@ -14028,12 +7016,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._traceIdRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get traceIdRemapperInput() {
+  public get traceIdRemapperInput(): LogsCustomPipelineProcessorPipelineProcessorTraceIdRemapper | undefined {
     return this._traceIdRemapper.internalValue;
   }
 
   // url_parser - computed: false, optional: true, required: false
-  private _urlParser = new LogsCustomPipelineProcessorPipelineProcessorUrlParserOutputReference(this, "url_parser");
+  private _urlParser = new LogsCustomPipelineProcessorUrlParserOutputReference(this, "url_parser");
   public get urlParser() {
     return this._urlParser;
   }
@@ -14044,12 +7032,12 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._urlParser.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get urlParserInput() {
+  public get urlParserInput(): LogsCustomPipelineProcessorPipelineProcessorUrlParser | undefined {
     return this._urlParser.internalValue;
   }
 
   // user_agent_parser - computed: false, optional: true, required: false
-  private _userAgentParser = new LogsCustomPipelineProcessorPipelineProcessorUserAgentParserOutputReference(this, "user_agent_parser");
+  private _userAgentParser = new LogsCustomPipelineProcessorUserAgentParserOutputReference(this, "user_agent_parser");
   public get userAgentParser() {
     return this._userAgentParser;
   }
@@ -14060,7 +7048,7 @@ export class LogsCustomPipelineProcessorPipelineProcessorOutputReference extends
     this._userAgentParser.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get userAgentParserInput() {
+  public get userAgentParserInput(): LogsCustomPipelineProcessorPipelineProcessorUserAgentParser | undefined {
     return this._userAgentParser.internalValue;
   }
 }
@@ -14086,31 +7074,31 @@ export class LogsCustomPipelineProcessorPipelineProcessorList extends cdktn.Comp
 }
 export interface LogsCustomPipelineProcessorPipeline {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#description LogsCustomPipeline#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#description LogsCustomPipeline#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#tags LogsCustomPipeline#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#tags LogsCustomPipeline#tags}
   */
   readonly tags?: string[];
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorPipelineFilter[] | cdktn.IResolvable;
   /**
   * processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#processor LogsCustomPipeline#processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#processor LogsCustomPipeline#processor}
   */
   readonly processor?: LogsCustomPipelineProcessorPipelineProcessor[] | cdktn.IResolvable;
 }
@@ -14125,7 +7113,7 @@ export function logsCustomPipelineProcessorPipelineToTerraform(struct?: LogsCust
     is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
     name: cdktn.stringToTerraform(struct!.name),
     tags: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.tags),
-    filter: cdktn.listMapper(logsCustomPipelineProcessorPipelineFilterToTerraform, true)(struct!.filter),
+    filter: cdktn.listMapper(logsCustomPipelineFilterToTerraform, true)(struct!.filter),
     processor: cdktn.listMapper(logsCustomPipelineProcessorPipelineProcessorToTerraform, true)(struct!.processor),
   }
 }
@@ -14162,10 +7150,10 @@ export function logsCustomPipelineProcessorPipelineToHclTerraform(struct?: LogsC
       storageClassType: "stringList",
     },
     filter: {
-      value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineFilterToHclTerraform, true)(struct!.filter),
+      value: cdktn.listMapperHcl(logsCustomPipelineFilterToHclTerraform, true)(struct!.filter),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorPipelineFilterList",
+      storageClassType: "LogsCustomPipelineFilterList",
     },
     processor: {
       value: cdktn.listMapperHcl(logsCustomPipelineProcessorPipelineProcessorToHclTerraform, true)(struct!.processor),
@@ -14303,7 +7291,7 @@ export class LogsCustomPipelineProcessorPipelineOutputReference extends cdktn.Co
   }
 
   // filter - computed: false, optional: false, required: true
-  private _filter = new LogsCustomPipelineProcessorPipelineFilterList(this, "filter", false);
+  private _filter = new LogsCustomPipelineFilterList(this, "filter", false);
   public get filter() {
     return this._filter;
   }
@@ -14311,7 +7299,7 @@ export class LogsCustomPipelineProcessorPipelineOutputReference extends cdktn.Co
     this._filter.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterInput() {
+  public get filterInput(): LogsCustomPipelineProcessorPipelineFilter[] | cdktn.IResolvable | undefined {
     return this._filter.internalValue;
   }
 
@@ -14335,31 +7323,31 @@ export interface LogsCustomPipelineProcessorReferenceTableLookupProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the Reference Table for the source attribute and their associated target attribute values.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#lookup_enrichment_table LogsCustomPipeline#lookup_enrichment_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#lookup_enrichment_table LogsCustomPipeline#lookup_enrichment_table}
   */
   readonly lookupEnrichmentTable: string;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Name of the source attribute used to do the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#source LogsCustomPipeline#source}
   */
   readonly source: string;
   /**
   * Name of the attribute that contains the result of the lookup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -14552,90 +7540,23 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategory
   /**
   * Filter criteria of the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#query LogsCustomPipeline#query}
   */
   readonly query: string;
 }
 
-export function logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference | LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query: cdktn.stringToTerraform(struct!.query),
-  }
+export function logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToHclTerraform(struct?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference | LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query: {
-      value: cdktn.stringToHclTerraform(struct!.query),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._query !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.query = this._query;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._query = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._query = value.query;
-    }
-  }
-
-  // query - computed: false, optional: false, required: true
-  private _query?: string; 
-  public get query() {
-    return this.getStringAttribute('query');
-  }
-  public set query(value: string) {
-    this._query = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryInput() {
-    return this._query;
-  }
+export function logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToHclTerraform(struct?: LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference | LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter): any {
+  return logsCustomPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories {
   /**
   * ID to inject into the category.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -14644,13 +7565,13 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategory
   /**
   * Value to assign to target schema field.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#filter LogsCustomPipeline#filter}
   */
   readonly filter: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter;
 }
@@ -14663,7 +7584,7 @@ export function logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryM
   return {
     id: cdktn.numberToTerraform(struct!.id),
     name: cdktn.stringToTerraform(struct!.name),
-    filter: logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToTerraform(struct!.filter),
+    filter: logsCustomPipelineProcessorCategoryProcessorCategoryFilterToTerraform(struct!.filter),
   }
 }
 
@@ -14687,10 +7608,10 @@ export function logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryM
       storageClassType: "string",
     },
     filter: {
-      value: logsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterToHclTerraform(struct!.filter),
+      value: logsCustomPipelineProcessorCategoryProcessorCategoryFilterToHclTerraform(struct!.filter),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterList",
+      storageClassType: "LogsCustomPipelineProcessorCategoryProcessorCategoryFilterList",
     },
   };
 
@@ -14781,7 +7702,7 @@ export class LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapp
   }
 
   // filter - computed: false, optional: false, required: true
-  private _filter = new LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilterOutputReference(this, "filter");
+  private _filter = new LogsCustomPipelineProcessorCategoryProcessorCategoryFilterOutputReference(this, "filter");
   public get filter() {
     return this._filter;
   }
@@ -14789,7 +7710,7 @@ export class LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapp
     this._filter.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterInput() {
+  public get filterInput(): LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategoriesFilter | undefined {
     return this._filter.internalValue;
   }
 }
@@ -14817,13 +7738,13 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategory
   /**
   * Fallback sources used to populate value of field.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources?: { [key: string]: string };
   /**
   * Values that define when the fallback is used.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#values LogsCustomPipeline#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#values LogsCustomPipeline#values}
   */
   readonly values?: { [key: string]: string };
 }
@@ -14938,7 +7859,7 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategory
   /**
   * ID of the field to map log attributes to
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#id LogsCustomPipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -14947,7 +7868,7 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategory
   /**
   * Name of the field to map log attributes to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
 }
@@ -15062,25 +7983,25 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategory
   /**
   * Name of the logs schema category mapper.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * categories block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#categories LogsCustomPipeline#categories}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#categories LogsCustomPipeline#categories}
   */
   readonly categories: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperCategories[] | cdktn.IResolvable;
   /**
   * fallback block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#fallback LogsCustomPipeline#fallback}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#fallback LogsCustomPipeline#fallback}
   */
   readonly fallback?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperFallback;
   /**
   * targets block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#targets LogsCustomPipeline#targets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#targets LogsCustomPipeline#targets}
   */
   readonly targets: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapperTargets;
 }
@@ -15276,37 +8197,37 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappersSchemaRemapper
   /**
   * Name of the logs schema remapper.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name: string;
   /**
   * Override or not the target element if already set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#override_on_conflict LogsCustomPipeline#override_on_conflict}
   */
   readonly overrideOnConflict?: boolean | cdktn.IResolvable;
   /**
   * Remove or preserve the remapped source element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#preserve_source LogsCustomPipeline#preserve_source}
   */
   readonly preserveSource?: boolean | cdktn.IResolvable;
   /**
   * Array of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Target field to map log source field to
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * If the `target_type` of the remapper is `attribute`, try to cast the value to a new specific type. If the cast is not possible, the original type is kept. `string`, `integer`, or `double` are the possible types. If the `target_type` is `tag`, this parameter may not be specified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target_format LogsCustomPipeline#target_format}
   */
   readonly targetFormat?: string;
 }
@@ -15560,13 +8481,13 @@ export interface LogsCustomPipelineProcessorSchemaProcessorMappers {
   /**
   * schema_category_mapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_category_mapper LogsCustomPipeline#schema_category_mapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_category_mapper LogsCustomPipeline#schema_category_mapper}
   */
   readonly schemaCategoryMapper?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaCategoryMapper[] | cdktn.IResolvable;
   /**
   * schema_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_remapper LogsCustomPipeline#schema_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_remapper LogsCustomPipeline#schema_remapper}
   */
   readonly schemaRemapper?: LogsCustomPipelineProcessorSchemaProcessorMappersSchemaRemapper[] | cdktn.IResolvable;
 }
@@ -15713,37 +8634,37 @@ export interface LogsCustomPipelineProcessorSchemaProcessorSchema {
   /**
   * Class name of the schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#class_name LogsCustomPipeline#class_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#class_name LogsCustomPipeline#class_name}
   */
   readonly className: string;
   /**
   * Class UID of the schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#class_uid LogsCustomPipeline#class_uid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#class_uid LogsCustomPipeline#class_uid}
   */
   readonly classUid: number;
   /**
   * Optional list of extensions to modify the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#extensions LogsCustomPipeline#extensions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#extensions LogsCustomPipeline#extensions}
   */
   readonly extensions?: string[];
   /**
   * Optional list of profiles to modify the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#profiles LogsCustomPipeline#profiles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#profiles LogsCustomPipeline#profiles}
   */
   readonly profiles?: string[];
   /**
   * Type of schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_type LogsCustomPipeline#schema_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_type LogsCustomPipeline#schema_type}
   */
   readonly schemaType: string;
   /**
   * Version of the schema to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#version LogsCustomPipeline#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#version LogsCustomPipeline#version}
   */
   readonly version: string;
 }
@@ -15962,25 +8883,25 @@ export interface LogsCustomPipelineProcessorSchemaProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * The name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * mappers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#mappers LogsCustomPipeline#mappers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#mappers LogsCustomPipeline#mappers}
   */
   readonly mappers: LogsCustomPipelineProcessorSchemaProcessorMappers[] | cdktn.IResolvable;
   /**
   * schema block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema LogsCustomPipeline#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema LogsCustomPipeline#schema}
   */
   readonly schema: LogsCustomPipelineProcessorSchemaProcessorSchema;
 }
@@ -16147,490 +9068,115 @@ export interface LogsCustomPipelineProcessorServiceRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorServiceRemapperToTerraform(struct?: LogsCustomPipelineProcessorServiceRemapperOutputReference | LogsCustomPipelineProcessorServiceRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorServiceRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorServiceRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorServiceRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorServiceRemapperOutputReference | LogsCustomPipelineProcessorServiceRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorServiceRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorServiceRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorServiceRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorServiceRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorServiceRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorSpanIdRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorSpanIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorSpanIdRemapperOutputReference | LogsCustomPipelineProcessorSpanIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorSpanIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorSpanIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorSpanIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorSpanIdRemapperOutputReference | LogsCustomPipelineProcessorSpanIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorSpanIdRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorSpanIdRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorSpanIdRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorSpanIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorSpanIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorStatusRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorStatusRemapperToTerraform(struct?: LogsCustomPipelineProcessorStatusRemapperOutputReference | LogsCustomPipelineProcessorStatusRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorStatusRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorStatusRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorStatusRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorStatusRemapperOutputReference | LogsCustomPipelineProcessorStatusRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorStatusRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorStatusRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorStatusRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorStatusRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorStatusRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorStringBuilderProcessor {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * If it replaces all missing attributes of template by an empty string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_replace_missing LogsCustomPipeline#is_replace_missing}
   */
   readonly isReplaceMissing?: boolean | cdktn.IResolvable;
   /**
   * The name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * The name of the attribute that contains the result of the template.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
   /**
   * The formula with one or more attributes and raw text.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#template LogsCustomPipeline#template}
   */
   readonly template: string;
 }
@@ -16826,184 +9372,59 @@ export interface LogsCustomPipelineProcessorTraceIdRemapper {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
 }
 
-export function logsCustomPipelineProcessorTraceIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorTraceIdRemapperOutputReference | LogsCustomPipelineProcessorTraceIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_enabled: cdktn.booleanToTerraform(struct!.isEnabled),
-    name: cdktn.stringToTerraform(struct!.name),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+export function logsCustomPipelineProcessorTraceIdRemapperToTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorTraceIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToTerraform(struct);
 }
 
-
-export function logsCustomPipelineProcessorTraceIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorTraceIdRemapperOutputReference | LogsCustomPipelineProcessorTraceIdRemapper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.isEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LogsCustomPipelineProcessorTraceIdRemapperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LogsCustomPipelineProcessorTraceIdRemapper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEnabled = this._isEnabled;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LogsCustomPipelineProcessorTraceIdRemapper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._isEnabled = undefined;
-      this._name = undefined;
-      this._sources = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._isEnabled = value.isEnabled;
-      this._name = value.name;
-      this._sources = value.sources;
-    }
-  }
-
-  // is_enabled - computed: false, optional: true, required: false
-  private _isEnabled?: boolean | cdktn.IResolvable; 
-  public get isEnabled() {
-    return this.getBooleanAttribute('is_enabled');
-  }
-  public set isEnabled(value: boolean | cdktn.IResolvable) {
-    this._isEnabled = value;
-  }
-  public resetIsEnabled() {
-    this._isEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEnabledInput() {
-    return this._isEnabled;
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sources - computed: false, optional: false, required: true
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+export function logsCustomPipelineProcessorTraceIdRemapperToHclTerraform(struct?: LogsCustomPipelineProcessorDateRemapperOutputReference | LogsCustomPipelineProcessorTraceIdRemapper): any {
+  return logsCustomPipelineProcessorDateRemapperToHclTerraform(struct);
 }
 export interface LogsCustomPipelineProcessorUrlParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * Normalize the ending slashes or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#normalize_ending_slashes LogsCustomPipeline#normalize_ending_slashes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#normalize_ending_slashes LogsCustomPipeline#normalize_ending_slashes}
   */
   readonly normalizeEndingSlashes?: boolean | cdktn.IResolvable;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Name of the parent attribute that contains all the extracted details from the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -17199,31 +9620,31 @@ export interface LogsCustomPipelineProcessorUserAgentParser {
   /**
   * If the processor is enabled or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_enabled LogsCustomPipeline#is_enabled}
   */
   readonly isEnabled?: boolean | cdktn.IResolvable;
   /**
   * If the source attribute is URL encoded or not.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#is_encoded LogsCustomPipeline#is_encoded}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#is_encoded LogsCustomPipeline#is_encoded}
   */
   readonly isEncoded?: boolean | cdktn.IResolvable;
   /**
   * Name of the processor
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#name LogsCustomPipeline#name}
   */
   readonly name?: string;
   /**
   * List of source attributes.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#sources LogsCustomPipeline#sources}
   */
   readonly sources: string[];
   /**
   * Name of the parent attribute that contains all the extracted details from the sources.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#target LogsCustomPipeline#target}
   */
   readonly target: string;
 }
@@ -17419,133 +9840,133 @@ export interface LogsCustomPipelineProcessor {
   /**
   * arithmetic_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#arithmetic_processor LogsCustomPipeline#arithmetic_processor}
   */
   readonly arithmeticProcessor?: LogsCustomPipelineProcessorArithmeticProcessor;
   /**
   * array_map_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#array_map_processor LogsCustomPipeline#array_map_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#array_map_processor LogsCustomPipeline#array_map_processor}
   */
   readonly arrayMapProcessor?: LogsCustomPipelineProcessorArrayMapProcessor;
   /**
   * array_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#array_processor LogsCustomPipeline#array_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#array_processor LogsCustomPipeline#array_processor}
   */
   readonly arrayProcessor?: LogsCustomPipelineProcessorArrayProcessor;
   /**
   * attribute_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#attribute_remapper LogsCustomPipeline#attribute_remapper}
   */
   readonly attributeRemapper?: LogsCustomPipelineProcessorAttributeRemapper;
   /**
   * category_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#category_processor LogsCustomPipeline#category_processor}
   */
   readonly categoryProcessor?: LogsCustomPipelineProcessorCategoryProcessor;
   /**
   * date_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#date_remapper LogsCustomPipeline#date_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#date_remapper LogsCustomPipeline#date_remapper}
   */
   readonly dateRemapper?: LogsCustomPipelineProcessorDateRemapper;
   /**
   * decoder_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#decoder_processor LogsCustomPipeline#decoder_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#decoder_processor LogsCustomPipeline#decoder_processor}
   */
   readonly decoderProcessor?: LogsCustomPipelineProcessorDecoderProcessor;
   /**
   * exclude_attribute_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#exclude_attribute_processor LogsCustomPipeline#exclude_attribute_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#exclude_attribute_processor LogsCustomPipeline#exclude_attribute_processor}
   */
   readonly excludeAttributeProcessor?: LogsCustomPipelineProcessorExcludeAttributeProcessor;
   /**
   * geo_ip_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#geo_ip_parser LogsCustomPipeline#geo_ip_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#geo_ip_parser LogsCustomPipeline#geo_ip_parser}
   */
   readonly geoIpParser?: LogsCustomPipelineProcessorGeoIpParser;
   /**
   * grok_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#grok_parser LogsCustomPipeline#grok_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#grok_parser LogsCustomPipeline#grok_parser}
   */
   readonly grokParser?: LogsCustomPipelineProcessorGrokParser;
   /**
   * lookup_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#lookup_processor LogsCustomPipeline#lookup_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#lookup_processor LogsCustomPipeline#lookup_processor}
   */
   readonly lookupProcessor?: LogsCustomPipelineProcessorLookupProcessor;
   /**
   * message_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#message_remapper LogsCustomPipeline#message_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#message_remapper LogsCustomPipeline#message_remapper}
   */
   readonly messageRemapper?: LogsCustomPipelineProcessorMessageRemapper;
   /**
   * pipeline block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#pipeline LogsCustomPipeline#pipeline}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#pipeline LogsCustomPipeline#pipeline}
   */
   readonly pipeline?: LogsCustomPipelineProcessorPipeline;
   /**
   * reference_table_lookup_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#reference_table_lookup_processor LogsCustomPipeline#reference_table_lookup_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#reference_table_lookup_processor LogsCustomPipeline#reference_table_lookup_processor}
   */
   readonly referenceTableLookupProcessor?: LogsCustomPipelineProcessorReferenceTableLookupProcessor;
   /**
   * schema_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#schema_processor LogsCustomPipeline#schema_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#schema_processor LogsCustomPipeline#schema_processor}
   */
   readonly schemaProcessor?: LogsCustomPipelineProcessorSchemaProcessor;
   /**
   * service_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#service_remapper LogsCustomPipeline#service_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#service_remapper LogsCustomPipeline#service_remapper}
   */
   readonly serviceRemapper?: LogsCustomPipelineProcessorServiceRemapper;
   /**
   * span_id_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#span_id_remapper LogsCustomPipeline#span_id_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#span_id_remapper LogsCustomPipeline#span_id_remapper}
   */
   readonly spanIdRemapper?: LogsCustomPipelineProcessorSpanIdRemapper;
   /**
   * status_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#status_remapper LogsCustomPipeline#status_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#status_remapper LogsCustomPipeline#status_remapper}
   */
   readonly statusRemapper?: LogsCustomPipelineProcessorStatusRemapper;
   /**
   * string_builder_processor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#string_builder_processor LogsCustomPipeline#string_builder_processor}
   */
   readonly stringBuilderProcessor?: LogsCustomPipelineProcessorStringBuilderProcessor;
   /**
   * trace_id_remapper block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#trace_id_remapper LogsCustomPipeline#trace_id_remapper}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#trace_id_remapper LogsCustomPipeline#trace_id_remapper}
   */
   readonly traceIdRemapper?: LogsCustomPipelineProcessorTraceIdRemapper;
   /**
   * url_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#url_parser LogsCustomPipeline#url_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#url_parser LogsCustomPipeline#url_parser}
   */
   readonly urlParser?: LogsCustomPipelineProcessorUrlParser;
   /**
   * user_agent_parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#user_agent_parser LogsCustomPipeline#user_agent_parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#user_agent_parser LogsCustomPipeline#user_agent_parser}
   */
   readonly userAgentParser?: LogsCustomPipelineProcessorUserAgentParser;
 }
@@ -17567,15 +9988,15 @@ export function logsCustomPipelineProcessorToTerraform(struct?: LogsCustomPipeli
     geo_ip_parser: logsCustomPipelineProcessorGeoIpParserToTerraform(struct!.geoIpParser),
     grok_parser: logsCustomPipelineProcessorGrokParserToTerraform(struct!.grokParser),
     lookup_processor: logsCustomPipelineProcessorLookupProcessorToTerraform(struct!.lookupProcessor),
-    message_remapper: logsCustomPipelineProcessorMessageRemapperToTerraform(struct!.messageRemapper),
+    message_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.messageRemapper),
     pipeline: logsCustomPipelineProcessorPipelineToTerraform(struct!.pipeline),
     reference_table_lookup_processor: logsCustomPipelineProcessorReferenceTableLookupProcessorToTerraform(struct!.referenceTableLookupProcessor),
     schema_processor: logsCustomPipelineProcessorSchemaProcessorToTerraform(struct!.schemaProcessor),
-    service_remapper: logsCustomPipelineProcessorServiceRemapperToTerraform(struct!.serviceRemapper),
-    span_id_remapper: logsCustomPipelineProcessorSpanIdRemapperToTerraform(struct!.spanIdRemapper),
-    status_remapper: logsCustomPipelineProcessorStatusRemapperToTerraform(struct!.statusRemapper),
+    service_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.serviceRemapper),
+    span_id_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.spanIdRemapper),
+    status_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.statusRemapper),
     string_builder_processor: logsCustomPipelineProcessorStringBuilderProcessorToTerraform(struct!.stringBuilderProcessor),
-    trace_id_remapper: logsCustomPipelineProcessorTraceIdRemapperToTerraform(struct!.traceIdRemapper),
+    trace_id_remapper: logsCustomPipelineProcessorDateRemapperToTerraform(struct!.traceIdRemapper),
     url_parser: logsCustomPipelineProcessorUrlParserToTerraform(struct!.urlParser),
     user_agent_parser: logsCustomPipelineProcessorUserAgentParserToTerraform(struct!.userAgentParser),
   }
@@ -17655,10 +10076,10 @@ export function logsCustomPipelineProcessorToHclTerraform(struct?: LogsCustomPip
       storageClassType: "LogsCustomPipelineProcessorLookupProcessorList",
     },
     message_remapper: {
-      value: logsCustomPipelineProcessorMessageRemapperToHclTerraform(struct!.messageRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.messageRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorMessageRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     pipeline: {
       value: logsCustomPipelineProcessorPipelineToHclTerraform(struct!.pipeline),
@@ -17679,22 +10100,22 @@ export function logsCustomPipelineProcessorToHclTerraform(struct?: LogsCustomPip
       storageClassType: "LogsCustomPipelineProcessorSchemaProcessorList",
     },
     service_remapper: {
-      value: logsCustomPipelineProcessorServiceRemapperToHclTerraform(struct!.serviceRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.serviceRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorServiceRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     span_id_remapper: {
-      value: logsCustomPipelineProcessorSpanIdRemapperToHclTerraform(struct!.spanIdRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.spanIdRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorSpanIdRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     status_remapper: {
-      value: logsCustomPipelineProcessorStatusRemapperToHclTerraform(struct!.statusRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.statusRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorStatusRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     string_builder_processor: {
       value: logsCustomPipelineProcessorStringBuilderProcessorToHclTerraform(struct!.stringBuilderProcessor),
@@ -17703,10 +10124,10 @@ export function logsCustomPipelineProcessorToHclTerraform(struct?: LogsCustomPip
       storageClassType: "LogsCustomPipelineProcessorStringBuilderProcessorList",
     },
     trace_id_remapper: {
-      value: logsCustomPipelineProcessorTraceIdRemapperToHclTerraform(struct!.traceIdRemapper),
+      value: logsCustomPipelineProcessorDateRemapperToHclTerraform(struct!.traceIdRemapper),
       isBlock: true,
       type: "list",
-      storageClassType: "LogsCustomPipelineProcessorTraceIdRemapperList",
+      storageClassType: "LogsCustomPipelineProcessorDateRemapperList",
     },
     url_parser: {
       value: logsCustomPipelineProcessorUrlParserToHclTerraform(struct!.urlParser),
@@ -18073,7 +10494,7 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
   }
 
   // message_remapper - computed: false, optional: true, required: false
-  private _messageRemapper = new LogsCustomPipelineProcessorMessageRemapperOutputReference(this, "message_remapper");
+  private _messageRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "message_remapper");
   public get messageRemapper() {
     return this._messageRemapper;
   }
@@ -18084,7 +10505,7 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
     this._messageRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get messageRemapperInput() {
+  public get messageRemapperInput(): LogsCustomPipelineProcessorMessageRemapper | undefined {
     return this._messageRemapper.internalValue;
   }
 
@@ -18137,7 +10558,7 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
   }
 
   // service_remapper - computed: false, optional: true, required: false
-  private _serviceRemapper = new LogsCustomPipelineProcessorServiceRemapperOutputReference(this, "service_remapper");
+  private _serviceRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "service_remapper");
   public get serviceRemapper() {
     return this._serviceRemapper;
   }
@@ -18148,12 +10569,12 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
     this._serviceRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceRemapperInput() {
+  public get serviceRemapperInput(): LogsCustomPipelineProcessorServiceRemapper | undefined {
     return this._serviceRemapper.internalValue;
   }
 
   // span_id_remapper - computed: false, optional: true, required: false
-  private _spanIdRemapper = new LogsCustomPipelineProcessorSpanIdRemapperOutputReference(this, "span_id_remapper");
+  private _spanIdRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "span_id_remapper");
   public get spanIdRemapper() {
     return this._spanIdRemapper;
   }
@@ -18164,12 +10585,12 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
     this._spanIdRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get spanIdRemapperInput() {
+  public get spanIdRemapperInput(): LogsCustomPipelineProcessorSpanIdRemapper | undefined {
     return this._spanIdRemapper.internalValue;
   }
 
   // status_remapper - computed: false, optional: true, required: false
-  private _statusRemapper = new LogsCustomPipelineProcessorStatusRemapperOutputReference(this, "status_remapper");
+  private _statusRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "status_remapper");
   public get statusRemapper() {
     return this._statusRemapper;
   }
@@ -18180,7 +10601,7 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
     this._statusRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get statusRemapperInput() {
+  public get statusRemapperInput(): LogsCustomPipelineProcessorStatusRemapper | undefined {
     return this._statusRemapper.internalValue;
   }
 
@@ -18201,7 +10622,7 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
   }
 
   // trace_id_remapper - computed: false, optional: true, required: false
-  private _traceIdRemapper = new LogsCustomPipelineProcessorTraceIdRemapperOutputReference(this, "trace_id_remapper");
+  private _traceIdRemapper = new LogsCustomPipelineProcessorDateRemapperOutputReference(this, "trace_id_remapper");
   public get traceIdRemapper() {
     return this._traceIdRemapper;
   }
@@ -18212,7 +10633,7 @@ export class LogsCustomPipelineProcessorOutputReference extends cdktn.ComplexObj
     this._traceIdRemapper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get traceIdRemapperInput() {
+  public get traceIdRemapperInput(): LogsCustomPipelineProcessorTraceIdRemapper | undefined {
     return this._traceIdRemapper.internalValue;
   }
 
@@ -18270,7 +10691,7 @@ export class LogsCustomPipelineProcessorList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline datadog_logs_custom_pipeline}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline datadog_logs_custom_pipeline}
 */
 export class LogsCustomPipeline extends cdktn.TerraformResource {
 
@@ -18286,7 +10707,7 @@ export class LogsCustomPipeline extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a LogsCustomPipeline resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the LogsCustomPipeline to import
-  * @param importFromId The id of the existing LogsCustomPipeline that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing LogsCustomPipeline that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the LogsCustomPipeline to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -18298,7 +10719,7 @@ export class LogsCustomPipeline extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_custom_pipeline datadog_logs_custom_pipeline} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_custom_pipeline datadog_logs_custom_pipeline} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -18309,7 +10730,7 @@ export class LogsCustomPipeline extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_logs_custom_pipeline',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

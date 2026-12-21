@@ -16,6 +16,7 @@ dist
 /.idea/
 tsconfig.tsbuildinfo
 !.jsii
+/struct-registry.txt
 .gen
 .terraform
 cdktf.json

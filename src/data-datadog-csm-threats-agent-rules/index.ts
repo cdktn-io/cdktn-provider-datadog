@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/csm_threats_agent_rules
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/csm_threats_agent_rules
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogCsmThreatsAgentRulesConfig extends cdktn.TerraformMe
   /**
   * Listing only the rules in the policy with this field as the ID
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/csm_threats_agent_rules#policy_id DataDatadogCsmThreatsAgentRules#policy_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/csm_threats_agent_rules#policy_id DataDatadogCsmThreatsAgentRules#policy_id}
   */
   readonly policyId?: string;
 }
@@ -71,6 +71,139 @@ export class DataDatadogCsmThreatsAgentRulesAgentRulesActionsHashOutputReference
   // field - computed: true, optional: false, required: false
   public get field() {
     return this.getStringAttribute('field');
+  }
+}
+export interface DataDatadogCsmThreatsAgentRulesAgentRulesActionsKill {
+}
+
+export function dataDatadogCsmThreatsAgentRulesAgentRulesActionsKillToTerraform(struct?: DataDatadogCsmThreatsAgentRulesAgentRulesActionsKill): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatadogCsmThreatsAgentRulesAgentRulesActionsKillToHclTerraform(struct?: DataDatadogCsmThreatsAgentRulesAgentRulesActionsKill): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatadogCsmThreatsAgentRulesAgentRulesActionsKillOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatadogCsmThreatsAgentRulesAgentRulesActionsKill | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatadogCsmThreatsAgentRulesAgentRulesActionsKill | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // disable_container_disarmer - computed: true, optional: false, required: false
+  public get disableContainerDisarmer() {
+    return this.getBooleanAttribute('disable_container_disarmer');
+  }
+
+  // disable_executable_disarmer - computed: true, optional: false, required: false
+  public get disableExecutableDisarmer() {
+    return this.getBooleanAttribute('disable_executable_disarmer');
+  }
+
+  // scope - computed: true, optional: false, required: false
+  public get scope() {
+    return this.getStringAttribute('scope');
+  }
+
+  // signal - computed: true, optional: false, required: false
+  public get signal() {
+    return this.getStringAttribute('signal');
+  }
+}
+export interface DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilter {
+}
+
+export function dataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterToTerraform(struct?: DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilter): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterToHclTerraform(struct?: DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilter): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilter | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilter | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // filter - computed: true, optional: false, required: false
+  public get filter() {
+    return this.getStringAttribute('filter');
+  }
+
+  // policy - computed: true, optional: false, required: false
+  public get policy() {
+    return this.getStringAttribute('policy');
+  }
+
+  // scope - computed: true, optional: false, required: false
+  public get scope() {
+    return this.getStringAttribute('scope');
   }
 }
 export interface DataDatadogCsmThreatsAgentRulesAgentRulesActionsSet {
@@ -229,6 +362,18 @@ export class DataDatadogCsmThreatsAgentRulesAgentRulesActionsOutputReference ext
     return this._hash;
   }
 
+  // kill - computed: true, optional: false, required: false
+  private _kill = new DataDatadogCsmThreatsAgentRulesAgentRulesActionsKillOutputReference(this, "kill");
+  public get kill() {
+    return this._kill;
+  }
+
+  // network_filter - computed: true, optional: false, required: false
+  private _networkFilter = new DataDatadogCsmThreatsAgentRulesAgentRulesActionsNetworkFilterOutputReference(this, "network_filter");
+  public get networkFilter() {
+    return this._networkFilter;
+  }
+
   // set - computed: true, optional: false, required: false
   private _set = new DataDatadogCsmThreatsAgentRulesAgentRulesActionsSetOutputReference(this, "set");
   public get set() {
@@ -362,7 +507,7 @@ export class DataDatadogCsmThreatsAgentRulesAgentRulesList extends cdktn.Complex
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/csm_threats_agent_rules datadog_csm_threats_agent_rules}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/csm_threats_agent_rules datadog_csm_threats_agent_rules}
 */
 export class DataDatadogCsmThreatsAgentRules extends cdktn.TerraformDataSource {
 
@@ -378,7 +523,7 @@ export class DataDatadogCsmThreatsAgentRules extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogCsmThreatsAgentRules resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogCsmThreatsAgentRules to import
-  * @param importFromId The id of the existing DataDatadogCsmThreatsAgentRules that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/csm_threats_agent_rules#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogCsmThreatsAgentRules that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/csm_threats_agent_rules#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogCsmThreatsAgentRules to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -390,7 +535,7 @@ export class DataDatadogCsmThreatsAgentRules extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/csm_threats_agent_rules datadog_csm_threats_agent_rules} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/csm_threats_agent_rules datadog_csm_threats_agent_rules} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -401,7 +546,7 @@ export class DataDatadogCsmThreatsAgentRules extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_csm_threats_agent_rules',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/synthetics_test
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_test
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,7 +13,7 @@ import * as cdktn from 'cdktn';
 
 export interface DataDatadogSyntheticsTestConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/synthetics_test#id DataDatadogSyntheticsTest#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_test#id DataDatadogSyntheticsTest#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -22,7 +22,7 @@ export interface DataDatadogSyntheticsTestConfig extends cdktn.TerraformMetaArgu
   /**
   * The synthetic test id or URL to search for
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/synthetics_test#test_id DataDatadogSyntheticsTest#test_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_test#test_id DataDatadogSyntheticsTest#test_id}
   */
   readonly testId: string;
 }
@@ -110,76 +110,11 @@ export interface DataDatadogSyntheticsTestMobileOptionsListCi {
 }
 
 export function dataDatadogSyntheticsTestMobileOptionsListCiToTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListCi): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogSyntheticsTestOptionsListCiToTerraform(struct);
 }
-
 
 export function dataDatadogSyntheticsTestMobileOptionsListCiToHclTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListCi): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListCiOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogSyntheticsTestMobileOptionsListCi | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogSyntheticsTestMobileOptionsListCi | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // execution_rule - computed: true, optional: false, required: false
-  public get executionRule() {
-    return this.getStringAttribute('execution_rule');
-  }
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListCiList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogSyntheticsTestMobileOptionsListCiOutputReference {
-    return new DataDatadogSyntheticsTestMobileOptionsListCiOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogSyntheticsTestOptionsListCiToHclTerraform(struct);
 }
 export interface DataDatadogSyntheticsTestMobileOptionsListMobileApplication {
 }
@@ -270,337 +205,41 @@ export interface DataDatadogSyntheticsTestMobileOptionsListMonitorOptions {
 }
 
 export function dataDatadogSyntheticsTestMobileOptionsListMonitorOptionsToTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListMonitorOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogSyntheticsTestOptionsListMonitorOptionsToTerraform(struct);
 }
-
 
 export function dataDatadogSyntheticsTestMobileOptionsListMonitorOptionsToHclTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListMonitorOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogSyntheticsTestMobileOptionsListMonitorOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogSyntheticsTestMobileOptionsListMonitorOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // escalation_message - computed: true, optional: false, required: false
-  public get escalationMessage() {
-    return this.getStringAttribute('escalation_message');
-  }
-
-  // notification_preset_name - computed: true, optional: false, required: false
-  public get notificationPresetName() {
-    return this.getStringAttribute('notification_preset_name');
-  }
-
-  // renotify_interval - computed: true, optional: false, required: false
-  public get renotifyInterval() {
-    return this.getNumberAttribute('renotify_interval');
-  }
-
-  // renotify_occurrences - computed: true, optional: false, required: false
-  public get renotifyOccurrences() {
-    return this.getNumberAttribute('renotify_occurrences');
-  }
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsOutputReference {
-    return new DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogSyntheticsTestOptionsListMonitorOptionsToHclTerraform(struct);
 }
 export interface DataDatadogSyntheticsTestMobileOptionsListRetry {
 }
 
 export function dataDatadogSyntheticsTestMobileOptionsListRetryToTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListRetry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogSyntheticsTestOptionsListRetryToTerraform(struct);
 }
-
 
 export function dataDatadogSyntheticsTestMobileOptionsListRetryToHclTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListRetry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListRetryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogSyntheticsTestMobileOptionsListRetry | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogSyntheticsTestMobileOptionsListRetry | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // count - computed: true, optional: false, required: false
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-
-  // interval - computed: true, optional: false, required: false
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListRetryList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogSyntheticsTestMobileOptionsListRetryOutputReference {
-    return new DataDatadogSyntheticsTestMobileOptionsListRetryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogSyntheticsTestOptionsListRetryToHclTerraform(struct);
 }
 export interface DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframes {
 }
 
 export function dataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesToTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogSyntheticsTestOptionsListSchedulingTimeframesToTerraform(struct);
 }
-
 
 export function dataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesToHclTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // day - computed: true, optional: false, required: false
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-
-  // from - computed: true, optional: false, required: false
-  public get from() {
-    return this.getStringAttribute('from');
-  }
-
-  // to - computed: true, optional: false, required: false
-  public get to() {
-    return this.getStringAttribute('to');
-  }
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesOutputReference {
-    return new DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogSyntheticsTestOptionsListSchedulingTimeframesToHclTerraform(struct);
 }
 export interface DataDatadogSyntheticsTestMobileOptionsListScheduling {
 }
 
 export function dataDatadogSyntheticsTestMobileOptionsListSchedulingToTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListScheduling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogSyntheticsTestOptionsListSchedulingToTerraform(struct);
 }
-
 
 export function dataDatadogSyntheticsTestMobileOptionsListSchedulingToHclTerraform(struct?: DataDatadogSyntheticsTestMobileOptionsListScheduling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListSchedulingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogSyntheticsTestMobileOptionsListScheduling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogSyntheticsTestMobileOptionsListScheduling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // timeframes - computed: true, optional: false, required: false
-  private _timeframes = new DataDatadogSyntheticsTestMobileOptionsListSchedulingTimeframesList(this, "timeframes", false);
-  public get timeframes() {
-    return this._timeframes;
-  }
-
-  // timezone - computed: true, optional: false, required: false
-  public get timezone() {
-    return this.getStringAttribute('timezone');
-  }
-}
-
-export class DataDatadogSyntheticsTestMobileOptionsListSchedulingList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogSyntheticsTestMobileOptionsListSchedulingOutputReference {
-    return new DataDatadogSyntheticsTestMobileOptionsListSchedulingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogSyntheticsTestOptionsListSchedulingToHclTerraform(struct);
 }
 export interface DataDatadogSyntheticsTestMobileOptionsListStruct {
 }
@@ -665,7 +304,7 @@ export class DataDatadogSyntheticsTestMobileOptionsListStructOutputReference ext
   }
 
   // ci - computed: true, optional: false, required: false
-  private _ci = new DataDatadogSyntheticsTestMobileOptionsListCiList(this, "ci", false);
+  private _ci = new DataDatadogSyntheticsTestOptionsListCiList(this, "ci", false);
   public get ci() {
     return this._ci;
   }
@@ -702,7 +341,7 @@ export class DataDatadogSyntheticsTestMobileOptionsListStructOutputReference ext
   }
 
   // monitor_options - computed: true, optional: false, required: false
-  private _monitorOptions = new DataDatadogSyntheticsTestMobileOptionsListMonitorOptionsList(this, "monitor_options", false);
+  private _monitorOptions = new DataDatadogSyntheticsTestOptionsListMonitorOptionsList(this, "monitor_options", false);
   public get monitorOptions() {
     return this._monitorOptions;
   }
@@ -723,13 +362,13 @@ export class DataDatadogSyntheticsTestMobileOptionsListStructOutputReference ext
   }
 
   // retry - computed: true, optional: false, required: false
-  private _retry = new DataDatadogSyntheticsTestMobileOptionsListRetryList(this, "retry", false);
+  private _retry = new DataDatadogSyntheticsTestOptionsListRetryList(this, "retry", false);
   public get retry() {
     return this._retry;
   }
 
   // scheduling - computed: true, optional: false, required: false
-  private _scheduling = new DataDatadogSyntheticsTestMobileOptionsListSchedulingList(this, "scheduling", false);
+  private _scheduling = new DataDatadogSyntheticsTestOptionsListSchedulingList(this, "scheduling", false);
   public get scheduling() {
     return this._scheduling;
   }
@@ -1461,7 +1100,7 @@ export class DataDatadogSyntheticsTestOptionsListStructList extends cdktn.Comple
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/synthetics_test datadog_synthetics_test}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_test datadog_synthetics_test}
 */
 export class DataDatadogSyntheticsTest extends cdktn.TerraformDataSource {
 
@@ -1477,7 +1116,7 @@ export class DataDatadogSyntheticsTest extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogSyntheticsTest resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogSyntheticsTest to import
-  * @param importFromId The id of the existing DataDatadogSyntheticsTest that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/synthetics_test#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogSyntheticsTest that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_test#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogSyntheticsTest to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1489,7 +1128,7 @@ export class DataDatadogSyntheticsTest extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/synthetics_test datadog_synthetics_test} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/synthetics_test datadog_synthetics_test} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1500,7 +1139,7 @@ export class DataDatadogSyntheticsTest extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_synthetics_test',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

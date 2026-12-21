@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/child_organization
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/child_organization
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,7 +13,7 @@ import * as cdktn from 'cdktn';
 
 export interface ChildOrganizationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/child_organization#id ChildOrganization#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/child_organization#id ChildOrganization#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -22,7 +22,7 @@ export interface ChildOrganizationConfig extends cdktn.TerraformMetaArguments {
   /**
   * Name for Child Organization after creation.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/child_organization#name ChildOrganization#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/child_organization#name ChildOrganization#name}
   */
   readonly name: string;
 }
@@ -350,151 +350,21 @@ export interface ChildOrganizationSettingsSamlIdpInitiatedLogin {
 }
 
 export function childOrganizationSettingsSamlIdpInitiatedLoginToTerraform(struct?: ChildOrganizationSettingsSamlIdpInitiatedLogin): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return childOrganizationSettingsSamlToTerraform(struct);
 }
-
 
 export function childOrganizationSettingsSamlIdpInitiatedLoginToHclTerraform(struct?: ChildOrganizationSettingsSamlIdpInitiatedLogin): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ChildOrganizationSettingsSamlIdpInitiatedLoginOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ChildOrganizationSettingsSamlIdpInitiatedLogin | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChildOrganizationSettingsSamlIdpInitiatedLogin | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-}
-
-export class ChildOrganizationSettingsSamlIdpInitiatedLoginList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ChildOrganizationSettingsSamlIdpInitiatedLoginOutputReference {
-    return new ChildOrganizationSettingsSamlIdpInitiatedLoginOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return childOrganizationSettingsSamlToHclTerraform(struct);
 }
 export interface ChildOrganizationSettingsSamlStrictMode {
 }
 
 export function childOrganizationSettingsSamlStrictModeToTerraform(struct?: ChildOrganizationSettingsSamlStrictMode): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return childOrganizationSettingsSamlToTerraform(struct);
 }
-
 
 export function childOrganizationSettingsSamlStrictModeToHclTerraform(struct?: ChildOrganizationSettingsSamlStrictMode): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ChildOrganizationSettingsSamlStrictModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ChildOrganizationSettingsSamlStrictMode | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ChildOrganizationSettingsSamlStrictMode | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-}
-
-export class ChildOrganizationSettingsSamlStrictModeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ChildOrganizationSettingsSamlStrictModeOutputReference {
-    return new ChildOrganizationSettingsSamlStrictModeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return childOrganizationSettingsSamlToHclTerraform(struct);
 }
 export interface ChildOrganizationSettings {
 }
@@ -580,7 +450,7 @@ export class ChildOrganizationSettingsOutputReference extends cdktn.ComplexObjec
   }
 
   // saml_idp_initiated_login - computed: true, optional: false, required: false
-  private _samlIdpInitiatedLogin = new ChildOrganizationSettingsSamlIdpInitiatedLoginList(this, "saml_idp_initiated_login", false);
+  private _samlIdpInitiatedLogin = new ChildOrganizationSettingsSamlList(this, "saml_idp_initiated_login", false);
   public get samlIdpInitiatedLogin() {
     return this._samlIdpInitiatedLogin;
   }
@@ -596,7 +466,7 @@ export class ChildOrganizationSettingsOutputReference extends cdktn.ComplexObjec
   }
 
   // saml_strict_mode - computed: true, optional: false, required: false
-  private _samlStrictMode = new ChildOrganizationSettingsSamlStrictModeList(this, "saml_strict_mode", false);
+  private _samlStrictMode = new ChildOrganizationSettingsSamlList(this, "saml_strict_mode", false);
   public get samlStrictMode() {
     return this._samlStrictMode;
   }
@@ -707,7 +577,7 @@ export class ChildOrganizationUserList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/child_organization datadog_child_organization}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/child_organization datadog_child_organization}
 */
 export class ChildOrganization extends cdktn.TerraformResource {
 
@@ -723,7 +593,7 @@ export class ChildOrganization extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ChildOrganization resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ChildOrganization to import
-  * @param importFromId The id of the existing ChildOrganization that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/child_organization#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ChildOrganization that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/child_organization#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ChildOrganization to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -735,7 +605,7 @@ export class ChildOrganization extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/child_organization datadog_child_organization} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/child_organization datadog_child_organization} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -746,7 +616,7 @@ export class ChildOrganization extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_child_organization',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
