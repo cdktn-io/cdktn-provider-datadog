@@ -4,7 +4,7 @@
 
 ### Monitor <a name="Monitor" id="@cdktn/provider-datadog.monitor.Monitor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor datadog_monitor}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor datadog_monitor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.Monitor.Initializer"></a>
 
@@ -83,7 +83,7 @@ Monitor.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.forceDelete">forceDelete</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | A boolean indicating whether this monitor can be deleted even if it’s referenced by other resources (e.g. SLO, composite monitor). |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.groupbySimpleMonitor">groupbySimpleMonitor</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether or not to trigger one alert if any source breaches a threshold. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.groupRetentionDuration">groupRetentionDuration</a></code> | <code>java.lang.String</code> | The time span after which groups with missing data are dropped from the monitor state. |
-| <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#id Monitor#id}. |
+| <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#id Monitor#id}. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.ignoreTagKeys">ignoreTagKeys</a></code> | <code>java.util.List<java.lang.String></code> | Tag keys whose drift Terraform should ignore. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.includeTags">includeTags</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | A boolean indicating whether notifications from this monitor automatically insert its triggering tags into the title. Defaults to `true`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.Initializer.parameter.monitorThresholds">monitorThresholds</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorMonitorThresholds">MonitorMonitorThresholds</a></code> | monitor_thresholds block. |
@@ -178,7 +178,7 @@ A message to include with notifications for this monitor.
 
 Email notifications can be sent to specific users by using the same `@username` notation as events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#message Monitor#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#message Monitor#message}
 
 ---
 
@@ -188,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Name of Datadog monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -202,7 +202,7 @@ Note this is not the same query you see in the UI and the syntax is different de
 
 **Note:** APM latency data is now available as Distribution Metrics. Existing monitors have been migrated automatically but all terraformed monitors can still use the existing metrics. We strongly recommend updating monitor definitions to query the new metrics. To learn more, or to see examples of how to update your terraform definitions to utilize the new distribution metrics, see the [detailed doc](https://docs.datadoghq.com/tracing/guide/ddsketch_trace_metrics/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -214,7 +214,7 @@ The type of the monitor.
 
 The mapping from these types to the types found in the Datadog Web UI can be found in the Datadog API [documentation page](https://docs.datadoghq.com/api/v1/monitors/#create-a-monitor). Note: The monitor type cannot be changed after a monitor is created. Valid values are `composite`, `event alert`, `log alert`, `metric alert`, `process alert`, `query alert`, `rum alert`, `service check`, `synthetics alert`, `trace-analytics alert`, `slo alert`, `event-v2 alert`, `audit alert`, `ci-pipelines alert`, `ci-tests alert`, `error-tracking alert`, `database-monitoring alert`, `network-performance alert`, `cost alert`, `data-quality alert`, `network-path alert`, `data-jobs alert`, `llm-observability alert`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#type Monitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#type Monitor#type}
 
 ---
 
@@ -224,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 assets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#assets Monitor#assets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#assets Monitor#assets}
 
 ---
 
@@ -236,7 +236,7 @@ Indicates whether the monitor is in a draft or published state.
 
 When set to `draft`, the monitor appears as Draft and does not send notifications. When set to `published`, the monitor is active, and it evaluates conditions and sends notifications as configured. Valid values are `draft`, `published`. Defaults to `"published"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#draft_status Monitor#draft_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#draft_status Monitor#draft_status}
 
 ---
 
@@ -248,7 +248,7 @@ A boolean indicating whether or not to include a list of log values which trigge
 
 This is only used by log monitors. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_logs_sample Monitor#enable_logs_sample}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_logs_sample Monitor#enable_logs_sample}
 
 ---
 
@@ -260,7 +260,7 @@ Whether or not a list of samples which triggered the alert is included.
 
 This is only used by CI Test and Pipeline monitors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_samples Monitor#enable_samples}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_samples Monitor#enable_samples}
 
 ---
 
@@ -270,7 +270,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A message to include with a re-notification. Supports the `@username` notification allowed elsewhere.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#escalation_message Monitor#escalation_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#escalation_message Monitor#escalation_message}
 
 ---
 
@@ -282,7 +282,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 For example, if the value is set to `300` (5min), the `timeframe` is set to `last_5m` and the time is 7:00, the monitor will evaluate data from 6:50 to 6:55. This is useful for AWS CloudWatch and other backfilled metrics to ensure the monitor will always have data during evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#evaluation_delay Monitor#evaluation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#evaluation_delay Monitor#evaluation_delay}
 
 ---
 
@@ -292,7 +292,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A boolean indicating whether this monitor can be deleted even if it’s referenced by other resources (e.g. SLO, composite monitor).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#force_delete Monitor#force_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#force_delete Monitor#force_delete}
 
 ---
 
@@ -304,7 +304,7 @@ Whether or not to trigger one alert if any source breaches a threshold.
 
 This is only used by log monitors. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#groupby_simple_monitor Monitor#groupby_simple_monitor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#groupby_simple_monitor Monitor#groupby_simple_monitor}
 
 ---
 
@@ -316,7 +316,7 @@ The time span after which groups with missing data are dropped from the monitor 
 
 The minimum value is one hour, and the maximum value is 72 hours. Example values are: 60m, 1h, and 2d. This option is only available for APM Trace Analytics, Audit Trail, CI, Error Tracking, Event, Logs, and RUM monitors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_retention_duration Monitor#group_retention_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_retention_duration Monitor#group_retention_duration}
 
 ---
 
@@ -324,7 +324,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#id Monitor#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#id Monitor#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -339,7 +339,7 @@ Tag keys whose drift Terraform should ignore.
 
 Use this to keep specific tags managed outside Terraform (for example, by the Datadog UI or a tagging service) without `terraform plan` reporting drift on every run. Other tags are still managed normally. Any `:value` suffix is ignored. Merged with the provider's `ignore_tag_keys` for this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#ignore_tag_keys Monitor#ignore_tag_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#ignore_tag_keys Monitor#ignore_tag_keys}
 
 ---
 
@@ -349,7 +349,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A boolean indicating whether notifications from this monitor automatically insert its triggering tags into the title. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#include_tags Monitor#include_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#include_tags Monitor#include_tags}
 
 ---
 
@@ -359,7 +359,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 monitor_thresholds block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_thresholds Monitor#monitor_thresholds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_thresholds Monitor#monitor_thresholds}
 
 ---
 
@@ -369,7 +369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 monitor_threshold_windows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_threshold_windows Monitor#monitor_threshold_windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_threshold_windows Monitor#monitor_threshold_windows}
 
 ---
 
@@ -381,7 +381,7 @@ The time (in seconds) to skip evaluations for new groups.
 
 `new_group_delay` overrides `new_host_delay` if it is set to a nonzero value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#new_group_delay Monitor#new_group_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#new_group_delay Monitor#new_group_delay}
 
 ---
 
@@ -393,7 +393,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 See `new_group_delay`. Time (in seconds) to allow a host to boot and applications to fully start before starting the evaluation of monitor results. Should be a non-negative integer. This value is ignored for simple monitors and monitors not grouped by host. The only case when this should be used is to override the default and set `new_host_delay` to zero for monitors grouped by host. **Deprecated.** Use `new_group_delay` except when setting `new_host_delay` to zero. Defaults to `300`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#new_host_delay Monitor#new_host_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#new_host_delay Monitor#new_host_delay}
 
 ---
 
@@ -405,7 +405,7 @@ The number of minutes before a monitor will notify when data stops reporting.
 
 We recommend at least 2x the monitor timeframe for metric alerts or 2 minutes for service checks. Defaults to `10`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#no_data_timeframe Monitor#no_data_timeframe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#no_data_timeframe Monitor#no_data_timeframe}
 
 ---
 
@@ -417,7 +417,7 @@ Toggles the display of additional content sent in the monitor notification.
 
 Valid values are `show_all`, `hide_query`, `hide_handles`, `hide_all`, `hide_query_and_handles`, `show_only_snapshot`, `hide_handles_and_footer`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notification_preset_name Monitor#notification_preset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notification_preset_name Monitor#notification_preset_name}
 
 ---
 
@@ -427,7 +427,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A boolean indicating whether tagged users will be notified on changes to this monitor. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_audit Monitor#notify_audit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_audit Monitor#notify_audit}
 
 ---
 
@@ -439,7 +439,7 @@ Controls what granularity a monitor alerts on.
 
 Only available for monitors with groupings. For instance, a monitor grouped by `cluster`, `namespace`, and `pod` can be configured to only notify on each new `cluster` violating the alert conditions by setting `notify_by` to `['cluster']`. Tags mentioned in `notify_by` must be a proper subset of the grouping tags in the query. For example, a query grouped by `cluster` and `namespace` cannot notify on `region` because `region` is not part of the grouping tags; furthermore, the same query cannot set `notify_by` to `['cluster', 'namespace']` because that is not a proper subset. Setting `notify_by` to `[*]` configures the monitor to notify as a simple-alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_by Monitor#notify_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_by Monitor#notify_by}
 
 ---
 
@@ -449,7 +449,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A boolean indicating whether this monitor will notify when data stops reporting. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_no_data Monitor#notify_no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_no_data Monitor#notify_no_data}
 
 ---
 
@@ -461,7 +461,7 @@ Controls how groups or monitors are treated if an evaluation does not return any
 
 The default option results in different behavior depending on the monitor query type. For monitors using `Count` queries, an empty monitor evaluation is treated as 0 and is compared to the threshold conditions. For monitors using any query type other than `Count`, for example `Gauge`, `Measure`, or `Rate`, the monitor shows the last known status. This option is not available for Service Check, Composite, or SLO monitors. Valid values are: `show_no_data`, `show_and_notify_no_data`, `resolve`, and `default`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#on_missing_data Monitor#on_missing_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#on_missing_data Monitor#on_missing_data}
 
 ---
 
@@ -471,7 +471,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Integer from 1 (high) to 5 (low) indicating alert severity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#priority Monitor#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#priority Monitor#priority}
 
 ---
 
@@ -483,7 +483,7 @@ The number of minutes after the last notification before a monitor will re-notif
 
 It will only re-notify if it's not resolved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_interval Monitor#renotify_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_interval Monitor#renotify_interval}
 
 ---
 
@@ -493,7 +493,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The number of re-notification messages that should be sent on the current status.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_occurrences Monitor#renotify_occurrences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_occurrences Monitor#renotify_occurrences}
 
 ---
 
@@ -503,7 +503,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The types of statuses for which re-notification messages should be sent. Valid values are `alert`, `warn`, `no data`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_statuses Monitor#renotify_statuses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_statuses Monitor#renotify_statuses}
 
 ---
 
@@ -515,7 +515,7 @@ A boolean indicating whether this monitor needs a full window of data before it'
 
 Datadog strongly recommends you set this to `false` for sparse metrics, otherwise some evaluations may be skipped. If there's a custom_schedule set, `require_full_window` must be false and will be ignored. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#require_full_window Monitor#require_full_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#require_full_window Monitor#require_full_window}
 
 ---
 
@@ -527,7 +527,7 @@ A list of unique role identifiers to define which roles are allowed to edit the 
 
 Editing a monitor includes any updates to the monitor configuration, monitor deletion, and muting of the monitor for any amount of time. Roles unique identifiers can be pulled from the [Roles API](https://docs.datadoghq.com/api/latest/roles/#list-roles) in the `data.id` field. **Deprecated.** Use `datadog_restriction_policy` resource to manage permission.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#restricted_roles Monitor#restricted_roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#restricted_roles Monitor#restricted_roles}
 
 ---
 
@@ -537,7 +537,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 scheduling_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#scheduling_options Monitor#scheduling_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#scheduling_options Monitor#scheduling_options}
 
 ---
 
@@ -549,7 +549,7 @@ A list of tags to associate with your monitor.
 
 This can help you categorize and filter monitors in the manage monitors page of the UI. Note: it's not currently possible to filter by these tags when querying via the API
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#tags Monitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#tags Monitor#tags}
 
 ---
 
@@ -561,7 +561,7 @@ The number of hours of the monitor not reporting data before it automatically re
 
 The minimum allowed value is 0 hours. The maximum allowed value is 24 hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timeout_h Monitor#timeout_h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timeout_h Monitor#timeout_h}
 
 ---
 
@@ -571,7 +571,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 If set to `false`, skip the validation call done during plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#validate Monitor#validate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#validate Monitor#validate}
 
 ---
 
@@ -581,7 +581,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 variables block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#variables Monitor#variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#variables Monitor#variables}
 
 ---
 
@@ -597,6 +597,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.monitor.Monitor.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -609,6 +610,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.Monitor.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -744,6 +746,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.monitor.Monitor.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.monitor.Monitor.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.monitor.Monitor.addMoveTarget"></a>
 
@@ -891,6 +907,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.monitor.Monitor.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.monitor.Monitor.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.monitor.Monitor.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -1326,7 +1361,7 @@ The construct id used in the generated config for the Monitor to import.
 
 The id of the existing Monitor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -2373,7 +2408,7 @@ public java.lang.String getCategory();
 
 Type of asset the entity represents on a monitor. Valid values are `runbook`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#category Monitor#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#category Monitor#category}
 
 ---
 
@@ -2387,7 +2422,7 @@ public java.lang.String getName();
 
 Name for the monitor asset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -2401,7 +2436,7 @@ public java.lang.String getUrl();
 
 URL for the asset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#url Monitor#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#url Monitor#url}
 
 ---
 
@@ -2415,7 +2450,7 @@ public java.lang.String getResourceKey();
 
 Identifier of the internal Datadog resource that this asset represents.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#resource_key Monitor#resource_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#resource_key Monitor#resource_key}
 
 ---
 
@@ -2429,7 +2464,7 @@ public java.lang.String getResourceType();
 
 Type of internal Datadog resource associated with a monitor asset. Valid values are `notebook`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#resource_type Monitor#resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#resource_type Monitor#resource_type}
 
 ---
 
@@ -2512,7 +2547,7 @@ MonitorConfig.builder()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.forceDelete">forceDelete</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | A boolean indicating whether this monitor can be deleted even if it’s referenced by other resources (e.g. SLO, composite monitor). |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.groupbySimpleMonitor">groupbySimpleMonitor</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Whether or not to trigger one alert if any source breaches a threshold. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.groupRetentionDuration">groupRetentionDuration</a></code> | <code>java.lang.String</code> | The time span after which groups with missing data are dropped from the monitor state. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#id Monitor#id}. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#id Monitor#id}. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.ignoreTagKeys">ignoreTagKeys</a></code> | <code>java.util.List<java.lang.String></code> | Tag keys whose drift Terraform should ignore. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.includeTags">includeTags</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | A boolean indicating whether notifications from this monitor automatically insert its triggering tags into the title. Defaults to `true`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.monitorThresholds">monitorThresholds</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorMonitorThresholds">MonitorMonitorThresholds</a></code> | monitor_thresholds block. |
@@ -2621,7 +2656,7 @@ A message to include with notifications for this monitor.
 
 Email notifications can be sent to specific users by using the same `@username` notation as events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#message Monitor#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#message Monitor#message}
 
 ---
 
@@ -2635,7 +2670,7 @@ public java.lang.String getName();
 
 Name of Datadog monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -2653,7 +2688,7 @@ Note this is not the same query you see in the UI and the syntax is different de
 
 **Note:** APM latency data is now available as Distribution Metrics. Existing monitors have been migrated automatically but all terraformed monitors can still use the existing metrics. We strongly recommend updating monitor definitions to query the new metrics. To learn more, or to see examples of how to update your terraform definitions to utilize the new distribution metrics, see the [detailed doc](https://docs.datadoghq.com/tracing/guide/ddsketch_trace_metrics/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -2669,7 +2704,7 @@ The type of the monitor.
 
 The mapping from these types to the types found in the Datadog Web UI can be found in the Datadog API [documentation page](https://docs.datadoghq.com/api/v1/monitors/#create-a-monitor). Note: The monitor type cannot be changed after a monitor is created. Valid values are `composite`, `event alert`, `log alert`, `metric alert`, `process alert`, `query alert`, `rum alert`, `service check`, `synthetics alert`, `trace-analytics alert`, `slo alert`, `event-v2 alert`, `audit alert`, `ci-pipelines alert`, `ci-tests alert`, `error-tracking alert`, `database-monitoring alert`, `network-performance alert`, `cost alert`, `data-quality alert`, `network-path alert`, `data-jobs alert`, `llm-observability alert`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#type Monitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#type Monitor#type}
 
 ---
 
@@ -2683,7 +2718,7 @@ public IResolvable|java.util.List<MonitorAssets> getAssets();
 
 assets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#assets Monitor#assets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#assets Monitor#assets}
 
 ---
 
@@ -2699,7 +2734,7 @@ Indicates whether the monitor is in a draft or published state.
 
 When set to `draft`, the monitor appears as Draft and does not send notifications. When set to `published`, the monitor is active, and it evaluates conditions and sends notifications as configured. Valid values are `draft`, `published`. Defaults to `"published"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#draft_status Monitor#draft_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#draft_status Monitor#draft_status}
 
 ---
 
@@ -2715,7 +2750,7 @@ A boolean indicating whether or not to include a list of log values which trigge
 
 This is only used by log monitors. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_logs_sample Monitor#enable_logs_sample}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_logs_sample Monitor#enable_logs_sample}
 
 ---
 
@@ -2731,7 +2766,7 @@ Whether or not a list of samples which triggered the alert is included.
 
 This is only used by CI Test and Pipeline monitors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_samples Monitor#enable_samples}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_samples Monitor#enable_samples}
 
 ---
 
@@ -2745,7 +2780,7 @@ public java.lang.String getEscalationMessage();
 
 A message to include with a re-notification. Supports the `@username` notification allowed elsewhere.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#escalation_message Monitor#escalation_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#escalation_message Monitor#escalation_message}
 
 ---
 
@@ -2761,7 +2796,7 @@ public java.lang.Number getEvaluationDelay();
 
 For example, if the value is set to `300` (5min), the `timeframe` is set to `last_5m` and the time is 7:00, the monitor will evaluate data from 6:50 to 6:55. This is useful for AWS CloudWatch and other backfilled metrics to ensure the monitor will always have data during evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#evaluation_delay Monitor#evaluation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#evaluation_delay Monitor#evaluation_delay}
 
 ---
 
@@ -2775,7 +2810,7 @@ public java.lang.Boolean|IResolvable getForceDelete();
 
 A boolean indicating whether this monitor can be deleted even if it’s referenced by other resources (e.g. SLO, composite monitor).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#force_delete Monitor#force_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#force_delete Monitor#force_delete}
 
 ---
 
@@ -2791,7 +2826,7 @@ Whether or not to trigger one alert if any source breaches a threshold.
 
 This is only used by log monitors. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#groupby_simple_monitor Monitor#groupby_simple_monitor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#groupby_simple_monitor Monitor#groupby_simple_monitor}
 
 ---
 
@@ -2807,7 +2842,7 @@ The time span after which groups with missing data are dropped from the monitor 
 
 The minimum value is one hour, and the maximum value is 72 hours. Example values are: 60m, 1h, and 2d. This option is only available for APM Trace Analytics, Audit Trail, CI, Error Tracking, Event, Logs, and RUM monitors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_retention_duration Monitor#group_retention_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_retention_duration Monitor#group_retention_duration}
 
 ---
 
@@ -2819,7 +2854,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#id Monitor#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#id Monitor#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2838,7 +2873,7 @@ Tag keys whose drift Terraform should ignore.
 
 Use this to keep specific tags managed outside Terraform (for example, by the Datadog UI or a tagging service) without `terraform plan` reporting drift on every run. Other tags are still managed normally. Any `:value` suffix is ignored. Merged with the provider's `ignore_tag_keys` for this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#ignore_tag_keys Monitor#ignore_tag_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#ignore_tag_keys Monitor#ignore_tag_keys}
 
 ---
 
@@ -2852,7 +2887,7 @@ public java.lang.Boolean|IResolvable getIncludeTags();
 
 A boolean indicating whether notifications from this monitor automatically insert its triggering tags into the title. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#include_tags Monitor#include_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#include_tags Monitor#include_tags}
 
 ---
 
@@ -2866,7 +2901,7 @@ public MonitorMonitorThresholds getMonitorThresholds();
 
 monitor_thresholds block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_thresholds Monitor#monitor_thresholds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_thresholds Monitor#monitor_thresholds}
 
 ---
 
@@ -2880,7 +2915,7 @@ public MonitorMonitorThresholdWindows getMonitorThresholdWindows();
 
 monitor_threshold_windows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_threshold_windows Monitor#monitor_threshold_windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_threshold_windows Monitor#monitor_threshold_windows}
 
 ---
 
@@ -2896,7 +2931,7 @@ The time (in seconds) to skip evaluations for new groups.
 
 `new_group_delay` overrides `new_host_delay` if it is set to a nonzero value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#new_group_delay Monitor#new_group_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#new_group_delay Monitor#new_group_delay}
 
 ---
 
@@ -2912,7 +2947,7 @@ public java.lang.Number getNewHostDelay();
 
 See `new_group_delay`. Time (in seconds) to allow a host to boot and applications to fully start before starting the evaluation of monitor results. Should be a non-negative integer. This value is ignored for simple monitors and monitors not grouped by host. The only case when this should be used is to override the default and set `new_host_delay` to zero for monitors grouped by host. **Deprecated.** Use `new_group_delay` except when setting `new_host_delay` to zero. Defaults to `300`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#new_host_delay Monitor#new_host_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#new_host_delay Monitor#new_host_delay}
 
 ---
 
@@ -2928,7 +2963,7 @@ The number of minutes before a monitor will notify when data stops reporting.
 
 We recommend at least 2x the monitor timeframe for metric alerts or 2 minutes for service checks. Defaults to `10`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#no_data_timeframe Monitor#no_data_timeframe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#no_data_timeframe Monitor#no_data_timeframe}
 
 ---
 
@@ -2944,7 +2979,7 @@ Toggles the display of additional content sent in the monitor notification.
 
 Valid values are `show_all`, `hide_query`, `hide_handles`, `hide_all`, `hide_query_and_handles`, `show_only_snapshot`, `hide_handles_and_footer`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notification_preset_name Monitor#notification_preset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notification_preset_name Monitor#notification_preset_name}
 
 ---
 
@@ -2958,7 +2993,7 @@ public java.lang.Boolean|IResolvable getNotifyAudit();
 
 A boolean indicating whether tagged users will be notified on changes to this monitor. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_audit Monitor#notify_audit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_audit Monitor#notify_audit}
 
 ---
 
@@ -2974,7 +3009,7 @@ Controls what granularity a monitor alerts on.
 
 Only available for monitors with groupings. For instance, a monitor grouped by `cluster`, `namespace`, and `pod` can be configured to only notify on each new `cluster` violating the alert conditions by setting `notify_by` to `['cluster']`. Tags mentioned in `notify_by` must be a proper subset of the grouping tags in the query. For example, a query grouped by `cluster` and `namespace` cannot notify on `region` because `region` is not part of the grouping tags; furthermore, the same query cannot set `notify_by` to `['cluster', 'namespace']` because that is not a proper subset. Setting `notify_by` to `[*]` configures the monitor to notify as a simple-alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_by Monitor#notify_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_by Monitor#notify_by}
 
 ---
 
@@ -2988,7 +3023,7 @@ public java.lang.Boolean|IResolvable getNotifyNoData();
 
 A boolean indicating whether this monitor will notify when data stops reporting. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_no_data Monitor#notify_no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_no_data Monitor#notify_no_data}
 
 ---
 
@@ -3004,7 +3039,7 @@ Controls how groups or monitors are treated if an evaluation does not return any
 
 The default option results in different behavior depending on the monitor query type. For monitors using `Count` queries, an empty monitor evaluation is treated as 0 and is compared to the threshold conditions. For monitors using any query type other than `Count`, for example `Gauge`, `Measure`, or `Rate`, the monitor shows the last known status. This option is not available for Service Check, Composite, or SLO monitors. Valid values are: `show_no_data`, `show_and_notify_no_data`, `resolve`, and `default`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#on_missing_data Monitor#on_missing_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#on_missing_data Monitor#on_missing_data}
 
 ---
 
@@ -3018,7 +3053,7 @@ public java.lang.String getPriority();
 
 Integer from 1 (high) to 5 (low) indicating alert severity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#priority Monitor#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#priority Monitor#priority}
 
 ---
 
@@ -3034,7 +3069,7 @@ The number of minutes after the last notification before a monitor will re-notif
 
 It will only re-notify if it's not resolved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_interval Monitor#renotify_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_interval Monitor#renotify_interval}
 
 ---
 
@@ -3048,7 +3083,7 @@ public java.lang.Number getRenotifyOccurrences();
 
 The number of re-notification messages that should be sent on the current status.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_occurrences Monitor#renotify_occurrences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_occurrences Monitor#renotify_occurrences}
 
 ---
 
@@ -3062,7 +3097,7 @@ public java.util.List<java.lang.String> getRenotifyStatuses();
 
 The types of statuses for which re-notification messages should be sent. Valid values are `alert`, `warn`, `no data`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_statuses Monitor#renotify_statuses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_statuses Monitor#renotify_statuses}
 
 ---
 
@@ -3078,7 +3113,7 @@ A boolean indicating whether this monitor needs a full window of data before it'
 
 Datadog strongly recommends you set this to `false` for sparse metrics, otherwise some evaluations may be skipped. If there's a custom_schedule set, `require_full_window` must be false and will be ignored. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#require_full_window Monitor#require_full_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#require_full_window Monitor#require_full_window}
 
 ---
 
@@ -3094,7 +3129,7 @@ A list of unique role identifiers to define which roles are allowed to edit the 
 
 Editing a monitor includes any updates to the monitor configuration, monitor deletion, and muting of the monitor for any amount of time. Roles unique identifiers can be pulled from the [Roles API](https://docs.datadoghq.com/api/latest/roles/#list-roles) in the `data.id` field. **Deprecated.** Use `datadog_restriction_policy` resource to manage permission.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#restricted_roles Monitor#restricted_roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#restricted_roles Monitor#restricted_roles}
 
 ---
 
@@ -3108,7 +3143,7 @@ public MonitorSchedulingOptions getSchedulingOptions();
 
 scheduling_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#scheduling_options Monitor#scheduling_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#scheduling_options Monitor#scheduling_options}
 
 ---
 
@@ -3124,7 +3159,7 @@ A list of tags to associate with your monitor.
 
 This can help you categorize and filter monitors in the manage monitors page of the UI. Note: it's not currently possible to filter by these tags when querying via the API
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#tags Monitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#tags Monitor#tags}
 
 ---
 
@@ -3140,7 +3175,7 @@ The number of hours of the monitor not reporting data before it automatically re
 
 The minimum allowed value is 0 hours. The maximum allowed value is 24 hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timeout_h Monitor#timeout_h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timeout_h Monitor#timeout_h}
 
 ---
 
@@ -3154,7 +3189,7 @@ public java.lang.Boolean|IResolvable getValidate();
 
 If set to `false`, skip the validation call done during plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#validate Monitor#validate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#validate Monitor#validate}
 
 ---
 
@@ -3168,7 +3203,7 @@ public MonitorVariables getVariables();
 
 variables block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#variables Monitor#variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#variables Monitor#variables}
 
 ---
 
@@ -3216,7 +3251,7 @@ public java.lang.String getCritical();
 
 The monitor `CRITICAL` threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical Monitor#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical Monitor#critical}
 
 ---
 
@@ -3232,7 +3267,7 @@ Query evaluated as a dynamic `CRITICAL` threshold.
 
 Only supported on metric monitors with a formula query and `options['variables']`. Cannot be combined with static thresholds. This field is in preview.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical_query Monitor#critical_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical_query Monitor#critical_query}
 
 ---
 
@@ -3246,7 +3281,7 @@ public java.lang.String getCriticalRecovery();
 
 The monitor `CRITICAL` recovery threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical_recovery Monitor#critical_recovery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical_recovery Monitor#critical_recovery}
 
 ---
 
@@ -3262,7 +3297,7 @@ Query evaluated as a dynamic `CRITICAL` recovery threshold.
 
 Only supported on metric monitors with a formula query and `options['variables']`. Cannot be combined with static thresholds. This field is in preview.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical_recovery_query Monitor#critical_recovery_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical_recovery_query Monitor#critical_recovery_query}
 
 ---
 
@@ -3276,7 +3311,7 @@ public java.lang.String getOk();
 
 The monitor `OK` threshold. Only supported in monitor type `service check`. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#ok Monitor#ok}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#ok Monitor#ok}
 
 ---
 
@@ -3290,7 +3325,7 @@ public java.lang.String getUnknown();
 
 The monitor `UNKNOWN` threshold. Only supported in monitor type `service check`. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#unknown Monitor#unknown}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#unknown Monitor#unknown}
 
 ---
 
@@ -3304,7 +3339,7 @@ public java.lang.String getWarning();
 
 The monitor `WARNING` threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#warning Monitor#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#warning Monitor#warning}
 
 ---
 
@@ -3318,7 +3353,7 @@ public java.lang.String getWarningRecovery();
 
 The monitor `WARNING` recovery threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#warning_recovery Monitor#warning_recovery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#warning_recovery Monitor#warning_recovery}
 
 ---
 
@@ -3354,7 +3389,7 @@ public java.lang.String getRecoveryWindow();
 
 Describes how long an anomalous metric must be normal before the alert recovers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#recovery_window Monitor#recovery_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#recovery_window Monitor#recovery_window}
 
 ---
 
@@ -3368,7 +3403,7 @@ public java.lang.String getTriggerWindow();
 
 Describes how long a metric must be anomalous before an alert triggers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#trigger_window Monitor#trigger_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#trigger_window Monitor#trigger_window}
 
 ---
 
@@ -3404,7 +3439,7 @@ public MonitorSchedulingOptionsCustomSchedule getCustomSchedule();
 
 custom_schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_schedule Monitor#custom_schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_schedule Monitor#custom_schedule}
 
 ---
 
@@ -3418,7 +3453,7 @@ public MonitorSchedulingOptionsEvaluationWindow getEvaluationWindow();
 
 evaluation_window block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#evaluation_window Monitor#evaluation_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#evaluation_window Monitor#evaluation_window}
 
 ---
 
@@ -3452,7 +3487,7 @@ public MonitorSchedulingOptionsCustomScheduleRecurrence getRecurrence();
 
 recurrence block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#recurrence Monitor#recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#recurrence Monitor#recurrence}
 
 ---
 
@@ -3490,7 +3525,7 @@ public java.lang.String getRrule();
 
 Must be a valid `rrule`. See API docs for supported fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#rrule Monitor#rrule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#rrule Monitor#rrule}
 
 ---
 
@@ -3504,7 +3539,7 @@ public java.lang.String getTimezone();
 
 'tz database' format. Example: `America/New_York` or `UTC`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timezone Monitor#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timezone Monitor#timezone}
 
 ---
 
@@ -3518,7 +3553,7 @@ public java.lang.String getStart();
 
 Time to start recurrence cycle. Similar to DTSTART. Expected format 'YYYY-MM-DDThh:mm:ss'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#start Monitor#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#start Monitor#start}
 
 ---
 
@@ -3560,7 +3595,7 @@ The time of the day at which a one day cumulative evaluation window starts.
 
 Must be defined in UTC time in `HH:mm` format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#day_starts Monitor#day_starts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#day_starts Monitor#day_starts}
 
 ---
 
@@ -3576,7 +3611,7 @@ The minute of the hour at which a one hour cumulative evaluation window starts.
 
 Must be between 0 and 59.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#hour_starts Monitor#hour_starts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#hour_starts Monitor#hour_starts}
 
 ---
 
@@ -3592,7 +3627,7 @@ The day of the month at which a one month cumulative evaluation window starts.
 
 Must be a value of 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#month_starts Monitor#month_starts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#month_starts Monitor#month_starts}
 
 ---
 
@@ -3606,7 +3641,7 @@ public java.lang.String getTimezone();
 
 The timezone for the cumulative evaluation window start time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timezone Monitor#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timezone Monitor#timezone}
 
 ---
 
@@ -3624,6 +3659,7 @@ MonitorVariables.builder()
 //  .dataJobsQuery(IResolvable|java.util.List<MonitorVariablesDataJobsQuery>)
 //  .dataQualityQuery(IResolvable|java.util.List<MonitorVariablesDataQualityQuery>)
 //  .eventQuery(IResolvable|java.util.List<MonitorVariablesEventQuery>)
+//  .metricQuery(IResolvable|java.util.List<MonitorVariablesMetricQuery>)
     .build();
 ```
 
@@ -3637,6 +3673,7 @@ MonitorVariables.builder()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.dataJobsQuery">dataJobsQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery">MonitorVariablesDataJobsQuery</a>></code> | data_jobs_query block. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.dataQualityQuery">dataQualityQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery">MonitorVariablesDataQualityQuery</a>></code> | data_quality_query block. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.eventQuery">eventQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuery">MonitorVariablesEventQuery</a>></code> | event_query block. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.metricQuery">metricQuery</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>></code> | metric_query block. |
 
 ---
 
@@ -3650,7 +3687,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQuery> getAg
 
 aggregate_augmented_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregate_augmented_query Monitor#aggregate_augmented_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregate_augmented_query Monitor#aggregate_augmented_query}
 
 ---
 
@@ -3664,7 +3701,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQuery> getAgg
 
 aggregate_filtered_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregate_filtered_query Monitor#aggregate_filtered_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregate_filtered_query Monitor#aggregate_filtered_query}
 
 ---
 
@@ -3678,7 +3715,7 @@ public IResolvable|java.util.List<MonitorVariablesCloudCostQuery> getCloudCostQu
 
 cloud_cost_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#cloud_cost_query Monitor#cloud_cost_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#cloud_cost_query Monitor#cloud_cost_query}
 
 ---
 
@@ -3692,7 +3729,7 @@ public IResolvable|java.util.List<MonitorVariablesDataJobsQuery> getDataJobsQuer
 
 data_jobs_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_jobs_query Monitor#data_jobs_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_jobs_query Monitor#data_jobs_query}
 
 ---
 
@@ -3706,7 +3743,7 @@ public IResolvable|java.util.List<MonitorVariablesDataQualityQuery> getDataQuali
 
 data_quality_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_quality_query Monitor#data_quality_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_quality_query Monitor#data_quality_query}
 
 ---
 
@@ -3720,7 +3757,21 @@ public IResolvable|java.util.List<MonitorVariablesEventQuery> getEventQuery();
 
 event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#event_query Monitor#event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#event_query Monitor#event_query}
+
+---
+
+##### `metricQuery`<sup>Optional</sup> <a name="metricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariables.property.metricQuery"></a>
+
+```java
+public IResolvable|java.util.List<MonitorVariablesMetricQuery> getMetricQuery();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>>
+
+metric_query block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric_query Monitor#metric_query}
 
 ---
 
@@ -3770,7 +3821,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryCompute
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -3784,7 +3835,7 @@ public java.lang.String getDataSource();
 
 The data source for aggregate-augmented composite queries. Must be `aggregate_augmented_query`. Valid values are `aggregate_augmented_query`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -3798,7 +3849,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryGroupBy
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -3812,7 +3863,7 @@ public MonitorVariablesAggregateAugmentedQueryJoinCondition getJoinCondition();
 
 join_condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#join_condition Monitor#join_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#join_condition Monitor#join_condition}
 
 ---
 
@@ -3826,7 +3877,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentEventQuery getAugmentEventQ
 
 augment_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#augment_event_query Monitor#augment_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#augment_event_query Monitor#augment_event_query}
 
 ---
 
@@ -3840,7 +3891,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable getAugmentRe
 
 augment_reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#augment_reference_table Monitor#augment_reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#augment_reference_table Monitor#augment_reference_table}
 
 ---
 
@@ -3854,7 +3905,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseEventQuery getBaseEventQuery()
 
 base_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
 
 ---
 
@@ -3868,7 +3919,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery getBaseMetricsQue
 
 base_metrics_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
 
 ---
 
@@ -3882,7 +3933,7 @@ public java.lang.String getName();
 
 Name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3926,7 +3977,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryAugment
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -3940,9 +3991,9 @@ public java.lang.String getDataSource();
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -3956,7 +4007,7 @@ public java.lang.String getName();
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3970,7 +4021,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch getSearch(
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -3984,7 +4035,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryAugment
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -3998,7 +4049,7 @@ public java.util.List<java.lang.String> getIndexes();
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -4040,7 +4091,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4054,7 +4105,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -4068,7 +4119,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4082,7 +4133,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4122,7 +4173,7 @@ public java.lang.String getFacet();
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -4136,7 +4187,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -4150,7 +4201,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort getSo
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -4164,7 +4215,7 @@ public java.lang.String getSource();
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -4204,7 +4255,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4218,7 +4269,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4232,7 +4283,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -4266,7 +4317,7 @@ public java.lang.String getQuery();
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -4308,7 +4359,7 @@ public java.lang.String getDataSource();
 
 Must be `reference_table`. Valid values are `reference_table`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -4322,7 +4373,7 @@ public java.lang.String getTableName();
 
 Name of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#table_name Monitor#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#table_name Monitor#table_name}
 
 ---
 
@@ -4336,7 +4387,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryAugment
 
 columns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#columns Monitor#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#columns Monitor#columns}
 
 ---
 
@@ -4350,7 +4401,7 @@ public java.lang.String getName();
 
 Name of the augment sub-query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4364,7 +4415,7 @@ public java.lang.String getQueryFilter();
 
 Optional filter expression for the reference table query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query_filter Monitor#query_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query_filter Monitor#query_filter}
 
 ---
 
@@ -4400,7 +4451,7 @@ public java.lang.String getName();
 
 Reference table column name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4414,7 +4465,7 @@ public java.lang.String getAlias();
 
 Optional alias for the column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#alias Monitor#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#alias Monitor#alias}
 
 ---
 
@@ -4458,7 +4509,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryBaseEve
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -4472,9 +4523,9 @@ public java.lang.String getDataSource();
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -4488,7 +4539,7 @@ public java.lang.String getName();
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4502,7 +4553,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch getSearch();
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -4516,7 +4567,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateAugmentedQueryBaseEve
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -4530,7 +4581,7 @@ public java.util.List<java.lang.String> getIndexes();
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -4572,7 +4623,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4586,7 +4637,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -4600,7 +4651,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4614,7 +4665,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4654,7 +4705,7 @@ public java.lang.String getFacet();
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -4668,7 +4719,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -4682,7 +4733,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort getSort(
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -4696,7 +4747,7 @@ public java.lang.String getSource();
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -4736,7 +4787,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4750,7 +4801,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4764,7 +4815,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -4798,7 +4849,7 @@ public java.lang.String getQuery();
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -4838,7 +4889,7 @@ public java.lang.String getDataSource();
 
 The data source for metrics queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -4852,7 +4903,7 @@ public java.lang.String getQuery();
 
 The metrics query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -4868,7 +4919,7 @@ The aggregation method for metrics queries.
 
 Valid values are `avg`, `min`, `max`, `sum`, `last`, `mean`, `area`, `l2norm`, `percentile`, `stddev`, `count_unique`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregator Monitor#aggregator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregator Monitor#aggregator}
 
 ---
 
@@ -4882,7 +4933,7 @@ public java.lang.String getName();
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4924,7 +4975,7 @@ The aggregation methods for compute steps.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4938,7 +4989,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -4952,7 +5003,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4966,7 +5017,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5006,7 +5057,7 @@ public java.lang.String getFacet();
 
 The facet to group by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -5020,7 +5071,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -5034,7 +5085,7 @@ public MonitorVariablesAggregateAugmentedQueryGroupBySort getSort();
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -5048,7 +5099,7 @@ public java.lang.String getSource();
 
 Identifies which sub-query this facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -5088,7 +5139,7 @@ The aggregation methods for sorting.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5102,7 +5153,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5116,7 +5167,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -5154,7 +5205,7 @@ public java.lang.String getAugmentAttribute();
 
 Attribute from the augment query to join on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#augment_attribute Monitor#augment_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#augment_attribute Monitor#augment_attribute}
 
 ---
 
@@ -5168,7 +5219,7 @@ public java.lang.String getBaseAttribute();
 
 Attribute from the base query to join on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
 
 ---
 
@@ -5182,7 +5233,7 @@ public java.lang.String getJoinType();
 
 Join type (for example `inner`). Valid values are `inner`, `left`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#join_type Monitor#join_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#join_type Monitor#join_type}
 
 ---
 
@@ -5232,7 +5283,7 @@ public java.lang.String getDataSource();
 
 The data source for aggregate-filtered composite queries. Must be `aggregate_filtered_query`. Valid values are `aggregate_filtered_query`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5246,7 +5297,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryFilters>
 
 filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filters Monitor#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filters Monitor#filters}
 
 ---
 
@@ -5260,7 +5311,7 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQuery getBaseEventQuery();
 
 base_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
 
 ---
 
@@ -5274,7 +5325,7 @@ public MonitorVariablesAggregateFilteredQueryBaseMetricsQuery getBaseMetricsQuer
 
 base_metrics_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
 
 ---
 
@@ -5288,7 +5339,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryCompute>
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -5302,7 +5353,7 @@ public MonitorVariablesAggregateFilteredQueryFilterEventQuery getFilterEventQuer
 
 filter_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter_event_query Monitor#filter_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter_event_query Monitor#filter_event_query}
 
 ---
 
@@ -5316,7 +5367,7 @@ public MonitorVariablesAggregateFilteredQueryFilterReferenceTable getFilterRefer
 
 filter_reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter_reference_table Monitor#filter_reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter_reference_table Monitor#filter_reference_table}
 
 ---
 
@@ -5330,7 +5381,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryGroupBy>
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -5344,7 +5395,7 @@ public java.lang.String getName();
 
 Name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5388,7 +5439,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryBaseEven
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -5402,9 +5453,9 @@ public java.lang.String getDataSource();
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5418,7 +5469,7 @@ public java.lang.String getName();
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5432,7 +5483,7 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch getSearch();
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -5446,7 +5497,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryBaseEven
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -5460,7 +5511,7 @@ public java.util.List<java.lang.String> getIndexes();
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -5502,7 +5553,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5516,7 +5567,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -5530,7 +5581,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5544,7 +5595,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5584,7 +5635,7 @@ public java.lang.String getFacet();
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -5598,7 +5649,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -5612,7 +5663,7 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort getSort()
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -5626,7 +5677,7 @@ public java.lang.String getSource();
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -5666,7 +5717,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5680,7 +5731,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5694,7 +5745,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -5728,7 +5779,7 @@ public java.lang.String getQuery();
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -5768,7 +5819,7 @@ public java.lang.String getDataSource();
 
 The data source for metrics queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5782,7 +5833,7 @@ public java.lang.String getQuery();
 
 The metrics query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -5798,7 +5849,7 @@ The aggregation method for metrics queries.
 
 Valid values are `avg`, `min`, `max`, `sum`, `last`, `mean`, `area`, `l2norm`, `percentile`, `stddev`, `count_unique`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregator Monitor#aggregator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregator Monitor#aggregator}
 
 ---
 
@@ -5812,7 +5863,7 @@ public java.lang.String getName();
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5854,7 +5905,7 @@ The aggregation methods for compute steps.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5868,7 +5919,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -5882,7 +5933,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5896,7 +5947,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5940,7 +5991,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryFilterEv
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -5954,9 +6005,9 @@ public java.lang.String getDataSource();
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5970,7 +6021,7 @@ public java.lang.String getName();
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5984,7 +6035,7 @@ public MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch getSearch();
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -5998,7 +6049,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryFilterEv
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -6012,7 +6063,7 @@ public java.util.List<java.lang.String> getIndexes();
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -6054,7 +6105,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -6068,7 +6119,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -6082,7 +6133,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -6096,7 +6147,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6136,7 +6187,7 @@ public java.lang.String getFacet();
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -6150,7 +6201,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -6164,7 +6215,7 @@ public MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort getSort
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -6178,7 +6229,7 @@ public java.lang.String getSource();
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -6218,7 +6269,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -6232,7 +6283,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -6246,7 +6297,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -6280,7 +6331,7 @@ public java.lang.String getQuery();
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -6322,7 +6373,7 @@ public java.lang.String getDataSource();
 
 Must be `reference_table`. Valid values are `reference_table`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -6336,7 +6387,7 @@ public java.lang.String getTableName();
 
 Name of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#table_name Monitor#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#table_name Monitor#table_name}
 
 ---
 
@@ -6350,7 +6401,7 @@ public IResolvable|java.util.List<MonitorVariablesAggregateFilteredQueryFilterRe
 
 columns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#columns Monitor#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#columns Monitor#columns}
 
 ---
 
@@ -6364,7 +6415,7 @@ public java.lang.String getName();
 
 Name of the filter sub-query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6378,7 +6429,7 @@ public java.lang.String getQueryFilter();
 
 Optional filter expression for the reference table query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query_filter Monitor#query_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query_filter Monitor#query_filter}
 
 ---
 
@@ -6414,7 +6465,7 @@ public java.lang.String getName();
 
 Reference table column name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6428,7 +6479,7 @@ public java.lang.String getAlias();
 
 Optional alias for the column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#alias Monitor#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#alias Monitor#alias}
 
 ---
 
@@ -6466,7 +6517,7 @@ public java.lang.String getBaseAttribute();
 
 Attribute from the base query to filter on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
 
 ---
 
@@ -6480,7 +6531,7 @@ public java.lang.String getFilterAttribute();
 
 Attribute from the filter query to match against.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter_attribute Monitor#filter_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter_attribute Monitor#filter_attribute}
 
 ---
 
@@ -6494,7 +6545,7 @@ public java.lang.Boolean|IResolvable getExclude();
 
 When true, exclude matching records instead of including them.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#exclude Monitor#exclude}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#exclude Monitor#exclude}
 
 ---
 
@@ -6534,7 +6585,7 @@ public java.lang.String getFacet();
 
 The facet to group by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -6548,7 +6599,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -6562,7 +6613,7 @@ public MonitorVariablesAggregateFilteredQueryGroupBySort getSort();
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -6576,7 +6627,7 @@ public java.lang.String getSource();
 
 Identifies which sub-query this facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -6616,7 +6667,7 @@ The aggregation methods for sorting.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -6630,7 +6681,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -6644,7 +6695,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -6668,7 +6719,7 @@ MonitorVariablesCloudCostQuery.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.aggregator">aggregator</a></code> | <code>java.lang.String</code> | The aggregation methods available for cloud cost queries. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.dataSource">dataSource</a></code> | <code>java.lang.String</code> | The data source for cloud cost queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.dataSource">dataSource</a></code> | <code>java.lang.String</code> | The data source for cloud cost queries. Valid values are `cloud_cost`, `datadog_usage`, `metrics`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.name">name</a></code> | <code>java.lang.String</code> | The name of the query for use in formulas. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.query">query</a></code> | <code>java.lang.String</code> | The cloud cost query definition. |
 
@@ -6686,7 +6737,7 @@ The aggregation methods available for cloud cost queries.
 
 Valid values are `avg`, `sum`, `max`, `min`, `last`, `area`, `l2norm`, `percentile`, `stddev`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregator Monitor#aggregator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregator Monitor#aggregator}
 
 ---
 
@@ -6698,9 +6749,9 @@ public java.lang.String getDataSource();
 
 - *Type:* java.lang.String
 
-The data source for cloud cost queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`.
+The data source for cloud cost queries. Valid values are `cloud_cost`, `datadog_usage`, `metrics`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -6714,7 +6765,7 @@ public java.lang.String getName();
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6728,7 +6779,7 @@ public java.lang.String getQuery();
 
 The cloud cost query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -6744,6 +6795,8 @@ MonitorVariablesDataJobsQuery.builder()
     .jobType(java.lang.String)
     .name(java.lang.String)
     .queryDialect(java.lang.String)
+//  .monitorOptions(MonitorVariablesDataJobsQueryMonitorOptions)
+//  .runFilter(java.lang.String)
     .build();
 ```
 
@@ -6754,7 +6807,9 @@ MonitorVariablesDataJobsQuery.builder()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.jobsQuery">jobsQuery</a></code> | <code>java.lang.String</code> | Filter expression used to select the jobs to monitor. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.jobType">jobType</a></code> | <code>java.lang.String</code> | The type of job being monitored. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.name">name</a></code> | <code>java.lang.String</code> | Name of the query for use in formulas. Must be `run_query`. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.queryDialect">queryDialect</a></code> | <code>java.lang.String</code> | Query dialect for data jobs queries. Currently only `metric` is supported. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.queryDialect">queryDialect</a></code> | <code>java.lang.String</code> | Query dialect for data jobs queries. Valid values are `metric` and `aastra`. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.monitorOptions">monitorOptions</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a></code> | monitor_options block. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.runFilter">runFilter</a></code> | <code>java.lang.String</code> | Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported with the `aastra` query dialect. |
 
 ---
 
@@ -6768,7 +6823,9 @@ public java.lang.String getJobsQuery();
 
 Filter expression used to select the jobs to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#jobs_query Monitor#jobs_query}
+A metric tag filter such as `job_name:smoke*` with the `metric` dialect, or an Aastra entity search such as `search for databricks_job where `@team:data-eng` ` with the `aastra` dialect.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#jobs_query Monitor#jobs_query}
 
 ---
 
@@ -6782,9 +6839,9 @@ public java.lang.String getJobType();
 
 The type of job being monitored.
 
-Valid values include `databricks.job`, `spark.application`, `airflow.dag`, `dbt.job`, `glue.job`. Custom job types are supported with the `custom.ol.` prefix.
+Valid values include `databricks.job`, `spark.application`, `airflow.dag`, `dbt.job`, `glue.job`, `adf.pipeline`. The `aastra` dialect also accepts `airflow.job`, `dbt.model`, `dbt.test`. Custom job types are supported with the `custom.ol.` prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#job_type Monitor#job_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#job_type Monitor#job_type}
 
 ---
 
@@ -6798,7 +6855,7 @@ public java.lang.String getName();
 
 Name of the query for use in formulas. Must be `run_query`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6810,9 +6867,73 @@ public java.lang.String getQueryDialect();
 
 - *Type:* java.lang.String
 
-Query dialect for data jobs queries. Currently only `metric` is supported.
+Query dialect for data jobs queries. Valid values are `metric` and `aastra`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query_dialect Monitor#query_dialect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query_dialect Monitor#query_dialect}
+
+---
+
+##### `monitorOptions`<sup>Optional</sup> <a name="monitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.monitorOptions"></a>
+
+```java
+public MonitorVariablesDataJobsQueryMonitorOptions getMonitorOptions();
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+monitor_options block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_options Monitor#monitor_options}
+
+---
+
+##### `runFilter`<sup>Optional</sup> <a name="runFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.runFilter"></a>
+
+```java
+public java.lang.String getRunFilter();
+```
+
+- *Type:* java.lang.String
+
+Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported with the `aastra` query dialect.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#run_filter Monitor#run_filter}
+
+---
+
+### MonitorVariablesDataJobsQueryMonitorOptions <a name="MonitorVariablesDataJobsQueryMonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions.Initializer"></a>
+
+```java
+import io.cdktn.providers.datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions;
+
+MonitorVariablesDataJobsQueryMonitorOptions.builder()
+//  .alertOnEveryFailure(java.lang.Boolean|IResolvable)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions.property.alertOnEveryFailure">alertOnEveryFailure</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | Deprecated compatibility option retained for existing configurations. |
+
+---
+
+##### `alertOnEveryFailure`<sup>Optional</sup> <a name="alertOnEveryFailure" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions.property.alertOnEveryFailure"></a>
+
+```java
+public java.lang.Boolean|IResolvable getAlertOnEveryFailure();
+```
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+Deprecated compatibility option retained for existing configurations.
+
+Has no effect without organization-level enablement; contact Datadog Support before new use. Preserve existing values until a coordinated migration is available. Alert separately for each failed run instead of on the count of trailing failures. Only supported for `failed_runs` monitors with the `aastra` query dialect, a `> 0` threshold with no warning threshold, an evaluation window of at most two days, and renotification disabled. **Deprecated.** Retained for compatibility. Contact Datadog Support before new use; organization-level enablement is required. Preserve existing values until a coordinated migration is available.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#alert_on_every_failure Monitor#alert_on_every_failure}
 
 ---
 
@@ -6830,6 +6951,7 @@ MonitorVariablesDataQualityQuery.builder()
     .name(java.lang.String)
 //  .groupBy(java.util.List<java.lang.String>)
 //  .monitorOptions(MonitorVariablesDataQualityQueryMonitorOptions)
+//  .runFilter(java.lang.String)
 //  .schemaVersion(java.lang.String)
 //  .scope(java.lang.String)
     .build();
@@ -6840,11 +6962,12 @@ MonitorVariablesDataQualityQuery.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.dataSource">dataSource</a></code> | <code>java.lang.String</code> | The data source for data quality queries. Valid value is `data_quality_metrics`. Valid values are `data_quality_metrics`. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.filter">filter</a></code> | <code>java.lang.String</code> | Filter expression used to match on data entities. Uses AAstra query syntax. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.filter">filter</a></code> | <code>java.lang.String</code> | Filter expression used to match on data entities. Uses Aastra query syntax. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.measure">measure</a></code> | <code>java.lang.String</code> | The measure to query. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.name">name</a></code> | <code>java.lang.String</code> | The name of the query for use in formulas. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.groupBy">groupBy</a></code> | <code>java.util.List<java.lang.String></code> | Optional grouping fields for aggregation. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.monitorOptions">monitorOptions</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions">MonitorVariablesDataQualityQueryMonitorOptions</a></code> | monitor_options block. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.runFilter">runFilter</a></code> | <code>java.lang.String</code> | Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported by `data-jobs alert` job duration monitors. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.schemaVersion">schemaVersion</a></code> | <code>java.lang.String</code> | Schema version for the data quality query. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.scope">scope</a></code> | <code>java.lang.String</code> | Optional scoping expression to further filter metrics. |
 
@@ -6860,7 +6983,7 @@ public java.lang.String getDataSource();
 
 The data source for data quality queries. Valid value is `data_quality_metrics`. Valid values are `data_quality_metrics`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -6872,9 +6995,9 @@ public java.lang.String getFilter();
 
 - *Type:* java.lang.String
 
-Filter expression used to match on data entities. Uses AAstra query syntax.
+Filter expression used to match on data entities. Uses Aastra query syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter Monitor#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter Monitor#filter}
 
 ---
 
@@ -6888,9 +7011,9 @@ public java.lang.String getMeasure();
 
 The measure to query.
 
-Common values include `bytes`, `cardinality`, `custom`, `freshness`, `max`, `mean`, `min`, `nullness`, `percent_negative`, `percent_zero`, `row_count`, `stddev`, `sum`, `uniqueness`. Additional values may be supported.
+Common values include `bytes`, `cardinality`, `custom`, `freshness`, `max`, `mean`, `min`, `nullness`, `percent_negative`, `percent_zero`, `row_count`, `stddev`, `sum`, `uniqueness`. `data-jobs alert` job duration monitors use `duration`. Additional values may be supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#measure Monitor#measure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#measure Monitor#measure}
 
 ---
 
@@ -6904,7 +7027,7 @@ public java.lang.String getName();
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6918,7 +7041,7 @@ public java.util.List<java.lang.String> getGroupBy();
 
 Optional grouping fields for aggregation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -6932,7 +7055,21 @@ public MonitorVariablesDataQualityQueryMonitorOptions getMonitorOptions();
 
 monitor_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_options Monitor#monitor_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_options Monitor#monitor_options}
+
+---
+
+##### `runFilter`<sup>Optional</sup> <a name="runFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.runFilter"></a>
+
+```java
+public java.lang.String getRunFilter();
+```
+
+- *Type:* java.lang.String
+
+Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported by `data-jobs alert` job duration monitors.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#run_filter Monitor#run_filter}
 
 ---
 
@@ -6946,7 +7083,7 @@ public java.lang.String getSchemaVersion();
 
 Schema version for the data quality query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#schema_version Monitor#schema_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#schema_version Monitor#schema_version}
 
 ---
 
@@ -6960,7 +7097,7 @@ public java.lang.String getScope();
 
 Optional scoping expression to further filter metrics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#scope Monitor#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#scope Monitor#scope}
 
 ---
 
@@ -6972,9 +7109,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 import io.cdktn.providers.datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions;
 
 MonitorVariablesDataQualityQueryMonitorOptions.builder()
+//  .consecutiveRuns(java.lang.Number)
 //  .crontabOverride(java.lang.String)
 //  .customSql(java.lang.String)
 //  .customWhere(java.lang.String)
+//  .detectionType(java.lang.String)
 //  .groupByColumns(java.util.List<java.lang.String>)
 //  .modelConfiguration(MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration)
 //  .modelTypeOverride(java.lang.String)
@@ -6987,14 +7126,30 @@ MonitorVariablesDataQualityQueryMonitorOptions.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.consecutiveRuns">consecutiveRuns</a></code> | <code>java.lang.Number</code> | Number of consecutive runs that must breach before a `data-jobs alert` job duration monitor alerts. Defaults to `1`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.crontabOverride">crontabOverride</a></code> | <code>java.lang.String</code> | Crontab expression to override the default schedule. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.customSql">customSql</a></code> | <code>java.lang.String</code> | Custom SQL query for the monitor. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.customWhere">customWhere</a></code> | <code>java.lang.String</code> | Custom WHERE clause for the query. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.detectionType">detectionType</a></code> | <code>java.lang.String</code> | How a `data-jobs alert` job duration monitor detects a breach. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.groupByColumns">groupByColumns</a></code> | <code>java.util.List<java.lang.String></code> | Columns to group results by. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.modelConfiguration">modelConfiguration</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration">MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration</a></code> | model_configuration block. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.modelTypeOverride">modelTypeOverride</a></code> | <code>java.lang.String</code> | Override for the model type. Valid values are `freshness`, `percentage`, `any`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.sensitivity">sensitivity</a></code> | <code>java.lang.Number</code> | Sensitivity of the anomaly detection model, expressed as a multiplier on the width of the predicted bounds. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.sourceToTargetConfig">sourceToTargetConfig</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig</a></code> | source_to_target_config block. |
+
+---
+
+##### `consecutiveRuns`<sup>Optional</sup> <a name="consecutiveRuns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.consecutiveRuns"></a>
+
+```java
+public java.lang.Number getConsecutiveRuns();
+```
+
+- *Type:* java.lang.Number
+
+Number of consecutive runs that must breach before a `data-jobs alert` job duration monitor alerts. Defaults to `1`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#consecutive_runs Monitor#consecutive_runs}
 
 ---
 
@@ -7008,7 +7163,7 @@ public java.lang.String getCrontabOverride();
 
 Crontab expression to override the default schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#crontab_override Monitor#crontab_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#crontab_override Monitor#crontab_override}
 
 ---
 
@@ -7022,7 +7177,7 @@ public java.lang.String getCustomSql();
 
 Custom SQL query for the monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
 
 ---
 
@@ -7036,7 +7191,23 @@ public java.lang.String getCustomWhere();
 
 Custom WHERE clause for the query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_where Monitor#custom_where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_where Monitor#custom_where}
+
+---
+
+##### `detectionType`<sup>Optional</sup> <a name="detectionType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.detectionType"></a>
+
+```java
+public java.lang.String getDetectionType();
+```
+
+- *Type:* java.lang.String
+
+How a `data-jobs alert` job duration monitor detects a breach.
+
+Must match the `.detection()` call in the monitor query. Valid values are `static`, `anomaly`. Required for job duration monitors.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#detection_type Monitor#detection_type}
 
 ---
 
@@ -7050,7 +7221,7 @@ public java.util.List<java.lang.String> getGroupByColumns();
 
 Columns to group results by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
 
 ---
 
@@ -7064,7 +7235,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration getModel
 
 model_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#model_configuration Monitor#model_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#model_configuration Monitor#model_configuration}
 
 ---
 
@@ -7078,7 +7249,7 @@ public java.lang.String getModelTypeOverride();
 
 Override for the model type. Valid values are `freshness`, `percentage`, `any`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#model_type_override Monitor#model_type_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#model_type_override Monitor#model_type_override}
 
 ---
 
@@ -7094,7 +7265,7 @@ Sensitivity of the anomaly detection model, expressed as a multiplier on the wid
 
 Higher values widen the bounds and produce fewer alerts; lower values tighten them and produce more alerts. Defaults to `3.0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sensitivity Monitor#sensitivity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sensitivity Monitor#sensitivity}
 
 ---
 
@@ -7108,7 +7279,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig getSou
 
 source_to_target_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source_to_target_config Monitor#source_to_target_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source_to_target_config Monitor#source_to_target_config}
 
 ---
 
@@ -7154,7 +7325,7 @@ Number of days after which an open alert is automatically resolved.
 
 When unset, alerts stay open until the measure returns within bounds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#auto_resolve_days Monitor#auto_resolve_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#auto_resolve_days Monitor#auto_resolve_days}
 
 ---
 
@@ -7168,7 +7339,7 @@ public java.lang.Boolean|IResolvable getEnableFlatlineDetection();
 
 Whether to alert when the measure stops changing entirely. Defaults to `true`. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_flatline_detection Monitor#enable_flatline_detection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_flatline_detection Monitor#enable_flatline_detection}
 
 ---
 
@@ -7182,7 +7353,7 @@ public java.lang.String getFunction();
 
 Function applied to the measure before it is compared against the predicted bounds. Valid values are `DIFF`, `DIFF_PERCENT`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#function Monitor#function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#function Monitor#function}
 
 ---
 
@@ -7198,7 +7369,7 @@ Minimum distance between the predicted value and the lower bound.
 
 Widening the lower bound to at least this size suppresses alerts on small downward deviations. When unset, no minimum is enforced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#min_lower_bound_size Monitor#min_lower_bound_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#min_lower_bound_size Monitor#min_lower_bound_size}
 
 ---
 
@@ -7214,7 +7385,7 @@ Minimum distance between the predicted value and the upper bound.
 
 Widening the upper bound to at least this size suppresses alerts on small upward deviations. When unset, no minimum is enforced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#min_upper_bound_size Monitor#min_upper_bound_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#min_upper_bound_size Monitor#min_upper_bound_size}
 
 ---
 
@@ -7230,7 +7401,7 @@ Restricts which predicted bound the monitor alerts on.
 
 When unset, the monitor alerts on both. Valid values are `UPPER_ONLY`, `LOWER_ONLY`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#model_bounds_override Monitor#model_bounds_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#model_bounds_override Monitor#model_bounds_override}
 
 ---
 
@@ -7270,7 +7441,7 @@ public java.lang.String getDiffType();
 
 How the difference between the source and target measures is computed. Valid values are `absolute`, `diff_percent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#diff_type Monitor#diff_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#diff_type Monitor#diff_type}
 
 ---
 
@@ -7284,7 +7455,7 @@ public java.lang.String getEntityType();
 
 Type of the data entities being compared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_type Monitor#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_type Monitor#entity_type}
 
 ---
 
@@ -7298,7 +7469,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource 
 
 source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -7312,7 +7483,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget 
 
 target block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#target Monitor#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#target Monitor#target}
 
 ---
 
@@ -7354,7 +7525,7 @@ public java.lang.String getEntityId();
 
 Identifier of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_id Monitor#entity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_id Monitor#entity_id}
 
 ---
 
@@ -7368,7 +7539,7 @@ public java.lang.String getEntityType();
 
 Type of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_type Monitor#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_type Monitor#entity_type}
 
 ---
 
@@ -7382,7 +7553,7 @@ public java.lang.String getCustomSql();
 
 Custom SQL query used to compute the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
 
 ---
 
@@ -7396,7 +7567,7 @@ public java.lang.String getCustomWhere();
 
 Custom WHERE clause applied when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_where Monitor#custom_where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_where Monitor#custom_where}
 
 ---
 
@@ -7410,7 +7581,7 @@ public java.util.List<java.lang.String> getGroupByColumns();
 
 Columns to group results by when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
 
 ---
 
@@ -7452,7 +7623,7 @@ public java.lang.String getEntityId();
 
 Identifier of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_id Monitor#entity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_id Monitor#entity_id}
 
 ---
 
@@ -7466,7 +7637,7 @@ public java.lang.String getEntityType();
 
 Type of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_type Monitor#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_type Monitor#entity_type}
 
 ---
 
@@ -7480,7 +7651,7 @@ public java.lang.String getCustomSql();
 
 Custom SQL query used to compute the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
 
 ---
 
@@ -7494,7 +7665,7 @@ public java.lang.String getCustomWhere();
 
 Custom WHERE clause applied when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_where Monitor#custom_where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_where Monitor#custom_where}
 
 ---
 
@@ -7508,7 +7679,7 @@ public java.util.List<java.lang.String> getGroupByColumns();
 
 Columns to group results by when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
 
 ---
 
@@ -7552,7 +7723,7 @@ public IResolvable|java.util.List<MonitorVariablesEventQueryCompute> getCompute(
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -7566,9 +7737,9 @@ public java.lang.String getDataSource();
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -7582,7 +7753,7 @@ public java.lang.String getName();
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -7596,7 +7767,7 @@ public MonitorVariablesEventQuerySearch getSearch();
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -7610,7 +7781,7 @@ public IResolvable|java.util.List<MonitorVariablesEventQueryGroupBy> getGroupBy(
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -7624,7 +7795,7 @@ public java.util.List<java.lang.String> getIndexes();
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -7666,7 +7837,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -7680,7 +7851,7 @@ public java.lang.Number getInterval();
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -7694,7 +7865,7 @@ public java.lang.String getMetric();
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -7708,7 +7879,7 @@ public java.lang.String getName();
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -7748,7 +7919,7 @@ public java.lang.String getFacet();
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -7762,7 +7933,7 @@ public java.lang.Number getLimit();
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -7776,7 +7947,7 @@ public MonitorVariablesEventQueryGroupBySort getSort();
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -7790,7 +7961,7 @@ public java.lang.String getSource();
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -7830,7 +8001,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -7844,7 +8015,7 @@ public java.lang.String getMetric();
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -7858,7 +8029,7 @@ public java.lang.String getOrder();
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -7892,7 +8063,73 @@ public java.lang.String getQuery();
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
+
+---
+
+### MonitorVariablesMetricQuery <a name="MonitorVariablesMetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.Initializer"></a>
+
+```java
+import io.cdktn.providers.datadog.monitor.MonitorVariablesMetricQuery;
+
+MonitorVariablesMetricQuery.builder()
+    .dataSource(java.lang.String)
+    .name(java.lang.String)
+    .query(java.lang.String)
+    .build();
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.dataSource">dataSource</a></code> | <code>java.lang.String</code> | The data source for metrics queries. Valid values are `metrics`. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.name">name</a></code> | <code>java.lang.String</code> | The name of the query for use in formulas. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.query">query</a></code> | <code>java.lang.String</code> | The metrics query definition. |
+
+---
+
+##### `dataSource`<sup>Required</sup> <a name="dataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.dataSource"></a>
+
+```java
+public java.lang.String getDataSource();
+```
+
+- *Type:* java.lang.String
+
+The data source for metrics queries. Valid values are `metrics`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+The name of the query for use in formulas.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
+
+---
+
+##### `query`<sup>Required</sup> <a name="query" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.query"></a>
+
+```java
+public java.lang.String getQuery();
+```
+
+- *Type:* java.lang.String
+
+The metrics query definition.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -27295,6 +27532,284 @@ public IResolvable|java.util.List<MonitorVariablesDataJobsQuery> getInternalValu
 ---
 
 
+### MonitorVariablesDataJobsQueryMonitorOptionsOutputReference <a name="MonitorVariablesDataJobsQueryMonitorOptionsOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference;
+
+new MonitorVariablesDataJobsQueryMonitorOptionsOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resetAlertOnEveryFailure">resetAlertOnEveryFailure</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetAlertOnEveryFailure` <a name="resetAlertOnEveryFailure" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resetAlertOnEveryFailure"></a>
+
+```java
+public void resetAlertOnEveryFailure()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailureInput">alertOnEveryFailureInput</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailure">alertOnEveryFailure</a></code> | <code>java.lang.Boolean\|io.cdktn.cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `alertOnEveryFailureInput`<sup>Optional</sup> <a name="alertOnEveryFailureInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailureInput"></a>
+
+```java
+public java.lang.Boolean|IResolvable getAlertOnEveryFailureInput();
+```
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+---
+
+##### `alertOnEveryFailure`<sup>Required</sup> <a name="alertOnEveryFailure" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailure"></a>
+
+```java
+public java.lang.Boolean|IResolvable getAlertOnEveryFailure();
+```
+
+- *Type:* java.lang.Boolean|io.cdktn.cdktn.IResolvable
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.internalValue"></a>
+
+```java
+public MonitorVariablesDataJobsQueryMonitorOptions getInternalValue();
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+---
+
+
 ### MonitorVariablesDataJobsQueryOutputReference <a name="MonitorVariablesDataJobsQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.Initializer"></a>
@@ -27363,6 +27878,9 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.putMonitorOptions">putMonitorOptions</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetMonitorOptions">resetMonitorOptions</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetRunFilter">resetRunFilter</a></code> | *No description.* |
 
 ---
 
@@ -27516,6 +28034,30 @@ Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
 
+##### `putMonitorOptions` <a name="putMonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.putMonitorOptions"></a>
+
+```java
+public void putMonitorOptions(MonitorVariablesDataJobsQueryMonitorOptions value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.putMonitorOptions.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+---
+
+##### `resetMonitorOptions` <a name="resetMonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetMonitorOptions"></a>
+
+```java
+public void resetMonitorOptions()
+```
+
+##### `resetRunFilter` <a name="resetRunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetRunFilter"></a>
+
+```java
+public void resetRunFilter()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -27523,14 +28065,18 @@ Returns a reversible string representation.
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptions">monitorOptions</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference">MonitorVariablesDataJobsQueryMonitorOptionsOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobsQueryInput">jobsQueryInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobTypeInput">jobTypeInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptionsInput">monitorOptionsInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.nameInput">nameInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.queryDialectInput">queryDialectInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilterInput">runFilterInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobsQuery">jobsQuery</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobType">jobType</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.name">name</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.queryDialect">queryDialect</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilter">runFilter</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery">MonitorVariablesDataJobsQuery</a></code> | *No description.* |
 
 ---
@@ -27559,6 +28105,16 @@ public java.lang.String getFqn();
 
 ---
 
+##### `monitorOptions`<sup>Required</sup> <a name="monitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptions"></a>
+
+```java
+public MonitorVariablesDataJobsQueryMonitorOptionsOutputReference getMonitorOptions();
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference">MonitorVariablesDataJobsQueryMonitorOptionsOutputReference</a>
+
+---
+
 ##### `jobsQueryInput`<sup>Optional</sup> <a name="jobsQueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobsQueryInput"></a>
 
 ```java
@@ -27579,6 +28135,16 @@ public java.lang.String getJobTypeInput();
 
 ---
 
+##### `monitorOptionsInput`<sup>Optional</sup> <a name="monitorOptionsInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptionsInput"></a>
+
+```java
+public MonitorVariablesDataJobsQueryMonitorOptions getMonitorOptionsInput();
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+---
+
 ##### `nameInput`<sup>Optional</sup> <a name="nameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.nameInput"></a>
 
 ```java
@@ -27593,6 +28159,16 @@ public java.lang.String getNameInput();
 
 ```java
 public java.lang.String getQueryDialectInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `runFilterInput`<sup>Optional</sup> <a name="runFilterInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilterInput"></a>
+
+```java
+public java.lang.String getRunFilterInput();
 ```
 
 - *Type:* java.lang.String
@@ -27633,6 +28209,16 @@ public java.lang.String getName();
 
 ```java
 public java.lang.String getQueryDialect();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `runFilter`<sup>Required</sup> <a name="runFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilter"></a>
+
+```java
+public java.lang.String getRunFilter();
 ```
 
 - *Type:* java.lang.String
@@ -28285,9 +28871,11 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.putModelConfiguration">putModelConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.putSourceToTargetConfig">putSourceToTargetConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetConsecutiveRuns">resetConsecutiveRuns</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCrontabOverride">resetCrontabOverride</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCustomSql">resetCustomSql</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCustomWhere">resetCustomWhere</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetDetectionType">resetDetectionType</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetGroupByColumns">resetGroupByColumns</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetModelConfiguration">resetModelConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetModelTypeOverride">resetModelTypeOverride</a></code> | *No description.* |
@@ -28470,6 +29058,12 @@ public void putSourceToTargetConfig(MonitorVariablesDataQualityQueryMonitorOptio
 
 ---
 
+##### `resetConsecutiveRuns` <a name="resetConsecutiveRuns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetConsecutiveRuns"></a>
+
+```java
+public void resetConsecutiveRuns()
+```
+
 ##### `resetCrontabOverride` <a name="resetCrontabOverride" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCrontabOverride"></a>
 
 ```java
@@ -28486,6 +29080,12 @@ public void resetCustomSql()
 
 ```java
 public void resetCustomWhere()
+```
+
+##### `resetDetectionType` <a name="resetDetectionType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetDetectionType"></a>
+
+```java
+public void resetDetectionType()
 ```
 
 ##### `resetGroupByColumns` <a name="resetGroupByColumns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetGroupByColumns"></a>
@@ -28527,17 +29127,21 @@ public void resetSourceToTargetConfig()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelConfiguration">modelConfiguration</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sourceToTargetConfig">sourceToTargetConfig</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRunsInput">consecutiveRunsInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverrideInput">crontabOverrideInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customSqlInput">customSqlInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customWhereInput">customWhereInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionTypeInput">detectionTypeInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.groupByColumnsInput">groupByColumnsInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelConfigurationInput">modelConfigurationInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration">MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelTypeOverrideInput">modelTypeOverrideInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sensitivityInput">sensitivityInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sourceToTargetConfigInput">sourceToTargetConfigInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRuns">consecutiveRuns</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverride">crontabOverride</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customSql">customSql</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customWhere">customWhere</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionType">detectionType</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.groupByColumns">groupByColumns</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelTypeOverride">modelTypeOverride</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sensitivity">sensitivity</a></code> | <code>java.lang.Number</code> | *No description.* |
@@ -28589,6 +29193,16 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputR
 
 ---
 
+##### `consecutiveRunsInput`<sup>Optional</sup> <a name="consecutiveRunsInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRunsInput"></a>
+
+```java
+public java.lang.Number getConsecutiveRunsInput();
+```
+
+- *Type:* java.lang.Number
+
+---
+
 ##### `crontabOverrideInput`<sup>Optional</sup> <a name="crontabOverrideInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverrideInput"></a>
 
 ```java
@@ -28613,6 +29227,16 @@ public java.lang.String getCustomSqlInput();
 
 ```java
 public java.lang.String getCustomWhereInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `detectionTypeInput`<sup>Optional</sup> <a name="detectionTypeInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionTypeInput"></a>
+
+```java
+public java.lang.String getDetectionTypeInput();
 ```
 
 - *Type:* java.lang.String
@@ -28669,6 +29293,16 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig getSou
 
 ---
 
+##### `consecutiveRuns`<sup>Required</sup> <a name="consecutiveRuns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRuns"></a>
+
+```java
+public java.lang.Number getConsecutiveRuns();
+```
+
+- *Type:* java.lang.Number
+
+---
+
 ##### `crontabOverride`<sup>Required</sup> <a name="crontabOverride" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverride"></a>
 
 ```java
@@ -28693,6 +29327,16 @@ public java.lang.String getCustomSql();
 
 ```java
 public java.lang.String getCustomWhere();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `detectionType`<sup>Required</sup> <a name="detectionType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionType"></a>
+
+```java
+public java.lang.String getDetectionType();
 ```
 
 - *Type:* java.lang.String
@@ -29934,6 +30578,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.putMonitorOptions">putMonitorOptions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetGroupBy">resetGroupBy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetMonitorOptions">resetMonitorOptions</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetRunFilter">resetRunFilter</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetSchemaVersion">resetSchemaVersion</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetScope">resetScope</a></code> | *No description.* |
 
@@ -30113,6 +30758,12 @@ public void resetGroupBy()
 public void resetMonitorOptions()
 ```
 
+##### `resetRunFilter` <a name="resetRunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetRunFilter"></a>
+
+```java
+public void resetRunFilter()
+```
+
 ##### `resetSchemaVersion` <a name="resetSchemaVersion" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetSchemaVersion"></a>
 
 ```java
@@ -30139,6 +30790,7 @@ public void resetScope()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.measureInput">measureInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.monitorOptionsInput">monitorOptionsInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions">MonitorVariablesDataQualityQueryMonitorOptions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.nameInput">nameInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilterInput">runFilterInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.schemaVersionInput">schemaVersionInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.scopeInput">scopeInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.dataSource">dataSource</a></code> | <code>java.lang.String</code> | *No description.* |
@@ -30146,6 +30798,7 @@ public void resetScope()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.groupBy">groupBy</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.measure">measure</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.name">name</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilter">runFilter</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.schemaVersion">schemaVersion</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.scope">scope</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery">MonitorVariablesDataQualityQuery</a></code> | *No description.* |
@@ -30246,6 +30899,16 @@ public java.lang.String getNameInput();
 
 ---
 
+##### `runFilterInput`<sup>Optional</sup> <a name="runFilterInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilterInput"></a>
+
+```java
+public java.lang.String getRunFilterInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
 ##### `schemaVersionInput`<sup>Optional</sup> <a name="schemaVersionInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.schemaVersionInput"></a>
 
 ```java
@@ -30310,6 +30973,16 @@ public java.lang.String getMeasure();
 
 ```java
 public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `runFilter`<sup>Required</sup> <a name="runFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilter"></a>
+
+```java
+public java.lang.String getRunFilter();
 ```
 
 - *Type:* java.lang.String
@@ -32644,6 +33317,499 @@ public MonitorVariablesEventQuerySearch getInternalValue();
 ---
 
 
+### MonitorVariablesMetricQueryList <a name="MonitorVariablesMetricQueryList" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer"></a>
+
+```java
+import io.cdktn.providers.datadog.monitor.MonitorVariablesMetricQueryList;
+
+new MonitorVariablesMetricQueryList(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Boolean wrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.get">get</a></code> | *No description.* |
+
+---
+
+##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.allWithMapKey"></a>
+
+```java
+public DynamicListTerraformIterator allWithMapKey(java.lang.String mapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.get"></a>
+
+```java
+public MonitorVariablesMetricQueryOutputReference get(java.lang.Number index)
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.get.parameter.index"></a>
+
+- *Type:* java.lang.Number
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.internalValue"></a>
+
+```java
+public IResolvable|java.util.List<MonitorVariablesMetricQuery> getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>>
+
+---
+
+
+### MonitorVariablesMetricQueryOutputReference <a name="MonitorVariablesMetricQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer"></a>
+
+```java
+import io.cdktn.providers.datadog.monitor.MonitorVariablesMetricQueryOutputReference;
+
+new MonitorVariablesMetricQueryOutputReference(IInterpolatingParent terraformResource, java.lang.String terraformAttribute, java.lang.Number complexObjectIndex, java.lang.Boolean complexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>io.cdktn.cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>java.lang.String</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>java.lang.Number</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>java.lang.Boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* io.cdktn.cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* java.lang.Number
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* java.lang.Boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.computeFqn"></a>
+
+```java
+public java.lang.String computeFqn()
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getAnyMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Object> getAnyMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanAttribute"></a>
+
+```java
+public IResolvable getBooleanAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Boolean> getBooleanMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getListAttribute"></a>
+
+```java
+public java.util.List<java.lang.String> getListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberAttribute"></a>
+
+```java
+public java.lang.Number getNumberAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberListAttribute"></a>
+
+```java
+public java.util.List<java.lang.Number> getNumberListAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.Number> getNumberMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringAttribute"></a>
+
+```java
+public java.lang.String getStringAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringMapAttribute"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getStringMapAttribute(java.lang.String terraformAttribute)
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.interpolationForAttribute"></a>
+
+```java
+public IResolvable interpolationForAttribute(java.lang.String property)
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* java.lang.String
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.resolve"></a>
+
+```java
+public java.lang.Object resolve(IResolveContext _context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.resolve.parameter._context"></a>
+
+- *Type:* io.cdktn.cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.toString"></a>
+
+```java
+public java.lang.String toString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.creationStack">creationStack</a></code> | <code>java.util.List<java.lang.String></code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.fqn">fqn</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSourceInput">dataSourceInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.nameInput">nameInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.queryInput">queryInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSource">dataSource</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.name">name</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.query">query</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.internalValue">internalValue</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.creationStack"></a>
+
+```java
+public java.util.List<java.lang.String> getCreationStack();
+```
+
+- *Type:* java.util.List<java.lang.String>
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.fqn"></a>
+
+```java
+public java.lang.String getFqn();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `dataSourceInput`<sup>Optional</sup> <a name="dataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSourceInput"></a>
+
+```java
+public java.lang.String getDataSourceInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `nameInput`<sup>Optional</sup> <a name="nameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.nameInput"></a>
+
+```java
+public java.lang.String getNameInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `queryInput`<sup>Optional</sup> <a name="queryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.queryInput"></a>
+
+```java
+public java.lang.String getQueryInput();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `dataSource`<sup>Required</sup> <a name="dataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSource"></a>
+
+```java
+public java.lang.String getDataSource();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.name"></a>
+
+```java
+public java.lang.String getName();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `query`<sup>Required</sup> <a name="query" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.query"></a>
+
+```java
+public java.lang.String getQuery();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.internalValue"></a>
+
+```java
+public IResolvable|MonitorVariablesMetricQuery getInternalValue();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>
+
+---
+
+
 ### MonitorVariablesOutputReference <a name="MonitorVariablesOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.Initializer"></a>
@@ -32700,12 +33866,14 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putDataJobsQuery">putDataJobsQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putDataQualityQuery">putDataQualityQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putEventQuery">putEventQuery</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putMetricQuery">putMetricQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetAggregateAugmentedQuery">resetAggregateAugmentedQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetAggregateFilteredQuery">resetAggregateFilteredQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetCloudCostQuery">resetCloudCostQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetDataJobsQuery">resetDataJobsQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetDataQualityQuery">resetDataQualityQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetEventQuery">resetEventQuery</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetMetricQuery">resetMetricQuery</a></code> | *No description.* |
 
 ---
 
@@ -32931,6 +34099,18 @@ public void putEventQuery(IResolvable|java.util.List<MonitorVariablesEventQuery>
 
 ---
 
+##### `putMetricQuery` <a name="putMetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putMetricQuery"></a>
+
+```java
+public void putMetricQuery(IResolvable|java.util.List<MonitorVariablesMetricQuery> value)
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putMetricQuery.parameter.value"></a>
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>>
+
+---
+
 ##### `resetAggregateAugmentedQuery` <a name="resetAggregateAugmentedQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetAggregateAugmentedQuery"></a>
 
 ```java
@@ -32967,6 +34147,12 @@ public void resetDataQualityQuery()
 public void resetEventQuery()
 ```
 
+##### `resetMetricQuery` <a name="resetMetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetMetricQuery"></a>
+
+```java
+public void resetMetricQuery()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -32980,12 +34166,14 @@ public void resetEventQuery()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataJobsQuery">dataJobsQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryList">MonitorVariablesDataJobsQueryList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataQualityQuery">dataQualityQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryList">MonitorVariablesDataQualityQueryList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.eventQuery">eventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryList">MonitorVariablesEventQueryList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQuery">metricQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList">MonitorVariablesMetricQueryList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.aggregateAugmentedQueryInput">aggregateAugmentedQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQuery">MonitorVariablesAggregateAugmentedQuery</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.aggregateFilteredQueryInput">aggregateFilteredQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQuery">MonitorVariablesAggregateFilteredQuery</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.cloudCostQueryInput">cloudCostQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery">MonitorVariablesCloudCostQuery</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataJobsQueryInput">dataJobsQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery">MonitorVariablesDataJobsQuery</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataQualityQueryInput">dataQualityQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery">MonitorVariablesDataQualityQuery</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.eventQueryInput">eventQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuery">MonitorVariablesEventQuery</a>></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQueryInput">metricQueryInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.internalValue">internalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables">MonitorVariables</a></code> | *No description.* |
 
 ---
@@ -33074,6 +34262,16 @@ public MonitorVariablesEventQueryList getEventQuery();
 
 ---
 
+##### `metricQuery`<sup>Required</sup> <a name="metricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQuery"></a>
+
+```java
+public MonitorVariablesMetricQueryList getMetricQuery();
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList">MonitorVariablesMetricQueryList</a>
+
+---
+
 ##### `aggregateAugmentedQueryInput`<sup>Optional</sup> <a name="aggregateAugmentedQueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.aggregateAugmentedQueryInput"></a>
 
 ```java
@@ -33131,6 +34329,16 @@ public IResolvable|java.util.List<MonitorVariablesEventQuery> getEventQueryInput
 ```
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuery">MonitorVariablesEventQuery</a>>
+
+---
+
+##### `metricQueryInput`<sup>Optional</sup> <a name="metricQueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQueryInput"></a>
+
+```java
+public IResolvable|java.util.List<MonitorVariablesMetricQuery> getMetricQueryInput();
+```
+
+- *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>>
 
 ---
 

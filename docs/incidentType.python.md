@@ -4,7 +4,7 @@
 
 ### IncidentType <a name="IncidentType" id="@cdktn/provider-datadog.incidentType.IncidentType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type datadog_incident_type}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type datadog_incident_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentType.IncidentType.Initializer"></a>
 
@@ -112,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Name of the incident type. Must be between 1 and 50 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#name IncidentType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#name IncidentType#name}
 
 ---
 
@@ -124,7 +124,7 @@ The incident type's behavior settings.
 
 Any field left unset takes its server-side default. This block is applied in a separate call after the incident type is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#configuration IncidentType#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#configuration IncidentType#configuration}
 
 ---
 
@@ -134,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Description of the incident type. The description can have a maximum of 512 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#description IncidentType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#description IncidentType#description}
 
 ---
 
@@ -144,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether this incident type is the default type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#is_default IncidentType#is_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#is_default IncidentType#is_default}
 
 ---
 
@@ -160,6 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -172,6 +173,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -280,6 +282,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-datadog.incidentType.IncidentType.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.incidentType.IncidentType.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-datadog.incidentType.IncidentType.addMoveTarget"></a>
 
@@ -452,6 +470,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-datadog.incidentType.IncidentType.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.incidentType.IncidentType.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-datadog.incidentType.IncidentType.interpolationForAttribute"></a>
 
 ```python
@@ -552,7 +591,7 @@ def put_configuration(
 
 Whether incidents of this type can be deleted. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#allow_incident_deletion IncidentType#allow_incident_deletion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#allow_incident_deletion IncidentType#allow_incident_deletion}
 
 ---
 
@@ -562,7 +601,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether users can manually run a workflow from an incident of this type. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#allow_workflows IncidentType#allow_workflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#allow_workflows IncidentType#allow_workflows}
 
 ---
 
@@ -572,7 +611,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 An optional message shown to users when they declare an incident of this type. Defaults to an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#create_message IncidentType#create_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#create_message IncidentType#create_message}
 
 ---
 
@@ -582,7 +621,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether responders can edit incident timestamps for incidents of this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#editable_timestamps IncidentType#editable_timestamps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#editable_timestamps IncidentType#editable_timestamps}
 
 ---
 
@@ -592,7 +631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether responders can create private incidents of this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#private_incidents IncidentType#private_incidents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#private_incidents IncidentType#private_incidents}
 
 ---
 
@@ -602,7 +641,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether the private toggle is enabled by default in the incident creation modal for this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#private_incidents_by_default IncidentType#private_incidents_by_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#private_incidents_by_default IncidentType#private_incidents_by_default}
 
 ---
 
@@ -614,7 +653,7 @@ The source used to derive the incident slug.
 
 When set to `servicenow`, incidents display the ServiceNow record ID instead of the public ID. If no ServiceNow integration exists, the public ID is displayed. Defaults to `default`. Valid values are `default`, `servicenow`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#slug_source IncidentType#slug_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#slug_source IncidentType#slug_source}
 
 ---
 
@@ -624,7 +663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether test incidents of this type can be created. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#test_incidents IncidentType#test_incidents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#test_incidents IncidentType#test_incidents}
 
 ---
 
@@ -760,7 +799,7 @@ The construct id used in the generated config for the IncidentType to import.
 
 The id of the existing IncidentType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1174,7 +1213,7 @@ name: str
 
 Name of the incident type. Must be between 1 and 50 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#name IncidentType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#name IncidentType#name}
 
 ---
 
@@ -1190,7 +1229,7 @@ The incident type's behavior settings.
 
 Any field left unset takes its server-side default. This block is applied in a separate call after the incident type is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#configuration IncidentType#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#configuration IncidentType#configuration}
 
 ---
 
@@ -1204,7 +1243,7 @@ description: str
 
 Description of the incident type. The description can have a maximum of 512 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#description IncidentType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#description IncidentType#description}
 
 ---
 
@@ -1218,7 +1257,7 @@ is_default: bool | IResolvable
 
 Whether this incident type is the default type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#is_default IncidentType#is_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#is_default IncidentType#is_default}
 
 ---
 
@@ -1266,7 +1305,7 @@ allow_incident_deletion: bool | IResolvable
 
 Whether incidents of this type can be deleted. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#allow_incident_deletion IncidentType#allow_incident_deletion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#allow_incident_deletion IncidentType#allow_incident_deletion}
 
 ---
 
@@ -1280,7 +1319,7 @@ allow_workflows: bool | IResolvable
 
 Whether users can manually run a workflow from an incident of this type. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#allow_workflows IncidentType#allow_workflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#allow_workflows IncidentType#allow_workflows}
 
 ---
 
@@ -1294,7 +1333,7 @@ create_message: str
 
 An optional message shown to users when they declare an incident of this type. Defaults to an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#create_message IncidentType#create_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#create_message IncidentType#create_message}
 
 ---
 
@@ -1308,7 +1347,7 @@ editable_timestamps: bool | IResolvable
 
 Whether responders can edit incident timestamps for incidents of this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#editable_timestamps IncidentType#editable_timestamps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#editable_timestamps IncidentType#editable_timestamps}
 
 ---
 
@@ -1322,7 +1361,7 @@ private_incidents: bool | IResolvable
 
 Whether responders can create private incidents of this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#private_incidents IncidentType#private_incidents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#private_incidents IncidentType#private_incidents}
 
 ---
 
@@ -1336,7 +1375,7 @@ private_incidents_by_default: bool | IResolvable
 
 Whether the private toggle is enabled by default in the incident creation modal for this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#private_incidents_by_default IncidentType#private_incidents_by_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#private_incidents_by_default IncidentType#private_incidents_by_default}
 
 ---
 
@@ -1352,7 +1391,7 @@ The source used to derive the incident slug.
 
 When set to `servicenow`, incidents display the ServiceNow record ID instead of the public ID. If no ServiceNow integration exists, the public ID is displayed. Defaults to `default`. Valid values are `default`, `servicenow`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#slug_source IncidentType#slug_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#slug_source IncidentType#slug_source}
 
 ---
 
@@ -1366,7 +1405,7 @@ test_incidents: bool | IResolvable
 
 Whether test incidents of this type can be created. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#test_incidents IncidentType#test_incidents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#test_incidents IncidentType#test_incidents}
 
 ---
 

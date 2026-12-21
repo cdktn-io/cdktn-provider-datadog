@@ -1,0 +1,1240 @@
+# `aiGatewayRateLimit` Submodule <a name="`aiGatewayRateLimit` Submodule" id="@cdktn/provider-datadog.aiGatewayRateLimit"></a>
+
+## Constructs <a name="Constructs" id="Constructs"></a>
+
+### AiGatewayRateLimit <a name="AiGatewayRateLimit" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit"></a>
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit}.
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/aigatewayratelimit"
+
+aigatewayratelimit.NewAiGatewayRateLimit(scope Construct, id *string, config AiGatewayRateLimitConfig) AiGatewayRateLimit
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer.parameter.scope">scope</a></code> | <code>github.com/aws/constructs-go/constructs/v10.Construct</code> | The scope in which to define this construct. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer.parameter.id">id</a></code> | <code>*string</code> | The scoped construct ID. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer.parameter.config">config</a></code> | <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig">AiGatewayRateLimitConfig</a></code> | *No description.* |
+
+---
+
+##### `scope`<sup>Required</sup> <a name="scope" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer.parameter.scope"></a>
+
+- *Type:* github.com/aws/constructs-go/constructs/v10.Construct
+
+The scope in which to define this construct.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer.parameter.id"></a>
+
+- *Type:* *string
+
+The scoped construct ID.
+
+Must be unique amongst siblings in the same scope
+
+---
+
+##### `config`<sup>Required</sup> <a name="config" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer.parameter.config"></a>
+
+- *Type:* <a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig">AiGatewayRateLimitConfig</a>
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toString">ToString</a></code> | Returns a string representation of this construct. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.with">With</a></code> | Applies one or more mixins to this construct. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addOverride">AddOverride</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.overrideLogicalId">OverrideLogicalId</a></code> | Overrides the auto-generated logical ID with a specific ID. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetOverrideLogicalId">ResetOverrideLogicalId</a></code> | Resets a previously passed logical Id to use the auto-generated logical id again. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toMetadata">ToMetadata</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.hasResourceMove">HasResourceMove</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveToId">MoveToId</a></code> | Moves this resource to the resource corresponding to "id". |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetEnabled">ResetEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetInputTokensPerMinute">ResetInputTokensPerMinute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetMode">ResetMode</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetOutputTokensPerMinute">ResetOutputTokensPerMinute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetRequestsPerMinute">ResetRequestsPerMinute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetTags">ResetTags</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetTeamId">ResetTeamId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetUserId">ResetUserId</a></code> | *No description.* |
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toString"></a>
+
+```go
+func ToString() *string
+```
+
+Returns a string representation of this construct.
+
+##### `With` <a name="With" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.with"></a>
+
+```go
+func With(mixins ...IMixin) IConstruct
+```
+
+Applies one or more mixins to this construct.
+
+Mixins are applied in order. The list of constructs is captured at the
+start of the call, so constructs added by a mixin will not be visited.
+Use multiple `with()` calls if subsequent mixins should apply to added
+constructs.
+
+###### `mixins`<sup>Required</sup> <a name="mixins" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.with.parameter.mixins"></a>
+
+- *Type:* ...github.com/aws/constructs-go/constructs/v10.IMixin
+
+The mixins to apply.
+
+---
+
+##### `AddOverride` <a name="AddOverride" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addOverride"></a>
+
+```go
+func AddOverride(path *string, value interface{})
+```
+
+###### `path`<sup>Required</sup> <a name="path" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addOverride.parameter.path"></a>
+
+- *Type:* *string
+
+---
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addOverride.parameter.value"></a>
+
+- *Type:* interface{}
+
+---
+
+##### `OverrideLogicalId` <a name="OverrideLogicalId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.overrideLogicalId"></a>
+
+```go
+func OverrideLogicalId(newLogicalId *string)
+```
+
+Overrides the auto-generated logical ID with a specific ID.
+
+###### `newLogicalId`<sup>Required</sup> <a name="newLogicalId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.overrideLogicalId.parameter.newLogicalId"></a>
+
+- *Type:* *string
+
+The new logical ID to use for this stack element.
+
+---
+
+##### `ResetOverrideLogicalId` <a name="ResetOverrideLogicalId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetOverrideLogicalId"></a>
+
+```go
+func ResetOverrideLogicalId()
+```
+
+Resets a previously passed logical Id to use the auto-generated logical id again.
+
+##### `ToHclTerraform` <a name="ToHclTerraform" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toHclTerraform"></a>
+
+```go
+func ToHclTerraform() interface{}
+```
+
+##### `ToMetadata` <a name="ToMetadata" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toMetadata"></a>
+
+```go
+func ToMetadata() interface{}
+```
+
+##### `ToTerraform` <a name="ToTerraform" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.toTerraform"></a>
+
+```go
+func ToTerraform() interface{}
+```
+
+Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
+
+##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addMoveTarget"></a>
+
+```go
+func AddMoveTarget(moveTarget *string)
+```
+
+Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
+
+###### `moveTarget`<sup>Required</sup> <a name="moveTarget" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.addMoveTarget.parameter.moveTarget"></a>
+
+- *Type:* *string
+
+The string move target that will correspond to this resource.
+
+---
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getAnyMapAttribute"></a>
+
+```go
+func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getBooleanAttribute"></a>
+
+```go
+func GetBooleanAttribute(terraformAttribute *string) IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getBooleanMapAttribute"></a>
+
+```go
+func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getListAttribute"></a>
+
+```go
+func GetListAttribute(terraformAttribute *string) *[]*string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberAttribute"></a>
+
+```go
+func GetNumberAttribute(terraformAttribute *string) *f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberListAttribute"></a>
+
+```go
+func GetNumberListAttribute(terraformAttribute *string) *[]*f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberMapAttribute"></a>
+
+```go
+func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getStringAttribute"></a>
+
+```go
+func GetStringAttribute(terraformAttribute *string) *string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getStringMapAttribute"></a>
+
+```go
+func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `HasResourceMove` <a name="HasResourceMove" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.hasResourceMove"></a>
+
+```go
+func HasResourceMove() interface{}
+```
+
+##### `ImportFrom` <a name="ImportFrom" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.importFrom"></a>
+
+```go
+func ImportFrom(id *string, provider TerraformProvider)
+```
+
+###### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.importFrom.parameter.id"></a>
+
+- *Type:* *string
+
+---
+
+###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.importFrom.parameter.provider"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.interpolationForAttribute"></a>
+
+```go
+func InterpolationForAttribute(terraformAttribute *string) IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.interpolationForAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* *string
+
+---
+
+##### `MoveFromId` <a name="MoveFromId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveFromId"></a>
+
+```go
+func MoveFromId(id *string)
+```
+
+Move the resource corresponding to "id" to this resource.
+
+Note that the resource being moved from must be marked as moved using its instance function.
+
+###### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveFromId.parameter.id"></a>
+
+- *Type:* *string
+
+Full id of resource being moved from, e.g. "aws_s3_bucket.example".
+
+---
+
+##### `MoveTo` <a name="MoveTo" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveTo"></a>
+
+```go
+func MoveTo(moveTarget *string, index interface{})
+```
+
+Moves this resource to the target resource given by moveTarget.
+
+###### `moveTarget`<sup>Required</sup> <a name="moveTarget" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveTo.parameter.moveTarget"></a>
+
+- *Type:* *string
+
+The previously set user defined string set by .addMoveTarget() corresponding to the resource to move to.
+
+---
+
+###### `index`<sup>Optional</sup> <a name="index" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveTo.parameter.index"></a>
+
+- *Type:* interface{}
+
+Optional The index corresponding to the key the resource is to appear in the foreach of a resource to move to.
+
+---
+
+##### `MoveToId` <a name="MoveToId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveToId"></a>
+
+```go
+func MoveToId(id *string)
+```
+
+Moves this resource to the resource corresponding to "id".
+
+###### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.moveToId.parameter.id"></a>
+
+- *Type:* *string
+
+Full id of resource to move to, e.g. "aws_s3_bucket.example".
+
+---
+
+##### `ResetEnabled` <a name="ResetEnabled" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetEnabled"></a>
+
+```go
+func ResetEnabled()
+```
+
+##### `ResetInputTokensPerMinute` <a name="ResetInputTokensPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetInputTokensPerMinute"></a>
+
+```go
+func ResetInputTokensPerMinute()
+```
+
+##### `ResetMode` <a name="ResetMode" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetMode"></a>
+
+```go
+func ResetMode()
+```
+
+##### `ResetOutputTokensPerMinute` <a name="ResetOutputTokensPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetOutputTokensPerMinute"></a>
+
+```go
+func ResetOutputTokensPerMinute()
+```
+
+##### `ResetRequestsPerMinute` <a name="ResetRequestsPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetRequestsPerMinute"></a>
+
+```go
+func ResetRequestsPerMinute()
+```
+
+##### `ResetTags` <a name="ResetTags" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetTags"></a>
+
+```go
+func ResetTags()
+```
+
+##### `ResetTeamId` <a name="ResetTeamId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetTeamId"></a>
+
+```go
+func ResetTeamId()
+```
+
+##### `ResetUserId` <a name="ResetUserId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.resetUserId"></a>
+
+```go
+func ResetUserId()
+```
+
+#### Static Functions <a name="Static Functions" id="Static Functions"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isConstruct">IsConstruct</a></code> | Checks if `x` is a construct. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isTerraformElement">IsTerraformElement</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isTerraformResource">IsTerraformResource</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.generateConfigForImport">GenerateConfigForImport</a></code> | Generates CDKTN code for importing a AiGatewayRateLimit resource upon running "cdktn plan <stack-name>". |
+
+---
+
+##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isConstruct"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/aigatewayratelimit"
+
+aigatewayratelimit.AiGatewayRateLimit_IsConstruct(x interface{}) *bool
+```
+
+Checks if `x` is a construct.
+
+Use this method instead of `instanceof` to properly detect `Construct`
+instances, even when the construct library is symlinked.
+
+Explanation: in JavaScript, multiple copies of the `constructs` library on
+disk are seen as independent, completely different libraries. As a
+consequence, the class `Construct` in each copy of the `constructs` library
+is seen as a different class, and an instance of one class will not test as
+`instanceof` the other class. `npm install` will not create installations
+like this, but users may manually symlink construct libraries together or
+use a monorepo tool: in those cases, multiple copies of the `constructs`
+library can be accidentally installed, and `instanceof` will behave
+unpredictably. It is safest to avoid using `instanceof`, and using
+this type-testing method instead.
+
+###### `x`<sup>Required</sup> <a name="x" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isConstruct.parameter.x"></a>
+
+- *Type:* interface{}
+
+Any object.
+
+---
+
+##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isTerraformElement"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/aigatewayratelimit"
+
+aigatewayratelimit.AiGatewayRateLimit_IsTerraformElement(x interface{}) *bool
+```
+
+###### `x`<sup>Required</sup> <a name="x" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isTerraformElement.parameter.x"></a>
+
+- *Type:* interface{}
+
+---
+
+##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isTerraformResource"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/aigatewayratelimit"
+
+aigatewayratelimit.AiGatewayRateLimit_IsTerraformResource(x interface{}) *bool
+```
+
+###### `x`<sup>Required</sup> <a name="x" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.isTerraformResource.parameter.x"></a>
+
+- *Type:* interface{}
+
+---
+
+##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.generateConfigForImport"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/aigatewayratelimit"
+
+aigatewayratelimit.AiGatewayRateLimit_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
+```
+
+Generates CDKTN code for importing a AiGatewayRateLimit resource upon running "cdktn plan <stack-name>".
+
+###### `scope`<sup>Required</sup> <a name="scope" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.generateConfigForImport.parameter.scope"></a>
+
+- *Type:* github.com/aws/constructs-go/constructs/v10.Construct
+
+The scope in which to define this construct.
+
+---
+
+###### `importToId`<sup>Required</sup> <a name="importToId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.generateConfigForImport.parameter.importToId"></a>
+
+- *Type:* *string
+
+The construct id used in the generated config for the AiGatewayRateLimit to import.
+
+---
+
+###### `importFromId`<sup>Required</sup> <a name="importFromId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.generateConfigForImport.parameter.importFromId"></a>
+
+- *Type:* *string
+
+The id of the existing AiGatewayRateLimit that should be imported.
+
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#import import section} in the documentation of this resource for the id to use
+
+---
+
+###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.generateConfigForImport.parameter.provider"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+? Optional instance of the provider where the AiGatewayRateLimit to import is found.
+
+---
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.node">Node</a></code> | <code>github.com/aws/constructs-go/constructs/v10.Node</code> | The tree node. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.cdktfStack">CdktfStack</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformStack</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.friendlyUniqueId">FriendlyUniqueId</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.terraformMetaArguments">TerraformMetaArguments</a></code> | <code>*map[string]interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.terraformResourceType">TerraformResourceType</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.terraformGeneratorMetadata">TerraformGeneratorMetadata</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProviderGeneratorMetadata</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.connection">Connection</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.count">Count</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.dependsOn">DependsOn</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.forEach">ForEach</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformIterator</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.id">Id</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.enabledInput">EnabledInput</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.inputTokensPerMinuteInput">InputTokensPerMinuteInput</a></code> | <code>*f64</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.modeInput">ModeInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.outputTokensPerMinuteInput">OutputTokensPerMinuteInput</a></code> | <code>*f64</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.requestsPerMinuteInput">RequestsPerMinuteInput</a></code> | <code>*f64</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.tagsInput">TagsInput</a></code> | <code>*map[string]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.teamIdInput">TeamIdInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.userIdInput">UserIdInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.enabled">Enabled</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.inputTokensPerMinute">InputTokensPerMinute</a></code> | <code>*f64</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.mode">Mode</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.name">Name</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.outputTokensPerMinute">OutputTokensPerMinute</a></code> | <code>*f64</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.requestsPerMinute">RequestsPerMinute</a></code> | <code>*f64</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.tags">Tags</a></code> | <code>*map[string]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.teamId">TeamId</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.userId">UserId</a></code> | <code>*string</code> | *No description.* |
+
+---
+
+##### `Node`<sup>Required</sup> <a name="Node" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.node"></a>
+
+```go
+func Node() Node
+```
+
+- *Type:* github.com/aws/constructs-go/constructs/v10.Node
+
+The tree node.
+
+---
+
+##### `CdktfStack`<sup>Required</sup> <a name="CdktfStack" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.cdktfStack"></a>
+
+```go
+func CdktfStack() TerraformStack
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformStack
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.fqn"></a>
+
+```go
+func Fqn() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `FriendlyUniqueId`<sup>Required</sup> <a name="FriendlyUniqueId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.friendlyUniqueId"></a>
+
+```go
+func FriendlyUniqueId() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `TerraformMetaArguments`<sup>Required</sup> <a name="TerraformMetaArguments" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.terraformMetaArguments"></a>
+
+```go
+func TerraformMetaArguments() *map[string]interface{}
+```
+
+- *Type:* *map[string]interface{}
+
+---
+
+##### `TerraformResourceType`<sup>Required</sup> <a name="TerraformResourceType" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.terraformResourceType"></a>
+
+```go
+func TerraformResourceType() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `TerraformGeneratorMetadata`<sup>Optional</sup> <a name="TerraformGeneratorMetadata" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.terraformGeneratorMetadata"></a>
+
+```go
+func TerraformGeneratorMetadata() TerraformProviderGeneratorMetadata
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProviderGeneratorMetadata
+
+---
+
+##### `Connection`<sup>Optional</sup> <a name="Connection" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.connection"></a>
+
+```go
+func Connection() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `Count`<sup>Optional</sup> <a name="Count" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.count"></a>
+
+```go
+func Count() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `DependsOn`<sup>Optional</sup> <a name="DependsOn" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.dependsOn"></a>
+
+```go
+func DependsOn() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `ForEach`<sup>Optional</sup> <a name="ForEach" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.forEach"></a>
+
+```go
+func ForEach() ITerraformIterator
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformIterator
+
+---
+
+##### `Lifecycle`<sup>Optional</sup> <a name="Lifecycle" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.lifecycle"></a>
+
+```go
+func Lifecycle() TerraformResourceLifecycle
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle
+
+---
+
+##### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.provider"></a>
+
+```go
+func Provider() TerraformProvider
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `Provisioners`<sup>Optional</sup> <a name="Provisioners" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.provisioners"></a>
+
+```go
+func Provisioners() *[]interface{}
+```
+
+- *Type:* *[]interface{}
+
+---
+
+##### `Id`<sup>Required</sup> <a name="Id" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.id"></a>
+
+```go
+func Id() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `EnabledInput`<sup>Optional</sup> <a name="EnabledInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.enabledInput"></a>
+
+```go
+func EnabledInput() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `InputTokensPerMinuteInput`<sup>Optional</sup> <a name="InputTokensPerMinuteInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.inputTokensPerMinuteInput"></a>
+
+```go
+func InputTokensPerMinuteInput() *f64
+```
+
+- *Type:* *f64
+
+---
+
+##### `ModeInput`<sup>Optional</sup> <a name="ModeInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.modeInput"></a>
+
+```go
+func ModeInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.nameInput"></a>
+
+```go
+func NameInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `OutputTokensPerMinuteInput`<sup>Optional</sup> <a name="OutputTokensPerMinuteInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.outputTokensPerMinuteInput"></a>
+
+```go
+func OutputTokensPerMinuteInput() *f64
+```
+
+- *Type:* *f64
+
+---
+
+##### `RequestsPerMinuteInput`<sup>Optional</sup> <a name="RequestsPerMinuteInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.requestsPerMinuteInput"></a>
+
+```go
+func RequestsPerMinuteInput() *f64
+```
+
+- *Type:* *f64
+
+---
+
+##### `TagsInput`<sup>Optional</sup> <a name="TagsInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.tagsInput"></a>
+
+```go
+func TagsInput() *map[string]*string
+```
+
+- *Type:* *map[string]*string
+
+---
+
+##### `TeamIdInput`<sup>Optional</sup> <a name="TeamIdInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.teamIdInput"></a>
+
+```go
+func TeamIdInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `UserIdInput`<sup>Optional</sup> <a name="UserIdInput" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.userIdInput"></a>
+
+```go
+func UserIdInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Enabled`<sup>Required</sup> <a name="Enabled" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.enabled"></a>
+
+```go
+func Enabled() interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `InputTokensPerMinute`<sup>Required</sup> <a name="InputTokensPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.inputTokensPerMinute"></a>
+
+```go
+func InputTokensPerMinute() *f64
+```
+
+- *Type:* *f64
+
+---
+
+##### `Mode`<sup>Required</sup> <a name="Mode" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.mode"></a>
+
+```go
+func Mode() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.name"></a>
+
+```go
+func Name() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `OutputTokensPerMinute`<sup>Required</sup> <a name="OutputTokensPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.outputTokensPerMinute"></a>
+
+```go
+func OutputTokensPerMinute() *f64
+```
+
+- *Type:* *f64
+
+---
+
+##### `RequestsPerMinute`<sup>Required</sup> <a name="RequestsPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.requestsPerMinute"></a>
+
+```go
+func RequestsPerMinute() *f64
+```
+
+- *Type:* *f64
+
+---
+
+##### `Tags`<sup>Required</sup> <a name="Tags" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.tags"></a>
+
+```go
+func Tags() *map[string]*string
+```
+
+- *Type:* *map[string]*string
+
+---
+
+##### `TeamId`<sup>Required</sup> <a name="TeamId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.teamId"></a>
+
+```go
+func TeamId() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `UserId`<sup>Required</sup> <a name="UserId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.userId"></a>
+
+```go
+func UserId() *string
+```
+
+- *Type:* *string
+
+---
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.tfResourceType">TfResourceType</a></code> | <code>*string</code> | *No description.* |
+
+---
+
+##### `TfResourceType`<sup>Required</sup> <a name="TfResourceType" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.property.tfResourceType"></a>
+
+```go
+func TfResourceType() *string
+```
+
+- *Type:* *string
+
+---
+
+## Structs <a name="Structs" id="Structs"></a>
+
+### AiGatewayRateLimitConfig <a name="AiGatewayRateLimitConfig" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.Initializer"></a>
+
+```go
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/aigatewayratelimit"
+
+&aigatewayratelimit.AiGatewayRateLimitConfig {
+	Connection: interface{},
+	Count: interface{},
+	DependsOn: *[]github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable,
+	ForEach: github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformIterator,
+	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
+	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
+	Provisioners: *[]interface{},
+	Name: *string,
+	Enabled: interface{},
+	InputTokensPerMinute: *f64,
+	Mode: *string,
+	OutputTokensPerMinute: *f64,
+	RequestsPerMinute: *f64,
+	Tags: *map[string]*string,
+	TeamId: *string,
+	UserId: *string,
+}
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.connection">Connection</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.count">Count</a></code> | <code>interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.dependsOn">DependsOn</a></code> | <code>*[]github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.forEach">ForEach</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformIterator</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.name">Name</a></code> | <code>*string</code> | Name of the rate limit. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.enabled">Enabled</a></code> | <code>interface{}</code> | Whether the rate limit is active. Defaults to `true`. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.inputTokensPerMinute">InputTokensPerMinute</a></code> | <code>*f64</code> | Maximum input tokens per rolling minute. Value must be at least 1. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.mode">Mode</a></code> | <code>*string</code> | Whether the rate limit rejects requests over the limit (`ENFORCE`) or only alerts (`ALERT`). |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.outputTokensPerMinute">OutputTokensPerMinute</a></code> | <code>*f64</code> | Maximum output tokens per rolling minute. Value must be at least 1. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.requestsPerMinute">RequestsPerMinute</a></code> | <code>*f64</code> | Maximum requests per rolling minute. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Scope tags, such as `provider`, `model`, or `ml_app`. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.teamId">TeamId</a></code> | <code>*string</code> | UUID of a Datadog Team. When set, only requests attributed to this team count toward the limit. |
+| <code><a href="#@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.userId">UserId</a></code> | <code>*string</code> | UUID of a Datadog user. When set, only requests attributed to this user count toward the limit. |
+
+---
+
+##### `Connection`<sup>Optional</sup> <a name="Connection" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.connection"></a>
+
+```go
+Connection interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `Count`<sup>Optional</sup> <a name="Count" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.count"></a>
+
+```go
+Count interface{}
+```
+
+- *Type:* interface{}
+
+---
+
+##### `DependsOn`<sup>Optional</sup> <a name="DependsOn" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.dependsOn"></a>
+
+```go
+DependsOn *[]ITerraformDependable
+```
+
+- *Type:* *[]github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
+
+##### `ForEach`<sup>Optional</sup> <a name="ForEach" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.forEach"></a>
+
+```go
+ForEach ITerraformIterator
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformIterator
+
+---
+
+##### `Lifecycle`<sup>Optional</sup> <a name="Lifecycle" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.lifecycle"></a>
+
+```go
+Lifecycle TerraformResourceLifecycle
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle
+
+---
+
+##### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.provider"></a>
+
+```go
+Provider TerraformProvider
+```
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `Provisioners`<sup>Optional</sup> <a name="Provisioners" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.provisioners"></a>
+
+```go
+Provisioners *[]interface{}
+```
+
+- *Type:* *[]interface{}
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.name"></a>
+
+```go
+Name *string
+```
+
+- *Type:* *string
+
+Name of the rate limit.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#name AiGatewayRateLimit#name}
+
+---
+
+##### `Enabled`<sup>Optional</sup> <a name="Enabled" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.enabled"></a>
+
+```go
+Enabled interface{}
+```
+
+- *Type:* interface{}
+
+Whether the rate limit is active. Defaults to `true`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#enabled AiGatewayRateLimit#enabled}
+
+---
+
+##### `InputTokensPerMinute`<sup>Optional</sup> <a name="InputTokensPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.inputTokensPerMinute"></a>
+
+```go
+InputTokensPerMinute *f64
+```
+
+- *Type:* *f64
+
+Maximum input tokens per rolling minute. Value must be at least 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#input_tokens_per_minute AiGatewayRateLimit#input_tokens_per_minute}
+
+---
+
+##### `Mode`<sup>Optional</sup> <a name="Mode" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.mode"></a>
+
+```go
+Mode *string
+```
+
+- *Type:* *string
+
+Whether the rate limit rejects requests over the limit (`ENFORCE`) or only alerts (`ALERT`).
+
+Defaults to the server's default when unset. Valid values are `ALERT`, `ENFORCE`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#mode AiGatewayRateLimit#mode}
+
+---
+
+##### `OutputTokensPerMinute`<sup>Optional</sup> <a name="OutputTokensPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.outputTokensPerMinute"></a>
+
+```go
+OutputTokensPerMinute *f64
+```
+
+- *Type:* *f64
+
+Maximum output tokens per rolling minute. Value must be at least 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#output_tokens_per_minute AiGatewayRateLimit#output_tokens_per_minute}
+
+---
+
+##### `RequestsPerMinute`<sup>Optional</sup> <a name="RequestsPerMinute" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.requestsPerMinute"></a>
+
+```go
+RequestsPerMinute *f64
+```
+
+- *Type:* *f64
+
+Maximum requests per rolling minute.
+
+At least one of `requests_per_minute`, `input_tokens_per_minute`, and `output_tokens_per_minute` is required. Value must be at least 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#requests_per_minute AiGatewayRateLimit#requests_per_minute}
+
+---
+
+##### `Tags`<sup>Optional</sup> <a name="Tags" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.tags"></a>
+
+```go
+Tags *map[string]*string
+```
+
+- *Type:* *map[string]*string
+
+Scope tags, such as `provider`, `model`, or `ml_app`.
+
+A request counts toward the limit when it has all of these tags. Keys must be lowercase.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#tags AiGatewayRateLimit#tags}
+
+---
+
+##### `TeamId`<sup>Optional</sup> <a name="TeamId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.teamId"></a>
+
+```go
+TeamId *string
+```
+
+- *Type:* *string
+
+UUID of a Datadog Team. When set, only requests attributed to this team count toward the limit.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#team_id AiGatewayRateLimit#team_id}
+
+---
+
+##### `UserId`<sup>Optional</sup> <a name="UserId" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimitConfig.property.userId"></a>
+
+```go
+UserId *string
+```
+
+- *Type:* *string
+
+UUID of a Datadog user. When set, only requests attributed to this user count toward the limit.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#user_id AiGatewayRateLimit#user_id}
+
+---
+
+
+

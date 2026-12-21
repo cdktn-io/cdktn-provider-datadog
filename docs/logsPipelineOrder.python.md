@@ -4,7 +4,7 @@
 
 ### LogsPipelineOrder <a name="LogsPipelineOrder" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order datadog_logs_pipeline_order}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer"></a>
 
@@ -23,7 +23,8 @@ logsPipelineOrder.LogsPipelineOrder(
   provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecProvisioner] = None,
   name: str,
   pipelines: typing.List[str],
-  id: str = None
+  id: str = None,
+  ignore_unlisted_pipelines: bool | IResolvable = None
 )
 ```
 
@@ -39,8 +40,9 @@ logsPipelineOrder.LogsPipelineOrder(
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.name">name</a></code> | <code>str</code> | The name attribute in the resource `datadog_logs_pipeline_order` needs to be unique. |
-| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.pipelines">pipelines</a></code> | <code>typing.List[str]</code> | The pipeline IDs list. The order of pipeline IDs in this attribute defines the overall pipeline order for logs. |
-| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.pipelines">pipelines</a></code> | <code>typing.List[str]</code> | The pipeline IDs in execution order. Include every pipeline in the organization unless `ignore_unlisted_pipelines` is `true`. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.ignoreUnlistedPipelines">ignore_unlisted_pipelines</a></code> | <code>bool \| cdktn.IResolvable</code> | When `true`, the resource manages only the relative order of the pipelines listed in `pipelines`. |
 
 ---
 
@@ -112,7 +114,7 @@ The name attribute in the resource `datadog_logs_pipeline_order` needs to be uni
 
 It's recommended to use the same value as the resource name. No related field is available in [Logs Pipeline API](https://docs.datadoghq.com/api/v1/logs-pipelines/#get-pipeline-order).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#name LogsPipelineOrder#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#name LogsPipelineOrder#name}
 
 ---
 
@@ -120,9 +122,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 - *Type:* typing.List[str]
 
-The pipeline IDs list. The order of pipeline IDs in this attribute defines the overall pipeline order for logs.
+The pipeline IDs in execution order. Include every pipeline in the organization unless `ignore_unlisted_pipelines` is `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#pipelines LogsPipelineOrder#pipelines}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#pipelines LogsPipelineOrder#pipelines}
 
 ---
 
@@ -130,10 +132,22 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+
+---
+
+##### `ignore_unlisted_pipelines`<sup>Optional</sup> <a name="ignore_unlisted_pipelines" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.Initializer.parameter.ignoreUnlistedPipelines"></a>
+
+- *Type:* bool | cdktn.IResolvable
+
+When `true`, the resource manages only the relative order of the pipelines listed in `pipelines`.
+
+Each listed ID must be unique and match an existing pipeline. Unlisted pipelines keep their current positions, and pipelines added outside Terraform do not cause drift. For example, if the current order is `[A, X, B]` and you configure `[B, A]`, the result is `[B, X, A]`: pipeline `X` stays second but runs before `A` instead of after it. Leave this setting `false` to manage the full order, including which pipelines run first and last. Defaults to `false`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#ignore_unlisted_pipelines LogsPipelineOrder#ignore_unlisted_pipelines}
 
 ---
 
@@ -149,6 +163,7 @@ If you experience problems setting this value it might not be settable. Please t
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -161,11 +176,13 @@ If you experience problems setting this value it might not be settable. Please t
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.moveToId">move_to_id</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.resetId">reset_id</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.resetIgnoreUnlistedPipelines">reset_ignore_unlisted_pipelines</a></code> | *No description.* |
 
 ---
 
@@ -266,6 +283,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.addMoveTarget"></a>
 
@@ -438,6 +471,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.interpolationForAttribute"></a>
 
 ```python
@@ -521,6 +575,12 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 
 ```python
 def reset_id() -> None
+```
+
+##### `reset_ignore_unlisted_pipelines` <a name="reset_ignore_unlisted_pipelines" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.resetIgnoreUnlistedPipelines"></a>
+
+```python
+def reset_ignore_unlisted_pipelines() -> None
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -637,7 +697,7 @@ The construct id used in the generated config for the LogsPipelineOrder to impor
 
 The id of the existing LogsPipelineOrder that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -668,9 +728,11 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.idInput">id_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.ignoreUnlistedPipelinesInput">ignore_unlisted_pipelines_input</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.nameInput">name_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.pipelinesInput">pipelines_input</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.id">id</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.ignoreUnlistedPipelines">ignore_unlisted_pipelines</a></code> | <code>bool \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.name">name</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.pipelines">pipelines</a></code> | <code>typing.List[str]</code> | *No description.* |
 
@@ -828,6 +890,16 @@ id_input: str
 
 ---
 
+##### `ignore_unlisted_pipelines_input`<sup>Optional</sup> <a name="ignore_unlisted_pipelines_input" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.ignoreUnlistedPipelinesInput"></a>
+
+```python
+ignore_unlisted_pipelines_input: bool | IResolvable
+```
+
+- *Type:* bool | cdktn.IResolvable
+
+---
+
 ##### `name_input`<sup>Optional</sup> <a name="name_input" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.nameInput"></a>
 
 ```python
@@ -855,6 +927,16 @@ id: str
 ```
 
 - *Type:* str
+
+---
+
+##### `ignore_unlisted_pipelines`<sup>Required</sup> <a name="ignore_unlisted_pipelines" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrder.property.ignoreUnlistedPipelines"></a>
+
+```python
+ignore_unlisted_pipelines: bool | IResolvable
+```
+
+- *Type:* bool | cdktn.IResolvable
 
 ---
 
@@ -915,7 +997,8 @@ logsPipelineOrder.LogsPipelineOrderConfig(
   provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecProvisioner] = None,
   name: str,
   pipelines: typing.List[str],
-  id: str = None
+  id: str = None,
+  ignore_unlisted_pipelines: bool | IResolvable = None
 )
 ```
 
@@ -931,8 +1014,9 @@ logsPipelineOrder.LogsPipelineOrderConfig(
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.name">name</a></code> | <code>str</code> | The name attribute in the resource `datadog_logs_pipeline_order` needs to be unique. |
-| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.pipelines">pipelines</a></code> | <code>typing.List[str]</code> | The pipeline IDs list. The order of pipeline IDs in this attribute defines the overall pipeline order for logs. |
-| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.pipelines">pipelines</a></code> | <code>typing.List[str]</code> | The pipeline IDs in execution order. Include every pipeline in the organization unless `ignore_unlisted_pipelines` is `true`. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}. |
+| <code><a href="#@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.ignoreUnlistedPipelines">ignore_unlisted_pipelines</a></code> | <code>bool \| cdktn.IResolvable</code> | When `true`, the resource manages only the relative order of the pipelines listed in `pipelines`. |
 
 ---
 
@@ -1018,7 +1102,7 @@ The name attribute in the resource `datadog_logs_pipeline_order` needs to be uni
 
 It's recommended to use the same value as the resource name. No related field is available in [Logs Pipeline API](https://docs.datadoghq.com/api/v1/logs-pipelines/#get-pipeline-order).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#name LogsPipelineOrder#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#name LogsPipelineOrder#name}
 
 ---
 
@@ -1030,9 +1114,9 @@ pipelines: typing.List[str]
 
 - *Type:* typing.List[str]
 
-The pipeline IDs list. The order of pipeline IDs in this attribute defines the overall pipeline order for logs.
+The pipeline IDs in execution order. Include every pipeline in the organization unless `ignore_unlisted_pipelines` is `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#pipelines LogsPipelineOrder#pipelines}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#pipelines LogsPipelineOrder#pipelines}
 
 ---
 
@@ -1044,10 +1128,26 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#id LogsPipelineOrder#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+
+---
+
+##### `ignore_unlisted_pipelines`<sup>Optional</sup> <a name="ignore_unlisted_pipelines" id="@cdktn/provider-datadog.logsPipelineOrder.LogsPipelineOrderConfig.property.ignoreUnlistedPipelines"></a>
+
+```python
+ignore_unlisted_pipelines: bool | IResolvable
+```
+
+- *Type:* bool | cdktn.IResolvable
+
+When `true`, the resource manages only the relative order of the pipelines listed in `pipelines`.
+
+Each listed ID must be unique and match an existing pipeline. Unlisted pipelines keep their current positions, and pipelines added outside Terraform do not cause drift. For example, if the current order is `[A, X, B]` and you configure `[B, A]`, the result is `[B, X, A]`: pipeline `X` stays second but runs before `A` instead of after it. Leave this setting `false` to manage the full order, including which pipelines run first and last. Defaults to `false`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_pipeline_order#ignore_unlisted_pipelines LogsPipelineOrder#ignore_unlisted_pipelines}
 
 ---
 
