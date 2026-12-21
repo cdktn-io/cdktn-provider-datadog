@@ -4,7 +4,7 @@
 
 ### StatusPageDegradationTemplate <a name="StatusPageDegradationTemplate" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template datadog_status_page_degradation_template}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -172,6 +174,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.addMoveTarget"></a>
 
@@ -318,6 +334,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.statusPageDegradationTemplate.StatusPageDegradationTemplate.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -536,7 +571,7 @@ The construct id used in the generated config for the StatusPageDegradationTempl
 
 The id of the existing StatusPageDegradationTemplate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -904,7 +939,7 @@ public readonly id: string;
 
 The ID of the affected component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#id StatusPageDegradationTemplate#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#id StatusPageDegradationTemplate#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -921,7 +956,7 @@ public readonly status: string;
 
 The pre-filled status for this component. Valid values are: operational, degraded, partial_outage, major_outage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#status StatusPageDegradationTemplate#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#status StatusPageDegradationTemplate#status}
 
 ---
 
@@ -935,7 +970,7 @@ public readonly name: string;
 
 The name of the affected component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#name StatusPageDegradationTemplate#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#name StatusPageDegradationTemplate#name}
 
 ---
 
@@ -1048,7 +1083,7 @@ public readonly name: string;
 
 The name of the degradation template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#name StatusPageDegradationTemplate#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#name StatusPageDegradationTemplate#name}
 
 ---
 
@@ -1062,7 +1097,7 @@ public readonly pageId: string;
 
 The ID of the status page this degradation template belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#page_id StatusPageDegradationTemplate#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#page_id StatusPageDegradationTemplate#page_id}
 
 ---
 
@@ -1076,7 +1111,7 @@ public readonly componentsAffected: IResolvable | StatusPageDegradationTemplateC
 
 The components affected by a degradation created from this template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#components_affected StatusPageDegradationTemplate#components_affected}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#components_affected StatusPageDegradationTemplate#components_affected}
 
 ---
 
@@ -1090,7 +1125,7 @@ public readonly degradationTitle: string;
 
 The title used for a degradation created from this template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#degradation_title StatusPageDegradationTemplate#degradation_title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#degradation_title StatusPageDegradationTemplate#degradation_title}
 
 ---
 
@@ -1104,7 +1139,7 @@ public readonly updates: IResolvable | StatusPageDegradationTemplateUpdates[];
 
 The pre-filled updates for a degradation created from this template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#updates StatusPageDegradationTemplate#updates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#updates StatusPageDegradationTemplate#updates}
 
 ---
 
@@ -1137,7 +1172,7 @@ public readonly status: string;
 
 The pre-filled degradation status for this update. Valid values are: investigating, identified, monitoring, resolved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#status StatusPageDegradationTemplate#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#status StatusPageDegradationTemplate#status}
 
 ---
 
@@ -1151,7 +1186,7 @@ public readonly message: string;
 
 The pre-filled message for this update.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page_degradation_template#message StatusPageDegradationTemplate#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_degradation_template#message StatusPageDegradationTemplate#message}
 
 ---
 

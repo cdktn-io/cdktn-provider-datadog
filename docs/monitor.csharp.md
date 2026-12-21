@@ -4,7 +4,7 @@
 
 ### Monitor <a name="Monitor" id="@cdktn/provider-datadog.monitor.Monitor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor datadog_monitor}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor datadog_monitor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.Monitor.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.monitor.Monitor.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.Monitor.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.monitor.Monitor.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -205,6 +207,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.monitor.Monitor.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-datadog.monitor.Monitor.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.monitor.Monitor.addMoveTarget"></a>
 
@@ -351,6 +367,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-datadog.monitor.Monitor.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.monitor.Monitor.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-datadog.monitor.Monitor.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -785,7 +820,7 @@ The construct id used in the generated config for the Monitor to import.
 
 The id of the existing Monitor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1832,7 +1867,7 @@ public string Category { get; set; }
 
 Type of asset the entity represents on a monitor. Valid values are `runbook`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#category Monitor#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#category Monitor#category}
 
 ---
 
@@ -1846,7 +1881,7 @@ public string Name { get; set; }
 
 Name for the monitor asset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -1860,7 +1895,7 @@ public string Url { get; set; }
 
 URL for the asset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#url Monitor#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#url Monitor#url}
 
 ---
 
@@ -1874,7 +1909,7 @@ public string ResourceKey { get; set; }
 
 Identifier of the internal Datadog resource that this asset represents.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#resource_key Monitor#resource_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#resource_key Monitor#resource_key}
 
 ---
 
@@ -1888,7 +1923,7 @@ public string ResourceType { get; set; }
 
 Type of internal Datadog resource associated with a monitor asset. Valid values are `notebook`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#resource_type Monitor#resource_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#resource_type Monitor#resource_type}
 
 ---
 
@@ -1971,7 +2006,7 @@ new MonitorConfig {
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.forceDelete">ForceDelete</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | A boolean indicating whether this monitor can be deleted even if it’s referenced by other resources (e.g. SLO, composite monitor). |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.groupbySimpleMonitor">GroupbySimpleMonitor</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether or not to trigger one alert if any source breaches a threshold. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.groupRetentionDuration">GroupRetentionDuration</a></code> | <code>string</code> | The time span after which groups with missing data are dropped from the monitor state. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#id Monitor#id}. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#id Monitor#id}. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.ignoreTagKeys">IgnoreTagKeys</a></code> | <code>string[]</code> | Tag keys whose drift Terraform should ignore. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.includeTags">IncludeTags</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | A boolean indicating whether notifications from this monitor automatically insert its triggering tags into the title. Defaults to `true`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorConfig.property.monitorThresholds">MonitorThresholds</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorMonitorThresholds">MonitorMonitorThresholds</a></code> | monitor_thresholds block. |
@@ -2080,7 +2115,7 @@ A message to include with notifications for this monitor.
 
 Email notifications can be sent to specific users by using the same `@username` notation as events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#message Monitor#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#message Monitor#message}
 
 ---
 
@@ -2094,7 +2129,7 @@ public string Name { get; set; }
 
 Name of Datadog monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -2112,7 +2147,7 @@ Note this is not the same query you see in the UI and the syntax is different de
 
 **Note:** APM latency data is now available as Distribution Metrics. Existing monitors have been migrated automatically but all terraformed monitors can still use the existing metrics. We strongly recommend updating monitor definitions to query the new metrics. To learn more, or to see examples of how to update your terraform definitions to utilize the new distribution metrics, see the [detailed doc](https://docs.datadoghq.com/tracing/guide/ddsketch_trace_metrics/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -2128,7 +2163,7 @@ The type of the monitor.
 
 The mapping from these types to the types found in the Datadog Web UI can be found in the Datadog API [documentation page](https://docs.datadoghq.com/api/v1/monitors/#create-a-monitor). Note: The monitor type cannot be changed after a monitor is created. Valid values are `composite`, `event alert`, `log alert`, `metric alert`, `process alert`, `query alert`, `rum alert`, `service check`, `synthetics alert`, `trace-analytics alert`, `slo alert`, `event-v2 alert`, `audit alert`, `ci-pipelines alert`, `ci-tests alert`, `error-tracking alert`, `database-monitoring alert`, `network-performance alert`, `cost alert`, `data-quality alert`, `network-path alert`, `data-jobs alert`, `llm-observability alert`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#type Monitor#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#type Monitor#type}
 
 ---
 
@@ -2142,7 +2177,7 @@ public IResolvable|MonitorAssets[] Assets { get; set; }
 
 assets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#assets Monitor#assets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#assets Monitor#assets}
 
 ---
 
@@ -2158,7 +2193,7 @@ Indicates whether the monitor is in a draft or published state.
 
 When set to `draft`, the monitor appears as Draft and does not send notifications. When set to `published`, the monitor is active, and it evaluates conditions and sends notifications as configured. Valid values are `draft`, `published`. Defaults to `"published"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#draft_status Monitor#draft_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#draft_status Monitor#draft_status}
 
 ---
 
@@ -2174,7 +2209,7 @@ A boolean indicating whether or not to include a list of log values which trigge
 
 This is only used by log monitors. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_logs_sample Monitor#enable_logs_sample}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_logs_sample Monitor#enable_logs_sample}
 
 ---
 
@@ -2190,7 +2225,7 @@ Whether or not a list of samples which triggered the alert is included.
 
 This is only used by CI Test and Pipeline monitors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_samples Monitor#enable_samples}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_samples Monitor#enable_samples}
 
 ---
 
@@ -2204,7 +2239,7 @@ public string EscalationMessage { get; set; }
 
 A message to include with a re-notification. Supports the `@username` notification allowed elsewhere.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#escalation_message Monitor#escalation_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#escalation_message Monitor#escalation_message}
 
 ---
 
@@ -2220,7 +2255,7 @@ public double EvaluationDelay { get; set; }
 
 For example, if the value is set to `300` (5min), the `timeframe` is set to `last_5m` and the time is 7:00, the monitor will evaluate data from 6:50 to 6:55. This is useful for AWS CloudWatch and other backfilled metrics to ensure the monitor will always have data during evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#evaluation_delay Monitor#evaluation_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#evaluation_delay Monitor#evaluation_delay}
 
 ---
 
@@ -2234,7 +2269,7 @@ public bool|IResolvable ForceDelete { get; set; }
 
 A boolean indicating whether this monitor can be deleted even if it’s referenced by other resources (e.g. SLO, composite monitor).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#force_delete Monitor#force_delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#force_delete Monitor#force_delete}
 
 ---
 
@@ -2250,7 +2285,7 @@ Whether or not to trigger one alert if any source breaches a threshold.
 
 This is only used by log monitors. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#groupby_simple_monitor Monitor#groupby_simple_monitor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#groupby_simple_monitor Monitor#groupby_simple_monitor}
 
 ---
 
@@ -2266,7 +2301,7 @@ The time span after which groups with missing data are dropped from the monitor 
 
 The minimum value is one hour, and the maximum value is 72 hours. Example values are: 60m, 1h, and 2d. This option is only available for APM Trace Analytics, Audit Trail, CI, Error Tracking, Event, Logs, and RUM monitors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_retention_duration Monitor#group_retention_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_retention_duration Monitor#group_retention_duration}
 
 ---
 
@@ -2278,7 +2313,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#id Monitor#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#id Monitor#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2297,7 +2332,7 @@ Tag keys whose drift Terraform should ignore.
 
 Use this to keep specific tags managed outside Terraform (for example, by the Datadog UI or a tagging service) without `terraform plan` reporting drift on every run. Other tags are still managed normally. Any `:value` suffix is ignored. Merged with the provider's `ignore_tag_keys` for this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#ignore_tag_keys Monitor#ignore_tag_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#ignore_tag_keys Monitor#ignore_tag_keys}
 
 ---
 
@@ -2311,7 +2346,7 @@ public bool|IResolvable IncludeTags { get; set; }
 
 A boolean indicating whether notifications from this monitor automatically insert its triggering tags into the title. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#include_tags Monitor#include_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#include_tags Monitor#include_tags}
 
 ---
 
@@ -2325,7 +2360,7 @@ public MonitorMonitorThresholds MonitorThresholds { get; set; }
 
 monitor_thresholds block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_thresholds Monitor#monitor_thresholds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_thresholds Monitor#monitor_thresholds}
 
 ---
 
@@ -2339,7 +2374,7 @@ public MonitorMonitorThresholdWindows MonitorThresholdWindows { get; set; }
 
 monitor_threshold_windows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_threshold_windows Monitor#monitor_threshold_windows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_threshold_windows Monitor#monitor_threshold_windows}
 
 ---
 
@@ -2355,7 +2390,7 @@ The time (in seconds) to skip evaluations for new groups.
 
 `new_group_delay` overrides `new_host_delay` if it is set to a nonzero value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#new_group_delay Monitor#new_group_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#new_group_delay Monitor#new_group_delay}
 
 ---
 
@@ -2371,7 +2406,7 @@ public double NewHostDelay { get; set; }
 
 See `new_group_delay`. Time (in seconds) to allow a host to boot and applications to fully start before starting the evaluation of monitor results. Should be a non-negative integer. This value is ignored for simple monitors and monitors not grouped by host. The only case when this should be used is to override the default and set `new_host_delay` to zero for monitors grouped by host. **Deprecated.** Use `new_group_delay` except when setting `new_host_delay` to zero. Defaults to `300`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#new_host_delay Monitor#new_host_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#new_host_delay Monitor#new_host_delay}
 
 ---
 
@@ -2387,7 +2422,7 @@ The number of minutes before a monitor will notify when data stops reporting.
 
 We recommend at least 2x the monitor timeframe for metric alerts or 2 minutes for service checks. Defaults to `10`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#no_data_timeframe Monitor#no_data_timeframe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#no_data_timeframe Monitor#no_data_timeframe}
 
 ---
 
@@ -2403,7 +2438,7 @@ Toggles the display of additional content sent in the monitor notification.
 
 Valid values are `show_all`, `hide_query`, `hide_handles`, `hide_all`, `hide_query_and_handles`, `show_only_snapshot`, `hide_handles_and_footer`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notification_preset_name Monitor#notification_preset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notification_preset_name Monitor#notification_preset_name}
 
 ---
 
@@ -2417,7 +2452,7 @@ public bool|IResolvable NotifyAudit { get; set; }
 
 A boolean indicating whether tagged users will be notified on changes to this monitor. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_audit Monitor#notify_audit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_audit Monitor#notify_audit}
 
 ---
 
@@ -2433,7 +2468,7 @@ Controls what granularity a monitor alerts on.
 
 Only available for monitors with groupings. For instance, a monitor grouped by `cluster`, `namespace`, and `pod` can be configured to only notify on each new `cluster` violating the alert conditions by setting `notify_by` to `['cluster']`. Tags mentioned in `notify_by` must be a proper subset of the grouping tags in the query. For example, a query grouped by `cluster` and `namespace` cannot notify on `region` because `region` is not part of the grouping tags; furthermore, the same query cannot set `notify_by` to `['cluster', 'namespace']` because that is not a proper subset. Setting `notify_by` to `[*]` configures the monitor to notify as a simple-alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_by Monitor#notify_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_by Monitor#notify_by}
 
 ---
 
@@ -2447,7 +2482,7 @@ public bool|IResolvable NotifyNoData { get; set; }
 
 A boolean indicating whether this monitor will notify when data stops reporting. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#notify_no_data Monitor#notify_no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#notify_no_data Monitor#notify_no_data}
 
 ---
 
@@ -2463,7 +2498,7 @@ Controls how groups or monitors are treated if an evaluation does not return any
 
 The default option results in different behavior depending on the monitor query type. For monitors using `Count` queries, an empty monitor evaluation is treated as 0 and is compared to the threshold conditions. For monitors using any query type other than `Count`, for example `Gauge`, `Measure`, or `Rate`, the monitor shows the last known status. This option is not available for Service Check, Composite, or SLO monitors. Valid values are: `show_no_data`, `show_and_notify_no_data`, `resolve`, and `default`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#on_missing_data Monitor#on_missing_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#on_missing_data Monitor#on_missing_data}
 
 ---
 
@@ -2477,7 +2512,7 @@ public string Priority { get; set; }
 
 Integer from 1 (high) to 5 (low) indicating alert severity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#priority Monitor#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#priority Monitor#priority}
 
 ---
 
@@ -2493,7 +2528,7 @@ The number of minutes after the last notification before a monitor will re-notif
 
 It will only re-notify if it's not resolved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_interval Monitor#renotify_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_interval Monitor#renotify_interval}
 
 ---
 
@@ -2507,7 +2542,7 @@ public double RenotifyOccurrences { get; set; }
 
 The number of re-notification messages that should be sent on the current status.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_occurrences Monitor#renotify_occurrences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_occurrences Monitor#renotify_occurrences}
 
 ---
 
@@ -2521,7 +2556,7 @@ public string[] RenotifyStatuses { get; set; }
 
 The types of statuses for which re-notification messages should be sent. Valid values are `alert`, `warn`, `no data`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#renotify_statuses Monitor#renotify_statuses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#renotify_statuses Monitor#renotify_statuses}
 
 ---
 
@@ -2537,7 +2572,7 @@ A boolean indicating whether this monitor needs a full window of data before it'
 
 Datadog strongly recommends you set this to `false` for sparse metrics, otherwise some evaluations may be skipped. If there's a custom_schedule set, `require_full_window` must be false and will be ignored. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#require_full_window Monitor#require_full_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#require_full_window Monitor#require_full_window}
 
 ---
 
@@ -2553,7 +2588,7 @@ A list of unique role identifiers to define which roles are allowed to edit the 
 
 Editing a monitor includes any updates to the monitor configuration, monitor deletion, and muting of the monitor for any amount of time. Roles unique identifiers can be pulled from the [Roles API](https://docs.datadoghq.com/api/latest/roles/#list-roles) in the `data.id` field. **Deprecated.** Use `datadog_restriction_policy` resource to manage permission.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#restricted_roles Monitor#restricted_roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#restricted_roles Monitor#restricted_roles}
 
 ---
 
@@ -2567,7 +2602,7 @@ public MonitorSchedulingOptions SchedulingOptions { get; set; }
 
 scheduling_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#scheduling_options Monitor#scheduling_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#scheduling_options Monitor#scheduling_options}
 
 ---
 
@@ -2583,7 +2618,7 @@ A list of tags to associate with your monitor.
 
 This can help you categorize and filter monitors in the manage monitors page of the UI. Note: it's not currently possible to filter by these tags when querying via the API
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#tags Monitor#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#tags Monitor#tags}
 
 ---
 
@@ -2599,7 +2634,7 @@ The number of hours of the monitor not reporting data before it automatically re
 
 The minimum allowed value is 0 hours. The maximum allowed value is 24 hours.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timeout_h Monitor#timeout_h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timeout_h Monitor#timeout_h}
 
 ---
 
@@ -2613,7 +2648,7 @@ public bool|IResolvable Validate { get; set; }
 
 If set to `false`, skip the validation call done during plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#validate Monitor#validate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#validate Monitor#validate}
 
 ---
 
@@ -2627,7 +2662,7 @@ public MonitorVariables Variables { get; set; }
 
 variables block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#variables Monitor#variables}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#variables Monitor#variables}
 
 ---
 
@@ -2675,7 +2710,7 @@ public string Critical { get; set; }
 
 The monitor `CRITICAL` threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical Monitor#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical Monitor#critical}
 
 ---
 
@@ -2691,7 +2726,7 @@ Query evaluated as a dynamic `CRITICAL` threshold.
 
 Only supported on metric monitors with a formula query and `options['variables']`. Cannot be combined with static thresholds. This field is in preview.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical_query Monitor#critical_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical_query Monitor#critical_query}
 
 ---
 
@@ -2705,7 +2740,7 @@ public string CriticalRecovery { get; set; }
 
 The monitor `CRITICAL` recovery threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical_recovery Monitor#critical_recovery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical_recovery Monitor#critical_recovery}
 
 ---
 
@@ -2721,7 +2756,7 @@ Query evaluated as a dynamic `CRITICAL` recovery threshold.
 
 Only supported on metric monitors with a formula query and `options['variables']`. Cannot be combined with static thresholds. This field is in preview.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#critical_recovery_query Monitor#critical_recovery_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#critical_recovery_query Monitor#critical_recovery_query}
 
 ---
 
@@ -2735,7 +2770,7 @@ public string Ok { get; set; }
 
 The monitor `OK` threshold. Only supported in monitor type `service check`. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#ok Monitor#ok}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#ok Monitor#ok}
 
 ---
 
@@ -2749,7 +2784,7 @@ public string Unknown { get; set; }
 
 The monitor `UNKNOWN` threshold. Only supported in monitor type `service check`. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#unknown Monitor#unknown}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#unknown Monitor#unknown}
 
 ---
 
@@ -2763,7 +2798,7 @@ public string Warning { get; set; }
 
 The monitor `WARNING` threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#warning Monitor#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#warning Monitor#warning}
 
 ---
 
@@ -2777,7 +2812,7 @@ public string WarningRecovery { get; set; }
 
 The monitor `WARNING` recovery threshold. Must be a number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#warning_recovery Monitor#warning_recovery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#warning_recovery Monitor#warning_recovery}
 
 ---
 
@@ -2813,7 +2848,7 @@ public string RecoveryWindow { get; set; }
 
 Describes how long an anomalous metric must be normal before the alert recovers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#recovery_window Monitor#recovery_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#recovery_window Monitor#recovery_window}
 
 ---
 
@@ -2827,7 +2862,7 @@ public string TriggerWindow { get; set; }
 
 Describes how long a metric must be anomalous before an alert triggers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#trigger_window Monitor#trigger_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#trigger_window Monitor#trigger_window}
 
 ---
 
@@ -2863,7 +2898,7 @@ public MonitorSchedulingOptionsCustomSchedule CustomSchedule { get; set; }
 
 custom_schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_schedule Monitor#custom_schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_schedule Monitor#custom_schedule}
 
 ---
 
@@ -2877,7 +2912,7 @@ public MonitorSchedulingOptionsEvaluationWindow EvaluationWindow { get; set; }
 
 evaluation_window block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#evaluation_window Monitor#evaluation_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#evaluation_window Monitor#evaluation_window}
 
 ---
 
@@ -2911,7 +2946,7 @@ public MonitorSchedulingOptionsCustomScheduleRecurrence Recurrence { get; set; }
 
 recurrence block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#recurrence Monitor#recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#recurrence Monitor#recurrence}
 
 ---
 
@@ -2949,7 +2984,7 @@ public string Rrule { get; set; }
 
 Must be a valid `rrule`. See API docs for supported fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#rrule Monitor#rrule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#rrule Monitor#rrule}
 
 ---
 
@@ -2963,7 +2998,7 @@ public string Timezone { get; set; }
 
 'tz database' format. Example: `America/New_York` or `UTC`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timezone Monitor#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timezone Monitor#timezone}
 
 ---
 
@@ -2977,7 +3012,7 @@ public string Start { get; set; }
 
 Time to start recurrence cycle. Similar to DTSTART. Expected format 'YYYY-MM-DDThh:mm:ss'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#start Monitor#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#start Monitor#start}
 
 ---
 
@@ -3019,7 +3054,7 @@ The time of the day at which a one day cumulative evaluation window starts.
 
 Must be defined in UTC time in `HH:mm` format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#day_starts Monitor#day_starts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#day_starts Monitor#day_starts}
 
 ---
 
@@ -3035,7 +3070,7 @@ The minute of the hour at which a one hour cumulative evaluation window starts.
 
 Must be between 0 and 59.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#hour_starts Monitor#hour_starts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#hour_starts Monitor#hour_starts}
 
 ---
 
@@ -3051,7 +3086,7 @@ The day of the month at which a one month cumulative evaluation window starts.
 
 Must be a value of 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#month_starts Monitor#month_starts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#month_starts Monitor#month_starts}
 
 ---
 
@@ -3065,7 +3100,7 @@ public string Timezone { get; set; }
 
 The timezone for the cumulative evaluation window start time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#timezone Monitor#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#timezone Monitor#timezone}
 
 ---
 
@@ -3082,7 +3117,8 @@ new MonitorVariables {
     IResolvable|MonitorVariablesCloudCostQuery[] CloudCostQuery = null,
     IResolvable|MonitorVariablesDataJobsQuery[] DataJobsQuery = null,
     IResolvable|MonitorVariablesDataQualityQuery[] DataQualityQuery = null,
-    IResolvable|MonitorVariablesEventQuery[] EventQuery = null
+    IResolvable|MonitorVariablesEventQuery[] EventQuery = null,
+    IResolvable|MonitorVariablesMetricQuery[] MetricQuery = null
 };
 ```
 
@@ -3096,6 +3132,7 @@ new MonitorVariables {
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.dataJobsQuery">DataJobsQuery</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery">MonitorVariablesDataJobsQuery</a>[]</code> | data_jobs_query block. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.dataQualityQuery">DataQualityQuery</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery">MonitorVariablesDataQualityQuery</a>[]</code> | data_quality_query block. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.eventQuery">EventQuery</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuery">MonitorVariablesEventQuery</a>[]</code> | event_query block. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables.property.metricQuery">MetricQuery</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]</code> | metric_query block. |
 
 ---
 
@@ -3109,7 +3146,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQuery[] AggregateAugmentedQ
 
 aggregate_augmented_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregate_augmented_query Monitor#aggregate_augmented_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregate_augmented_query Monitor#aggregate_augmented_query}
 
 ---
 
@@ -3123,7 +3160,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQuery[] AggregateFilteredQue
 
 aggregate_filtered_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregate_filtered_query Monitor#aggregate_filtered_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregate_filtered_query Monitor#aggregate_filtered_query}
 
 ---
 
@@ -3137,7 +3174,7 @@ public IResolvable|MonitorVariablesCloudCostQuery[] CloudCostQuery { get; set; }
 
 cloud_cost_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#cloud_cost_query Monitor#cloud_cost_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#cloud_cost_query Monitor#cloud_cost_query}
 
 ---
 
@@ -3151,7 +3188,7 @@ public IResolvable|MonitorVariablesDataJobsQuery[] DataJobsQuery { get; set; }
 
 data_jobs_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_jobs_query Monitor#data_jobs_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_jobs_query Monitor#data_jobs_query}
 
 ---
 
@@ -3165,7 +3202,7 @@ public IResolvable|MonitorVariablesDataQualityQuery[] DataQualityQuery { get; se
 
 data_quality_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_quality_query Monitor#data_quality_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_quality_query Monitor#data_quality_query}
 
 ---
 
@@ -3179,7 +3216,21 @@ public IResolvable|MonitorVariablesEventQuery[] EventQuery { get; set; }
 
 event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#event_query Monitor#event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#event_query Monitor#event_query}
+
+---
+
+##### `MetricQuery`<sup>Optional</sup> <a name="MetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariables.property.metricQuery"></a>
+
+```csharp
+public IResolvable|MonitorVariablesMetricQuery[] MetricQuery { get; set; }
+```
+
+- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]
+
+metric_query block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric_query Monitor#metric_query}
 
 ---
 
@@ -3229,7 +3280,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryCompute[] Compute { ge
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -3243,7 +3294,7 @@ public string DataSource { get; set; }
 
 The data source for aggregate-augmented composite queries. Must be `aggregate_augmented_query`. Valid values are `aggregate_augmented_query`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -3257,7 +3308,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryGroupBy[] GroupBy { ge
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -3271,7 +3322,7 @@ public MonitorVariablesAggregateAugmentedQueryJoinCondition JoinCondition { get;
 
 join_condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#join_condition Monitor#join_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#join_condition Monitor#join_condition}
 
 ---
 
@@ -3285,7 +3336,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentEventQuery AugmentEventQuer
 
 augment_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#augment_event_query Monitor#augment_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#augment_event_query Monitor#augment_event_query}
 
 ---
 
@@ -3299,7 +3350,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable AugmentRefer
 
 augment_reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#augment_reference_table Monitor#augment_reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#augment_reference_table Monitor#augment_reference_table}
 
 ---
 
@@ -3313,7 +3364,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseEventQuery BaseEventQuery { ge
 
 base_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
 
 ---
 
@@ -3327,7 +3378,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery BaseMetricsQuery 
 
 base_metrics_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
 
 ---
 
@@ -3341,7 +3392,7 @@ public string Name { get; set; }
 
 Name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3385,7 +3436,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompu
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -3399,9 +3450,9 @@ public string DataSource { get; set; }
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -3415,7 +3466,7 @@ public string Name { get; set; }
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3429,7 +3480,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch Search { g
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -3443,7 +3494,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroup
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -3457,7 +3508,7 @@ public string[] Indexes { get; set; }
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -3499,7 +3550,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -3513,7 +3564,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -3527,7 +3578,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -3541,7 +3592,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3581,7 +3632,7 @@ public string Facet { get; set; }
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -3595,7 +3646,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -3609,7 +3660,7 @@ public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort Sort 
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -3623,7 +3674,7 @@ public string Source { get; set; }
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -3663,7 +3714,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -3677,7 +3728,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -3691,7 +3742,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -3725,7 +3776,7 @@ public string Query { get; set; }
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -3767,7 +3818,7 @@ public string DataSource { get; set; }
 
 Must be `reference_table`. Valid values are `reference_table`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -3781,7 +3832,7 @@ public string TableName { get; set; }
 
 Name of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#table_name Monitor#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#table_name Monitor#table_name}
 
 ---
 
@@ -3795,7 +3846,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableC
 
 columns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#columns Monitor#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#columns Monitor#columns}
 
 ---
 
@@ -3809,7 +3860,7 @@ public string Name { get; set; }
 
 Name of the augment sub-query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3823,7 +3874,7 @@ public string QueryFilter { get; set; }
 
 Optional filter expression for the reference table query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query_filter Monitor#query_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query_filter Monitor#query_filter}
 
 ---
 
@@ -3859,7 +3910,7 @@ public string Name { get; set; }
 
 Reference table column name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3873,7 +3924,7 @@ public string Alias { get; set; }
 
 Optional alias for the column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#alias Monitor#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#alias Monitor#alias}
 
 ---
 
@@ -3917,7 +3968,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute[
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -3931,9 +3982,9 @@ public string DataSource { get; set; }
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -3947,7 +3998,7 @@ public string Name { get; set; }
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -3961,7 +4012,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch Search { get;
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -3975,7 +4026,7 @@ public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy[
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -3989,7 +4040,7 @@ public string[] Indexes { get; set; }
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -4031,7 +4082,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4045,7 +4096,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -4059,7 +4110,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4073,7 +4124,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4113,7 +4164,7 @@ public string Facet { get; set; }
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -4127,7 +4178,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -4141,7 +4192,7 @@ public MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort Sort { g
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -4155,7 +4206,7 @@ public string Source { get; set; }
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -4195,7 +4246,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4209,7 +4260,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4223,7 +4274,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -4257,7 +4308,7 @@ public string Query { get; set; }
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -4297,7 +4348,7 @@ public string DataSource { get; set; }
 
 The data source for metrics queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -4311,7 +4362,7 @@ public string Query { get; set; }
 
 The metrics query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -4327,7 +4378,7 @@ The aggregation method for metrics queries.
 
 Valid values are `avg`, `min`, `max`, `sum`, `last`, `mean`, `area`, `l2norm`, `percentile`, `stddev`, `count_unique`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregator Monitor#aggregator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregator Monitor#aggregator}
 
 ---
 
@@ -4341,7 +4392,7 @@ public string Name { get; set; }
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4383,7 +4434,7 @@ The aggregation methods for compute steps.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4397,7 +4448,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -4411,7 +4462,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4425,7 +4476,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4465,7 +4516,7 @@ public string Facet { get; set; }
 
 The facet to group by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -4479,7 +4530,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -4493,7 +4544,7 @@ public MonitorVariablesAggregateAugmentedQueryGroupBySort Sort { get; set; }
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -4507,7 +4558,7 @@ public string Source { get; set; }
 
 Identifies which sub-query this facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -4547,7 +4598,7 @@ The aggregation methods for sorting.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4561,7 +4612,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -4575,7 +4626,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -4613,7 +4664,7 @@ public string AugmentAttribute { get; set; }
 
 Attribute from the augment query to join on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#augment_attribute Monitor#augment_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#augment_attribute Monitor#augment_attribute}
 
 ---
 
@@ -4627,7 +4678,7 @@ public string BaseAttribute { get; set; }
 
 Attribute from the base query to join on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
 
 ---
 
@@ -4641,7 +4692,7 @@ public string JoinType { get; set; }
 
 Join type (for example `inner`). Valid values are `inner`, `left`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#join_type Monitor#join_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#join_type Monitor#join_type}
 
 ---
 
@@ -4691,7 +4742,7 @@ public string DataSource { get; set; }
 
 The data source for aggregate-filtered composite queries. Must be `aggregate_filtered_query`. Valid values are `aggregate_filtered_query`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -4705,7 +4756,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryFilters[] Filters { get
 
 filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filters Monitor#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filters Monitor#filters}
 
 ---
 
@@ -4719,7 +4770,7 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQuery BaseEventQuery { get
 
 base_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_event_query Monitor#base_event_query}
 
 ---
 
@@ -4733,7 +4784,7 @@ public MonitorVariablesAggregateFilteredQueryBaseMetricsQuery BaseMetricsQuery {
 
 base_metrics_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_metrics_query Monitor#base_metrics_query}
 
 ---
 
@@ -4747,7 +4798,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryCompute[] Compute { get
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -4761,7 +4812,7 @@ public MonitorVariablesAggregateFilteredQueryFilterEventQuery FilterEventQuery {
 
 filter_event_query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter_event_query Monitor#filter_event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter_event_query Monitor#filter_event_query}
 
 ---
 
@@ -4775,7 +4826,7 @@ public MonitorVariablesAggregateFilteredQueryFilterReferenceTable FilterReferenc
 
 filter_reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter_reference_table Monitor#filter_reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter_reference_table Monitor#filter_reference_table}
 
 ---
 
@@ -4789,7 +4840,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryGroupBy[] GroupBy { get
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -4803,7 +4854,7 @@ public string Name { get; set; }
 
 Name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4847,7 +4898,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute[]
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -4861,9 +4912,9 @@ public string DataSource { get; set; }
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -4877,7 +4928,7 @@ public string Name { get; set; }
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -4891,7 +4942,7 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch Search { get; 
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -4905,7 +4956,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy[]
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -4919,7 +4970,7 @@ public string[] Indexes { get; set; }
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -4961,7 +5012,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -4975,7 +5026,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -4989,7 +5040,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5003,7 +5054,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5043,7 +5094,7 @@ public string Facet { get; set; }
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -5057,7 +5108,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -5071,7 +5122,7 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort Sort { ge
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -5085,7 +5136,7 @@ public string Source { get; set; }
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -5125,7 +5176,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5139,7 +5190,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5153,7 +5204,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -5187,7 +5238,7 @@ public string Query { get; set; }
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -5227,7 +5278,7 @@ public string DataSource { get; set; }
 
 The data source for metrics queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5241,7 +5292,7 @@ public string Query { get; set; }
 
 The metrics query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -5257,7 +5308,7 @@ The aggregation method for metrics queries.
 
 Valid values are `avg`, `min`, `max`, `sum`, `last`, `mean`, `area`, `l2norm`, `percentile`, `stddev`, `count_unique`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregator Monitor#aggregator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregator Monitor#aggregator}
 
 ---
 
@@ -5271,7 +5322,7 @@ public string Name { get; set; }
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5313,7 +5364,7 @@ The aggregation methods for compute steps.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5327,7 +5378,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -5341,7 +5392,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5355,7 +5406,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5399,7 +5450,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -5413,9 +5464,9 @@ public string DataSource { get; set; }
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5429,7 +5480,7 @@ public string Name { get; set; }
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5443,7 +5494,7 @@ public MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch Search { get
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -5457,7 +5508,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -5471,7 +5522,7 @@ public string[] Indexes { get; set; }
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -5513,7 +5564,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5527,7 +5578,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -5541,7 +5592,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5555,7 +5606,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5595,7 +5646,7 @@ public string Facet { get; set; }
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -5609,7 +5660,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -5623,7 +5674,7 @@ public MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort Sort { 
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -5637,7 +5688,7 @@ public string Source { get; set; }
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -5677,7 +5728,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -5691,7 +5742,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -5705,7 +5756,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -5739,7 +5790,7 @@ public string Query { get; set; }
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -5781,7 +5832,7 @@ public string DataSource { get; set; }
 
 Must be `reference_table`. Valid values are `reference_table`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -5795,7 +5846,7 @@ public string TableName { get; set; }
 
 Name of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#table_name Monitor#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#table_name Monitor#table_name}
 
 ---
 
@@ -5809,7 +5860,7 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryFilterReferenceTableCol
 
 columns block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#columns Monitor#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#columns Monitor#columns}
 
 ---
 
@@ -5823,7 +5874,7 @@ public string Name { get; set; }
 
 Name of the filter sub-query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5837,7 +5888,7 @@ public string QueryFilter { get; set; }
 
 Optional filter expression for the reference table query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query_filter Monitor#query_filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query_filter Monitor#query_filter}
 
 ---
 
@@ -5873,7 +5924,7 @@ public string Name { get; set; }
 
 Reference table column name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -5887,7 +5938,7 @@ public string Alias { get; set; }
 
 Optional alias for the column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#alias Monitor#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#alias Monitor#alias}
 
 ---
 
@@ -5925,7 +5976,7 @@ public string BaseAttribute { get; set; }
 
 Attribute from the base query to filter on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#base_attribute Monitor#base_attribute}
 
 ---
 
@@ -5939,7 +5990,7 @@ public string FilterAttribute { get; set; }
 
 Attribute from the filter query to match against.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter_attribute Monitor#filter_attribute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter_attribute Monitor#filter_attribute}
 
 ---
 
@@ -5953,7 +6004,7 @@ public bool|IResolvable Exclude { get; set; }
 
 When true, exclude matching records instead of including them.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#exclude Monitor#exclude}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#exclude Monitor#exclude}
 
 ---
 
@@ -5993,7 +6044,7 @@ public string Facet { get; set; }
 
 The facet to group by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -6007,7 +6058,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -6021,7 +6072,7 @@ public MonitorVariablesAggregateFilteredQueryGroupBySort Sort { get; set; }
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -6035,7 +6086,7 @@ public string Source { get; set; }
 
 Identifies which sub-query this facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -6075,7 +6126,7 @@ The aggregation methods for sorting.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -6089,7 +6140,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -6103,7 +6154,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -6127,7 +6178,7 @@ new MonitorVariablesCloudCostQuery {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.aggregator">Aggregator</a></code> | <code>string</code> | The aggregation methods available for cloud cost queries. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.dataSource">DataSource</a></code> | <code>string</code> | The data source for cloud cost queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.dataSource">DataSource</a></code> | <code>string</code> | The data source for cloud cost queries. Valid values are `cloud_cost`, `datadog_usage`, `metrics`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.name">Name</a></code> | <code>string</code> | The name of the query for use in formulas. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery.property.query">Query</a></code> | <code>string</code> | The cloud cost query definition. |
 
@@ -6145,7 +6196,7 @@ The aggregation methods available for cloud cost queries.
 
 Valid values are `avg`, `sum`, `max`, `min`, `last`, `area`, `l2norm`, `percentile`, `stddev`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregator Monitor#aggregator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregator Monitor#aggregator}
 
 ---
 
@@ -6157,9 +6208,9 @@ public string DataSource { get; set; }
 
 - *Type:* string
 
-The data source for cloud cost queries. Valid values are `metrics`, `cloud_cost`, `datadog_usage`.
+The data source for cloud cost queries. Valid values are `cloud_cost`, `datadog_usage`, `metrics`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -6173,7 +6224,7 @@ public string Name { get; set; }
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6187,7 +6238,7 @@ public string Query { get; set; }
 
 The cloud cost query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -6202,7 +6253,9 @@ new MonitorVariablesDataJobsQuery {
     string JobsQuery,
     string JobType,
     string Name,
-    string QueryDialect
+    string QueryDialect,
+    MonitorVariablesDataJobsQueryMonitorOptions MonitorOptions = null,
+    string RunFilter = null
 };
 ```
 
@@ -6213,7 +6266,9 @@ new MonitorVariablesDataJobsQuery {
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.jobsQuery">JobsQuery</a></code> | <code>string</code> | Filter expression used to select the jobs to monitor. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.jobType">JobType</a></code> | <code>string</code> | The type of job being monitored. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.name">Name</a></code> | <code>string</code> | Name of the query for use in formulas. Must be `run_query`. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.queryDialect">QueryDialect</a></code> | <code>string</code> | Query dialect for data jobs queries. Currently only `metric` is supported. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.queryDialect">QueryDialect</a></code> | <code>string</code> | Query dialect for data jobs queries. Valid values are `metric` and `aastra`. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.monitorOptions">MonitorOptions</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a></code> | monitor_options block. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.runFilter">RunFilter</a></code> | <code>string</code> | Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported with the `aastra` query dialect. |
 
 ---
 
@@ -6227,7 +6282,9 @@ public string JobsQuery { get; set; }
 
 Filter expression used to select the jobs to monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#jobs_query Monitor#jobs_query}
+A metric tag filter such as `job_name:smoke*` with the `metric` dialect, or an Aastra entity search such as `search for databricks_job where `@team:data-eng` ` with the `aastra` dialect.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#jobs_query Monitor#jobs_query}
 
 ---
 
@@ -6241,9 +6298,9 @@ public string JobType { get; set; }
 
 The type of job being monitored.
 
-Valid values include `databricks.job`, `spark.application`, `airflow.dag`, `dbt.job`, `glue.job`. Custom job types are supported with the `custom.ol.` prefix.
+Valid values include `databricks.job`, `spark.application`, `airflow.dag`, `dbt.job`, `glue.job`, `adf.pipeline`. The `aastra` dialect also accepts `airflow.job`, `dbt.model`, `dbt.test`. Custom job types are supported with the `custom.ol.` prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#job_type Monitor#job_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#job_type Monitor#job_type}
 
 ---
 
@@ -6257,7 +6314,7 @@ public string Name { get; set; }
 
 Name of the query for use in formulas. Must be `run_query`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6269,9 +6326,73 @@ public string QueryDialect { get; set; }
 
 - *Type:* string
 
-Query dialect for data jobs queries. Currently only `metric` is supported.
+Query dialect for data jobs queries. Valid values are `metric` and `aastra`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query_dialect Monitor#query_dialect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query_dialect Monitor#query_dialect}
+
+---
+
+##### `MonitorOptions`<sup>Optional</sup> <a name="MonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.monitorOptions"></a>
+
+```csharp
+public MonitorVariablesDataJobsQueryMonitorOptions MonitorOptions { get; set; }
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+monitor_options block.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_options Monitor#monitor_options}
+
+---
+
+##### `RunFilter`<sup>Optional</sup> <a name="RunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery.property.runFilter"></a>
+
+```csharp
+public string RunFilter { get; set; }
+```
+
+- *Type:* string
+
+Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported with the `aastra` query dialect.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#run_filter Monitor#run_filter}
+
+---
+
+### MonitorVariablesDataJobsQueryMonitorOptions <a name="MonitorVariablesDataJobsQueryMonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Datadog;
+
+new MonitorVariablesDataJobsQueryMonitorOptions {
+    bool|IResolvable AlertOnEveryFailure = null
+};
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions.property.alertOnEveryFailure">AlertOnEveryFailure</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Deprecated compatibility option retained for existing configurations. |
+
+---
+
+##### `AlertOnEveryFailure`<sup>Optional</sup> <a name="AlertOnEveryFailure" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions.property.alertOnEveryFailure"></a>
+
+```csharp
+public bool|IResolvable AlertOnEveryFailure { get; set; }
+```
+
+- *Type:* bool|Io.Cdktn.IResolvable
+
+Deprecated compatibility option retained for existing configurations.
+
+Has no effect without organization-level enablement; contact Datadog Support before new use. Preserve existing values until a coordinated migration is available. Alert separately for each failed run instead of on the count of trailing failures. Only supported for `failed_runs` monitors with the `aastra` query dialect, a `> 0` threshold with no warning threshold, an evaluation window of at most two days, and renotification disabled. **Deprecated.** Retained for compatibility. Contact Datadog Support before new use; organization-level enablement is required. Preserve existing values until a coordinated migration is available.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#alert_on_every_failure Monitor#alert_on_every_failure}
 
 ---
 
@@ -6289,6 +6410,7 @@ new MonitorVariablesDataQualityQuery {
     string Name,
     string[] GroupBy = null,
     MonitorVariablesDataQualityQueryMonitorOptions MonitorOptions = null,
+    string RunFilter = null,
     string SchemaVersion = null,
     string Scope = null
 };
@@ -6299,11 +6421,12 @@ new MonitorVariablesDataQualityQuery {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.dataSource">DataSource</a></code> | <code>string</code> | The data source for data quality queries. Valid value is `data_quality_metrics`. Valid values are `data_quality_metrics`. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.filter">Filter</a></code> | <code>string</code> | Filter expression used to match on data entities. Uses AAstra query syntax. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.filter">Filter</a></code> | <code>string</code> | Filter expression used to match on data entities. Uses Aastra query syntax. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.measure">Measure</a></code> | <code>string</code> | The measure to query. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.name">Name</a></code> | <code>string</code> | The name of the query for use in formulas. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.groupBy">GroupBy</a></code> | <code>string[]</code> | Optional grouping fields for aggregation. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.monitorOptions">MonitorOptions</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions">MonitorVariablesDataQualityQueryMonitorOptions</a></code> | monitor_options block. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.runFilter">RunFilter</a></code> | <code>string</code> | Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported by `data-jobs alert` job duration monitors. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.schemaVersion">SchemaVersion</a></code> | <code>string</code> | Schema version for the data quality query. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.scope">Scope</a></code> | <code>string</code> | Optional scoping expression to further filter metrics. |
 
@@ -6319,7 +6442,7 @@ public string DataSource { get; set; }
 
 The data source for data quality queries. Valid value is `data_quality_metrics`. Valid values are `data_quality_metrics`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -6331,9 +6454,9 @@ public string Filter { get; set; }
 
 - *Type:* string
 
-Filter expression used to match on data entities. Uses AAstra query syntax.
+Filter expression used to match on data entities. Uses Aastra query syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#filter Monitor#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#filter Monitor#filter}
 
 ---
 
@@ -6347,9 +6470,9 @@ public string Measure { get; set; }
 
 The measure to query.
 
-Common values include `bytes`, `cardinality`, `custom`, `freshness`, `max`, `mean`, `min`, `nullness`, `percent_negative`, `percent_zero`, `row_count`, `stddev`, `sum`, `uniqueness`. Additional values may be supported.
+Common values include `bytes`, `cardinality`, `custom`, `freshness`, `max`, `mean`, `min`, `nullness`, `percent_negative`, `percent_zero`, `row_count`, `stddev`, `sum`, `uniqueness`. `data-jobs alert` job duration monitors use `duration`. Additional values may be supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#measure Monitor#measure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#measure Monitor#measure}
 
 ---
 
@@ -6363,7 +6486,7 @@ public string Name { get; set; }
 
 The name of the query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -6377,7 +6500,7 @@ public string[] GroupBy { get; set; }
 
 Optional grouping fields for aggregation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -6391,7 +6514,21 @@ public MonitorVariablesDataQualityQueryMonitorOptions MonitorOptions { get; set;
 
 monitor_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#monitor_options Monitor#monitor_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#monitor_options Monitor#monitor_options}
+
+---
+
+##### `RunFilter`<sup>Optional</sup> <a name="RunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery.property.runFilter"></a>
+
+```csharp
+public string RunFilter { get; set; }
+```
+
+- *Type:* string
+
+Filter on individual runs, using metrics filter syntax, for example `env:prod`. Only supported by `data-jobs alert` job duration monitors.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#run_filter Monitor#run_filter}
 
 ---
 
@@ -6405,7 +6542,7 @@ public string SchemaVersion { get; set; }
 
 Schema version for the data quality query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#schema_version Monitor#schema_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#schema_version Monitor#schema_version}
 
 ---
 
@@ -6419,7 +6556,7 @@ public string Scope { get; set; }
 
 Optional scoping expression to further filter metrics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#scope Monitor#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#scope Monitor#scope}
 
 ---
 
@@ -6431,9 +6568,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 using Io.Cdktn.Providers.Datadog;
 
 new MonitorVariablesDataQualityQueryMonitorOptions {
+    double ConsecutiveRuns = null,
     string CrontabOverride = null,
     string CustomSql = null,
     string CustomWhere = null,
+    string DetectionType = null,
     string[] GroupByColumns = null,
     MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration ModelConfiguration = null,
     string ModelTypeOverride = null,
@@ -6446,14 +6585,30 @@ new MonitorVariablesDataQualityQueryMonitorOptions {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.consecutiveRuns">ConsecutiveRuns</a></code> | <code>double</code> | Number of consecutive runs that must breach before a `data-jobs alert` job duration monitor alerts. Defaults to `1`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.crontabOverride">CrontabOverride</a></code> | <code>string</code> | Crontab expression to override the default schedule. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.customSql">CustomSql</a></code> | <code>string</code> | Custom SQL query for the monitor. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.customWhere">CustomWhere</a></code> | <code>string</code> | Custom WHERE clause for the query. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.detectionType">DetectionType</a></code> | <code>string</code> | How a `data-jobs alert` job duration monitor detects a breach. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.groupByColumns">GroupByColumns</a></code> | <code>string[]</code> | Columns to group results by. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.modelConfiguration">ModelConfiguration</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration">MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration</a></code> | model_configuration block. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.modelTypeOverride">ModelTypeOverride</a></code> | <code>string</code> | Override for the model type. Valid values are `freshness`, `percentage`, `any`. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.sensitivity">Sensitivity</a></code> | <code>double</code> | Sensitivity of the anomaly detection model, expressed as a multiplier on the width of the predicted bounds. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.sourceToTargetConfig">SourceToTargetConfig</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig</a></code> | source_to_target_config block. |
+
+---
+
+##### `ConsecutiveRuns`<sup>Optional</sup> <a name="ConsecutiveRuns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.consecutiveRuns"></a>
+
+```csharp
+public double ConsecutiveRuns { get; set; }
+```
+
+- *Type:* double
+
+Number of consecutive runs that must breach before a `data-jobs alert` job duration monitor alerts. Defaults to `1`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#consecutive_runs Monitor#consecutive_runs}
 
 ---
 
@@ -6467,7 +6622,7 @@ public string CrontabOverride { get; set; }
 
 Crontab expression to override the default schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#crontab_override Monitor#crontab_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#crontab_override Monitor#crontab_override}
 
 ---
 
@@ -6481,7 +6636,7 @@ public string CustomSql { get; set; }
 
 Custom SQL query for the monitor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
 
 ---
 
@@ -6495,7 +6650,23 @@ public string CustomWhere { get; set; }
 
 Custom WHERE clause for the query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_where Monitor#custom_where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_where Monitor#custom_where}
+
+---
+
+##### `DetectionType`<sup>Optional</sup> <a name="DetectionType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions.property.detectionType"></a>
+
+```csharp
+public string DetectionType { get; set; }
+```
+
+- *Type:* string
+
+How a `data-jobs alert` job duration monitor detects a breach.
+
+Must match the `.detection()` call in the monitor query. Valid values are `static`, `anomaly`. Required for job duration monitors.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#detection_type Monitor#detection_type}
 
 ---
 
@@ -6509,7 +6680,7 @@ public string[] GroupByColumns { get; set; }
 
 Columns to group results by.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
 
 ---
 
@@ -6523,7 +6694,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration ModelCon
 
 model_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#model_configuration Monitor#model_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#model_configuration Monitor#model_configuration}
 
 ---
 
@@ -6537,7 +6708,7 @@ public string ModelTypeOverride { get; set; }
 
 Override for the model type. Valid values are `freshness`, `percentage`, `any`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#model_type_override Monitor#model_type_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#model_type_override Monitor#model_type_override}
 
 ---
 
@@ -6553,7 +6724,7 @@ Sensitivity of the anomaly detection model, expressed as a multiplier on the wid
 
 Higher values widen the bounds and produce fewer alerts; lower values tighten them and produce more alerts. Defaults to `3.0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sensitivity Monitor#sensitivity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sensitivity Monitor#sensitivity}
 
 ---
 
@@ -6567,7 +6738,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig Source
 
 source_to_target_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source_to_target_config Monitor#source_to_target_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source_to_target_config Monitor#source_to_target_config}
 
 ---
 
@@ -6613,7 +6784,7 @@ Number of days after which an open alert is automatically resolved.
 
 When unset, alerts stay open until the measure returns within bounds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#auto_resolve_days Monitor#auto_resolve_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#auto_resolve_days Monitor#auto_resolve_days}
 
 ---
 
@@ -6627,7 +6798,7 @@ public bool|IResolvable EnableFlatlineDetection { get; set; }
 
 Whether to alert when the measure stops changing entirely. Defaults to `true`. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#enable_flatline_detection Monitor#enable_flatline_detection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#enable_flatline_detection Monitor#enable_flatline_detection}
 
 ---
 
@@ -6641,7 +6812,7 @@ public string Function { get; set; }
 
 Function applied to the measure before it is compared against the predicted bounds. Valid values are `DIFF`, `DIFF_PERCENT`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#function Monitor#function}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#function Monitor#function}
 
 ---
 
@@ -6657,7 +6828,7 @@ Minimum distance between the predicted value and the lower bound.
 
 Widening the lower bound to at least this size suppresses alerts on small downward deviations. When unset, no minimum is enforced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#min_lower_bound_size Monitor#min_lower_bound_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#min_lower_bound_size Monitor#min_lower_bound_size}
 
 ---
 
@@ -6673,7 +6844,7 @@ Minimum distance between the predicted value and the upper bound.
 
 Widening the upper bound to at least this size suppresses alerts on small upward deviations. When unset, no minimum is enforced.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#min_upper_bound_size Monitor#min_upper_bound_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#min_upper_bound_size Monitor#min_upper_bound_size}
 
 ---
 
@@ -6689,7 +6860,7 @@ Restricts which predicted bound the monitor alerts on.
 
 When unset, the monitor alerts on both. Valid values are `UPPER_ONLY`, `LOWER_ONLY`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#model_bounds_override Monitor#model_bounds_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#model_bounds_override Monitor#model_bounds_override}
 
 ---
 
@@ -6729,7 +6900,7 @@ public string DiffType { get; set; }
 
 How the difference between the source and target measures is computed. Valid values are `absolute`, `diff_percent`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#diff_type Monitor#diff_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#diff_type Monitor#diff_type}
 
 ---
 
@@ -6743,7 +6914,7 @@ public string EntityType { get; set; }
 
 Type of the data entities being compared.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_type Monitor#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_type Monitor#entity_type}
 
 ---
 
@@ -6757,7 +6928,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource 
 
 source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -6771,7 +6942,7 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget 
 
 target block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#target Monitor#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#target Monitor#target}
 
 ---
 
@@ -6813,7 +6984,7 @@ public string EntityId { get; set; }
 
 Identifier of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_id Monitor#entity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_id Monitor#entity_id}
 
 ---
 
@@ -6827,7 +6998,7 @@ public string EntityType { get; set; }
 
 Type of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_type Monitor#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_type Monitor#entity_type}
 
 ---
 
@@ -6841,7 +7012,7 @@ public string CustomSql { get; set; }
 
 Custom SQL query used to compute the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
 
 ---
 
@@ -6855,7 +7026,7 @@ public string CustomWhere { get; set; }
 
 Custom WHERE clause applied when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_where Monitor#custom_where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_where Monitor#custom_where}
 
 ---
 
@@ -6869,7 +7040,7 @@ public string[] GroupByColumns { get; set; }
 
 Columns to group results by when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
 
 ---
 
@@ -6911,7 +7082,7 @@ public string EntityId { get; set; }
 
 Identifier of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_id Monitor#entity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_id Monitor#entity_id}
 
 ---
 
@@ -6925,7 +7096,7 @@ public string EntityType { get; set; }
 
 Type of the data entity to measure.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#entity_type Monitor#entity_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#entity_type Monitor#entity_type}
 
 ---
 
@@ -6939,7 +7110,7 @@ public string CustomSql { get; set; }
 
 Custom SQL query used to compute the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_sql Monitor#custom_sql}
 
 ---
 
@@ -6953,7 +7124,7 @@ public string CustomWhere { get; set; }
 
 Custom WHERE clause applied when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#custom_where Monitor#custom_where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#custom_where Monitor#custom_where}
 
 ---
 
@@ -6967,7 +7138,7 @@ public string[] GroupByColumns { get; set; }
 
 Columns to group results by when computing the measure for this entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by_columns Monitor#group_by_columns}
 
 ---
 
@@ -7011,7 +7182,7 @@ public IResolvable|MonitorVariablesEventQueryCompute[] Compute { get; set; }
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#compute Monitor#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#compute Monitor#compute}
 
 ---
 
@@ -7025,9 +7196,9 @@ public string DataSource { get; set; }
 
 The data source for event platform-based queries.
 
-Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`.
+Valid values are `rum`, `ci_pipelines`, `ci_tests`, `audit`, `events`, `logs`, `spans`, `database_queries`, `network`, `network_path`, `llm_observability`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#data_source Monitor#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
 
 ---
 
@@ -7041,7 +7212,7 @@ public string Name { get; set; }
 
 The name of query for use in formulas.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -7055,7 +7226,7 @@ public MonitorVariablesEventQuerySearch Search { get; set; }
 
 search block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#search Monitor#search}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#search Monitor#search}
 
 ---
 
@@ -7069,7 +7240,7 @@ public IResolvable|MonitorVariablesEventQueryGroupBy[] GroupBy { get; set; }
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#group_by Monitor#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#group_by Monitor#group_by}
 
 ---
 
@@ -7083,7 +7254,7 @@ public string[] Indexes { get; set; }
 
 An array of index names to query in the stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#indexes Monitor#indexes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#indexes Monitor#indexes}
 
 ---
 
@@ -7125,7 +7296,7 @@ The aggregation methods for event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -7139,7 +7310,7 @@ public double Interval { get; set; }
 
 A time interval in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#interval Monitor#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#interval Monitor#interval}
 
 ---
 
@@ -7153,7 +7324,7 @@ public string Metric { get; set; }
 
 The measurable attribute to compute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -7167,7 +7338,7 @@ public string Name { get; set; }
 
 The name assigned to this aggregation when multiple aggregations are defined for a query.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#name Monitor#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
 
 ---
 
@@ -7207,7 +7378,7 @@ public string Facet { get; set; }
 
 The event facet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#facet Monitor#facet}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#facet Monitor#facet}
 
 ---
 
@@ -7221,7 +7392,7 @@ public double Limit { get; set; }
 
 The number of groups to return.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#limit Monitor#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#limit Monitor#limit}
 
 ---
 
@@ -7235,7 +7406,7 @@ public MonitorVariablesEventQueryGroupBySort Sort { get; set; }
 
 sort block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#sort Monitor#sort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#sort Monitor#sort}
 
 ---
 
@@ -7249,7 +7420,7 @@ public string Source { get; set; }
 
 For composite aggregate-augmented queries, identifies which sub-query this group-by facet refers to (for example `filter_query`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#source Monitor#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#source Monitor#source}
 
 ---
 
@@ -7289,7 +7460,7 @@ The aggregation methods for the event platform queries.
 
 Valid values are `count`, `cardinality`, `median`, `pc75`, `pc90`, `pc95`, `pc98`, `pc99`, `sum`, `min`, `max`, `avg`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#aggregation Monitor#aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#aggregation Monitor#aggregation}
 
 ---
 
@@ -7303,7 +7474,7 @@ public string Metric { get; set; }
 
 The metric used for sorting group by results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#metric Monitor#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#metric Monitor#metric}
 
 ---
 
@@ -7317,7 +7488,7 @@ public string Order { get; set; }
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#order Monitor#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#order Monitor#order}
 
 ---
 
@@ -7351,7 +7522,73 @@ public string Query { get; set; }
 
 The events search string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/monitor#query Monitor#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
+
+---
+
+### MonitorVariablesMetricQuery <a name="MonitorVariablesMetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Datadog;
+
+new MonitorVariablesMetricQuery {
+    string DataSource,
+    string Name,
+    string Query
+};
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.dataSource">DataSource</a></code> | <code>string</code> | The data source for metrics queries. Valid values are `metrics`. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.name">Name</a></code> | <code>string</code> | The name of the query for use in formulas. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.query">Query</a></code> | <code>string</code> | The metrics query definition. |
+
+---
+
+##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.dataSource"></a>
+
+```csharp
+public string DataSource { get; set; }
+```
+
+- *Type:* string
+
+The data source for metrics queries. Valid values are `metrics`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#data_source Monitor#data_source}
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.name"></a>
+
+```csharp
+public string Name { get; set; }
+```
+
+- *Type:* string
+
+The name of the query for use in formulas.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#name Monitor#name}
+
+---
+
+##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery.property.query"></a>
+
+```csharp
+public string Query { get; set; }
+```
+
+- *Type:* string
+
+The metrics query definition.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor#query Monitor#query}
 
 ---
 
@@ -10000,6880 +10237,6 @@ public MonitorSchedulingOptions InternalValue { get; }
 ---
 
 
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resetInterval">ResetInterval</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetInterval` <a name="ResetInterval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resetInterval"></a>
-
-```csharp
-private void ResetInterval()
-```
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.intervalInput">IntervalInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.interval">Interval</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `IntervalInput`<sup>Optional</sup> <a name="IntervalInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.intervalInput"></a>
-
-```csharp
-public double IntervalInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Interval`<sup>Required</sup> <a name="Interval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.interval"></a>
-
-```csharp
-public double Interval { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.putSort">PutSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resetLimit">ResetLimit</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resetSort">ResetSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resetSource">ResetSource</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutSort` <a name="PutSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.putSort"></a>
-
-```csharp
-private void PutSort(MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.putSort.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort</a>
-
----
-
-##### `ResetLimit` <a name="ResetLimit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resetLimit"></a>
-
-```csharp
-private void ResetLimit()
-```
-
-##### `ResetSort` <a name="ResetSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resetSort"></a>
-
-```csharp
-private void ResetSort()
-```
-
-##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.resetSource"></a>
-
-```csharp
-private void ResetSource()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.sort">Sort</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.facetInput">FacetInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.limitInput">LimitInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.sortInput">SortInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.sourceInput">SourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.facet">Facet</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.limit">Limit</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.source">Source</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Sort`<sup>Required</sup> <a name="Sort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.sort"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference Sort { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference</a>
-
----
-
-##### `FacetInput`<sup>Optional</sup> <a name="FacetInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.facetInput"></a>
-
-```csharp
-public string FacetInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.limitInput"></a>
-
-```csharp
-public double LimitInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `SortInput`<sup>Optional</sup> <a name="SortInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.sortInput"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort SortInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort</a>
-
----
-
-##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.sourceInput"></a>
-
-```csharp
-public string SourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Facet`<sup>Required</sup> <a name="Facet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.facet"></a>
-
-```csharp
-public string Facet { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Limit`<sup>Required</sup> <a name="Limit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.limit"></a>
-
-```csharp
-public double Limit { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.source"></a>
-
-```csharp
-public string Source { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resetOrder">ResetOrder</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetOrder` <a name="ResetOrder" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.resetOrder"></a>
-
-```csharp
-private void ResetOrder()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.orderInput">OrderInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.order">Order</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `OrderInput`<sup>Optional</sup> <a name="OrderInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.orderInput"></a>
-
-```csharp
-public string OrderInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Order`<sup>Required</sup> <a name="Order" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.order"></a>
-
-```csharp
-public string Order { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySortOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBySort</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putCompute">PutCompute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putGroupBy">PutGroupBy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putSearch">PutSearch</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resetGroupBy">ResetGroupBy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resetIndexes">ResetIndexes</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutCompute` <a name="PutCompute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putCompute"></a>
-
-```csharp
-private void PutCompute(IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putCompute.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a>[]
-
----
-
-##### `PutGroupBy` <a name="PutGroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putGroupBy"></a>
-
-```csharp
-private void PutGroupBy(IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putGroupBy.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a>[]
-
----
-
-##### `PutSearch` <a name="PutSearch" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putSearch"></a>
-
-```csharp
-private void PutSearch(MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.putSearch.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch</a>
-
----
-
-##### `ResetGroupBy` <a name="ResetGroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resetGroupBy"></a>
-
-```csharp
-private void ResetGroupBy()
-```
-
-##### `ResetIndexes` <a name="ResetIndexes" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.resetIndexes"></a>
-
-```csharp
-private void ResetIndexes()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.search">Search</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.computeInput">ComputeInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.groupByInput">GroupByInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.indexesInput">IndexesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.searchInput">SearchInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.indexes">Indexes</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuery">MonitorVariablesAggregateAugmentedQueryAugmentEventQuery</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Compute`<sup>Required</sup> <a name="Compute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.compute"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList Compute { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryComputeList</a>
-
----
-
-##### `GroupBy`<sup>Required</sup> <a name="GroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.groupBy"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList GroupBy { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupByList</a>
-
----
-
-##### `Search`<sup>Required</sup> <a name="Search" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.search"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference Search { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference</a>
-
----
-
-##### `ComputeInput`<sup>Optional</sup> <a name="ComputeInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.computeInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute[] ComputeInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryCompute</a>[]
-
----
-
-##### `DataSourceInput`<sup>Optional</sup> <a name="DataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.dataSourceInput"></a>
-
-```csharp
-public string DataSourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `GroupByInput`<sup>Optional</sup> <a name="GroupByInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.groupByInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy[] GroupByInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryGroupBy</a>[]
-
----
-
-##### `IndexesInput`<sup>Optional</sup> <a name="IndexesInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.indexesInput"></a>
-
-```csharp
-public string[] IndexesInput { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `SearchInput`<sup>Optional</sup> <a name="SearchInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.searchInput"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch SearchInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch</a>
-
----
-
-##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.dataSource"></a>
-
-```csharp
-public string DataSource { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Indexes`<sup>Required</sup> <a name="Indexes" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.indexes"></a>
-
-```csharp
-public string[] Indexes { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQuery InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuery">MonitorVariablesAggregateAugmentedQueryAugmentEventQuery</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.queryInput">QueryInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.query">Query</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryInput`<sup>Optional</sup> <a name="QueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.queryInput"></a>
-
-```csharp
-public string QueryInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.query"></a>
-
-```csharp
-public string Query { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearchOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch">MonitorVariablesAggregateAugmentedQueryAugmentEventQuerySearch</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList <a name="MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.resetAlias">ResetAlias</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetAlias` <a name="ResetAlias" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.resetAlias"></a>
-
-```csharp
-private void ResetAlias()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.aliasInput">AliasInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.alias">Alias</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AliasInput`<sup>Optional</sup> <a name="AliasInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.aliasInput"></a>
-
-```csharp
-public string AliasInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Alias`<sup>Required</sup> <a name="Alias" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.alias"></a>
-
-```csharp
-public string Alias { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference <a name="MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.putColumns">PutColumns</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resetColumns">ResetColumns</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resetName">ResetName</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resetQueryFilter">ResetQueryFilter</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutColumns` <a name="PutColumns" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.putColumns"></a>
-
-```csharp
-private void PutColumns(IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.putColumns.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a>[]
-
----
-
-##### `ResetColumns` <a name="ResetColumns" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resetColumns"></a>
-
-```csharp
-private void ResetColumns()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-##### `ResetQueryFilter` <a name="ResetQueryFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.resetQueryFilter"></a>
-
-```csharp
-private void ResetQueryFilter()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.columns">Columns</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.columnsInput">ColumnsInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.queryFilterInput">QueryFilterInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.tableNameInput">TableNameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.queryFilter">QueryFilter</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.tableName">TableName</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Columns`<sup>Required</sup> <a name="Columns" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.columns"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList Columns { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumnsList</a>
-
----
-
-##### `ColumnsInput`<sup>Optional</sup> <a name="ColumnsInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.columnsInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns[] ColumnsInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableColumns</a>[]
-
----
-
-##### `DataSourceInput`<sup>Optional</sup> <a name="DataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.dataSourceInput"></a>
-
-```csharp
-public string DataSourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryFilterInput`<sup>Optional</sup> <a name="QueryFilterInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.queryFilterInput"></a>
-
-```csharp
-public string QueryFilterInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `TableNameInput`<sup>Optional</sup> <a name="TableNameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.tableNameInput"></a>
-
-```csharp
-public string TableNameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.dataSource"></a>
-
-```csharp
-public string DataSource { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryFilter`<sup>Required</sup> <a name="QueryFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.queryFilter"></a>
-
-```csharp
-public string QueryFilter { get; }
-```
-
-- *Type:* string
-
----
-
-##### `TableName`<sup>Required</sup> <a name="TableName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.tableName"></a>
-
-```csharp
-public string TableName { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resetInterval">ResetInterval</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetInterval` <a name="ResetInterval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resetInterval"></a>
-
-```csharp
-private void ResetInterval()
-```
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.intervalInput">IntervalInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.interval">Interval</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `IntervalInput`<sup>Optional</sup> <a name="IntervalInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.intervalInput"></a>
-
-```csharp
-public double IntervalInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Interval`<sup>Required</sup> <a name="Interval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.interval"></a>
-
-```csharp
-public double Interval { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.putSort">PutSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resetLimit">ResetLimit</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resetSort">ResetSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resetSource">ResetSource</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutSort` <a name="PutSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.putSort"></a>
-
-```csharp
-private void PutSort(MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.putSort.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort</a>
-
----
-
-##### `ResetLimit` <a name="ResetLimit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resetLimit"></a>
-
-```csharp
-private void ResetLimit()
-```
-
-##### `ResetSort` <a name="ResetSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resetSort"></a>
-
-```csharp
-private void ResetSort()
-```
-
-##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.resetSource"></a>
-
-```csharp
-private void ResetSource()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.sort">Sort</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.facetInput">FacetInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.limitInput">LimitInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.sortInput">SortInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.sourceInput">SourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.facet">Facet</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.limit">Limit</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.source">Source</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Sort`<sup>Required</sup> <a name="Sort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.sort"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference Sort { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference</a>
-
----
-
-##### `FacetInput`<sup>Optional</sup> <a name="FacetInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.facetInput"></a>
-
-```csharp
-public string FacetInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.limitInput"></a>
-
-```csharp
-public double LimitInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `SortInput`<sup>Optional</sup> <a name="SortInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.sortInput"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort SortInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort</a>
-
----
-
-##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.sourceInput"></a>
-
-```csharp
-public string SourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Facet`<sup>Required</sup> <a name="Facet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.facet"></a>
-
-```csharp
-public string Facet { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Limit`<sup>Required</sup> <a name="Limit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.limit"></a>
-
-```csharp
-public double Limit { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.source"></a>
-
-```csharp
-public string Source { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resetOrder">ResetOrder</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetOrder` <a name="ResetOrder" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.resetOrder"></a>
-
-```csharp
-private void ResetOrder()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.orderInput">OrderInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.order">Order</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `OrderInput`<sup>Optional</sup> <a name="OrderInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.orderInput"></a>
-
-```csharp
-public string OrderInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Order`<sup>Required</sup> <a name="Order" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.order"></a>
-
-```csharp
-public string Order { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySortOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBySort</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putCompute">PutCompute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putGroupBy">PutGroupBy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putSearch">PutSearch</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resetGroupBy">ResetGroupBy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resetIndexes">ResetIndexes</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutCompute` <a name="PutCompute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putCompute"></a>
-
-```csharp
-private void PutCompute(IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putCompute.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a>[]
-
----
-
-##### `PutGroupBy` <a name="PutGroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putGroupBy"></a>
-
-```csharp
-private void PutGroupBy(IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putGroupBy.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a>[]
-
----
-
-##### `PutSearch` <a name="PutSearch" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putSearch"></a>
-
-```csharp
-private void PutSearch(MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.putSearch.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch</a>
-
----
-
-##### `ResetGroupBy` <a name="ResetGroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resetGroupBy"></a>
-
-```csharp
-private void ResetGroupBy()
-```
-
-##### `ResetIndexes` <a name="ResetIndexes" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.resetIndexes"></a>
-
-```csharp
-private void ResetIndexes()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList">MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.search">Search</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.computeInput">ComputeInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.groupByInput">GroupByInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.indexesInput">IndexesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.searchInput">SearchInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.indexes">Indexes</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuery">MonitorVariablesAggregateAugmentedQueryBaseEventQuery</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Compute`<sup>Required</sup> <a name="Compute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.compute"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList Compute { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList">MonitorVariablesAggregateAugmentedQueryBaseEventQueryComputeList</a>
-
----
-
-##### `GroupBy`<sup>Required</sup> <a name="GroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.groupBy"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList GroupBy { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupByList</a>
-
----
-
-##### `Search`<sup>Required</sup> <a name="Search" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.search"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference Search { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference</a>
-
----
-
-##### `ComputeInput`<sup>Optional</sup> <a name="ComputeInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.computeInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute[] ComputeInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute">MonitorVariablesAggregateAugmentedQueryBaseEventQueryCompute</a>[]
-
----
-
-##### `DataSourceInput`<sup>Optional</sup> <a name="DataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.dataSourceInput"></a>
-
-```csharp
-public string DataSourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `GroupByInput`<sup>Optional</sup> <a name="GroupByInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.groupByInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy[] GroupByInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy">MonitorVariablesAggregateAugmentedQueryBaseEventQueryGroupBy</a>[]
-
----
-
-##### `IndexesInput`<sup>Optional</sup> <a name="IndexesInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.indexesInput"></a>
-
-```csharp
-public string[] IndexesInput { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `SearchInput`<sup>Optional</sup> <a name="SearchInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.searchInput"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch SearchInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch</a>
-
----
-
-##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.dataSource"></a>
-
-```csharp
-public string DataSource { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Indexes`<sup>Required</sup> <a name="Indexes" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.indexes"></a>
-
-```csharp
-public string[] Indexes { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQuery InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuery">MonitorVariablesAggregateAugmentedQueryBaseEventQuery</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference <a name="MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.queryInput">QueryInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.query">Query</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryInput`<sup>Optional</sup> <a name="QueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.queryInput"></a>
-
-```csharp
-public string QueryInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.query"></a>
-
-```csharp
-public string Query { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearchOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch">MonitorVariablesAggregateAugmentedQueryBaseEventQuerySearch</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference <a name="MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resetAggregator">ResetAggregator</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetAggregator` <a name="ResetAggregator" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resetAggregator"></a>
-
-```csharp
-private void ResetAggregator()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.aggregatorInput">AggregatorInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.queryInput">QueryInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.aggregator">Aggregator</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.query">Query</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery">MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregatorInput`<sup>Optional</sup> <a name="AggregatorInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.aggregatorInput"></a>
-
-```csharp
-public string AggregatorInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `DataSourceInput`<sup>Optional</sup> <a name="DataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.dataSourceInput"></a>
-
-```csharp
-public string DataSourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryInput`<sup>Optional</sup> <a name="QueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.queryInput"></a>
-
-```csharp
-public string QueryInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregator`<sup>Required</sup> <a name="Aggregator" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.aggregator"></a>
-
-```csharp
-public string Aggregator { get; }
-```
-
-- *Type:* string
-
----
-
-##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.dataSource"></a>
-
-```csharp
-public string DataSource { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.query"></a>
-
-```csharp
-public string Query { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery">MonitorVariablesAggregateAugmentedQueryBaseMetricsQuery</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryComputeList <a name="MonitorVariablesAggregateAugmentedQueryComputeList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryComputeList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryComputeOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryCompute">MonitorVariablesAggregateAugmentedQueryCompute</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryCompute[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryCompute">MonitorVariablesAggregateAugmentedQueryCompute</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryComputeOutputReference <a name="MonitorVariablesAggregateAugmentedQueryComputeOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryComputeOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resetInterval">ResetInterval</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetInterval` <a name="ResetInterval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resetInterval"></a>
-
-```csharp
-private void ResetInterval()
-```
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.intervalInput">IntervalInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.interval">Interval</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryCompute">MonitorVariablesAggregateAugmentedQueryCompute</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `IntervalInput`<sup>Optional</sup> <a name="IntervalInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.intervalInput"></a>
-
-```csharp
-public double IntervalInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Interval`<sup>Required</sup> <a name="Interval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.interval"></a>
-
-```csharp
-public double Interval { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryCompute InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryCompute">MonitorVariablesAggregateAugmentedQueryCompute</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryGroupByList <a name="MonitorVariablesAggregateAugmentedQueryGroupByList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryGroupByList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateAugmentedQueryGroupByOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBy">MonitorVariablesAggregateAugmentedQueryGroupBy</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryGroupBy[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBy">MonitorVariablesAggregateAugmentedQueryGroupBy</a>[]
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryGroupByOutputReference <a name="MonitorVariablesAggregateAugmentedQueryGroupByOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryGroupByOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.putSort">PutSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resetLimit">ResetLimit</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resetSort">ResetSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resetSource">ResetSource</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutSort` <a name="PutSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.putSort"></a>
-
-```csharp
-private void PutSort(MonitorVariablesAggregateAugmentedQueryGroupBySort Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.putSort.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryGroupBySort</a>
-
----
-
-##### `ResetLimit` <a name="ResetLimit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resetLimit"></a>
-
-```csharp
-private void ResetLimit()
-```
-
-##### `ResetSort` <a name="ResetSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resetSort"></a>
-
-```csharp
-private void ResetSort()
-```
-
-##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.resetSource"></a>
-
-```csharp
-private void ResetSource()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.sort">Sort</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference">MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.facetInput">FacetInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.limitInput">LimitInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.sortInput">SortInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryGroupBySort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.sourceInput">SourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.facet">Facet</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.limit">Limit</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.source">Source</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBy">MonitorVariablesAggregateAugmentedQueryGroupBy</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Sort`<sup>Required</sup> <a name="Sort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.sort"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference Sort { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference">MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference</a>
-
----
-
-##### `FacetInput`<sup>Optional</sup> <a name="FacetInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.facetInput"></a>
-
-```csharp
-public string FacetInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.limitInput"></a>
-
-```csharp
-public double LimitInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `SortInput`<sup>Optional</sup> <a name="SortInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.sortInput"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryGroupBySort SortInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryGroupBySort</a>
-
----
-
-##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.sourceInput"></a>
-
-```csharp
-public string SourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Facet`<sup>Required</sup> <a name="Facet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.facet"></a>
-
-```csharp
-public string Facet { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Limit`<sup>Required</sup> <a name="Limit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.limit"></a>
-
-```csharp
-public double Limit { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.source"></a>
-
-```csharp
-public string Source { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateAugmentedQueryGroupBy InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBy">MonitorVariablesAggregateAugmentedQueryGroupBy</a>
-
----
-
-
-### MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference <a name="MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resetOrder">ResetOrder</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetOrder` <a name="ResetOrder" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.resetOrder"></a>
-
-```csharp
-private void ResetOrder()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.orderInput">OrderInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.order">Order</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryGroupBySort</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `OrderInput`<sup>Optional</sup> <a name="OrderInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.orderInput"></a>
-
-```csharp
-public string OrderInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Order`<sup>Required</sup> <a name="Order" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.order"></a>
-
-```csharp
-public string Order { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySortOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateAugmentedQueryGroupBySort InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupBySort">MonitorVariablesAggregateAugmentedQueryGroupBySort</a>
-
----
-
-
 ### MonitorVariablesAggregateAugmentedQueryJoinConditionOutputReference <a name="MonitorVariablesAggregateAugmentedQueryJoinConditionOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryJoinConditionOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryJoinConditionOutputReference.Initializer"></a>
@@ -17703,12 +11066,12 @@ private void ResetName()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentEventQuery">AugmentEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentReferenceTable">AugmentReferenceTable</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.baseEventQuery">BaseEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference">MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.baseMetricsQuery">BaseMetricsQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference">MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList">MonitorVariablesAggregateAugmentedQueryComputeList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList">MonitorVariablesAggregateAugmentedQueryGroupByList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentEventQuery">AugmentEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentReferenceTable">AugmentReferenceTable</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference">MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.baseEventQuery">BaseEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.baseMetricsQuery">BaseMetricsQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryComputeList">MonitorVariablesEventQueryComputeList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryGroupByList">MonitorVariablesEventQueryGroupByList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.joinCondition">JoinCondition</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryJoinConditionOutputReference">MonitorVariablesAggregateAugmentedQueryJoinConditionOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentEventQueryInput">AugmentEventQueryInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQuery">MonitorVariablesAggregateAugmentedQueryAugmentEventQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentReferenceTableInput">AugmentReferenceTableInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTable</a></code> | *No description.* |
@@ -17752,60 +11115,60 @@ public string Fqn { get; }
 ##### `AugmentEventQuery`<sup>Required</sup> <a name="AugmentEventQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentEventQuery"></a>
 
 ```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference AugmentEventQuery { get; }
+public MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference AugmentEventQuery { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentEventQueryOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a>
 
 ---
 
 ##### `AugmentReferenceTable`<sup>Required</sup> <a name="AugmentReferenceTable" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.augmentReferenceTable"></a>
 
 ```csharp
-public MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference AugmentReferenceTable { get; }
+public MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference AugmentReferenceTable { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference">MonitorVariablesAggregateAugmentedQueryAugmentReferenceTableOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference">MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference</a>
 
 ---
 
 ##### `BaseEventQuery`<sup>Required</sup> <a name="BaseEventQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.baseEventQuery"></a>
 
 ```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference BaseEventQuery { get; }
+public MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference BaseEventQuery { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference">MonitorVariablesAggregateAugmentedQueryBaseEventQueryOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a>
 
 ---
 
 ##### `BaseMetricsQuery`<sup>Required</sup> <a name="BaseMetricsQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.baseMetricsQuery"></a>
 
 ```csharp
-public MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference BaseMetricsQuery { get; }
+public MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference BaseMetricsQuery { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference">MonitorVariablesAggregateAugmentedQueryBaseMetricsQueryOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference</a>
 
 ---
 
 ##### `Compute`<sup>Required</sup> <a name="Compute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.compute"></a>
 
 ```csharp
-public MonitorVariablesAggregateAugmentedQueryComputeList Compute { get; }
+public MonitorVariablesEventQueryComputeList Compute { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryComputeList">MonitorVariablesAggregateAugmentedQueryComputeList</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryComputeList">MonitorVariablesEventQueryComputeList</a>
 
 ---
 
 ##### `GroupBy`<sup>Required</sup> <a name="GroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryOutputReference.property.groupBy"></a>
 
 ```csharp
-public MonitorVariablesAggregateAugmentedQueryGroupByList GroupBy { get; }
+public MonitorVariablesEventQueryGroupByList GroupBy { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQueryGroupByList">MonitorVariablesAggregateAugmentedQueryGroupByList</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryGroupByList">MonitorVariablesEventQueryGroupByList</a>
 
 ---
 
@@ -17936,1420 +11299,6 @@ public IResolvable|MonitorVariablesAggregateAugmentedQuery InternalValue { get; 
 ```
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQuery">MonitorVariablesAggregateAugmentedQuery</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList <a name="MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute">MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute">MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute</a>[]
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference <a name="MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resetInterval">ResetInterval</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetInterval` <a name="ResetInterval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resetInterval"></a>
-
-```csharp
-private void ResetInterval()
-```
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.intervalInput">IntervalInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.interval">Interval</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute">MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `IntervalInput`<sup>Optional</sup> <a name="IntervalInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.intervalInput"></a>
-
-```csharp
-public double IntervalInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Interval`<sup>Required</sup> <a name="Interval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.interval"></a>
-
-```csharp
-public double Interval { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute">MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList <a name="MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy</a>[]
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference <a name="MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.putSort">PutSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resetLimit">ResetLimit</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resetSort">ResetSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resetSource">ResetSource</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutSort` <a name="PutSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.putSort"></a>
-
-```csharp
-private void PutSort(MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.putSort.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort</a>
-
----
-
-##### `ResetLimit` <a name="ResetLimit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resetLimit"></a>
-
-```csharp
-private void ResetLimit()
-```
-
-##### `ResetSort` <a name="ResetSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resetSort"></a>
-
-```csharp
-private void ResetSort()
-```
-
-##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.resetSource"></a>
-
-```csharp
-private void ResetSource()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.sort">Sort</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.facetInput">FacetInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.limitInput">LimitInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.sortInput">SortInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.sourceInput">SourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.facet">Facet</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.limit">Limit</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.source">Source</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Sort`<sup>Required</sup> <a name="Sort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.sort"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference Sort { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference</a>
-
----
-
-##### `FacetInput`<sup>Optional</sup> <a name="FacetInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.facetInput"></a>
-
-```csharp
-public string FacetInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.limitInput"></a>
-
-```csharp
-public double LimitInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `SortInput`<sup>Optional</sup> <a name="SortInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.sortInput"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort SortInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort</a>
-
----
-
-##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.sourceInput"></a>
-
-```csharp
-public string SourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Facet`<sup>Required</sup> <a name="Facet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.facet"></a>
-
-```csharp
-public string Facet { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Limit`<sup>Required</sup> <a name="Limit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.limit"></a>
-
-```csharp
-public double Limit { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.source"></a>
-
-```csharp
-public string Source { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference <a name="MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resetOrder">ResetOrder</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetOrder` <a name="ResetOrder" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.resetOrder"></a>
-
-```csharp
-private void ResetOrder()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.orderInput">OrderInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.order">Order</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `OrderInput`<sup>Optional</sup> <a name="OrderInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.orderInput"></a>
-
-```csharp
-public string OrderInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Order`<sup>Required</sup> <a name="Order" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.order"></a>
-
-```csharp
-public string Order { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySortOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBySort</a>
 
 ---
 
@@ -19617,9 +11566,9 @@ private void ResetIndexes()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList">MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.search">Search</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryComputeList">MonitorVariablesEventQueryComputeList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryGroupByList">MonitorVariablesEventQueryGroupByList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.search">Search</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuerySearchOutputReference">MonitorVariablesEventQuerySearchOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.computeInput">ComputeInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute">MonitorVariablesAggregateFilteredQueryBaseEventQueryCompute</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.groupByInput">GroupByInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupBy</a>[]</code> | *No description.* |
@@ -19660,30 +11609,30 @@ public string Fqn { get; }
 ##### `Compute`<sup>Required</sup> <a name="Compute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.compute"></a>
 
 ```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList Compute { get; }
+public MonitorVariablesEventQueryComputeList Compute { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList">MonitorVariablesAggregateFilteredQueryBaseEventQueryComputeList</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryComputeList">MonitorVariablesEventQueryComputeList</a>
 
 ---
 
 ##### `GroupBy`<sup>Required</sup> <a name="GroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.groupBy"></a>
 
 ```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList GroupBy { get; }
+public MonitorVariablesEventQueryGroupByList GroupBy { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList">MonitorVariablesAggregateFilteredQueryBaseEventQueryGroupByList</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryGroupByList">MonitorVariablesEventQueryGroupByList</a>
 
 ---
 
 ##### `Search`<sup>Required</sup> <a name="Search" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference.property.search"></a>
 
 ```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference Search { get; }
+public MonitorVariablesEventQuerySearchOutputReference Search { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuerySearchOutputReference">MonitorVariablesEventQuerySearchOutputReference</a>
 
 ---
 
@@ -19784,277 +11733,6 @@ public MonitorVariablesAggregateFilteredQueryBaseEventQuery InternalValue { get;
 ```
 
 - *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuery">MonitorVariablesAggregateFilteredQueryBaseEventQuery</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference <a name="MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.queryInput">QueryInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.query">Query</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch">MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryInput`<sup>Optional</sup> <a name="QueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.queryInput"></a>
-
-```csharp
-public string QueryInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.query"></a>
-
-```csharp
-public string Query { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearchOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch">MonitorVariablesAggregateFilteredQueryBaseEventQuerySearch</a>
 
 ---
 
@@ -20406,2661 +12084,6 @@ public MonitorVariablesAggregateFilteredQueryBaseMetricsQuery InternalValue { ge
 ```
 
 - *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseMetricsQuery">MonitorVariablesAggregateFilteredQueryBaseMetricsQuery</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryComputeList <a name="MonitorVariablesAggregateFilteredQueryComputeList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryComputeList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateFilteredQueryComputeOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryCompute">MonitorVariablesAggregateFilteredQueryCompute</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryCompute[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryCompute">MonitorVariablesAggregateFilteredQueryCompute</a>[]
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryComputeOutputReference <a name="MonitorVariablesAggregateFilteredQueryComputeOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryComputeOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resetInterval">ResetInterval</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetInterval` <a name="ResetInterval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resetInterval"></a>
-
-```csharp
-private void ResetInterval()
-```
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.intervalInput">IntervalInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.interval">Interval</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryCompute">MonitorVariablesAggregateFilteredQueryCompute</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `IntervalInput`<sup>Optional</sup> <a name="IntervalInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.intervalInput"></a>
-
-```csharp
-public double IntervalInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Interval`<sup>Required</sup> <a name="Interval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.interval"></a>
-
-```csharp
-public double Interval { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryCompute InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryCompute">MonitorVariablesAggregateFilteredQueryCompute</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList <a name="MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a>[]
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference <a name="MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resetInterval">ResetInterval</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resetName">ResetName</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetInterval` <a name="ResetInterval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resetInterval"></a>
-
-```csharp
-private void ResetInterval()
-```
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetName` <a name="ResetName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.resetName"></a>
-
-```csharp
-private void ResetName()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.intervalInput">IntervalInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.interval">Interval</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `IntervalInput`<sup>Optional</sup> <a name="IntervalInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.intervalInput"></a>
-
-```csharp
-public double IntervalInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Interval`<sup>Required</sup> <a name="Interval" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.interval"></a>
-
-```csharp
-public double Interval { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList <a name="MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a>[]
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference <a name="MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.putSort">PutSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resetLimit">ResetLimit</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resetSort">ResetSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resetSource">ResetSource</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutSort` <a name="PutSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.putSort"></a>
-
-```csharp
-private void PutSort(MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.putSort.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort</a>
-
----
-
-##### `ResetLimit` <a name="ResetLimit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resetLimit"></a>
-
-```csharp
-private void ResetLimit()
-```
-
-##### `ResetSort` <a name="ResetSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resetSort"></a>
-
-```csharp
-private void ResetSort()
-```
-
-##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.resetSource"></a>
-
-```csharp
-private void ResetSource()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.sort">Sort</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.facetInput">FacetInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.limitInput">LimitInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.sortInput">SortInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.sourceInput">SourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.facet">Facet</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.limit">Limit</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.source">Source</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Sort`<sup>Required</sup> <a name="Sort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.sort"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference Sort { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference</a>
-
----
-
-##### `FacetInput`<sup>Optional</sup> <a name="FacetInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.facetInput"></a>
-
-```csharp
-public string FacetInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.limitInput"></a>
-
-```csharp
-public double LimitInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `SortInput`<sup>Optional</sup> <a name="SortInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.sortInput"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort SortInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort</a>
-
----
-
-##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.sourceInput"></a>
-
-```csharp
-public string SourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Facet`<sup>Required</sup> <a name="Facet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.facet"></a>
-
-```csharp
-public string Facet { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Limit`<sup>Required</sup> <a name="Limit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.limit"></a>
-
-```csharp
-public double Limit { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.source"></a>
-
-```csharp
-public string Source { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference <a name="MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resetOrder">ResetOrder</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetOrder` <a name="ResetOrder" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.resetOrder"></a>
-
-```csharp
-private void ResetOrder()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.orderInput">OrderInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.order">Order</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `OrderInput`<sup>Optional</sup> <a name="OrderInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.orderInput"></a>
-
-```csharp
-public string OrderInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Order`<sup>Required</sup> <a name="Order" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.order"></a>
-
-```csharp
-public string Order { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySortOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBySort</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference <a name="MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putCompute">PutCompute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putGroupBy">PutGroupBy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putSearch">PutSearch</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resetGroupBy">ResetGroupBy</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resetIndexes">ResetIndexes</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutCompute` <a name="PutCompute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putCompute"></a>
-
-```csharp
-private void PutCompute(IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putCompute.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a>[]
-
----
-
-##### `PutGroupBy` <a name="PutGroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putGroupBy"></a>
-
-```csharp
-private void PutGroupBy(IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy[] Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putGroupBy.parameter.value"></a>
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a>[]
-
----
-
-##### `PutSearch` <a name="PutSearch" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putSearch"></a>
-
-```csharp
-private void PutSearch(MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.putSearch.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch</a>
-
----
-
-##### `ResetGroupBy` <a name="ResetGroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resetGroupBy"></a>
-
-```csharp
-private void ResetGroupBy()
-```
-
-##### `ResetIndexes` <a name="ResetIndexes" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.resetIndexes"></a>
-
-```csharp
-private void ResetIndexes()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList">MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.search">Search</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.computeInput">ComputeInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.groupByInput">GroupByInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.indexesInput">IndexesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.searchInput">SearchInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.indexes">Indexes</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuery">MonitorVariablesAggregateFilteredQueryFilterEventQuery</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Compute`<sup>Required</sup> <a name="Compute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.compute"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList Compute { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList">MonitorVariablesAggregateFilteredQueryFilterEventQueryComputeList</a>
-
----
-
-##### `GroupBy`<sup>Required</sup> <a name="GroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.groupBy"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList GroupBy { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupByList</a>
-
----
-
-##### `Search`<sup>Required</sup> <a name="Search" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.search"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference Search { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference</a>
-
----
-
-##### `ComputeInput`<sup>Optional</sup> <a name="ComputeInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.computeInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute[] ComputeInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute">MonitorVariablesAggregateFilteredQueryFilterEventQueryCompute</a>[]
-
----
-
-##### `DataSourceInput`<sup>Optional</sup> <a name="DataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.dataSourceInput"></a>
-
-```csharp
-public string DataSourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `GroupByInput`<sup>Optional</sup> <a name="GroupByInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.groupByInput"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy[] GroupByInput { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy">MonitorVariablesAggregateFilteredQueryFilterEventQueryGroupBy</a>[]
-
----
-
-##### `IndexesInput`<sup>Optional</sup> <a name="IndexesInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.indexesInput"></a>
-
-```csharp
-public string[] IndexesInput { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.nameInput"></a>
-
-```csharp
-public string NameInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `SearchInput`<sup>Optional</sup> <a name="SearchInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.searchInput"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch SearchInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch</a>
-
----
-
-##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.dataSource"></a>
-
-```csharp
-public string DataSource { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Indexes`<sup>Required</sup> <a name="Indexes" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.indexes"></a>
-
-```csharp
-public string[] Indexes { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.name"></a>
-
-```csharp
-public string Name { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQuery InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuery">MonitorVariablesAggregateFilteredQueryFilterEventQuery</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference <a name="MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.queryInput">QueryInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.query">Query</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `QueryInput`<sup>Optional</sup> <a name="QueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.queryInput"></a>
-
-```csharp
-public string QueryInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.query"></a>
-
-```csharp
-public string Query { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearchOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch">MonitorVariablesAggregateFilteredQueryFilterEventQuerySearch</a>
 
 ---
 
@@ -24436,884 +13459,6 @@ public IResolvable|MonitorVariablesAggregateFilteredQueryFilters InternalValue {
 ---
 
 
-### MonitorVariablesAggregateFilteredQueryGroupByList <a name="MonitorVariablesAggregateFilteredQueryGroupByList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryGroupByList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.get">Get</a></code> | *No description.* |
-
----
-
-##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.allWithMapKey"></a>
-
-```csharp
-private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.get"></a>
-
-```csharp
-private MonitorVariablesAggregateFilteredQueryGroupByOutputReference Get(double Index)
-```
-
-###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.get.parameter.index"></a>
-
-- *Type:* double
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBy">MonitorVariablesAggregateFilteredQueryGroupBy</a>[]</code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryGroupBy[] InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBy">MonitorVariablesAggregateFilteredQueryGroupBy</a>[]
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryGroupByOutputReference <a name="MonitorVariablesAggregateFilteredQueryGroupByOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryGroupByOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* double
-
-the index of this item in the list.
-
----
-
-##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* bool
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.putSort">PutSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resetLimit">ResetLimit</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resetSort">ResetSort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resetSource">ResetSource</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `PutSort` <a name="PutSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.putSort"></a>
-
-```csharp
-private void PutSort(MonitorVariablesAggregateFilteredQueryGroupBySort Value)
-```
-
-###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.putSort.parameter.value"></a>
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySort">MonitorVariablesAggregateFilteredQueryGroupBySort</a>
-
----
-
-##### `ResetLimit` <a name="ResetLimit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resetLimit"></a>
-
-```csharp
-private void ResetLimit()
-```
-
-##### `ResetSort` <a name="ResetSort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resetSort"></a>
-
-```csharp
-private void ResetSort()
-```
-
-##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.resetSource"></a>
-
-```csharp
-private void ResetSource()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.sort">Sort</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference">MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.facetInput">FacetInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.limitInput">LimitInput</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.sortInput">SortInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySort">MonitorVariablesAggregateFilteredQueryGroupBySort</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.sourceInput">SourceInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.facet">Facet</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.limit">Limit</a></code> | <code>double</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.source">Source</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBy">MonitorVariablesAggregateFilteredQueryGroupBy</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Sort`<sup>Required</sup> <a name="Sort" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.sort"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference Sort { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference">MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference</a>
-
----
-
-##### `FacetInput`<sup>Optional</sup> <a name="FacetInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.facetInput"></a>
-
-```csharp
-public string FacetInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `LimitInput`<sup>Optional</sup> <a name="LimitInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.limitInput"></a>
-
-```csharp
-public double LimitInput { get; }
-```
-
-- *Type:* double
-
----
-
-##### `SortInput`<sup>Optional</sup> <a name="SortInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.sortInput"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryGroupBySort SortInput { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySort">MonitorVariablesAggregateFilteredQueryGroupBySort</a>
-
----
-
-##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.sourceInput"></a>
-
-```csharp
-public string SourceInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Facet`<sup>Required</sup> <a name="Facet" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.facet"></a>
-
-```csharp
-public string Facet { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Limit`<sup>Required</sup> <a name="Limit" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.limit"></a>
-
-```csharp
-public double Limit { get; }
-```
-
-- *Type:* double
-
----
-
-##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.source"></a>
-
-```csharp
-public string Source { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByOutputReference.property.internalValue"></a>
-
-```csharp
-public IResolvable|MonitorVariablesAggregateFilteredQueryGroupBy InternalValue { get; }
-```
-
-- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBy">MonitorVariablesAggregateFilteredQueryGroupBy</a>
-
----
-
-
-### MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference <a name="MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resetMetric">ResetMetric</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resetOrder">ResetOrder</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetMetric` <a name="ResetMetric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resetMetric"></a>
-
-```csharp
-private void ResetMetric()
-```
-
-##### `ResetOrder` <a name="ResetOrder" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.resetOrder"></a>
-
-```csharp
-private void ResetOrder()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.aggregationInput">AggregationInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.metricInput">MetricInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.orderInput">OrderInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.aggregation">Aggregation</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.metric">Metric</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.order">Order</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySort">MonitorVariablesAggregateFilteredQueryGroupBySort</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `AggregationInput`<sup>Optional</sup> <a name="AggregationInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.aggregationInput"></a>
-
-```csharp
-public string AggregationInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `MetricInput`<sup>Optional</sup> <a name="MetricInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.metricInput"></a>
-
-```csharp
-public string MetricInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `OrderInput`<sup>Optional</sup> <a name="OrderInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.orderInput"></a>
-
-```csharp
-public string OrderInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Aggregation`<sup>Required</sup> <a name="Aggregation" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.aggregation"></a>
-
-```csharp
-public string Aggregation { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Metric`<sup>Required</sup> <a name="Metric" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.metric"></a>
-
-```csharp
-public string Metric { get; }
-```
-
-- *Type:* string
-
----
-
-##### `Order`<sup>Required</sup> <a name="Order" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.order"></a>
-
-```csharp
-public string Order { get; }
-```
-
-- *Type:* string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySortOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesAggregateFilteredQueryGroupBySort InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupBySort">MonitorVariablesAggregateFilteredQueryGroupBySort</a>
-
----
-
-
 ### MonitorVariablesAggregateFilteredQueryList <a name="MonitorVariablesAggregateFilteredQueryList" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryList.Initializer"></a>
@@ -25844,11 +13989,11 @@ private void ResetName()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.baseEventQuery">BaseEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.baseMetricsQuery">BaseMetricsQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList">MonitorVariablesAggregateFilteredQueryComputeList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.filterEventQuery">FilterEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.compute">Compute</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryComputeList">MonitorVariablesEventQueryComputeList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.filterEventQuery">FilterEventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.filterReferenceTable">FilterReferenceTable</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference">MonitorVariablesAggregateFilteredQueryFilterReferenceTableOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.filters">Filters</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFiltersList">MonitorVariablesAggregateFilteredQueryFiltersList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList">MonitorVariablesAggregateFilteredQueryGroupByList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.groupBy">GroupBy</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryGroupByList">MonitorVariablesEventQueryGroupByList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.baseEventQueryInput">BaseEventQueryInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQuery">MonitorVariablesAggregateFilteredQueryBaseEventQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.baseMetricsQueryInput">BaseMetricsQueryInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseMetricsQuery">MonitorVariablesAggregateFilteredQueryBaseMetricsQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.computeInput">ComputeInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryCompute">MonitorVariablesAggregateFilteredQueryCompute</a>[]</code> | *No description.* |
@@ -25911,20 +14056,20 @@ public MonitorVariablesAggregateFilteredQueryBaseMetricsQueryOutputReference Bas
 ##### `Compute`<sup>Required</sup> <a name="Compute" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.compute"></a>
 
 ```csharp
-public MonitorVariablesAggregateFilteredQueryComputeList Compute { get; }
+public MonitorVariablesEventQueryComputeList Compute { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryComputeList">MonitorVariablesAggregateFilteredQueryComputeList</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryComputeList">MonitorVariablesEventQueryComputeList</a>
 
 ---
 
 ##### `FilterEventQuery`<sup>Required</sup> <a name="FilterEventQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.filterEventQuery"></a>
 
 ```csharp
-public MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference FilterEventQuery { get; }
+public MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference FilterEventQuery { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryFilterEventQueryOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference">MonitorVariablesAggregateFilteredQueryBaseEventQueryOutputReference</a>
 
 ---
 
@@ -25951,10 +14096,10 @@ public MonitorVariablesAggregateFilteredQueryFiltersList Filters { get; }
 ##### `GroupBy`<sup>Required</sup> <a name="GroupBy" id="@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryOutputReference.property.groupBy"></a>
 
 ```csharp
-public MonitorVariablesAggregateFilteredQueryGroupByList GroupBy { get; }
+public MonitorVariablesEventQueryGroupByList GroupBy { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQueryGroupByList">MonitorVariablesAggregateFilteredQueryGroupByList</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryGroupByList">MonitorVariablesEventQueryGroupByList</a>
 
 ---
 
@@ -26754,6 +14899,284 @@ public IResolvable|MonitorVariablesDataJobsQuery[] InternalValue { get; }
 ---
 
 
+### MonitorVariablesDataJobsQueryMonitorOptionsOutputReference <a name="MonitorVariablesDataJobsQueryMonitorOptionsOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Datadog;
+
+new MonitorVariablesDataJobsQueryMonitorOptionsOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* Io.Cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resetAlertOnEveryFailure">ResetAlertOnEveryFailure</a></code> | *No description.* |
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.computeFqn"></a>
+
+```csharp
+private string ComputeFqn()
+```
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getAnyMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanAttribute"></a>
+
+```csharp
+private IResolvable GetBooleanAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getListAttribute"></a>
+
+```csharp
+private string[] GetListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberAttribute"></a>
+
+```csharp
+private double GetNumberAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberListAttribute"></a>
+
+```csharp
+private double[] GetNumberListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringAttribute"></a>
+
+```csharp
+private string GetStringAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.interpolationForAttribute"></a>
+
+```csharp
+private IResolvable InterpolationForAttribute(string Property)
+```
+
+###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resolve"></a>
+
+```csharp
+private object Resolve(IResolveContext Context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resolve.parameter._context"></a>
+
+- *Type:* Io.Cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.toString"></a>
+
+```csharp
+private string ToString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `ResetAlertOnEveryFailure` <a name="ResetAlertOnEveryFailure" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.resetAlertOnEveryFailure"></a>
+
+```csharp
+private void ResetAlertOnEveryFailure()
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailureInput">AlertOnEveryFailureInput</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailure">AlertOnEveryFailure</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a></code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.creationStack"></a>
+
+```csharp
+public string[] CreationStack { get; }
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.fqn"></a>
+
+```csharp
+public string Fqn { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `AlertOnEveryFailureInput`<sup>Optional</sup> <a name="AlertOnEveryFailureInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailureInput"></a>
+
+```csharp
+public bool|IResolvable AlertOnEveryFailureInput { get; }
+```
+
+- *Type:* bool|Io.Cdktn.IResolvable
+
+---
+
+##### `AlertOnEveryFailure`<sup>Required</sup> <a name="AlertOnEveryFailure" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.alertOnEveryFailure"></a>
+
+```csharp
+public bool|IResolvable AlertOnEveryFailure { get; }
+```
+
+- *Type:* bool|Io.Cdktn.IResolvable
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference.property.internalValue"></a>
+
+```csharp
+public MonitorVariablesDataJobsQueryMonitorOptions InternalValue { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+---
+
+
 ### MonitorVariablesDataJobsQueryOutputReference <a name="MonitorVariablesDataJobsQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.Initializer"></a>
@@ -26822,6 +15245,9 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.putMonitorOptions">PutMonitorOptions</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetMonitorOptions">ResetMonitorOptions</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetRunFilter">ResetRunFilter</a></code> | *No description.* |
 
 ---
 
@@ -26975,6 +15401,30 @@ Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
 
+##### `PutMonitorOptions` <a name="PutMonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.putMonitorOptions"></a>
+
+```csharp
+private void PutMonitorOptions(MonitorVariablesDataJobsQueryMonitorOptions Value)
+```
+
+###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.putMonitorOptions.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+---
+
+##### `ResetMonitorOptions` <a name="ResetMonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetMonitorOptions"></a>
+
+```csharp
+private void ResetMonitorOptions()
+```
+
+##### `ResetRunFilter` <a name="ResetRunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.resetRunFilter"></a>
+
+```csharp
+private void ResetRunFilter()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -26982,14 +15432,18 @@ Returns a reversible string representation.
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptions">MonitorOptions</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference">MonitorVariablesDataJobsQueryMonitorOptionsOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobsQueryInput">JobsQueryInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobTypeInput">JobTypeInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptionsInput">MonitorOptionsInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.queryDialectInput">QueryDialectInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilterInput">RunFilterInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobsQuery">JobsQuery</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobType">JobType</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.queryDialect">QueryDialect</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilter">RunFilter</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery">MonitorVariablesDataJobsQuery</a></code> | *No description.* |
 
 ---
@@ -27018,6 +15472,16 @@ public string Fqn { get; }
 
 ---
 
+##### `MonitorOptions`<sup>Required</sup> <a name="MonitorOptions" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptions"></a>
+
+```csharp
+public MonitorVariablesDataJobsQueryMonitorOptionsOutputReference MonitorOptions { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptionsOutputReference">MonitorVariablesDataJobsQueryMonitorOptionsOutputReference</a>
+
+---
+
 ##### `JobsQueryInput`<sup>Optional</sup> <a name="JobsQueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.jobsQueryInput"></a>
 
 ```csharp
@@ -27038,6 +15502,16 @@ public string JobTypeInput { get; }
 
 ---
 
+##### `MonitorOptionsInput`<sup>Optional</sup> <a name="MonitorOptionsInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.monitorOptionsInput"></a>
+
+```csharp
+public MonitorVariablesDataJobsQueryMonitorOptions MonitorOptionsInput { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryMonitorOptions">MonitorVariablesDataJobsQueryMonitorOptions</a>
+
+---
+
 ##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.nameInput"></a>
 
 ```csharp
@@ -27052,6 +15526,16 @@ public string NameInput { get; }
 
 ```csharp
 public string QueryDialectInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `RunFilterInput`<sup>Optional</sup> <a name="RunFilterInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilterInput"></a>
+
+```csharp
+public string RunFilterInput { get; }
 ```
 
 - *Type:* string
@@ -27092,6 +15576,16 @@ public string Name { get; }
 
 ```csharp
 public string QueryDialect { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `RunFilter`<sup>Required</sup> <a name="RunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryOutputReference.property.runFilter"></a>
+
+```csharp
+public string RunFilter { get; }
 ```
 
 - *Type:* string
@@ -27744,9 +16238,11 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.putModelConfiguration">PutModelConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.putSourceToTargetConfig">PutSourceToTargetConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetConsecutiveRuns">ResetConsecutiveRuns</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCrontabOverride">ResetCrontabOverride</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCustomSql">ResetCustomSql</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCustomWhere">ResetCustomWhere</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetDetectionType">ResetDetectionType</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetGroupByColumns">ResetGroupByColumns</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetModelConfiguration">ResetModelConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetModelTypeOverride">ResetModelTypeOverride</a></code> | *No description.* |
@@ -27929,6 +16425,12 @@ private void PutSourceToTargetConfig(MonitorVariablesDataQualityQueryMonitorOpti
 
 ---
 
+##### `ResetConsecutiveRuns` <a name="ResetConsecutiveRuns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetConsecutiveRuns"></a>
+
+```csharp
+private void ResetConsecutiveRuns()
+```
+
 ##### `ResetCrontabOverride` <a name="ResetCrontabOverride" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetCrontabOverride"></a>
 
 ```csharp
@@ -27945,6 +16447,12 @@ private void ResetCustomSql()
 
 ```csharp
 private void ResetCustomWhere()
+```
+
+##### `ResetDetectionType` <a name="ResetDetectionType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetDetectionType"></a>
+
+```csharp
+private void ResetDetectionType()
 ```
 
 ##### `ResetGroupByColumns` <a name="ResetGroupByColumns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.resetGroupByColumns"></a>
@@ -27986,17 +16494,21 @@ private void ResetSourceToTargetConfig()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelConfiguration">ModelConfiguration</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsModelConfigurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sourceToTargetConfig">SourceToTargetConfig</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRunsInput">ConsecutiveRunsInput</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverrideInput">CrontabOverrideInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customSqlInput">CustomSqlInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customWhereInput">CustomWhereInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionTypeInput">DetectionTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.groupByColumnsInput">GroupByColumnsInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelConfigurationInput">ModelConfigurationInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration">MonitorVariablesDataQualityQueryMonitorOptionsModelConfiguration</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelTypeOverrideInput">ModelTypeOverrideInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sensitivityInput">SensitivityInput</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sourceToTargetConfigInput">SourceToTargetConfigInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRuns">ConsecutiveRuns</a></code> | <code>double</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverride">CrontabOverride</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customSql">CustomSql</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.customWhere">CustomWhere</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionType">DetectionType</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.groupByColumns">GroupByColumns</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.modelTypeOverride">ModelTypeOverride</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.sensitivity">Sensitivity</a></code> | <code>double</code> | *No description.* |
@@ -28048,6 +16560,16 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputR
 
 ---
 
+##### `ConsecutiveRunsInput`<sup>Optional</sup> <a name="ConsecutiveRunsInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRunsInput"></a>
+
+```csharp
+public double ConsecutiveRunsInput { get; }
+```
+
+- *Type:* double
+
+---
+
 ##### `CrontabOverrideInput`<sup>Optional</sup> <a name="CrontabOverrideInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverrideInput"></a>
 
 ```csharp
@@ -28072,6 +16594,16 @@ public string CustomSqlInput { get; }
 
 ```csharp
 public string CustomWhereInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `DetectionTypeInput`<sup>Optional</sup> <a name="DetectionTypeInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionTypeInput"></a>
+
+```csharp
+public string DetectionTypeInput { get; }
 ```
 
 - *Type:* string
@@ -28128,6 +16660,16 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfig Source
 
 ---
 
+##### `ConsecutiveRuns`<sup>Required</sup> <a name="ConsecutiveRuns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.consecutiveRuns"></a>
+
+```csharp
+public double ConsecutiveRuns { get; }
+```
+
+- *Type:* double
+
+---
+
 ##### `CrontabOverride`<sup>Required</sup> <a name="CrontabOverride" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.crontabOverride"></a>
 
 ```csharp
@@ -28152,6 +16694,16 @@ public string CustomSql { get; }
 
 ```csharp
 public string CustomWhere { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `DetectionType`<sup>Required</sup> <a name="DetectionType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsOutputReference.property.detectionType"></a>
+
+```csharp
+public string DetectionType { get; }
 ```
 
 - *Type:* string
@@ -28436,7 +16988,7 @@ private void PutTarget(MonitorVariablesDataQualityQueryMonitorOptionsSourceToTar
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.source">Source</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.target">Target</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.target">Target</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.diffTypeInput">DiffTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.entityTypeInput">EntityTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.sourceInput">SourceInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource</a></code> | *No description.* |
@@ -28484,10 +17036,10 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceO
 ##### `Target`<sup>Required</sup> <a name="Target" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigOutputReference.property.target"></a>
 
 ```csharp
-public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference Target { get; }
+public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference Target { get; }
 ```
 
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSourceOutputReference</a>
 
 ---
 
@@ -28942,386 +17494,6 @@ public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigSource 
 ---
 
 
-### MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference <a name="MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.Initializer"></a>
-
-```csharp
-using Io.Cdktn.Providers.Datadog;
-
-new MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute);
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* Io.Cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resetCustomSql">ResetCustomSql</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resetCustomWhere">ResetCustomWhere</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resetGroupByColumns">ResetGroupByColumns</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.computeFqn"></a>
-
-```csharp
-private string ComputeFqn()
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getAnyMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getBooleanAttribute"></a>
-
-```csharp
-private IResolvable GetBooleanAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getBooleanMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getListAttribute"></a>
-
-```csharp
-private string[] GetListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberAttribute"></a>
-
-```csharp
-private double GetNumberAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberListAttribute"></a>
-
-```csharp
-private double[] GetNumberListAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getStringAttribute"></a>
-
-```csharp
-private string GetStringAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getStringMapAttribute"></a>
-
-```csharp
-private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
-```
-
-###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.interpolationForAttribute"></a>
-
-```csharp
-private IResolvable InterpolationForAttribute(string Property)
-```
-
-###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resolve"></a>
-
-```csharp
-private object Resolve(IResolveContext Context)
-```
-
-Produce the Token's value at resolution time.
-
-###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resolve.parameter._context"></a>
-
-- *Type:* Io.Cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.toString"></a>
-
-```csharp
-private string ToString()
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetCustomSql` <a name="ResetCustomSql" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resetCustomSql"></a>
-
-```csharp
-private void ResetCustomSql()
-```
-
-##### `ResetCustomWhere` <a name="ResetCustomWhere" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resetCustomWhere"></a>
-
-```csharp
-private void ResetCustomWhere()
-```
-
-##### `ResetGroupByColumns` <a name="ResetGroupByColumns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.resetGroupByColumns"></a>
-
-```csharp
-private void ResetGroupByColumns()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customSqlInput">CustomSqlInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customWhereInput">CustomWhereInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityIdInput">EntityIdInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityTypeInput">EntityTypeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.groupByColumnsInput">GroupByColumnsInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customSql">CustomSql</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customWhere">CustomWhere</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityId">EntityId</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityType">EntityType</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.groupByColumns">GroupByColumns</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.creationStack"></a>
-
-```csharp
-public string[] CreationStack { get; }
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.fqn"></a>
-
-```csharp
-public string Fqn { get; }
-```
-
-- *Type:* string
-
----
-
-##### `CustomSqlInput`<sup>Optional</sup> <a name="CustomSqlInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customSqlInput"></a>
-
-```csharp
-public string CustomSqlInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `CustomWhereInput`<sup>Optional</sup> <a name="CustomWhereInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customWhereInput"></a>
-
-```csharp
-public string CustomWhereInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `EntityIdInput`<sup>Optional</sup> <a name="EntityIdInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityIdInput"></a>
-
-```csharp
-public string EntityIdInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `EntityTypeInput`<sup>Optional</sup> <a name="EntityTypeInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityTypeInput"></a>
-
-```csharp
-public string EntityTypeInput { get; }
-```
-
-- *Type:* string
-
----
-
-##### `GroupByColumnsInput`<sup>Optional</sup> <a name="GroupByColumnsInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.groupByColumnsInput"></a>
-
-```csharp
-public string[] GroupByColumnsInput { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `CustomSql`<sup>Required</sup> <a name="CustomSql" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customSql"></a>
-
-```csharp
-public string CustomSql { get; }
-```
-
-- *Type:* string
-
----
-
-##### `CustomWhere`<sup>Required</sup> <a name="CustomWhere" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.customWhere"></a>
-
-```csharp
-public string CustomWhere { get; }
-```
-
-- *Type:* string
-
----
-
-##### `EntityId`<sup>Required</sup> <a name="EntityId" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityId"></a>
-
-```csharp
-public string EntityId { get; }
-```
-
-- *Type:* string
-
----
-
-##### `EntityType`<sup>Required</sup> <a name="EntityType" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.entityType"></a>
-
-```csharp
-public string EntityType { get; }
-```
-
-- *Type:* string
-
----
-
-##### `GroupByColumns`<sup>Required</sup> <a name="GroupByColumns" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.groupByColumns"></a>
-
-```csharp
-public string[] GroupByColumns { get; }
-```
-
-- *Type:* string[]
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTargetOutputReference.property.internalValue"></a>
-
-```csharp
-public MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget InternalValue { get; }
-```
-
-- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget">MonitorVariablesDataQualityQueryMonitorOptionsSourceToTargetConfigTarget</a>
-
----
-
-
 ### MonitorVariablesDataQualityQueryOutputReference <a name="MonitorVariablesDataQualityQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.Initializer"></a>
@@ -29393,6 +17565,7 @@ whether the list is wrapping a set (will add tolist() to be able to access an it
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.putMonitorOptions">PutMonitorOptions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetGroupBy">ResetGroupBy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetMonitorOptions">ResetMonitorOptions</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetRunFilter">ResetRunFilter</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetSchemaVersion">ResetSchemaVersion</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetScope">ResetScope</a></code> | *No description.* |
 
@@ -29572,6 +17745,12 @@ private void ResetGroupBy()
 private void ResetMonitorOptions()
 ```
 
+##### `ResetRunFilter` <a name="ResetRunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetRunFilter"></a>
+
+```csharp
+private void ResetRunFilter()
+```
+
 ##### `ResetSchemaVersion` <a name="ResetSchemaVersion" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.resetSchemaVersion"></a>
 
 ```csharp
@@ -29598,6 +17777,7 @@ private void ResetScope()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.measureInput">MeasureInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.monitorOptionsInput">MonitorOptionsInput</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryMonitorOptions">MonitorVariablesDataQualityQueryMonitorOptions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilterInput">RunFilterInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.schemaVersionInput">SchemaVersionInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.scopeInput">ScopeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
@@ -29605,6 +17785,7 @@ private void ResetScope()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.groupBy">GroupBy</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.measure">Measure</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilter">RunFilter</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.schemaVersion">SchemaVersion</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.scope">Scope</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery">MonitorVariablesDataQualityQuery</a></code> | *No description.* |
@@ -29705,6 +17886,16 @@ public string NameInput { get; }
 
 ---
 
+##### `RunFilterInput`<sup>Optional</sup> <a name="RunFilterInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilterInput"></a>
+
+```csharp
+public string RunFilterInput { get; }
+```
+
+- *Type:* string
+
+---
+
 ##### `SchemaVersionInput`<sup>Optional</sup> <a name="SchemaVersionInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.schemaVersionInput"></a>
 
 ```csharp
@@ -29769,6 +17960,16 @@ public string Measure { get; }
 
 ```csharp
 public string Name { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `RunFilter`<sup>Required</sup> <a name="RunFilter" id="@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryOutputReference.property.runFilter"></a>
+
+```csharp
+public string RunFilter { get; }
 ```
 
 - *Type:* string
@@ -32103,6 +20304,499 @@ public MonitorVariablesEventQuerySearch InternalValue { get; }
 ---
 
 
+### MonitorVariablesMetricQueryList <a name="MonitorVariablesMetricQueryList" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Datadog;
+
+new MonitorVariablesMetricQueryList(IInterpolatingParent TerraformResource, string TerraformAttribute, bool WrapsSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.wrapsSet">WrapsSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* Io.Cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `WrapsSet`<sup>Required</sup> <a name="WrapsSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.allWithMapKey">AllWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.get">Get</a></code> | *No description.* |
+
+---
+
+##### `AllWithMapKey` <a name="AllWithMapKey" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.allWithMapKey"></a>
+
+```csharp
+private DynamicListTerraformIterator AllWithMapKey(string MapKeyAttributeName)
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `MapKeyAttributeName`<sup>Required</sup> <a name="MapKeyAttributeName" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* string
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.computeFqn"></a>
+
+```csharp
+private string ComputeFqn()
+```
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.resolve"></a>
+
+```csharp
+private object Resolve(IResolveContext Context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.resolve.parameter._context"></a>
+
+- *Type:* Io.Cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.toString"></a>
+
+```csharp
+private string ToString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `Get` <a name="Get" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.get"></a>
+
+```csharp
+private MonitorVariablesMetricQueryOutputReference Get(double Index)
+```
+
+###### `Index`<sup>Required</sup> <a name="Index" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.get.parameter.index"></a>
+
+- *Type:* double
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]</code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.creationStack"></a>
+
+```csharp
+public string[] CreationStack { get; }
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.fqn"></a>
+
+```csharp
+public string Fqn { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList.property.internalValue"></a>
+
+```csharp
+public IResolvable|MonitorVariablesMetricQuery[] InternalValue { get; }
+```
+
+- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]
+
+---
+
+
+### MonitorVariablesMetricQueryOutputReference <a name="MonitorVariablesMetricQueryOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer"></a>
+
+```csharp
+using Io.Cdktn.Providers.Datadog;
+
+new MonitorVariablesMetricQueryOutputReference(IInterpolatingParent TerraformResource, string TerraformAttribute, double ComplexObjectIndex, bool ComplexObjectIsFromSet);
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformResource">TerraformResource</a></code> | <code>Io.Cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformAttribute">TerraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIndex">ComplexObjectIndex</a></code> | <code>double</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIsFromSet">ComplexObjectIsFromSet</a></code> | <code>bool</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `TerraformResource`<sup>Required</sup> <a name="TerraformResource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* Io.Cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `ComplexObjectIndex`<sup>Required</sup> <a name="ComplexObjectIndex" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* double
+
+the index of this item in the list.
+
+---
+
+##### `ComplexObjectIsFromSet`<sup>Required</sup> <a name="ComplexObjectIsFromSet" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* bool
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
+
+---
+
+##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.computeFqn"></a>
+
+```csharp
+private string ComputeFqn()
+```
+
+##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getAnyMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, object> GetAnyMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanAttribute"></a>
+
+```csharp
+private IResolvable GetBooleanAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, bool> GetBooleanMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getListAttribute"></a>
+
+```csharp
+private string[] GetListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberAttribute"></a>
+
+```csharp
+private double GetNumberAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberListAttribute"></a>
+
+```csharp
+private double[] GetNumberListAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, double> GetNumberMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringAttribute"></a>
+
+```csharp
+private string GetStringAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringMapAttribute"></a>
+
+```csharp
+private System.Collections.Generic.IDictionary<string, string> GetStringMapAttribute(string TerraformAttribute)
+```
+
+###### `TerraformAttribute`<sup>Required</sup> <a name="TerraformAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.interpolationForAttribute"></a>
+
+```csharp
+private IResolvable InterpolationForAttribute(string Property)
+```
+
+###### `Property`<sup>Required</sup> <a name="Property" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `Resolve` <a name="Resolve" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.resolve"></a>
+
+```csharp
+private object Resolve(IResolveContext Context)
+```
+
+Produce the Token's value at resolution time.
+
+###### `Context`<sup>Required</sup> <a name="Context" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.resolve.parameter._context"></a>
+
+- *Type:* Io.Cdktn.IResolveContext
+
+---
+
+##### `ToString` <a name="ToString" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.toString"></a>
+
+```csharp
+private string ToString()
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.creationStack">CreationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.fqn">Fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSourceInput">DataSourceInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.nameInput">NameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.queryInput">QueryInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSource">DataSource</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.name">Name</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.query">Query</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.internalValue">InternalValue</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a></code> | *No description.* |
+
+---
+
+##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.creationStack"></a>
+
+```csharp
+public string[] CreationStack { get; }
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.fqn"></a>
+
+```csharp
+public string Fqn { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `DataSourceInput`<sup>Optional</sup> <a name="DataSourceInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSourceInput"></a>
+
+```csharp
+public string DataSourceInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `NameInput`<sup>Optional</sup> <a name="NameInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.nameInput"></a>
+
+```csharp
+public string NameInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `QueryInput`<sup>Optional</sup> <a name="QueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.queryInput"></a>
+
+```csharp
+public string QueryInput { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `DataSource`<sup>Required</sup> <a name="DataSource" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.dataSource"></a>
+
+```csharp
+public string DataSource { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Name`<sup>Required</sup> <a name="Name" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.name"></a>
+
+```csharp
+public string Name { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `Query`<sup>Required</sup> <a name="Query" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.query"></a>
+
+```csharp
+public string Query { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryOutputReference.property.internalValue"></a>
+
+```csharp
+public IResolvable|MonitorVariablesMetricQuery InternalValue { get; }
+```
+
+- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>
+
+---
+
+
 ### MonitorVariablesOutputReference <a name="MonitorVariablesOutputReference" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.Initializer"></a>
@@ -32159,12 +20853,14 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putDataJobsQuery">PutDataJobsQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putDataQualityQuery">PutDataQualityQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putEventQuery">PutEventQuery</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putMetricQuery">PutMetricQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetAggregateAugmentedQuery">ResetAggregateAugmentedQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetAggregateFilteredQuery">ResetAggregateFilteredQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetCloudCostQuery">ResetCloudCostQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetDataJobsQuery">ResetDataJobsQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetDataQualityQuery">ResetDataQualityQuery</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetEventQuery">ResetEventQuery</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetMetricQuery">ResetMetricQuery</a></code> | *No description.* |
 
 ---
 
@@ -32390,6 +21086,18 @@ private void PutEventQuery(IResolvable|MonitorVariablesEventQuery[] Value)
 
 ---
 
+##### `PutMetricQuery` <a name="PutMetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putMetricQuery"></a>
+
+```csharp
+private void PutMetricQuery(IResolvable|MonitorVariablesMetricQuery[] Value)
+```
+
+###### `Value`<sup>Required</sup> <a name="Value" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.putMetricQuery.parameter.value"></a>
+
+- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]
+
+---
+
 ##### `ResetAggregateAugmentedQuery` <a name="ResetAggregateAugmentedQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetAggregateAugmentedQuery"></a>
 
 ```csharp
@@ -32426,6 +21134,12 @@ private void ResetDataQualityQuery()
 private void ResetEventQuery()
 ```
 
+##### `ResetMetricQuery` <a name="ResetMetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.resetMetricQuery"></a>
+
+```csharp
+private void ResetMetricQuery()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -32439,12 +21153,14 @@ private void ResetEventQuery()
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataJobsQuery">DataJobsQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQueryList">MonitorVariablesDataJobsQueryList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataQualityQuery">DataQualityQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQueryList">MonitorVariablesDataQualityQueryList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.eventQuery">EventQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQueryList">MonitorVariablesEventQueryList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQuery">MetricQuery</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList">MonitorVariablesMetricQueryList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.aggregateAugmentedQueryInput">AggregateAugmentedQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateAugmentedQuery">MonitorVariablesAggregateAugmentedQuery</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.aggregateFilteredQueryInput">AggregateFilteredQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesAggregateFilteredQuery">MonitorVariablesAggregateFilteredQuery</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.cloudCostQueryInput">CloudCostQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesCloudCostQuery">MonitorVariablesCloudCostQuery</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataJobsQueryInput">DataJobsQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataJobsQuery">MonitorVariablesDataJobsQuery</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.dataQualityQueryInput">DataQualityQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesDataQualityQuery">MonitorVariablesDataQualityQuery</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.eventQueryInput">EventQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuery">MonitorVariablesEventQuery</a>[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQueryInput">MetricQueryInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-datadog.monitor.MonitorVariables">MonitorVariables</a></code> | *No description.* |
 
 ---
@@ -32533,6 +21249,16 @@ public MonitorVariablesEventQueryList EventQuery { get; }
 
 ---
 
+##### `MetricQuery`<sup>Required</sup> <a name="MetricQuery" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQuery"></a>
+
+```csharp
+public MonitorVariablesMetricQueryList MetricQuery { get; }
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQueryList">MonitorVariablesMetricQueryList</a>
+
+---
+
 ##### `AggregateAugmentedQueryInput`<sup>Optional</sup> <a name="AggregateAugmentedQueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.aggregateAugmentedQueryInput"></a>
 
 ```csharp
@@ -32590,6 +21316,16 @@ public IResolvable|MonitorVariablesEventQuery[] EventQueryInput { get; }
 ```
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesEventQuery">MonitorVariablesEventQuery</a>[]
+
+---
+
+##### `MetricQueryInput`<sup>Optional</sup> <a name="MetricQueryInput" id="@cdktn/provider-datadog.monitor.MonitorVariablesOutputReference.property.metricQueryInput"></a>
+
+```csharp
+public IResolvable|MonitorVariablesMetricQuery[] MetricQueryInput { get; }
+```
+
+- *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-datadog.monitor.MonitorVariablesMetricQuery">MonitorVariablesMetricQuery</a>[]
 
 ---
 

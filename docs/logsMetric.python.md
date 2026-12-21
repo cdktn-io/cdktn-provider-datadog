@@ -4,7 +4,7 @@
 
 ### LogsMetric <a name="LogsMetric" id="@cdktn/provider-datadog.logsMetric.LogsMetric"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric datadog_logs_metric}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric datadog_logs_metric}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.logsMetric.LogsMetric.Initializer"></a>
 
@@ -44,7 +44,7 @@ logsMetric.LogsMetric(
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.Initializer.parameter.filter">filter</a></code> | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricFilter">LogsMetricFilter</a></code> | filter block. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the log-based metric. This field can't be updated after creation. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.Initializer.parameter.groupBy">group_by</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.logsMetric.LogsMetricGroupBy">LogsMetricGroupBy</a>]</code> | group_by block. |
-| <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#id LogsMetric#id}. |
+| <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#id LogsMetric#id}. |
 
 ---
 
@@ -114,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#compute LogsMetric#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#compute LogsMetric#compute}
 
 ---
 
@@ -124,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#filter LogsMetric#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#filter LogsMetric#filter}
 
 ---
 
@@ -134,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the log-based metric. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#name LogsMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#name LogsMetric#name}
 
 ---
 
@@ -144,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#group_by LogsMetric#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#group_by LogsMetric#group_by}
 
 ---
 
@@ -152,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#id LogsMetric#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#id LogsMetric#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -171,6 +171,7 @@ If you experience problems setting this value it might not be settable. Please t
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -183,6 +184,7 @@ If you experience problems setting this value it might not be settable. Please t
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetric.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -292,6 +294,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-datadog.logsMetric.LogsMetric.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.logsMetric.LogsMetric.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-datadog.logsMetric.LogsMetric.addMoveTarget"></a>
 
@@ -464,6 +482,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-datadog.logsMetric.LogsMetric.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.logsMetric.LogsMetric.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-datadog.logsMetric.LogsMetric.interpolationForAttribute"></a>
 
 ```python
@@ -559,7 +598,7 @@ def put_compute(
 
 The type of aggregation to use. This field can't be updated after creation. Valid values are `count`, `distribution`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#aggregation_type LogsMetric#aggregation_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#aggregation_type LogsMetric#aggregation_type}
 
 ---
 
@@ -571,7 +610,7 @@ Toggle to include/exclude percentiles for a distribution metric.
 
 Defaults to false. Can only be applied to metrics that have an `aggregation_type` of distribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#include_percentiles LogsMetric#include_percentiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#include_percentiles LogsMetric#include_percentiles}
 
 ---
 
@@ -583,7 +622,7 @@ The path to the value the log-based metric will aggregate on (only used if the a
 
 This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#path LogsMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#path LogsMetric#path}
 
 ---
 
@@ -601,7 +640,7 @@ def put_filter(
 
 The search query - following the log search syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#query LogsMetric#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#query LogsMetric#query}
 
 ---
 
@@ -745,7 +784,7 @@ The construct id used in the generated config for the LogsMetric to import.
 
 The id of the existing LogsMetric that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1084,7 +1123,7 @@ aggregation_type: str
 
 The type of aggregation to use. This field can't be updated after creation. Valid values are `count`, `distribution`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#aggregation_type LogsMetric#aggregation_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#aggregation_type LogsMetric#aggregation_type}
 
 ---
 
@@ -1100,7 +1139,7 @@ Toggle to include/exclude percentiles for a distribution metric.
 
 Defaults to false. Can only be applied to metrics that have an `aggregation_type` of distribution.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#include_percentiles LogsMetric#include_percentiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#include_percentiles LogsMetric#include_percentiles}
 
 ---
 
@@ -1116,7 +1155,7 @@ The path to the value the log-based metric will aggregate on (only used if the a
 
 This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#path LogsMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#path LogsMetric#path}
 
 ---
 
@@ -1158,7 +1197,7 @@ logsMetric.LogsMetricConfig(
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricConfig.property.filter">filter</a></code> | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricFilter">LogsMetricFilter</a></code> | filter block. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricConfig.property.name">name</a></code> | <code>str</code> | The name of the log-based metric. This field can't be updated after creation. |
 | <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricConfig.property.groupBy">group_by</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.logsMetric.LogsMetricGroupBy">LogsMetricGroupBy</a>]</code> | group_by block. |
-| <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#id LogsMetric#id}. |
+| <code><a href="#@cdktn/provider-datadog.logsMetric.LogsMetricConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#id LogsMetric#id}. |
 
 ---
 
@@ -1242,7 +1281,7 @@ compute: LogsMetricCompute
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#compute LogsMetric#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#compute LogsMetric#compute}
 
 ---
 
@@ -1256,7 +1295,7 @@ filter: LogsMetricFilter
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#filter LogsMetric#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#filter LogsMetric#filter}
 
 ---
 
@@ -1270,7 +1309,7 @@ name: str
 
 The name of the log-based metric. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#name LogsMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#name LogsMetric#name}
 
 ---
 
@@ -1284,7 +1323,7 @@ group_by: IResolvable | typing.List[LogsMetricGroupBy]
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#group_by LogsMetric#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#group_by LogsMetric#group_by}
 
 ---
 
@@ -1296,7 +1335,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#id LogsMetric#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#id LogsMetric#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1333,7 +1372,7 @@ query: str
 
 The search query - following the log search syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#query LogsMetric#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#query LogsMetric#query}
 
 ---
 
@@ -1369,7 +1408,7 @@ path: str
 
 The path to the value the log-based metric will be aggregated over.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#path LogsMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#path LogsMetric#path}
 
 ---
 
@@ -1383,7 +1422,7 @@ tag_name: str
 
 Name of the tag that gets created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/logs_metric#tag_name LogsMetric#tag_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/logs_metric#tag_name LogsMetric#tag_name}
 
 ---
 

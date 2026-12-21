@@ -4,12 +4,12 @@
 
 ### SamlIdpMetadata <a name="SamlIdpMetadata" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata datadog_saml_idp_metadata}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/samlidpmetadata"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/samlidpmetadata"
 
 samlidpmetadata.NewSamlIdpMetadata(scope Construct, id *string, config SamlIdpMetadataConfig) SamlIdpMetadata
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -167,6 +169,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.addMoveTarget"></a>
 
@@ -316,6 +332,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.interpolationForAttribute"></a>
 
 ```go
@@ -400,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/samlidpmetadata"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/samlidpmetadata"
 
 samlidpmetadata.SamlIdpMetadata_IsConstruct(x interface{}) *bool
 ```
@@ -432,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/samlidpmetadata"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/samlidpmetadata"
 
 samlidpmetadata.SamlIdpMetadata_IsTerraformElement(x interface{}) *bool
 ```
@@ -446,7 +481,7 @@ samlidpmetadata.SamlIdpMetadata_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/samlidpmetadata"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/samlidpmetadata"
 
 samlidpmetadata.SamlIdpMetadata_IsTerraformResource(x interface{}) *bool
 ```
@@ -460,7 +495,7 @@ samlidpmetadata.SamlIdpMetadata_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadata.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/samlidpmetadata"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/samlidpmetadata"
 
 samlidpmetadata.SamlIdpMetadata_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -489,7 +524,7 @@ The construct id used in the generated config for the SamlIdpMetadata to import.
 
 The id of the existing SamlIdpMetadata that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/saml_idp_metadata#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -766,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.samlIdpMetadata.SamlIdpMetadataConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/samlidpmetadata"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/samlidpmetadata"
 
 &samlidpmetadata.SamlIdpMetadataConfig {
 	Connection: interface{},
@@ -877,7 +912,7 @@ The content of the IdP metadata XML file, for example loaded with the `file()` f
 
 A leading UTF-8 byte order mark (BOM) is stripped automatically before upload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/saml_idp_metadata#idp_metadata SamlIdpMetadata#idp_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/saml_idp_metadata#idp_metadata SamlIdpMetadata#idp_metadata}
 
 ---
 

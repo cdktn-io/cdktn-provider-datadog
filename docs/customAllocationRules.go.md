@@ -4,12 +4,12 @@
 
 ### CustomAllocationRules <a name="CustomAllocationRules" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules datadog_custom_allocation_rules}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/customallocationrules"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules"
 
 customallocationrules.NewCustomAllocationRules(scope Construct, id *string, config CustomAllocationRulesConfig) CustomAllocationRules
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -168,6 +170,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.addMoveTarget"></a>
 
@@ -317,6 +333,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.interpolationForAttribute"></a>
 
 ```go
@@ -407,7 +442,7 @@ func ResetOverrideUiDefinedResources()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/customallocationrules"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules"
 
 customallocationrules.CustomAllocationRules_IsConstruct(x interface{}) *bool
 ```
@@ -439,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/customallocationrules"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules"
 
 customallocationrules.CustomAllocationRules_IsTerraformElement(x interface{}) *bool
 ```
@@ -453,7 +488,7 @@ customallocationrules.CustomAllocationRules_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/customallocationrules"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules"
 
 customallocationrules.CustomAllocationRules_IsTerraformResource(x interface{}) *bool
 ```
@@ -467,7 +502,7 @@ customallocationrules.CustomAllocationRules_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRules.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/customallocationrules"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules"
 
 customallocationrules.CustomAllocationRules_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -496,7 +531,7 @@ The construct id used in the generated config for the CustomAllocationRules to i
 
 The id of the existing CustomAllocationRules that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/custom_allocation_rules#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -751,7 +786,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.customAllocationRules.CustomAllocationRulesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/customallocationrules"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/customallocationrules"
 
 &customallocationrules.CustomAllocationRulesConfig {
 	Connection: interface{},
@@ -864,7 +899,7 @@ The list of Custom Allocation Rule IDs, in order.
 
 Rules are executed in the order specified in this list. Comes from the `id` field on a `datadog_custom_allocation_rule` resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/custom_allocation_rules#rule_ids CustomAllocationRules#rule_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules#rule_ids CustomAllocationRules#rule_ids}
 
 ---
 
@@ -880,7 +915,7 @@ Whether to override UI-defined rules.
 
 When set to true, any rules created via the UI that are not defined in Terraform will be deleted and Terraform will be used as the source of truth for rules and their ordering. When set to false, any rules created via the UI that are at the end of order will be kept but will be warned, otherwise an error will be thrown in terraform plan phase. Default is false
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/custom_allocation_rules#override_ui_defined_resources CustomAllocationRules#override_ui_defined_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/custom_allocation_rules#override_ui_defined_resources CustomAllocationRules#override_ui_defined_resources}
 
 ---
 

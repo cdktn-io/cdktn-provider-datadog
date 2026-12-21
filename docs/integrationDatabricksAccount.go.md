@@ -4,12 +4,12 @@
 
 ### IntegrationDatabricksAccount <a name="IntegrationDatabricksAccount" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account datadog_integration_databricks_account}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account datadog_integration_databricks_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccount(scope Construct, id *string, config IntegrationDatabricksAccountConfig) IntegrationDatabricksAccount
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -171,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.addMoveTarget"></a>
 
@@ -320,6 +336,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.interpolationForAttribute"></a>
 
 ```go
@@ -446,7 +481,7 @@ func ResetDataflows()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.IntegrationDatabricksAccount_IsConstruct(x interface{}) *bool
 ```
@@ -478,7 +513,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.IntegrationDatabricksAccount_IsTerraformElement(x interface{}) *bool
 ```
@@ -492,7 +527,7 @@ integrationdatabricksaccount.IntegrationDatabricksAccount_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.IntegrationDatabricksAccount_IsTerraformResource(x interface{}) *bool
 ```
@@ -506,7 +541,7 @@ integrationdatabricksaccount.IntegrationDatabricksAccount_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccount.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.IntegrationDatabricksAccount_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -535,7 +570,7 @@ The construct id used in the generated config for the IntegrationDatabricksAccou
 
 The id of the existing IntegrationDatabricksAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -834,12 +869,12 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountAuthentication {
-	DatabricksIntegrationAccountBearerTokenAuth: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth,
-	DatabricksIntegrationAccountOAuthAuth: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth,
-	DatabricksIntegrationAccountPrivateActionRunnerAuth: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuth,
+	DatabricksIntegrationAccountBearerTokenAuth: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth,
+	DatabricksIntegrationAccountOAuthAuth: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth,
+	DatabricksIntegrationAccountPrivateActionRunnerAuth: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuth,
 }
 ```
 
@@ -863,7 +898,7 @@ DatabricksIntegrationAccountBearerTokenAuth IntegrationDatabricksAccountAuthenti
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_integration_account_bearer_token_auth IntegrationDatabricksAccount#databricks_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_integration_account_bearer_token_auth IntegrationDatabricksAccount#databricks_integration_account_bearer_token_auth}
 
 ---
 
@@ -877,7 +912,7 @@ DatabricksIntegrationAccountOAuthAuth IntegrationDatabricksAccountAuthentication
 
 The Databricks OAuth authentication method and service principal configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_integration_account_o_auth_auth IntegrationDatabricksAccount#databricks_integration_account_o_auth_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_integration_account_o_auth_auth IntegrationDatabricksAccount#databricks_integration_account_o_auth_auth}
 
 ---
 
@@ -891,7 +926,7 @@ DatabricksIntegrationAccountPrivateActionRunnerAuth IntegrationDatabricksAccount
 
 The Private Action Runner authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_integration_account_private_action_runner_auth IntegrationDatabricksAccount#databricks_integration_account_private_action_runner_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_integration_account_private_action_runner_auth IntegrationDatabricksAccount#databricks_integration_account_private_action_runner_auth}
 
 ---
 
@@ -900,10 +935,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth {
 	AuthType: *string,
+	Token: *string,
 	TokenWo: *string,
 	TokenWoVersion: *string,
 }
@@ -914,7 +950,8 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdat
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.property.authType">AuthType</a></code> | <code>*string</code> | The authentication method type. Valid values are `bearer_token`. |
-| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.property.tokenWo">TokenWo</a></code> | <code>*string</code> | Secret token used to authenticate with Databricks. This write-only value is not stored in Terraform state. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.property.token">Token</a></code> | <code>*string</code> | Secret token used to authenticate with Databricks. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.property.tokenWo">TokenWo</a></code> | <code>*string</code> | Secret token used to authenticate with Databricks. This write-only value is not stored in Terraform state. Requires Terraform 1.11+. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.property.tokenWoVersion">TokenWoVersion</a></code> | <code>*string</code> | Version trigger for token_wo rotation. String length must be at least 1. |
 
 ---
@@ -929,7 +966,23 @@ AuthType *string
 
 The authentication method type. Valid values are `bearer_token`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#auth_type IntegrationDatabricksAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#auth_type IntegrationDatabricksAccount#auth_type}
+
+---
+
+##### `Token`<sup>Optional</sup> <a name="Token" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuth.property.token"></a>
+
+```go
+Token *string
+```
+
+- *Type:* *string
+
+Secret token used to authenticate with Databricks.
+
+Conflicts with `token_wo`. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#token IntegrationDatabricksAccount#token}
 
 ---
 
@@ -941,9 +994,9 @@ TokenWo *string
 
 - *Type:* *string
 
-Secret token used to authenticate with Databricks. This write-only value is not stored in Terraform state.
+Secret token used to authenticate with Databricks. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#token_wo IntegrationDatabricksAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#token_wo IntegrationDatabricksAccount#token_wo}
 
 ---
 
@@ -957,7 +1010,7 @@ TokenWoVersion *string
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#token_wo_version IntegrationDatabricksAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#token_wo_version IntegrationDatabricksAccount#token_wo_version}
 
 ---
 
@@ -966,14 +1019,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth {
 	ClientId: *string,
-	ClientSecretWo: *string,
-	ClientSecretWoVersion: *string,
 	AuthType: *string,
 	AzureTenantId: *string,
+	ClientSecret: *string,
+	ClientSecretWo: *string,
+	ClientSecretWoVersion: *string,
 }
 ```
 
@@ -982,10 +1036,11 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdat
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientId">ClientId</a></code> | <code>*string</code> | Client ID of the Databricks service principal. |
-| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWo">ClientSecretWo</a></code> | <code>*string</code> | Secret of the Databricks service principal. |
-| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWoVersion">ClientSecretWoVersion</a></code> | <code>*string</code> | Version trigger for client_secret_wo rotation. String length must be at least 1. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.authType">AuthType</a></code> | <code>*string</code> | The authentication method type. Valid values are `databricks_oauth`. Defaults to `"databricks_oauth"`. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.azureTenantId">AzureTenantId</a></code> | <code>*string</code> | Microsoft Entra ID tenant of the service principal, for Azure Databricks workspaces. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecret">ClientSecret</a></code> | <code>*string</code> | Secret of the Databricks service principal. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWo">ClientSecretWo</a></code> | <code>*string</code> | Secret of the Databricks service principal. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWoVersion">ClientSecretWoVersion</a></code> | <code>*string</code> | Version trigger for client_secret_wo rotation. String length must be at least 1. |
 
 ---
 
@@ -999,37 +1054,7 @@ ClientId *string
 
 Client ID of the Databricks service principal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#client_id IntegrationDatabricksAccount#client_id}
-
----
-
-##### `ClientSecretWo`<sup>Required</sup> <a name="ClientSecretWo" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWo"></a>
-
-```go
-ClientSecretWo *string
-```
-
-- *Type:* *string
-
-Secret of the Databricks service principal.
-
-Generate it under User management > Service principals > Credentials & secrets in Databricks. This write-only value is not stored in Terraform state.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#client_secret_wo IntegrationDatabricksAccount#client_secret_wo}
-
----
-
-##### `ClientSecretWoVersion`<sup>Required</sup> <a name="ClientSecretWoVersion" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWoVersion"></a>
-
-```go
-ClientSecretWoVersion *string
-```
-
-- *Type:* *string
-
-Version trigger for client_secret_wo rotation. String length must be at least 1.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#client_secret_wo_version IntegrationDatabricksAccount#client_secret_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#client_id IntegrationDatabricksAccount#client_id}
 
 ---
 
@@ -1043,7 +1068,7 @@ AuthType *string
 
 The authentication method type. Valid values are `databricks_oauth`. Defaults to `"databricks_oauth"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#auth_type IntegrationDatabricksAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#auth_type IntegrationDatabricksAccount#auth_type}
 
 ---
 
@@ -1057,7 +1082,53 @@ AzureTenantId *string
 
 Microsoft Entra ID tenant of the service principal, for Azure Databricks workspaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#azure_tenant_id IntegrationDatabricksAccount#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#azure_tenant_id IntegrationDatabricksAccount#azure_tenant_id}
+
+---
+
+##### `ClientSecret`<sup>Optional</sup> <a name="ClientSecret" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecret"></a>
+
+```go
+ClientSecret *string
+```
+
+- *Type:* *string
+
+Secret of the Databricks service principal.
+
+Generate it under User management > Service principals > Credentials & secrets in Databricks. Exactly one of `client_secret` or `client_secret_wo` must be set. Prefer `client_secret_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#client_secret IntegrationDatabricksAccount#client_secret}
+
+---
+
+##### `ClientSecretWo`<sup>Optional</sup> <a name="ClientSecretWo" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWo"></a>
+
+```go
+ClientSecretWo *string
+```
+
+- *Type:* *string
+
+Secret of the Databricks service principal.
+
+Generate it under User management > Service principals > Credentials & secrets in Databricks. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#client_secret_wo IntegrationDatabricksAccount#client_secret_wo}
+
+---
+
+##### `ClientSecretWoVersion`<sup>Optional</sup> <a name="ClientSecretWoVersion" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuth.property.clientSecretWoVersion"></a>
+
+```go
+ClientSecretWoVersion *string
+```
+
+- *Type:* *string
+
+Version trigger for client_secret_wo rotation. String length must be at least 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#client_secret_wo_version IntegrationDatabricksAccount#client_secret_wo_version}
 
 ---
 
@@ -1066,7 +1137,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuth {
 	ConnectionId: *string,
@@ -1097,7 +1168,7 @@ ConnectionId *string
 
 Unique identifier of the Private Action Runner connection holding the credentials.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#connection_id IntegrationDatabricksAccount#connection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#connection_id IntegrationDatabricksAccount#connection_id}
 
 ---
 
@@ -1111,7 +1182,7 @@ UserUuid *string
 
 Unique identifier of the user the Private Action Runner connection belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#user_uuid IntegrationDatabricksAccount#user_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#user_uuid IntegrationDatabricksAccount#user_uuid}
 
 ---
 
@@ -1125,7 +1196,7 @@ AuthType *string
 
 The authentication method type. Valid values are `private_action_runner`. Defaults to `"private_action_runner"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#auth_type IntegrationDatabricksAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#auth_type IntegrationDatabricksAccount#auth_type}
 
 ---
 
@@ -1139,7 +1210,7 @@ SecretPath *string
 
 Path of the credential inside the secret backend configured on the runner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#secret_path IntegrationDatabricksAccount#secret_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#secret_path IntegrationDatabricksAccount#secret_path}
 
 ---
 
@@ -1148,7 +1219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountConfig {
 	Connection: interface{},
@@ -1158,10 +1229,10 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdat
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Authentication: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountAuthentication,
+	Authentication: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountAuthentication,
 	Name: *string,
-	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountSettings,
-	Dataflows: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflows,
+	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountSettings,
+	Dataflows: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflows,
 }
 ```
 
@@ -1265,7 +1336,7 @@ Authentication configured on the Databricks integration account.
 
 A `bearer_token` method indicates an account still on token authentication, which Databricks accepts only on accounts that already use it.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#authentication IntegrationDatabricksAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#authentication IntegrationDatabricksAccount#authentication}
 
 ---
 
@@ -1279,7 +1350,7 @@ Name *string
 
 Human-readable name of the Databricks integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#name IntegrationDatabricksAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#name IntegrationDatabricksAccount#name}
 
 ---
 
@@ -1293,7 +1364,7 @@ Settings IntegrationDatabricksAccountSettings
 
 Settings configured on the Databricks integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
 
 ---
 
@@ -1307,7 +1378,7 @@ Dataflows IntegrationDatabricksAccountDataflows
 
 Data Datadog collects from Databricks, keyed by dataflow id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#dataflows IntegrationDatabricksAccount#dataflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#dataflows IntegrationDatabricksAccount#dataflows}
 
 ---
 
@@ -1316,13 +1387,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflows.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflows {
-	DatabricksCloudCostMetrics: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetrics,
-	DatabricksDataObservabilityJobsMonitoring: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoring,
-	DatabricksDataObservabilityQualityMonitoring: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoring,
-	DatabricksModelServingMetrics: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksModelServingMetrics,
+	DatabricksCloudCostMetrics: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetrics,
+	DatabricksDataObservabilityJobsMonitoring: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoring,
+	DatabricksDataObservabilityQualityMonitoring: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoring,
+	DatabricksModelServingMetrics: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksModelServingMetrics,
 }
 ```
 
@@ -1347,7 +1418,7 @@ DatabricksCloudCostMetrics IntegrationDatabricksAccountDataflowsDatabricksCloudC
 
 Cost data collected from your Databricks system tables. Requires [Cloud Cost Management](https://docs.datadoghq.com/cloud_cost_management/) to be set up for your organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_cloud_cost_metrics IntegrationDatabricksAccount#databricks_cloud_cost_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_cloud_cost_metrics IntegrationDatabricksAccount#databricks_cloud_cost_metrics}
 
 ---
 
@@ -1361,7 +1432,7 @@ DatabricksDataObservabilityJobsMonitoring IntegrationDatabricksAccountDataflowsD
 
 Data Jobs Monitoring, which collects performance, reliability, and cost data for your Databricks jobs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_data_observability_jobs_monitoring IntegrationDatabricksAccount#databricks_data_observability_jobs_monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_data_observability_jobs_monitoring IntegrationDatabricksAccount#databricks_data_observability_jobs_monitoring}
 
 ---
 
@@ -1375,7 +1446,7 @@ DatabricksDataObservabilityQualityMonitoring IntegrationDatabricksAccountDataflo
 
 Data Observability, which collects lineage and data quality information from your Databricks catalogs so you can explore how data flows and detect, resolve, and prevent quality issues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_data_observability_quality_monitoring IntegrationDatabricksAccount#databricks_data_observability_quality_monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_data_observability_quality_monitoring IntegrationDatabricksAccount#databricks_data_observability_quality_monitoring}
 
 ---
 
@@ -1391,7 +1462,7 @@ Health and usage metrics for your Databricks model serving endpoints.
 
 Not supported on accounts that authenticate with `private_action_runner`; on those accounts this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#databricks_model_serving_metrics IntegrationDatabricksAccount#databricks_model_serving_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#databricks_model_serving_metrics IntegrationDatabricksAccount#databricks_model_serving_metrics}
 
 ---
 
@@ -1400,11 +1471,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetrics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetrics {
 	Enabled: interface{},
-	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettings,
+	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettings,
 }
 ```
 
@@ -1427,7 +1498,7 @@ Enabled interface{}
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
 
 ---
 
@@ -1441,7 +1512,7 @@ Settings IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettings
 
 Settings of the Cloud Cost Management dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
 
 ---
 
@@ -1450,7 +1521,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettings {
 	CcmCollectAllWorkspaces: interface{},
@@ -1477,7 +1548,7 @@ Whether cost data is collected for every workspace in the Databricks account rat
 
 This takes effect across the Databricks account: if any one workspace enables it, Datadog collects cost data for all of them regardless of their individual settings, and every covered workspace incurs Cloud Cost Management charges.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#ccm_collect_all_workspaces IntegrationDatabricksAccount#ccm_collect_all_workspaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#ccm_collect_all_workspaces IntegrationDatabricksAccount#ccm_collect_all_workspaces}
 
 ---
 
@@ -1486,11 +1557,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoring.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoring {
 	Enabled: interface{},
-	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings,
+	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings,
 }
 ```
 
@@ -1513,7 +1584,7 @@ Enabled interface{}
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
 
 ---
 
@@ -1527,7 +1598,7 @@ Settings IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMon
 
 Settings of the Data Jobs Monitoring dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
 
 ---
 
@@ -1536,10 +1607,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings {
 	DdApiKeyId: *string,
+	DdApiKeySecret: *string,
 	DdApiKeySecretWo: *string,
 	DdApiKeySecretWoVersion: *string,
 	DjmGlobalInitScriptEnabled: interface{},
@@ -1554,7 +1626,8 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdat
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.ddApiKeyId">DdApiKeyId</a></code> | <code>*string</code> | ID of the Datadog API key the global init script uses to submit data. |
-| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.ddApiKeySecretWo">DdApiKeySecretWo</a></code> | <code>*string</code> | Secret value of the Datadog API key identified by `dd_api_key_id`. This write-only value is not stored in Terraform state. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.ddApiKeySecret">DdApiKeySecret</a></code> | <code>*string</code> | Secret value of the Datadog API key identified by `dd_api_key_id`. |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.ddApiKeySecretWo">DdApiKeySecretWo</a></code> | <code>*string</code> | Secret value of the Datadog API key identified by `dd_api_key_id`. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.ddApiKeySecretWoVersion">DdApiKeySecretWoVersion</a></code> | <code>*string</code> | Version trigger for dd_api_key_secret_wo rotation. String length must be at least 1. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.djmGlobalInitScriptEnabled">DjmGlobalInitScriptEnabled</a></code> | <code>interface{}</code> | Whether Datadog installs and manages the Agent on your Databricks clusters through a global init script. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.scriptGpumEnabled">ScriptGpumEnabled</a></code> | <code>interface{}</code> | Whether GPU metrics are collected from your Databricks clusters. |
@@ -1573,7 +1646,23 @@ DdApiKeyId *string
 
 ID of the Datadog API key the global init script uses to submit data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#dd_api_key_id IntegrationDatabricksAccount#dd_api_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#dd_api_key_id IntegrationDatabricksAccount#dd_api_key_id}
+
+---
+
+##### `DdApiKeySecret`<sup>Optional</sup> <a name="DdApiKeySecret" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettings.property.ddApiKeySecret"></a>
+
+```go
+DdApiKeySecret *string
+```
+
+- *Type:* *string
+
+Secret value of the Datadog API key identified by `dd_api_key_id`.
+
+Conflicts with `dd_api_key_secret_wo`. Prefer `dd_api_key_secret_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#dd_api_key_secret IntegrationDatabricksAccount#dd_api_key_secret}
 
 ---
 
@@ -1585,9 +1674,11 @@ DdApiKeySecretWo *string
 
 - *Type:* *string
 
-Secret value of the Datadog API key identified by `dd_api_key_id`. This write-only value is not stored in Terraform state.
+Secret value of the Datadog API key identified by `dd_api_key_id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#dd_api_key_secret_wo IntegrationDatabricksAccount#dd_api_key_secret_wo}
+This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#dd_api_key_secret_wo IntegrationDatabricksAccount#dd_api_key_secret_wo}
 
 ---
 
@@ -1601,7 +1692,7 @@ DdApiKeySecretWoVersion *string
 
 Version trigger for dd_api_key_secret_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#dd_api_key_secret_wo_version IntegrationDatabricksAccount#dd_api_key_secret_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#dd_api_key_secret_wo_version IntegrationDatabricksAccount#dd_api_key_secret_wo_version}
 
 ---
 
@@ -1617,7 +1708,7 @@ Whether Datadog installs and manages the Agent on your Databricks clusters throu
 
 The script does not apply to clusters in Standard access mode. When `false`, the Agent is installed manually.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#djm_global_init_script_enabled IntegrationDatabricksAccount#djm_global_init_script_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#djm_global_init_script_enabled IntegrationDatabricksAccount#djm_global_init_script_enabled}
 
 ---
 
@@ -1633,7 +1724,7 @@ Whether GPU metrics are collected from your Databricks clusters.
 
 The Agent installed by the global init script performs the collection, so this requires the dataflow to be enabled with `djm_global_init_script_enabled` set to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#script_gpum_enabled IntegrationDatabricksAccount#script_gpum_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#script_gpum_enabled IntegrationDatabricksAccount#script_gpum_enabled}
 
 ---
 
@@ -1649,7 +1740,7 @@ Whether driver and worker logs are collected from your Databricks clusters.
 
 The Agent installed by the global init script performs the collection, so this requires the dataflow to be enabled with `djm_global_init_script_enabled` set to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#script_logs_enabled IntegrationDatabricksAccount#script_logs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#script_logs_enabled IntegrationDatabricksAccount#script_logs_enabled}
 
 ---
 
@@ -1665,7 +1756,7 @@ Whether health and cost data is collected for jobs running on Serverless or SQL 
 
 This compute has no clusters for the global init script to target, so collection reads the Databricks system tables and requires `system_tables_sql_warehouse_id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#serverless_jobs_enabled IntegrationDatabricksAccount#serverless_jobs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#serverless_jobs_enabled IntegrationDatabricksAccount#serverless_jobs_enabled}
 
 ---
 
@@ -1674,11 +1765,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoring.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoring {
 	Enabled: interface{},
-	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettings,
+	Settings: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettings,
 }
 ```
 
@@ -1701,7 +1792,7 @@ Enabled interface{}
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
 
 ---
 
@@ -1715,7 +1806,7 @@ Settings IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQuality
 
 Settings of the Data Observability dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#settings IntegrationDatabricksAccount#settings}
 
 ---
 
@@ -1724,7 +1815,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettings {
 	DoCrawlersCron: *string,
@@ -1753,7 +1844,7 @@ Cron expression setting how often Datadog connects to your Databricks warehouse 
 
 Currently, only hourly (`0 * * * *`) and daily (`0 0 * * *`) are supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#do_crawlers_cron IntegrationDatabricksAccount#do_crawlers_cron}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#do_crawlers_cron IntegrationDatabricksAccount#do_crawlers_cron}
 
 ---
 
@@ -1767,7 +1858,7 @@ SyncSystemCatalog interface{}
 
 Whether metadata from the Databricks `system` catalog is included in Data Observability alongside your data catalogs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#sync_system_catalog IntegrationDatabricksAccount#sync_system_catalog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#sync_system_catalog IntegrationDatabricksAccount#sync_system_catalog}
 
 ---
 
@@ -1776,7 +1867,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksModelServingMetrics.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountDataflowsDatabricksModelServingMetrics {
 	Enabled: interface{},
@@ -1801,7 +1892,7 @@ Enabled interface{}
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#enabled IntegrationDatabricksAccount#enabled}
 
 ---
 
@@ -1810,7 +1901,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 &integrationdatabricksaccount.IntegrationDatabricksAccountSettings {
 	WorkspaceUrl: *string,
@@ -1837,7 +1928,7 @@ WorkspaceUrl *string
 
 URL of the Databricks workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#workspace_url IntegrationDatabricksAccount#workspace_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#workspace_url IntegrationDatabricksAccount#workspace_url}
 
 ---
 
@@ -1851,7 +1942,7 @@ SystemTablesSqlWarehouseId *string
 
 ID of the SQL warehouse used to query the Databricks system tables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_databricks_account#system_tables_sql_warehouse_id IntegrationDatabricksAccount#system_tables_sql_warehouse_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_databricks_account#system_tables_sql_warehouse_id IntegrationDatabricksAccount#system_tables_sql_warehouse_id}
 
 ---
 
@@ -1862,7 +1953,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference
 ```
@@ -1908,6 +1999,7 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resetAuthType">ResetAuthType</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resetToken">ResetToken</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resetTokenWo">ResetTokenWo</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resetTokenWoVersion">ResetTokenWoVersion</a></code> | *No description.* |
 
@@ -2069,6 +2161,12 @@ Returns a reversible string representation.
 func ResetAuthType()
 ```
 
+##### `ResetToken` <a name="ResetToken" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resetToken"></a>
+
+```go
+func ResetToken()
+```
+
 ##### `ResetTokenWo` <a name="ResetTokenWo" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.resetTokenWo"></a>
 
 ```go
@@ -2089,9 +2187,11 @@ func ResetTokenWoVersion()
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.authTypeInput">AuthTypeInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenInput">TokenInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenWoInput">TokenWoInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenWoVersionInput">TokenWoVersionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.authType">AuthType</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.token">Token</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenWo">TokenWo</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenWoVersion">TokenWoVersion</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
@@ -2132,6 +2232,16 @@ func AuthTypeInput() *string
 
 ---
 
+##### `TokenInput`<sup>Optional</sup> <a name="TokenInput" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenInput"></a>
+
+```go
+func TokenInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `TokenWoInput`<sup>Optional</sup> <a name="TokenWoInput" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.tokenWoInput"></a>
 
 ```go
@@ -2156,6 +2266,16 @@ func TokenWoVersionInput() *string
 
 ```go
 func AuthType() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `Token`<sup>Required</sup> <a name="Token" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountBearerTokenAuthOutputReference.property.token"></a>
+
+```go
+func Token() *string
 ```
 
 - *Type:* *string
@@ -2200,7 +2320,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference
 ```
@@ -2247,6 +2367,9 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetAuthType">ResetAuthType</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetAzureTenantId">ResetAzureTenantId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetClientSecret">ResetClientSecret</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetClientSecretWo">ResetClientSecretWo</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetClientSecretWoVersion">ResetClientSecretWoVersion</a></code> | *No description.* |
 
 ---
 
@@ -2412,6 +2535,24 @@ func ResetAuthType()
 func ResetAzureTenantId()
 ```
 
+##### `ResetClientSecret` <a name="ResetClientSecret" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetClientSecret"></a>
+
+```go
+func ResetClientSecret()
+```
+
+##### `ResetClientSecretWo` <a name="ResetClientSecretWo" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetClientSecretWo"></a>
+
+```go
+func ResetClientSecretWo()
+```
+
+##### `ResetClientSecretWoVersion` <a name="ResetClientSecretWoVersion" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.resetClientSecretWoVersion"></a>
+
+```go
+func ResetClientSecretWoVersion()
+```
+
 
 #### Properties <a name="Properties" id="Properties"></a>
 
@@ -2422,11 +2563,13 @@ func ResetAzureTenantId()
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.authTypeInput">AuthTypeInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.azureTenantIdInput">AzureTenantIdInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientIdInput">ClientIdInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretInput">ClientSecretInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretWoInput">ClientSecretWoInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretWoVersionInput">ClientSecretWoVersionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.authType">AuthType</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.azureTenantId">AzureTenantId</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientId">ClientId</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecret">ClientSecret</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretWo">ClientSecretWo</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretWoVersion">ClientSecretWoVersion</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.internalValue">InternalValue</a></code> | <code>interface{}</code> | *No description.* |
@@ -2487,6 +2630,16 @@ func ClientIdInput() *string
 
 ---
 
+##### `ClientSecretInput`<sup>Optional</sup> <a name="ClientSecretInput" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretInput"></a>
+
+```go
+func ClientSecretInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `ClientSecretWoInput`<sup>Optional</sup> <a name="ClientSecretWoInput" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretWoInput"></a>
 
 ```go
@@ -2537,6 +2690,16 @@ func ClientId() *string
 
 ---
 
+##### `ClientSecret`<sup>Required</sup> <a name="ClientSecret" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecret"></a>
+
+```go
+func ClientSecret() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### ~~`ClientSecretWo`~~<sup>Required</sup> <a name="ClientSecretWo" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountOAuthAuthOutputReference.property.clientSecretWo"></a>
 
 - *Deprecated:* Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
@@ -2575,7 +2738,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountAuthenticationDatabricksIntegrationAccountPrivateActionRunnerAuthOutputReference
 ```
@@ -2926,7 +3089,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountAuthenticationOutputReference
 ```
@@ -3301,7 +3464,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsOutputReference
 ```
@@ -3621,7 +3784,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksCloudCostMetricsSettingsOutputReference
 ```
@@ -3899,7 +4062,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringOutputReference
 ```
@@ -4219,7 +4382,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference
 ```
@@ -4265,6 +4428,7 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDdApiKeyId">ResetDdApiKeyId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDdApiKeySecret">ResetDdApiKeySecret</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDdApiKeySecretWo">ResetDdApiKeySecretWo</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDdApiKeySecretWoVersion">ResetDdApiKeySecretWoVersion</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDjmGlobalInitScriptEnabled">ResetDjmGlobalInitScriptEnabled</a></code> | *No description.* |
@@ -4430,6 +4594,12 @@ Returns a reversible string representation.
 func ResetDdApiKeyId()
 ```
 
+##### `ResetDdApiKeySecret` <a name="ResetDdApiKeySecret" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDdApiKeySecret"></a>
+
+```go
+func ResetDdApiKeySecret()
+```
+
 ##### `ResetDdApiKeySecretWo` <a name="ResetDdApiKeySecretWo" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.resetDdApiKeySecretWo"></a>
 
 ```go
@@ -4474,6 +4644,7 @@ func ResetServerlessJobsEnabled()
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeyIdInput">DdApiKeyIdInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecretInput">DdApiKeySecretInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecretWoInput">DdApiKeySecretWoInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecretWoVersionInput">DdApiKeySecretWoVersionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.djmGlobalInitScriptEnabledInput">DjmGlobalInitScriptEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
@@ -4481,6 +4652,7 @@ func ResetServerlessJobsEnabled()
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.scriptLogsEnabledInput">ScriptLogsEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.serverlessJobsEnabledInput">ServerlessJobsEnabledInput</a></code> | <code>interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeyId">DdApiKeyId</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecret">DdApiKeySecret</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecretWo">DdApiKeySecretWo</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecretWoVersion">DdApiKeySecretWoVersion</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.djmGlobalInitScriptEnabled">DjmGlobalInitScriptEnabled</a></code> | <code>interface{}</code> | *No description.* |
@@ -4519,6 +4691,16 @@ func Fqn() *string
 
 ```go
 func DdApiKeyIdInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `DdApiKeySecretInput`<sup>Optional</sup> <a name="DdApiKeySecretInput" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecretInput"></a>
+
+```go
+func DdApiKeySecretInput() *string
 ```
 
 - *Type:* *string
@@ -4589,6 +4771,16 @@ func ServerlessJobsEnabledInput() interface{}
 
 ```go
 func DdApiKeyId() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `DdApiKeySecret`<sup>Required</sup> <a name="DdApiKeySecret" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityJobsMonitoringSettingsOutputReference.property.ddApiKeySecret"></a>
+
+```go
+func DdApiKeySecret() *string
 ```
 
 - *Type:* *string
@@ -4673,7 +4865,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringOutputReference
 ```
@@ -4993,7 +5185,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksDataObservabilityQualityMonitoringSettingsOutputReference
 ```
@@ -5300,7 +5492,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsDatabricksModelServingMetricsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsDatabricksModelServingMetricsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsDatabricksModelServingMetricsOutputReference
 ```
@@ -5578,7 +5770,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountDataflowsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountDataflowsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountDataflowsOutputReference
 ```
@@ -5995,7 +6187,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationDatabricksAccount.IntegrationDatabricksAccountSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationdatabricksaccount"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationdatabricksaccount"
 
 integrationdatabricksaccount.NewIntegrationDatabricksAccountSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IntegrationDatabricksAccountSettingsOutputReference
 ```

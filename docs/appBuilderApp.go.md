@@ -4,12 +4,12 @@
 
 ### AppBuilderApp <a name="AppBuilderApp" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app datadog_app_builder_app}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app datadog_app_builder_app}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/appbuilderapp"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/appbuilderapp"
 
 appbuilderapp.NewAppBuilderApp(scope Construct, id *string, config AppBuilderAppConfig) AppBuilderApp
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -172,6 +174,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.addMoveTarget"></a>
 
@@ -321,6 +337,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.interpolationForAttribute"></a>
 
 ```go
@@ -435,7 +470,7 @@ func ResetRootInstanceName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/appbuilderapp"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/appbuilderapp"
 
 appbuilderapp.AppBuilderApp_IsConstruct(x interface{}) *bool
 ```
@@ -467,7 +502,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/appbuilderapp"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/appbuilderapp"
 
 appbuilderapp.AppBuilderApp_IsTerraformElement(x interface{}) *bool
 ```
@@ -481,7 +516,7 @@ appbuilderapp.AppBuilderApp_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/appbuilderapp"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/appbuilderapp"
 
 appbuilderapp.AppBuilderApp_IsTerraformResource(x interface{}) *bool
 ```
@@ -495,7 +530,7 @@ appbuilderapp.AppBuilderApp_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderApp.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/appbuilderapp"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/appbuilderapp"
 
 appbuilderapp.AppBuilderApp_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -524,7 +559,7 @@ The construct id used in the generated config for the AppBuilderApp to import.
 
 The id of the existing AppBuilderApp that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -867,7 +902,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.appBuilderApp.AppBuilderAppConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/appbuilderapp"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/appbuilderapp"
 
 &appbuilderapp.AppBuilderAppConfig {
 	Connection: interface{},
@@ -986,7 +1021,7 @@ AppJson *string
 
 The JSON representation of the App. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#app_json AppBuilderApp#app_json}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#app_json AppBuilderApp#app_json}
 
 ---
 
@@ -1002,7 +1037,7 @@ If specified, this will override the Action Connection IDs for the specified Act
 
 Otherwise, a map of the App's Action Query Names to Action Connection IDs will be returned in output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#action_query_names_to_connection_ids AppBuilderApp#action_query_names_to_connection_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#action_query_names_to_connection_ids AppBuilderApp#action_query_names_to_connection_ids}
 
 ---
 
@@ -1018,7 +1053,7 @@ If specified, this will override the human-readable description of the App in th
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#description AppBuilderApp#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#description AppBuilderApp#description}
 
 ---
 
@@ -1034,7 +1069,7 @@ If specified, this will override the name of the App in the App JSON.
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#name AppBuilderApp#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#name AppBuilderApp#name}
 
 ---
 
@@ -1050,7 +1085,7 @@ Set the app to published or unpublished.
 
 Published apps are available to other users. To ensure the app is accessible to the correct users, you also need to set a [Restriction Policy](https://docs.datadoghq.com/api/latest/restriction-policies/) on the app if a policy does not yet exist. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#published AppBuilderApp#published}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#published AppBuilderApp#published}
 
 ---
 
@@ -1066,7 +1101,7 @@ The name of the root component of the app.
 
 This must be a grid component that contains all other components. If specified, this will override the root instance name of the App in the App JSON. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/app_builder_app#root_instance_name AppBuilderApp#root_instance_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/app_builder_app#root_instance_name AppBuilderApp#root_instance_name}
 
 ---
 

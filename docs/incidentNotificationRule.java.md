@@ -4,7 +4,7 @@
 
 ### IncidentNotificationRule <a name="IncidentNotificationRule" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule datadog_incident_notification_rule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule datadog_incident_notification_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.Initializer"></a>
 
@@ -128,7 +128,7 @@ Examples:
 
 The ID of the incident type this notification rule is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#incident_type IncidentNotificationRule#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#incident_type IncidentNotificationRule#incident_type}
 
 ---
 
@@ -138,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The trigger event for this notification rule. Valid values are: incident_created_trigger, incident_saved_trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#trigger IncidentNotificationRule#trigger}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#trigger IncidentNotificationRule#trigger}
 
 ---
 
@@ -148,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#conditions IncidentNotificationRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#conditions IncidentNotificationRule#conditions}
 
 ---
 
@@ -158,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether the notification rule is enabled. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#enabled IncidentNotificationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#enabled IncidentNotificationRule#enabled}
 
 ---
 
@@ -168,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The ID of the notification template to use for this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#notification_template IncidentNotificationRule#notification_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#notification_template IncidentNotificationRule#notification_template}
 
 ---
 
@@ -180,7 +180,7 @@ List of incident fields that trigger re-notification when changed.
 
 Valid values are: status, severity, customer_impact, title, description, detected, root_cause, services, state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#renotify_on IncidentNotificationRule#renotify_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#renotify_on IncidentNotificationRule#renotify_on}
 
 ---
 
@@ -190,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The visibility of the notification rule. Valid values are: all, organization, private. Defaults to organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#visibility IncidentNotificationRule#visibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#visibility IncidentNotificationRule#visibility}
 
 ---
 
@@ -206,6 +206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -218,6 +219,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -321,6 +323,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.addMoveTarget"></a>
 
@@ -468,6 +484,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -687,7 +722,7 @@ The construct id used in the generated config for the IncidentNotificationRule t
 
 The id of the existing IncidentNotificationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1123,7 +1158,7 @@ public java.lang.String getField();
 
 The incident field to evaluate. Common values include: state, severity, services, teams. Custom fields are also supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#field IncidentNotificationRule#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#field IncidentNotificationRule#field}
 
 ---
 
@@ -1137,7 +1172,7 @@ public java.util.List<java.lang.String> getValues();
 
 The value(s) to compare against. Multiple values are ORed together.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#values IncidentNotificationRule#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#values IncidentNotificationRule#values}
 
 ---
 
@@ -1283,7 +1318,7 @@ public java.lang.String getIncidentType();
 
 The ID of the incident type this notification rule is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#incident_type IncidentNotificationRule#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#incident_type IncidentNotificationRule#incident_type}
 
 ---
 
@@ -1297,7 +1332,7 @@ public java.lang.String getTrigger();
 
 The trigger event for this notification rule. Valid values are: incident_created_trigger, incident_saved_trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#trigger IncidentNotificationRule#trigger}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#trigger IncidentNotificationRule#trigger}
 
 ---
 
@@ -1311,7 +1346,7 @@ public IResolvable|java.util.List<IncidentNotificationRuleConditions> getConditi
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#conditions IncidentNotificationRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#conditions IncidentNotificationRule#conditions}
 
 ---
 
@@ -1325,7 +1360,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether the notification rule is enabled. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#enabled IncidentNotificationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#enabled IncidentNotificationRule#enabled}
 
 ---
 
@@ -1339,7 +1374,7 @@ public java.lang.String getNotificationTemplate();
 
 The ID of the notification template to use for this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#notification_template IncidentNotificationRule#notification_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#notification_template IncidentNotificationRule#notification_template}
 
 ---
 
@@ -1355,7 +1390,7 @@ List of incident fields that trigger re-notification when changed.
 
 Valid values are: status, severity, customer_impact, title, description, detected, root_cause, services, state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#renotify_on IncidentNotificationRule#renotify_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#renotify_on IncidentNotificationRule#renotify_on}
 
 ---
 
@@ -1369,7 +1404,7 @@ public java.lang.String getVisibility();
 
 The visibility of the notification rule. Valid values are: all, organization, private. Defaults to organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_notification_rule#visibility IncidentNotificationRule#visibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_notification_rule#visibility IncidentNotificationRule#visibility}
 
 ---
 

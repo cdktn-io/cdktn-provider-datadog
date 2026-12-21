@@ -4,12 +4,12 @@
 
 ### IncidentUserDefinedField <a name="IncidentUserDefinedField" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field datadog_incident_user_defined_field}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field datadog_incident_user_defined_field}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.NewIncidentUserDefinedField(scope Construct, id *string, config IncidentUserDefinedFieldConfig) IncidentUserDefinedField
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -175,6 +177,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.addMoveTarget"></a>
 
@@ -324,6 +340,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.interpolationForAttribute"></a>
 
 ```go
@@ -462,7 +497,7 @@ func ResetValidValue()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.IncidentUserDefinedField_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.IncidentUserDefinedField_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +543,7 @@ incidentuserdefinedfield.IncidentUserDefinedField_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.IncidentUserDefinedField_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +557,7 @@ incidentuserdefinedfield.IncidentUserDefinedField_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.IncidentUserDefinedField_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -551,7 +586,7 @@ The construct id used in the generated config for the IncidentUserDefinedField t
 
 The id of the existing IncidentUserDefinedField that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1037,7 +1072,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 &incidentuserdefinedfield.IncidentUserDefinedFieldConfig {
 	Connection: interface{},
@@ -1164,7 +1199,7 @@ IncidentType *string
 
 The ID of the incident type this field is associated with. Changing the incident type forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
 
 ---
 
@@ -1180,7 +1215,7 @@ The unique identifier of the field.
 
 Must start with a letter or digit and contain only letters, digits, underscores, or periods. Changing the name forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
 
 ---
 
@@ -1196,7 +1231,7 @@ The data type of the field.
 
 Changing the type forces a new resource. Valid values are `dropdown`, `multiselect`, `textbox`, `textarray`, `metrictag`, `autocomplete`, `number`, `datetime`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
 
 ---
 
@@ -1210,7 +1245,7 @@ Category *string
 
 The section in which the field appears: `what_happened` or `why_it_happened`. When unset, the field appears in the Attributes section.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
 
 ---
 
@@ -1224,7 +1259,7 @@ DefaultValue *string
 
 The default value for the field. Must be one of the valid values when `valid_values` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
 
 ---
 
@@ -1238,7 +1273,7 @@ DisplayName *string
 
 The human-readable name shown in the UI. Defaults to a formatted version of the name if not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
 
 ---
 
@@ -1252,7 +1287,7 @@ Ordinal *string
 
 A decimal string representing the field's display order in the UI. Assigned by the server when not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
 
 ---
 
@@ -1266,7 +1301,7 @@ Required interface{}
 
 When true, users must fill out this field on incidents. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
 
 ---
 
@@ -1282,7 +1317,7 @@ For metric tag-type fields only, the metric tag key that powers the autocomplete
 
 Changing the tag key forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
 
 ---
 
@@ -1296,7 +1331,7 @@ ValidValue interface{}
 
 valid_value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
 
 ---
 
@@ -1305,7 +1340,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 &incidentuserdefinedfield.IncidentUserDefinedFieldMetadata {
 
@@ -1318,7 +1353,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserde
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 &incidentuserdefinedfield.IncidentUserDefinedFieldValidValue {
 	DisplayName: *string,
@@ -1349,7 +1384,7 @@ DisplayName *string
 
 The human-readable display name for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
 
 ---
 
@@ -1363,7 +1398,7 @@ Value *string
 
 The identifier that is stored when this option is selected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#value IncidentUserDefinedField#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#value IncidentUserDefinedField#value}
 
 ---
 
@@ -1377,7 +1412,7 @@ Description *string
 
 A detailed description of the valid value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#description IncidentUserDefinedField#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#description IncidentUserDefinedField#description}
 
 ---
 
@@ -1391,7 +1426,7 @@ ShortDescription *string
 
 A short description of the valid value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_user_defined_field#short_description IncidentUserDefinedField#short_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_user_defined_field#short_description IncidentUserDefinedField#short_description}
 
 ---
 
@@ -1402,7 +1437,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.NewIncidentUserDefinedFieldMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IncidentUserDefinedFieldMetadataOutputReference
 ```
@@ -1717,7 +1752,7 @@ func InternalValue() IncidentUserDefinedFieldMetadata
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValueList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.NewIncidentUserDefinedFieldValidValueList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) IncidentUserDefinedFieldValidValueList
 ```
@@ -1877,7 +1912,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidentuserdefinedfield"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidentuserdefinedfield"
 
 incidentuserdefinedfield.NewIncidentUserDefinedFieldValidValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) IncidentUserDefinedFieldValidValueOutputReference
 ```

@@ -4,7 +4,7 @@
 
 ### StatusPage <a name="StatusPage" id="@cdktn/provider-datadog.statusPage.StatusPage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page datadog_status_page}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page datadog_status_page}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPage.StatusPage.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,16 +71,21 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.moveToId">moveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetCompanyLogo">resetCompanyLogo</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetEmailHeaderImage">resetEmailHeaderImage</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetEmailNotificationsEnabled">resetEmailNotificationsEnabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetFavicon">resetFavicon</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetMsTeamsSubscriptionsEnabled">resetMsTeamsSubscriptionsEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetRssFeedEnabled">resetRssFeedEnabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetSlackAppIcon">resetSlackAppIcon</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetSlackSubscriptionsEnabled">resetSlackSubscriptionsEnabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetSubscriptionsEnabled">resetSubscriptionsEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.resetVisualizationLayout">resetVisualizationLayout</a></code> | *No description.* |
 
 ---
 
@@ -173,6 +179,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.statusPage.StatusPage.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.statusPage.StatusPage.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.statusPage.StatusPage.addMoveTarget"></a>
 
@@ -322,6 +342,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 
 ---
 
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.statusPage.StatusPage.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.statusPage.StatusPage.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.statusPage.StatusPage.interpolationForAttribute"></a>
 
 ```typescript
@@ -404,10 +443,28 @@ public resetCompanyLogo(): void
 public resetEmailHeaderImage(): void
 ```
 
+##### `resetEmailNotificationsEnabled` <a name="resetEmailNotificationsEnabled" id="@cdktn/provider-datadog.statusPage.StatusPage.resetEmailNotificationsEnabled"></a>
+
+```typescript
+public resetEmailNotificationsEnabled(): void
+```
+
 ##### `resetFavicon` <a name="resetFavicon" id="@cdktn/provider-datadog.statusPage.StatusPage.resetFavicon"></a>
 
 ```typescript
 public resetFavicon(): void
+```
+
+##### `resetMsTeamsSubscriptionsEnabled` <a name="resetMsTeamsSubscriptionsEnabled" id="@cdktn/provider-datadog.statusPage.StatusPage.resetMsTeamsSubscriptionsEnabled"></a>
+
+```typescript
+public resetMsTeamsSubscriptionsEnabled(): void
+```
+
+##### `resetRssFeedEnabled` <a name="resetRssFeedEnabled" id="@cdktn/provider-datadog.statusPage.StatusPage.resetRssFeedEnabled"></a>
+
+```typescript
+public resetRssFeedEnabled(): void
 ```
 
 ##### `resetSlackAppIcon` <a name="resetSlackAppIcon" id="@cdktn/provider-datadog.statusPage.StatusPage.resetSlackAppIcon"></a>
@@ -426,6 +483,12 @@ public resetSlackSubscriptionsEnabled(): void
 
 ```typescript
 public resetSubscriptionsEnabled(): void
+```
+
+##### `resetVisualizationLayout` <a name="resetVisualizationLayout" id="@cdktn/provider-datadog.statusPage.StatusPage.resetVisualizationLayout"></a>
+
+```typescript
+public resetVisualizationLayout(): void
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -531,7 +594,7 @@ The construct id used in the generated config for the StatusPage to import.
 
 The id of the existing StatusPage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -571,22 +634,30 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.companyLogoInput">companyLogoInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.domainPrefixInput">domainPrefixInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.emailHeaderImageInput">emailHeaderImageInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.emailNotificationsEnabledInput">emailNotificationsEnabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.faviconInput">faviconInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.msTeamsSubscriptionsEnabledInput">msTeamsSubscriptionsEnabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.nameInput">nameInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.rssFeedEnabledInput">rssFeedEnabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.slackAppIconInput">slackAppIconInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.slackSubscriptionsEnabledInput">slackSubscriptionsEnabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.subscriptionsEnabledInput">subscriptionsEnabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.typeInput">typeInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.visualizationLayoutInput">visualizationLayoutInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.visualizationTypeInput">visualizationTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.companyLogo">companyLogo</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.domainPrefix">domainPrefix</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.emailHeaderImage">emailHeaderImage</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.emailNotificationsEnabled">emailNotificationsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.favicon">favicon</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.msTeamsSubscriptionsEnabled">msTeamsSubscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.name">name</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.rssFeedEnabled">rssFeedEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.slackAppIcon">slackAppIcon</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.slackSubscriptionsEnabled">slackSubscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.subscriptionsEnabled">subscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.type">type</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.visualizationLayout">visualizationLayout</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPage.property.visualizationType">visualizationType</a></code> | <code>string</code> | *No description.* |
 
 ---
@@ -833,6 +904,16 @@ public readonly emailHeaderImageInput: string;
 
 ---
 
+##### `emailNotificationsEnabledInput`<sup>Optional</sup> <a name="emailNotificationsEnabledInput" id="@cdktn/provider-datadog.statusPage.StatusPage.property.emailNotificationsEnabledInput"></a>
+
+```typescript
+public readonly emailNotificationsEnabledInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
 ##### `faviconInput`<sup>Optional</sup> <a name="faviconInput" id="@cdktn/provider-datadog.statusPage.StatusPage.property.faviconInput"></a>
 
 ```typescript
@@ -843,6 +924,16 @@ public readonly faviconInput: string;
 
 ---
 
+##### `msTeamsSubscriptionsEnabledInput`<sup>Optional</sup> <a name="msTeamsSubscriptionsEnabledInput" id="@cdktn/provider-datadog.statusPage.StatusPage.property.msTeamsSubscriptionsEnabledInput"></a>
+
+```typescript
+public readonly msTeamsSubscriptionsEnabledInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
 ##### `nameInput`<sup>Optional</sup> <a name="nameInput" id="@cdktn/provider-datadog.statusPage.StatusPage.property.nameInput"></a>
 
 ```typescript
@@ -850,6 +941,16 @@ public readonly nameInput: string;
 ```
 
 - *Type:* string
+
+---
+
+##### `rssFeedEnabledInput`<sup>Optional</sup> <a name="rssFeedEnabledInput" id="@cdktn/provider-datadog.statusPage.StatusPage.property.rssFeedEnabledInput"></a>
+
+```typescript
+public readonly rssFeedEnabledInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
 
 ---
 
@@ -887,6 +988,16 @@ public readonly subscriptionsEnabledInput: boolean | IResolvable;
 
 ```typescript
 public readonly typeInput: string;
+```
+
+- *Type:* string
+
+---
+
+##### `visualizationLayoutInput`<sup>Optional</sup> <a name="visualizationLayoutInput" id="@cdktn/provider-datadog.statusPage.StatusPage.property.visualizationLayoutInput"></a>
+
+```typescript
+public readonly visualizationLayoutInput: string;
 ```
 
 - *Type:* string
@@ -933,6 +1044,16 @@ public readonly emailHeaderImage: string;
 
 ---
 
+##### `emailNotificationsEnabled`<sup>Required</sup> <a name="emailNotificationsEnabled" id="@cdktn/provider-datadog.statusPage.StatusPage.property.emailNotificationsEnabled"></a>
+
+```typescript
+public readonly emailNotificationsEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
 ##### `favicon`<sup>Required</sup> <a name="favicon" id="@cdktn/provider-datadog.statusPage.StatusPage.property.favicon"></a>
 
 ```typescript
@@ -943,6 +1064,16 @@ public readonly favicon: string;
 
 ---
 
+##### `msTeamsSubscriptionsEnabled`<sup>Required</sup> <a name="msTeamsSubscriptionsEnabled" id="@cdktn/provider-datadog.statusPage.StatusPage.property.msTeamsSubscriptionsEnabled"></a>
+
+```typescript
+public readonly msTeamsSubscriptionsEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
 ##### `name`<sup>Required</sup> <a name="name" id="@cdktn/provider-datadog.statusPage.StatusPage.property.name"></a>
 
 ```typescript
@@ -950,6 +1081,16 @@ public readonly name: string;
 ```
 
 - *Type:* string
+
+---
+
+##### `rssFeedEnabled`<sup>Required</sup> <a name="rssFeedEnabled" id="@cdktn/provider-datadog.statusPage.StatusPage.property.rssFeedEnabled"></a>
+
+```typescript
+public readonly rssFeedEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
 
 ---
 
@@ -987,6 +1128,16 @@ public readonly subscriptionsEnabled: boolean | IResolvable;
 
 ```typescript
 public readonly type: string;
+```
+
+- *Type:* string
+
+---
+
+##### `visualizationLayout`<sup>Required</sup> <a name="visualizationLayout" id="@cdktn/provider-datadog.statusPage.StatusPage.property.visualizationLayout"></a>
+
+```typescript
+public readonly visualizationLayout: string;
 ```
 
 - *Type:* string
@@ -1046,14 +1197,18 @@ const statusPageConfig: statusPage.StatusPageConfig = { ... }
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.domainPrefix">domainPrefix</a></code> | <code>string</code> | The subdomain prefix used to build the status page's URL. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.name">name</a></code> | <code>string</code> | The name of the status page. |
-| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.type">type</a></code> | <code>string</code> | The type of the status page. Valid values are: public, internal. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.type">type</a></code> | <code>string</code> | The type of the status page. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.visualizationType">visualizationType</a></code> | <code>string</code> | How component statuses are visualized on the page. Valid values are: bars_and_uptime_percentage, bars_only, component_name_only. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.companyLogo">companyLogo</a></code> | <code>string</code> | The company logo displayed on the status page. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.emailHeaderImage">emailHeaderImage</a></code> | <code>string</code> | The header image included in subscriber emails. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.emailNotificationsEnabled">emailNotificationsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether email notifications are enabled for the status page. Must be enabled when `subscriptions_enabled` is `true`. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.favicon">favicon</a></code> | <code>string</code> | The favicon displayed for the status page. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.msTeamsSubscriptionsEnabled">msTeamsSubscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether Microsoft Teams subscriber notifications are enabled for the status page. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.rssFeedEnabled">rssFeedEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether the RSS feed is enabled for the status page. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.slackAppIcon">slackAppIcon</a></code> | <code>string</code> | The icon used for the status page's Slack app integration. |
 | <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.slackSubscriptionsEnabled">slackSubscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether Slack subscriber notifications are enabled for the status page. |
-| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.subscriptionsEnabled">subscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether subscriber notifications are enabled for the status page. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.subscriptionsEnabled">subscriptionsEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether the email subscription option is shown on the status page. |
+| <code><a href="#@cdktn/provider-datadog.statusPage.StatusPageConfig.property.visualizationLayout">visualizationLayout</a></code> | <code>string</code> | The layout of components on the status page. |
 
 ---
 
@@ -1137,7 +1292,7 @@ public readonly domainPrefix: string;
 
 The subdomain prefix used to build the status page's URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#domain_prefix StatusPage#domain_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#domain_prefix StatusPage#domain_prefix}
 
 ---
 
@@ -1151,7 +1306,7 @@ public readonly name: string;
 
 The name of the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#name StatusPage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#name StatusPage#name}
 
 ---
 
@@ -1163,9 +1318,11 @@ public readonly type: string;
 
 - *Type:* string
 
-The type of the status page. Valid values are: public, internal.
+The type of the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#type StatusPage#type}
+Valid values are: public, internal, private. Private pages are only accessible to users allowed by the page's email access policies, managed with `datadog_status_page_email_access_policy`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#type StatusPage#type}
 
 ---
 
@@ -1179,7 +1336,7 @@ public readonly visualizationType: string;
 
 How component statuses are visualized on the page. Valid values are: bars_and_uptime_percentage, bars_only, component_name_only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#visualization_type StatusPage#visualization_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#visualization_type StatusPage#visualization_type}
 
 ---
 
@@ -1193,7 +1350,7 @@ public readonly companyLogo: string;
 
 The company logo displayed on the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#company_logo StatusPage#company_logo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#company_logo StatusPage#company_logo}
 
 ---
 
@@ -1207,7 +1364,21 @@ public readonly emailHeaderImage: string;
 
 The header image included in subscriber emails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#email_header_image StatusPage#email_header_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#email_header_image StatusPage#email_header_image}
+
+---
+
+##### `emailNotificationsEnabled`<sup>Optional</sup> <a name="emailNotificationsEnabled" id="@cdktn/provider-datadog.statusPage.StatusPageConfig.property.emailNotificationsEnabled"></a>
+
+```typescript
+public readonly emailNotificationsEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Whether email notifications are enabled for the status page. Must be enabled when `subscriptions_enabled` is `true`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#email_notifications_enabled StatusPage#email_notifications_enabled}
 
 ---
 
@@ -1221,7 +1392,35 @@ public readonly favicon: string;
 
 The favicon displayed for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#favicon StatusPage#favicon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#favicon StatusPage#favicon}
+
+---
+
+##### `msTeamsSubscriptionsEnabled`<sup>Optional</sup> <a name="msTeamsSubscriptionsEnabled" id="@cdktn/provider-datadog.statusPage.StatusPageConfig.property.msTeamsSubscriptionsEnabled"></a>
+
+```typescript
+public readonly msTeamsSubscriptionsEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Whether Microsoft Teams subscriber notifications are enabled for the status page.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#ms_teams_subscriptions_enabled StatusPage#ms_teams_subscriptions_enabled}
+
+---
+
+##### `rssFeedEnabled`<sup>Optional</sup> <a name="rssFeedEnabled" id="@cdktn/provider-datadog.statusPage.StatusPageConfig.property.rssFeedEnabled"></a>
+
+```typescript
+public readonly rssFeedEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Whether the RSS feed is enabled for the status page.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#rss_feed_enabled StatusPage#rss_feed_enabled}
 
 ---
 
@@ -1235,7 +1434,7 @@ public readonly slackAppIcon: string;
 
 The icon used for the status page's Slack app integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#slack_app_icon StatusPage#slack_app_icon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#slack_app_icon StatusPage#slack_app_icon}
 
 ---
 
@@ -1249,7 +1448,7 @@ public readonly slackSubscriptionsEnabled: boolean | IResolvable;
 
 Whether Slack subscriber notifications are enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#slack_subscriptions_enabled StatusPage#slack_subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#slack_subscriptions_enabled StatusPage#slack_subscriptions_enabled}
 
 ---
 
@@ -1261,9 +1460,25 @@ public readonly subscriptionsEnabled: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Whether subscriber notifications are enabled for the status page.
+Whether the email subscription option is shown on the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/status_page#subscriptions_enabled StatusPage#subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#subscriptions_enabled StatusPage#subscriptions_enabled}
+
+---
+
+##### `visualizationLayout`<sup>Optional</sup> <a name="visualizationLayout" id="@cdktn/provider-datadog.statusPage.StatusPageConfig.property.visualizationLayout"></a>
+
+```typescript
+public readonly visualizationLayout: string;
+```
+
+- *Type:* string
+
+The layout of components on the status page.
+
+Defaults to `list`. `grid` requires `visualization_type` to be `component_name_only`; changing `visualization_type` to any other value resets the layout to `list`. Valid values are `list`, `grid`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page#visualization_layout StatusPage#visualization_layout}
 
 ---
 

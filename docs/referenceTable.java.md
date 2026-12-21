@@ -4,7 +4,7 @@
 
 ### ReferenceTable <a name="ReferenceTable" id="@cdktn/provider-datadog.referenceTable.ReferenceTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table datadog_reference_table}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table datadog_reference_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer"></a>
 
@@ -21,6 +21,7 @@ ReferenceTable.Builder.create(Construct scope, java.lang.String id)
 //  .provisioners(java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner>)
     .source(java.lang.String)
     .tableName(java.lang.String)
+//  .additionalProperties(java.util.Map<java.lang.String, java.lang.String>)
 //  .description(java.lang.String)
 //  .fileMetadata(ReferenceTableFileMetadata)
 //  .schema(ReferenceTableSchema)
@@ -41,6 +42,7 @@ ReferenceTable.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.source">source</a></code> | <code>java.lang.String</code> | The source type for the reference table. Valid values are `S3`, `GCS`, `AZURE`. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.tableName">tableName</a></code> | <code>java.lang.String</code> | The name of the reference table. This must be unique within your organization. |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.additionalProperties">additionalProperties</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Additional string attributes to send when creating the reference table. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.description">description</a></code> | <code>java.lang.String</code> | The description of the reference table. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.fileMetadata">fileMetadata</a></code> | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableFileMetadata">ReferenceTableFileMetadata</a></code> | file_metadata block. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.schema">schema</a></code> | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableSchema">ReferenceTableSchema</a></code> | schema block. |
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The source type for the reference table. Valid values are `S3`, `GCS`, `AZURE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#source ReferenceTable#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#source ReferenceTable#source}
 
 ---
 
@@ -124,7 +126,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the reference table. This must be unique within your organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
+
+---
+
+##### `additionalProperties`<sup>Optional</sup> <a name="additionalProperties" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer.parameter.additionalProperties"></a>
+
+- *Type:* java.util.Map<java.lang.String, java.lang.String>
+
+Additional string attributes to send when creating the reference table.
+
+Entries cannot override modeled request attributes or be added, changed, or removed after creation. The API does not return these values, so Terraform retains the configured map in state and leaves it unset when importing a table.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#additional_properties ReferenceTable#additional_properties}
 
 ---
 
@@ -134,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The description of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#description ReferenceTable#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#description ReferenceTable#description}
 
 ---
 
@@ -144,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 file_metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
 
 ---
 
@@ -154,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 schema block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#schema ReferenceTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#schema ReferenceTable#schema}
 
 ---
 
@@ -164,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A list of tags to associate with the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#tags ReferenceTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#tags ReferenceTable#tags}
 
 ---
 
@@ -180,6 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -192,12 +207,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.moveToId">moveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.putFileMetadata">putFileMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.putSchema">putSchema</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.resetAdditionalProperties">resetAdditionalProperties</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.resetDescription">resetDescription</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.resetFileMetadata">resetFileMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.resetSchema">resetSchema</a></code> | *No description.* |
@@ -295,6 +312,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.addMoveTarget"></a>
 
@@ -445,6 +476,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 
 ---
 
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.interpolationForAttribute"></a>
 
 ```java
@@ -539,6 +589,12 @@ public void putSchema(ReferenceTableSchema value)
 - *Type:* <a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableSchema">ReferenceTableSchema</a>
 
 ---
+
+##### `resetAdditionalProperties` <a name="resetAdditionalProperties" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.resetAdditionalProperties"></a>
+
+```java
+public void resetAdditionalProperties()
+```
 
 ##### `resetDescription` <a name="resetDescription" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.resetDescription"></a>
 
@@ -667,7 +723,7 @@ The construct id used in the generated config for the ReferenceTable to import.
 
 The id of the existing ReferenceTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -705,12 +761,14 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.schema">schema</a></code> | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableSchemaOutputReference">ReferenceTableSchemaOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.status">status</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.updatedAt">updatedAt</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.additionalPropertiesInput">additionalPropertiesInput</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.descriptionInput">descriptionInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.fileMetadataInput">fileMetadataInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableFileMetadata">ReferenceTableFileMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.schemaInput">schemaInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableSchema">ReferenceTableSchema</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.sourceInput">sourceInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.tableNameInput">tableNameInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.tagsInput">tagsInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.additionalProperties">additionalProperties</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.description">description</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.source">source</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTable.property.tableName">tableName</a></code> | <code>java.lang.String</code> | *No description.* |
@@ -940,6 +998,16 @@ public java.lang.String getUpdatedAt();
 
 ---
 
+##### `additionalPropertiesInput`<sup>Optional</sup> <a name="additionalPropertiesInput" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.property.additionalPropertiesInput"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getAdditionalPropertiesInput();
+```
+
+- *Type:* java.util.Map<java.lang.String, java.lang.String>
+
+---
+
 ##### `descriptionInput`<sup>Optional</sup> <a name="descriptionInput" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.property.descriptionInput"></a>
 
 ```java
@@ -997,6 +1065,16 @@ public java.util.List<java.lang.String> getTagsInput();
 ```
 
 - *Type:* java.util.List<java.lang.String>
+
+---
+
+##### `additionalProperties`<sup>Required</sup> <a name="additionalProperties" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.property.additionalProperties"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getAdditionalProperties();
+```
+
+- *Type:* java.util.Map<java.lang.String, java.lang.String>
 
 ---
 
@@ -1077,6 +1155,7 @@ ReferenceTableConfig.builder()
 //  .provisioners(java.util.List<FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner>)
     .source(java.lang.String)
     .tableName(java.lang.String)
+//  .additionalProperties(java.util.Map<java.lang.String, java.lang.String>)
 //  .description(java.lang.String)
 //  .fileMetadata(ReferenceTableFileMetadata)
 //  .schema(ReferenceTableSchema)
@@ -1097,6 +1176,7 @@ ReferenceTableConfig.builder()
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.source">source</a></code> | <code>java.lang.String</code> | The source type for the reference table. Valid values are `S3`, `GCS`, `AZURE`. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.tableName">tableName</a></code> | <code>java.lang.String</code> | The name of the reference table. This must be unique within your organization. |
+| <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.additionalProperties">additionalProperties</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Additional string attributes to send when creating the reference table. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.description">description</a></code> | <code>java.lang.String</code> | The description of the reference table. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.fileMetadata">fileMetadata</a></code> | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableFileMetadata">ReferenceTableFileMetadata</a></code> | file_metadata block. |
 | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.schema">schema</a></code> | <code><a href="#@cdktn/provider-datadog.referenceTable.ReferenceTableSchema">ReferenceTableSchema</a></code> | schema block. |
@@ -1184,7 +1264,7 @@ public java.lang.String getSource();
 
 The source type for the reference table. Valid values are `S3`, `GCS`, `AZURE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#source ReferenceTable#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#source ReferenceTable#source}
 
 ---
 
@@ -1198,7 +1278,23 @@ public java.lang.String getTableName();
 
 The name of the reference table. This must be unique within your organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
+
+---
+
+##### `additionalProperties`<sup>Optional</sup> <a name="additionalProperties" id="@cdktn/provider-datadog.referenceTable.ReferenceTableConfig.property.additionalProperties"></a>
+
+```java
+public java.util.Map<java.lang.String, java.lang.String> getAdditionalProperties();
+```
+
+- *Type:* java.util.Map<java.lang.String, java.lang.String>
+
+Additional string attributes to send when creating the reference table.
+
+Entries cannot override modeled request attributes or be added, changed, or removed after creation. The API does not return these values, so Terraform retains the configured map in state and leaves it unset when importing a table.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#additional_properties ReferenceTable#additional_properties}
 
 ---
 
@@ -1212,7 +1308,7 @@ public java.lang.String getDescription();
 
 The description of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#description ReferenceTable#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#description ReferenceTable#description}
 
 ---
 
@@ -1226,7 +1322,7 @@ public ReferenceTableFileMetadata getFileMetadata();
 
 file_metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
 
 ---
 
@@ -1240,7 +1336,7 @@ public ReferenceTableSchema getSchema();
 
 schema block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#schema ReferenceTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#schema ReferenceTable#schema}
 
 ---
 
@@ -1254,7 +1350,7 @@ public java.util.List<java.lang.String> getTags();
 
 A list of tags to associate with the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#tags ReferenceTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#tags ReferenceTable#tags}
 
 ---
 
@@ -1290,7 +1386,7 @@ public java.lang.Boolean|IResolvable getSyncEnabled();
 
 Whether this table should automatically sync with the cloud storage source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#sync_enabled ReferenceTable#sync_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#sync_enabled ReferenceTable#sync_enabled}
 
 ---
 
@@ -1304,7 +1400,7 @@ public ReferenceTableFileMetadataAccessDetails getAccessDetails();
 
 access_details block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#access_details ReferenceTable#access_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#access_details ReferenceTable#access_details}
 
 ---
 
@@ -1342,7 +1438,7 @@ public ReferenceTableFileMetadataAccessDetailsAwsDetail getAwsDetail();
 
 aws_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#aws_detail ReferenceTable#aws_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_detail ReferenceTable#aws_detail}
 
 ---
 
@@ -1356,7 +1452,7 @@ public ReferenceTableFileMetadataAccessDetailsAzureDetail getAzureDetail();
 
 azure_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#azure_detail ReferenceTable#azure_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_detail ReferenceTable#azure_detail}
 
 ---
 
@@ -1370,7 +1466,7 @@ public ReferenceTableFileMetadataAccessDetailsGcpDetail getGcpDetail();
 
 gcp_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#gcp_detail ReferenceTable#gcp_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_detail ReferenceTable#gcp_detail}
 
 ---
 
@@ -1408,7 +1504,7 @@ public java.lang.String getAwsAccountId();
 
 The ID of the AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#aws_account_id ReferenceTable#aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_account_id ReferenceTable#aws_account_id}
 
 ---
 
@@ -1422,7 +1518,7 @@ public java.lang.String getAwsBucketName();
 
 The name of the AWS S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#aws_bucket_name ReferenceTable#aws_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_bucket_name ReferenceTable#aws_bucket_name}
 
 ---
 
@@ -1436,7 +1532,7 @@ public java.lang.String getFilePath();
 
 The relative file path from the AWS S3 bucket root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -1478,7 +1574,7 @@ public java.lang.String getAzureClientId();
 
 The Azure client ID (application ID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#azure_client_id ReferenceTable#azure_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_client_id ReferenceTable#azure_client_id}
 
 ---
 
@@ -1492,7 +1588,7 @@ public java.lang.String getAzureContainerName();
 
 The name of the Azure container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#azure_container_name ReferenceTable#azure_container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_container_name ReferenceTable#azure_container_name}
 
 ---
 
@@ -1506,7 +1602,7 @@ public java.lang.String getAzureStorageAccountName();
 
 The name of the Azure storage account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#azure_storage_account_name ReferenceTable#azure_storage_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_storage_account_name ReferenceTable#azure_storage_account_name}
 
 ---
 
@@ -1520,7 +1616,7 @@ public java.lang.String getAzureTenantId();
 
 The ID of the Azure tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#azure_tenant_id ReferenceTable#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_tenant_id ReferenceTable#azure_tenant_id}
 
 ---
 
@@ -1534,7 +1630,7 @@ public java.lang.String getFilePath();
 
 The relative file path from the Azure container root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -1574,7 +1670,7 @@ public java.lang.String getFilePath();
 
 The relative file path from the GCS bucket root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -1588,7 +1684,7 @@ public java.lang.String getGcpBucketName();
 
 The name of the GCP bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#gcp_bucket_name ReferenceTable#gcp_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_bucket_name ReferenceTable#gcp_bucket_name}
 
 ---
 
@@ -1602,7 +1698,7 @@ public java.lang.String getGcpProjectId();
 
 The ID of the GCP project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#gcp_project_id ReferenceTable#gcp_project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_project_id ReferenceTable#gcp_project_id}
 
 ---
 
@@ -1616,7 +1712,7 @@ public java.lang.String getGcpServiceAccountEmail();
 
 The email of the GCP service account used to access the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#gcp_service_account_email ReferenceTable#gcp_service_account_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_service_account_email ReferenceTable#gcp_service_account_email}
 
 ---
 
@@ -1652,7 +1748,7 @@ public java.util.List<java.lang.String> getPrimaryKeys();
 
 List of field names that serve as primary keys for the table. Currently only one primary key is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#primary_keys ReferenceTable#primary_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#primary_keys ReferenceTable#primary_keys}
 
 ---
 
@@ -1666,7 +1762,7 @@ public IResolvable|java.util.List<ReferenceTableSchemaFields> getFields();
 
 fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#fields ReferenceTable#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#fields ReferenceTable#fields}
 
 ---
 
@@ -1702,7 +1798,7 @@ public java.lang.String getName();
 
 The name of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#name ReferenceTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#name ReferenceTable#name}
 
 ---
 
@@ -1716,7 +1812,7 @@ public java.lang.String getType();
 
 The data type of the field. Must be one of: STRING, INT32. Valid values are `STRING`, `INT32`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/reference_table#type ReferenceTable#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#type ReferenceTable#type}
 
 ---
 

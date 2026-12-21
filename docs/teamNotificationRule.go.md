@@ -4,12 +4,12 @@
 
 ### TeamNotificationRule <a name="TeamNotificationRule" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule datadog_team_notification_rule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule datadog_team_notification_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.NewTeamNotificationRule(scope Construct, id *string, config TeamNotificationRuleConfig) TeamNotificationRule
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -177,6 +179,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.addMoveTarget"></a>
 
@@ -323,6 +339,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -500,7 +535,7 @@ func ResetSlack()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.TeamNotificationRule_IsConstruct(x interface{}) *bool
 ```
@@ -532,7 +567,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.TeamNotificationRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -546,7 +581,7 @@ teamnotificationrule.TeamNotificationRule_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.TeamNotificationRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -560,7 +595,7 @@ teamnotificationrule.TeamNotificationRule_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.TeamNotificationRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -589,7 +624,7 @@ The construct id used in the generated config for the TeamNotificationRule to im
 
 The id of the existing TeamNotificationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -932,7 +967,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 &teamnotificationrule.TeamNotificationRuleConfig {
 	Connection: interface{},
@@ -943,11 +978,11 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificati
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	TeamId: *string,
-	Email: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.teamNotificationRule.TeamNotificationRuleEmail,
-	MsTeams: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.teamNotificationRule.TeamNotificationRuleMsTeams,
-	Pagerduty: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.teamNotificationRule.TeamNotificationRulePagerduty,
-	Servicenow: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.teamNotificationRule.TeamNotificationRuleServicenow,
-	Slack: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.teamNotificationRule.TeamNotificationRuleSlack,
+	Email: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.teamNotificationRule.TeamNotificationRuleEmail,
+	MsTeams: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.teamNotificationRule.TeamNotificationRuleMsTeams,
+	Pagerduty: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.teamNotificationRule.TeamNotificationRulePagerduty,
+	Servicenow: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.teamNotificationRule.TeamNotificationRuleServicenow,
+	Slack: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.teamNotificationRule.TeamNotificationRuleSlack,
 }
 ```
 
@@ -1051,7 +1086,7 @@ TeamId *string
 
 The ID of the team that this notification rule belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#team_id TeamNotificationRule#team_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#team_id TeamNotificationRule#team_id}
 
 ---
 
@@ -1065,7 +1100,7 @@ Email TeamNotificationRuleEmail
 
 email block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#email TeamNotificationRule#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#email TeamNotificationRule#email}
 
 ---
 
@@ -1079,7 +1114,7 @@ MsTeams TeamNotificationRuleMsTeams
 
 ms_teams block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#ms_teams TeamNotificationRule#ms_teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#ms_teams TeamNotificationRule#ms_teams}
 
 ---
 
@@ -1093,7 +1128,7 @@ Pagerduty TeamNotificationRulePagerduty
 
 pagerduty block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#pagerduty TeamNotificationRule#pagerduty}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#pagerduty TeamNotificationRule#pagerduty}
 
 ---
 
@@ -1107,7 +1142,7 @@ Servicenow TeamNotificationRuleServicenow
 
 servicenow block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#servicenow TeamNotificationRule#servicenow}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#servicenow TeamNotificationRule#servicenow}
 
 ---
 
@@ -1121,7 +1156,7 @@ Slack TeamNotificationRuleSlack
 
 slack block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#slack TeamNotificationRule#slack}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#slack TeamNotificationRule#slack}
 
 ---
 
@@ -1130,7 +1165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleEmail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 &teamnotificationrule.TeamNotificationRuleEmail {
 	Enabled: interface{},
@@ -1157,7 +1192,7 @@ Enabled interface{}
 
 Whether to send email notifications to team members when alerts are triggered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#enabled TeamNotificationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#enabled TeamNotificationRule#enabled}
 
 ---
 
@@ -1173,7 +1208,7 @@ A single email address to send notifications to instead of all team members.
 
 Requires `enabled` to be `true`. When omitted, notifications are sent to all team members.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#recipient_email TeamNotificationRule#recipient_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#recipient_email TeamNotificationRule#recipient_email}
 
 ---
 
@@ -1182,7 +1217,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleMsTeams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 &teamnotificationrule.TeamNotificationRuleMsTeams {
 	ConnectorName: *string,
@@ -1207,7 +1242,7 @@ ConnectorName *string
 
 MS Teams connector name used to route notifications to the appropriate channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#connector_name TeamNotificationRule#connector_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#connector_name TeamNotificationRule#connector_name}
 
 ---
 
@@ -1216,7 +1251,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRulePagerduty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 &teamnotificationrule.TeamNotificationRulePagerduty {
 	ServiceName: *string,
@@ -1241,7 +1276,7 @@ ServiceName *string
 
 PagerDuty service name to send incident notifications to. The service name can be found in your PagerDuty service settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#service_name TeamNotificationRule#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#service_name TeamNotificationRule#service_name}
 
 ---
 
@@ -1250,7 +1285,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleServicenow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 &teamnotificationrule.TeamNotificationRuleServicenow {
 	Templates: *[]*string,
@@ -1275,7 +1310,7 @@ Templates *[]*string
 
 ServiceNow template handle names to use for notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#templates TeamNotificationRule#templates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#templates TeamNotificationRule#templates}
 
 ---
 
@@ -1284,7 +1319,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleSlack.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 &teamnotificationrule.TeamNotificationRuleSlack {
 	Channel: *string,
@@ -1311,7 +1346,7 @@ Channel *string
 
 Slack channel name for notifications, without a leading '#'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#channel TeamNotificationRule#channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#channel TeamNotificationRule#channel}
 
 ---
 
@@ -1325,7 +1360,7 @@ Workspace *string
 
 Slack workspace name where the channel is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/team_notification_rule#workspace TeamNotificationRule#workspace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_notification_rule#workspace TeamNotificationRule#workspace}
 
 ---
 
@@ -1336,7 +1371,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleEmailOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.NewTeamNotificationRuleEmailOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TeamNotificationRuleEmailOutputReference
 ```
@@ -1643,7 +1678,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleMsTeamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.NewTeamNotificationRuleMsTeamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TeamNotificationRuleMsTeamsOutputReference
 ```
@@ -1921,7 +1956,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRulePagerdutyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.NewTeamNotificationRulePagerdutyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TeamNotificationRulePagerdutyOutputReference
 ```
@@ -2199,7 +2234,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleServicenowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.NewTeamNotificationRuleServicenowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TeamNotificationRuleServicenowOutputReference
 ```
@@ -2477,7 +2512,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamNotificationRule.TeamNotificationRuleSlackOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/teamnotificationrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/teamnotificationrule"
 
 teamnotificationrule.NewTeamNotificationRuleSlackOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) TeamNotificationRuleSlackOutputReference
 ```

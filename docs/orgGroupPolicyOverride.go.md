@@ -4,12 +4,12 @@
 
 ### OrgGroupPolicyOverride <a name="OrgGroupPolicyOverride" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/org_group_policy_override datadog_org_group_policy_override}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override datadog_org_group_policy_override}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/orggrouppolicyoverride"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride"
 
 orggrouppolicyoverride.NewOrgGroupPolicyOverride(scope Construct, id *string, config OrgGroupPolicyOverrideConfig) OrgGroupPolicyOverride
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -167,6 +169,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.addMoveTarget"></a>
 
@@ -316,6 +332,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.interpolationForAttribute"></a>
 
 ```go
@@ -400,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/orggrouppolicyoverride"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride"
 
 orggrouppolicyoverride.OrgGroupPolicyOverride_IsConstruct(x interface{}) *bool
 ```
@@ -432,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/orggrouppolicyoverride"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride"
 
 orggrouppolicyoverride.OrgGroupPolicyOverride_IsTerraformElement(x interface{}) *bool
 ```
@@ -446,7 +481,7 @@ orggrouppolicyoverride.OrgGroupPolicyOverride_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/orggrouppolicyoverride"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride"
 
 orggrouppolicyoverride.OrgGroupPolicyOverride_IsTerraformResource(x interface{}) *bool
 ```
@@ -460,7 +495,7 @@ orggrouppolicyoverride.OrgGroupPolicyOverride_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/orggrouppolicyoverride"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride"
 
 orggrouppolicyoverride.OrgGroupPolicyOverride_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -489,7 +524,7 @@ The construct id used in the generated config for the OrgGroupPolicyOverride to 
 
 The id of the existing OrgGroupPolicyOverride that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/org_group_policy_override#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -799,7 +834,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverrideConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/orggrouppolicyoverride"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/orggrouppolicyoverride"
 
 &orggrouppolicyoverride.OrgGroupPolicyOverrideConfig {
 	Connection: interface{},
@@ -914,7 +949,7 @@ OrgGroupId *string
 
 The UUID of the org group that owns the policy. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/org_group_policy_override#org_group_id OrgGroupPolicyOverride#org_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override#org_group_id OrgGroupPolicyOverride#org_group_id}
 
 ---
 
@@ -928,7 +963,7 @@ OrgSite *string
 
 The short site name of the organization (e.g., `us1`, `eu1`, `us1-fed`). Part of the override's server-side identity; changing it replaces the resource. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/org_group_policy_override#org_site OrgGroupPolicyOverride#org_site}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override#org_site OrgGroupPolicyOverride#org_site}
 
 ---
 
@@ -942,7 +977,7 @@ OrgUuid *string
 
 The UUID of the organization being exempted from the policy. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/org_group_policy_override#org_uuid OrgGroupPolicyOverride#org_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override#org_uuid OrgGroupPolicyOverride#org_uuid}
 
 ---
 
@@ -956,7 +991,7 @@ PolicyId *string
 
 The UUID of the org group policy the override applies to. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/org_group_policy_override#policy_id OrgGroupPolicyOverride#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_group_policy_override#policy_id OrgGroupPolicyOverride#policy_id}
 
 ---
 

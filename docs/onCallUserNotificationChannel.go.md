@@ -4,12 +4,12 @@
 
 ### OnCallUserNotificationChannel <a name="OnCallUserNotificationChannel" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.NewOnCallUserNotificationChannel(scope Construct, id *string, config OnCallUserNotificationChannelConfig) OnCallUserNotificationChannel
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -171,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.addMoveTarget"></a>
 
@@ -320,6 +336,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.interpolationForAttribute"></a>
 
 ```go
@@ -440,7 +475,7 @@ func ResetPhone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.OnCallUserNotificationChannel_IsConstruct(x interface{}) *bool
 ```
@@ -472,7 +507,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.OnCallUserNotificationChannel_IsTerraformElement(x interface{}) *bool
 ```
@@ -486,7 +521,7 @@ oncallusernotificationchannel.OnCallUserNotificationChannel_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.OnCallUserNotificationChannel_IsTerraformResource(x interface{}) *bool
 ```
@@ -500,7 +535,7 @@ oncallusernotificationchannel.OnCallUserNotificationChannel_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.OnCallUserNotificationChannel_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -529,7 +564,7 @@ The construct id used in the generated config for the OnCallUserNotificationChan
 
 The id of the existing OnCallUserNotificationChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -806,7 +841,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 &oncallusernotificationchannel.OnCallUserNotificationChannelConfig {
 	Connection: interface{},
@@ -817,8 +852,8 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernoti
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	UserId: *string,
-	Email: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.onCallUserNotificationChannel.OnCallUserNotificationChannelEmail,
-	Phone: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.onCallUserNotificationChannel.OnCallUserNotificationChannelPhone,
+	Email: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.onCallUserNotificationChannel.OnCallUserNotificationChannelEmail,
+	Phone: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.onCallUserNotificationChannel.OnCallUserNotificationChannelPhone,
 }
 ```
 
@@ -919,7 +954,7 @@ UserId *string
 
 ID of the user to associate the notification channel with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#user_id OnCallUserNotificationChannel#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#user_id OnCallUserNotificationChannel#user_id}
 
 ---
 
@@ -933,7 +968,7 @@ Email OnCallUserNotificationChannelEmail
 
 email block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#email OnCallUserNotificationChannel#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#email OnCallUserNotificationChannel#email}
 
 ---
 
@@ -947,7 +982,7 @@ Phone OnCallUserNotificationChannelPhone
 
 phone block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#phone OnCallUserNotificationChannel#phone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#phone OnCallUserNotificationChannel#phone}
 
 ---
 
@@ -956,7 +991,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelEmail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 &oncallusernotificationchannel.OnCallUserNotificationChannelEmail {
 	Address: *string,
@@ -983,7 +1018,7 @@ Address *string
 
 The e-mail address to be notified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#address OnCallUserNotificationChannel#address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#address OnCallUserNotificationChannel#address}
 
 ---
 
@@ -997,7 +1032,7 @@ Formats *[]*string
 
 Preferred content formats for notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#formats OnCallUserNotificationChannel#formats}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#formats OnCallUserNotificationChannel#formats}
 
 ---
 
@@ -1006,7 +1041,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelPhone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 &oncallusernotificationchannel.OnCallUserNotificationChannelPhone {
 	Number: *string,
@@ -1031,7 +1066,7 @@ Number *string
 
 The E-164 formatted phone number (for example, +3371234567).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/on_call_user_notification_channel#number OnCallUserNotificationChannel#number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_user_notification_channel#number OnCallUserNotificationChannel#number}
 
 ---
 
@@ -1042,7 +1077,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelEmailOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.NewOnCallUserNotificationChannelEmailOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OnCallUserNotificationChannelEmailOutputReference
 ```
@@ -1349,7 +1384,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelPhoneOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/oncallusernotificationchannel"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/oncallusernotificationchannel"
 
 oncallusernotificationchannel.NewOnCallUserNotificationChannelPhoneOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) OnCallUserNotificationChannelPhoneOutputReference
 ```
