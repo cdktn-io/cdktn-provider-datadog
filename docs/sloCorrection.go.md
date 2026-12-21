@@ -4,12 +4,12 @@
 
 ### SloCorrection <a name="SloCorrection" id="@cdktn/provider-datadog.sloCorrection.SloCorrection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction datadog_slo_correction}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction datadog_slo_correction}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/slocorrection"
 
 slocorrection.NewSloCorrection(scope Construct, id *string, config SloCorrectionConfig) SloCorrection
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrection.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -175,6 +177,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.addMoveTarget"></a>
 
@@ -324,6 +340,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.interpolationForAttribute"></a>
 
 ```go
@@ -456,7 +491,7 @@ func ResetTimezone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/slocorrection"
 
 slocorrection.SloCorrection_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +523,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/slocorrection"
 
 slocorrection.SloCorrection_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +537,7 @@ slocorrection.SloCorrection_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/slocorrection"
 
 slocorrection.SloCorrection_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +551,7 @@ slocorrection.SloCorrection_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.sloCorrection.SloCorrection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/slocorrection"
 
 slocorrection.SloCorrection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -545,7 +580,7 @@ The construct id used in the generated config for the SloCorrection to import.
 
 The id of the existing SloCorrection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -965,7 +1000,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/slocorrection"
 
 &slocorrection.SloCorrectionConfig {
 	Connection: interface{},
@@ -1004,7 +1039,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/slocorrection"
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.description">Description</a></code> | <code>*string</code> | Description of the correction being made. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.duration">Duration</a></code> | <code>*f64</code> | Length of time in seconds for a specified `rrule` recurring SLO correction (required if specifying `rrule`). |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.end">End</a></code> | <code>*f64</code> | Ending time of the correction in epoch seconds. Required for one time corrections, but optional if `rrule` is specified. |
-| <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#id SloCorrection#id}. |
+| <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#id SloCorrection#id}. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.rrule">Rrule</a></code> | <code>*string</code> | Recurrence rules as defined in the iCalendar RFC 5545. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.sloId">SloId</a></code> | <code>*string</code> | ID of the single SLO that this correction will be applied to. |
 | <code><a href="#@cdktn/provider-datadog.sloCorrection.SloCorrectionConfig.property.sloQuery">SloQuery</a></code> | <code>*string</code> | Query that matches the SLOs this correction will be applied to. |
@@ -1092,7 +1127,7 @@ Category *string
 
 Category the SLO correction belongs to. Valid values are `Scheduled Maintenance`, `Outside Business Hours`, `Deployment`, `Other`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#category SloCorrection#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#category SloCorrection#category}
 
 ---
 
@@ -1106,7 +1141,7 @@ Start *f64
 
 Starting time of the correction in epoch seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#start SloCorrection#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#start SloCorrection#start}
 
 ---
 
@@ -1120,7 +1155,7 @@ Description *string
 
 Description of the correction being made.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#description SloCorrection#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#description SloCorrection#description}
 
 ---
 
@@ -1134,7 +1169,7 @@ Duration *f64
 
 Length of time in seconds for a specified `rrule` recurring SLO correction (required if specifying `rrule`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#duration SloCorrection#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#duration SloCorrection#duration}
 
 ---
 
@@ -1148,7 +1183,7 @@ End *f64
 
 Ending time of the correction in epoch seconds. Required for one time corrections, but optional if `rrule` is specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#end SloCorrection#end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#end SloCorrection#end}
 
 ---
 
@@ -1160,7 +1195,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#id SloCorrection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#id SloCorrection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1179,7 +1214,7 @@ Recurrence rules as defined in the iCalendar RFC 5545.
 
 Supported rules for SLO corrections are `FREQ`, `INTERVAL`, `COUNT` and `UNTIL`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#rrule SloCorrection#rrule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#rrule SloCorrection#rrule}
 
 ---
 
@@ -1193,7 +1228,7 @@ SloId *string
 
 ID of the single SLO that this correction will be applied to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#slo_id SloCorrection#slo_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#slo_id SloCorrection#slo_id}
 
 ---
 
@@ -1207,7 +1242,7 @@ SloQuery *string
 
 Query that matches the SLOs this correction will be applied to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#slo_query SloCorrection#slo_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#slo_query SloCorrection#slo_query}
 
 ---
 
@@ -1223,7 +1258,7 @@ The timezone to display in the UI for the correction times.
 
 Prefers IANA timezone name format (for example, 'America/Los_Angeles', 'Europe/Paris'), but some common standard abbreviations are supported. Defaults to 'UTC'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/slo_correction#timezone SloCorrection#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/slo_correction#timezone SloCorrection#timezone}
 
 ---
 

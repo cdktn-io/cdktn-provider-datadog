@@ -4,12 +4,12 @@
 
 ### IncidentType <a name="IncidentType" id="@cdktn/provider-datadog.incidentType.IncidentType"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type datadog_incident_type}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type datadog_incident_type}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentType.IncidentType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 incidenttype.NewIncidentType(scope Construct, id *string, config IncidentTypeConfig) IncidentType
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.incidentType.IncidentType.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -171,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.incidentType.IncidentType.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.incidentType.IncidentType.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.incidentType.IncidentType.addMoveTarget"></a>
 
@@ -320,6 +336,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.incidentType.IncidentType.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.incidentType.IncidentType.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.incidentType.IncidentType.interpolationForAttribute"></a>
 
 ```go
@@ -434,7 +469,7 @@ func ResetIsDefault()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.incidentType.IncidentType.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 incidenttype.IncidentType_IsConstruct(x interface{}) *bool
 ```
@@ -466,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.incidentType.IncidentType.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 incidenttype.IncidentType_IsTerraformElement(x interface{}) *bool
 ```
@@ -480,7 +515,7 @@ incidenttype.IncidentType_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.incidentType.IncidentType.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 incidenttype.IncidentType_IsTerraformResource(x interface{}) *bool
 ```
@@ -494,7 +529,7 @@ incidenttype.IncidentType_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.incidentType.IncidentType.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 incidenttype.IncidentType_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -523,7 +558,7 @@ The construct id used in the generated config for the IncidentType to import.
 
 The id of the existing IncidentType that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -822,7 +857,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.incidentType.IncidentTypeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 &incidenttype.IncidentTypeConfig {
 	Connection: interface{},
@@ -833,7 +868,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	Configuration: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.incidentType.IncidentTypeConfiguration,
+	Configuration: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.incidentType.IncidentTypeConfiguration,
 	Description: *string,
 	IsDefault: interface{},
 }
@@ -937,7 +972,7 @@ Name *string
 
 Name of the incident type. Must be between 1 and 50 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#name IncidentType#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#name IncidentType#name}
 
 ---
 
@@ -953,7 +988,7 @@ The incident type's behavior settings.
 
 Any field left unset takes its server-side default. This block is applied in a separate call after the incident type is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#configuration IncidentType#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#configuration IncidentType#configuration}
 
 ---
 
@@ -967,7 +1002,7 @@ Description *string
 
 Description of the incident type. The description can have a maximum of 512 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#description IncidentType#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#description IncidentType#description}
 
 ---
 
@@ -981,7 +1016,7 @@ IsDefault interface{}
 
 Whether this incident type is the default type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#is_default IncidentType#is_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#is_default IncidentType#is_default}
 
 ---
 
@@ -990,7 +1025,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.incidentType.IncidentTypeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 &incidenttype.IncidentTypeConfiguration {
 	AllowIncidentDeletion: interface{},
@@ -1029,7 +1064,7 @@ AllowIncidentDeletion interface{}
 
 Whether incidents of this type can be deleted. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#allow_incident_deletion IncidentType#allow_incident_deletion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#allow_incident_deletion IncidentType#allow_incident_deletion}
 
 ---
 
@@ -1043,7 +1078,7 @@ AllowWorkflows interface{}
 
 Whether users can manually run a workflow from an incident of this type. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#allow_workflows IncidentType#allow_workflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#allow_workflows IncidentType#allow_workflows}
 
 ---
 
@@ -1057,7 +1092,7 @@ CreateMessage *string
 
 An optional message shown to users when they declare an incident of this type. Defaults to an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#create_message IncidentType#create_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#create_message IncidentType#create_message}
 
 ---
 
@@ -1071,7 +1106,7 @@ EditableTimestamps interface{}
 
 Whether responders can edit incident timestamps for incidents of this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#editable_timestamps IncidentType#editable_timestamps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#editable_timestamps IncidentType#editable_timestamps}
 
 ---
 
@@ -1085,7 +1120,7 @@ PrivateIncidents interface{}
 
 Whether responders can create private incidents of this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#private_incidents IncidentType#private_incidents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#private_incidents IncidentType#private_incidents}
 
 ---
 
@@ -1099,7 +1134,7 @@ PrivateIncidentsByDefault interface{}
 
 Whether the private toggle is enabled by default in the incident creation modal for this type. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#private_incidents_by_default IncidentType#private_incidents_by_default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#private_incidents_by_default IncidentType#private_incidents_by_default}
 
 ---
 
@@ -1115,7 +1150,7 @@ The source used to derive the incident slug.
 
 When set to `servicenow`, incidents display the ServiceNow record ID instead of the public ID. If no ServiceNow integration exists, the public ID is displayed. Defaults to `default`. Valid values are `default`, `servicenow`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#slug_source IncidentType#slug_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#slug_source IncidentType#slug_source}
 
 ---
 
@@ -1129,7 +1164,7 @@ TestIncidents interface{}
 
 Whether test incidents of this type can be created. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/incident_type#test_incidents IncidentType#test_incidents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/incident_type#test_incidents IncidentType#test_incidents}
 
 ---
 
@@ -1140,7 +1175,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentType.IncidentTypeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/incidenttype"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/incidenttype"
 
 incidenttype.NewIncidentTypeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) IncidentTypeConfigurationOutputReference
 ```

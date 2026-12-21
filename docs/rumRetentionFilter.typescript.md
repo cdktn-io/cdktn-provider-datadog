@@ -4,7 +4,7 @@
 
 ### RumRetentionFilter <a name="RumRetentionFilter" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter datadog_rum_retention_filter}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter datadog_rum_retention_filter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,10 +71,13 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.moveToId">moveToId</a></code> | Moves this resource to the resource corresponding to "id". |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.putCrossProductSampling">putCrossProductSampling</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.resetCrossProductSampling">resetCrossProductSampling</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.resetEnabled">resetEnabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.resetQuery">resetQuery</a></code> | *No description.* |
 
@@ -169,6 +173,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.addMoveTarget"></a>
 
@@ -318,6 +336,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 
 ---
 
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.interpolationForAttribute"></a>
 
 ```typescript
@@ -387,6 +424,24 @@ Moves this resource to the resource corresponding to "id".
 Full id of resource to move to, e.g. "aws_s3_bucket.example".
 
 ---
+
+##### `putCrossProductSampling` <a name="putCrossProductSampling" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.putCrossProductSampling"></a>
+
+```typescript
+public putCrossProductSampling(value: RumRetentionFilterCrossProductSampling): void
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.putCrossProductSampling.parameter.value"></a>
+
+- *Type:* <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a>
+
+---
+
+##### `resetCrossProductSampling` <a name="resetCrossProductSampling" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.resetCrossProductSampling"></a>
+
+```typescript
+public resetCrossProductSampling(): void
+```
 
 ##### `resetEnabled` <a name="resetEnabled" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.resetEnabled"></a>
 
@@ -503,7 +558,7 @@ The construct id used in the generated config for the RumRetentionFilter to impo
 
 The id of the existing RumRetentionFilter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -533,8 +588,10 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.crossProductSampling">crossProductSampling</a></code> | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference">RumRetentionFilterCrossProductSamplingOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.id">id</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.applicationIdInput">applicationIdInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.crossProductSamplingInput">crossProductSamplingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.enabledInput">enabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.eventTypeInput">eventTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.nameInput">nameInput</a></code> | <code>string</code> | *No description.* |
@@ -691,6 +748,16 @@ public readonly provisioners: (FileProvisioner | LocalExecProvisioner | RemoteEx
 
 ---
 
+##### `crossProductSampling`<sup>Required</sup> <a name="crossProductSampling" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.crossProductSampling"></a>
+
+```typescript
+public readonly crossProductSampling: RumRetentionFilterCrossProductSamplingOutputReference;
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference">RumRetentionFilterCrossProductSamplingOutputReference</a>
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.id"></a>
 
 ```typescript
@@ -708,6 +775,16 @@ public readonly applicationIdInput: string;
 ```
 
 - *Type:* string
+
+---
+
+##### `crossProductSamplingInput`<sup>Optional</sup> <a name="crossProductSamplingInput" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilter.property.crossProductSamplingInput"></a>
+
+```typescript
+public readonly crossProductSamplingInput: IResolvable | RumRetentionFilterCrossProductSampling;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a>
 
 ---
 
@@ -866,6 +943,7 @@ const rumRetentionFilterConfig: rumRetentionFilter.RumRetentionFilterConfig = { 
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.eventType">eventType</a></code> | <code>string</code> | The type of RUM events to filter on. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.name">name</a></code> | <code>string</code> | The name of a RUM retention filter. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.sampleRate">sampleRate</a></code> | <code>number</code> | The sample rate for a RUM retention filter, between 0.1 and 100. Supports one decimal place (for example, 50.5). |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.crossProductSampling">crossProductSampling</a></code> | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a></code> | Cross-product sampling settings for the retention filter. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.enabled">enabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether the retention filter is to be enabled. Defaults to `true`. |
 | <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.query">query</a></code> | <code>string</code> | The Query string for a RUM retention filter. Defaults to `""`. |
 
@@ -951,7 +1029,7 @@ public readonly applicationId: string;
 
 RUM application ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#application_id RumRetentionFilter#application_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#application_id RumRetentionFilter#application_id}
 
 ---
 
@@ -965,7 +1043,7 @@ public readonly eventType: string;
 
 The type of RUM events to filter on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#event_type RumRetentionFilter#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#event_type RumRetentionFilter#event_type}
 
 ---
 
@@ -979,7 +1057,7 @@ public readonly name: string;
 
 The name of a RUM retention filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#name RumRetentionFilter#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#name RumRetentionFilter#name}
 
 ---
 
@@ -993,7 +1071,23 @@ public readonly sampleRate: number;
 
 The sample rate for a RUM retention filter, between 0.1 and 100. Supports one decimal place (for example, 50.5).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#sample_rate RumRetentionFilter#sample_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#sample_rate RumRetentionFilter#sample_rate}
+
+---
+
+##### `crossProductSampling`<sup>Optional</sup> <a name="crossProductSampling" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterConfig.property.crossProductSampling"></a>
+
+```typescript
+public readonly crossProductSampling: RumRetentionFilterCrossProductSampling;
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a>
+
+Cross-product sampling settings for the retention filter.
+
+Omitting the block, or leaving one of its fields unset, keeps the live value. A new retention filter starts with `trace_enabled = false` and `trace_sample_rate = 100`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#cross_product_sampling RumRetentionFilter#cross_product_sampling}
 
 ---
 
@@ -1007,7 +1101,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the retention filter is to be enabled. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#enabled RumRetentionFilter#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#enabled RumRetentionFilter#enabled}
 
 ---
 
@@ -1021,7 +1115,386 @@ public readonly query: string;
 
 The Query string for a RUM retention filter. Defaults to `""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_retention_filter#query RumRetentionFilter#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#query RumRetentionFilter#query}
+
+---
+
+### RumRetentionFilterCrossProductSampling <a name="RumRetentionFilterCrossProductSampling" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling.Initializer"></a>
+
+```typescript
+import { rumRetentionFilter } from '@cdktn/provider-datadog'
+
+const rumRetentionFilterCrossProductSampling: rumRetentionFilter.RumRetentionFilterCrossProductSampling = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling.property.traceEnabled">traceEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether the cross-product retention filter for APM traces is enabled. |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling.property.traceSampleRate">traceSampleRate</a></code> | <code>number</code> | The percentage of retained sessions with ingested traces whose traces are indexed. |
+
+---
+
+##### `traceEnabled`<sup>Optional</sup> <a name="traceEnabled" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling.property.traceEnabled"></a>
+
+```typescript
+public readonly traceEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+Whether the cross-product retention filter for APM traces is enabled.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#trace_enabled RumRetentionFilter#trace_enabled}
+
+---
+
+##### `traceSampleRate`<sup>Optional</sup> <a name="traceSampleRate" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling.property.traceSampleRate"></a>
+
+```typescript
+public readonly traceSampleRate: number;
+```
+
+- *Type:* number
+
+The percentage of retained sessions with ingested traces whose traces are indexed.
+
+Supports up to two decimal places. Value must be between 0.000000 and 100.000000.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#trace_sample_rate RumRetentionFilter#trace_sample_rate}
+
+---
+
+## Classes <a name="Classes" id="Classes"></a>
+
+### RumRetentionFilterCrossProductSamplingOutputReference <a name="RumRetentionFilterCrossProductSamplingOutputReference" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.Initializer"></a>
+
+```typescript
+import { rumRetentionFilter } from '@cdktn/provider-datadog'
+
+new rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resetTraceEnabled">resetTraceEnabled</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resetTraceSampleRate">resetTraceSampleRate</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetTraceEnabled` <a name="resetTraceEnabled" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resetTraceEnabled"></a>
+
+```typescript
+public resetTraceEnabled(): void
+```
+
+##### `resetTraceSampleRate` <a name="resetTraceSampleRate" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.resetTraceSampleRate"></a>
+
+```typescript
+public resetTraceSampleRate(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.sessionReplayEnabled">sessionReplayEnabled</a></code> | <code>cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.sessionReplaySampleRate">sessionReplaySampleRate</a></code> | <code>number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceEnabledInput">traceEnabledInput</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceSampleRateInput">traceSampleRateInput</a></code> | <code>number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceEnabled">traceEnabled</a></code> | <code>boolean \| cdktn.IResolvable</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceSampleRate">traceSampleRate</a></code> | <code>number</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `sessionReplayEnabled`<sup>Required</sup> <a name="sessionReplayEnabled" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.sessionReplayEnabled"></a>
+
+```typescript
+public readonly sessionReplayEnabled: IResolvable;
+```
+
+- *Type:* cdktn.IResolvable
+
+---
+
+##### `sessionReplaySampleRate`<sup>Required</sup> <a name="sessionReplaySampleRate" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.sessionReplaySampleRate"></a>
+
+```typescript
+public readonly sessionReplaySampleRate: number;
+```
+
+- *Type:* number
+
+---
+
+##### `traceEnabledInput`<sup>Optional</sup> <a name="traceEnabledInput" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceEnabledInput"></a>
+
+```typescript
+public readonly traceEnabledInput: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
+##### `traceSampleRateInput`<sup>Optional</sup> <a name="traceSampleRateInput" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceSampleRateInput"></a>
+
+```typescript
+public readonly traceSampleRateInput: number;
+```
+
+- *Type:* number
+
+---
+
+##### `traceEnabled`<sup>Required</sup> <a name="traceEnabled" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceEnabled"></a>
+
+```typescript
+public readonly traceEnabled: boolean | IResolvable;
+```
+
+- *Type:* boolean | cdktn.IResolvable
+
+---
+
+##### `traceSampleRate`<sup>Required</sup> <a name="traceSampleRate" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.traceSampleRate"></a>
+
+```typescript
+public readonly traceSampleRate: number;
+```
+
+- *Type:* number
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSamplingOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | RumRetentionFilterCrossProductSampling;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.rumRetentionFilter.RumRetentionFilterCrossProductSampling">RumRetentionFilterCrossProductSampling</a>
 
 ---
 

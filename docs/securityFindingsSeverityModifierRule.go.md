@@ -4,12 +4,12 @@
 
 ### SecurityFindingsSeverityModifierRule <a name="SecurityFindingsSeverityModifierRule" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule datadog_security_findings_severity_modifier_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.NewSecurityFindingsSeverityModifierRule(scope Construct, id *string, config SecurityFindingsSeverityModifierRuleConfig) SecurityFindingsSeverityModifierRule
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -170,6 +172,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.addMoveTarget"></a>
 
@@ -319,6 +335,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.interpolationForAttribute"></a>
 
 ```go
@@ -433,7 +468,7 @@ func ResetEnabled()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRule_IsConstruct(x interface{}) *bool
 ```
@@ -465,7 +500,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -479,7 +514,7 @@ securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRule_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -493,7 +528,7 @@ securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRule_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -522,7 +557,7 @@ The construct id used in the generated config for the SecurityFindingsSeverityMo
 
 The id of the existing SecurityFindingsSeverityModifierRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -821,11 +856,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 &securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRuleAction {
-	Set: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionSet,
-	Shift: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionShift,
+	Set: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionSet,
+	Shift: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionShift,
 }
 ```
 
@@ -848,7 +883,7 @@ Set SecurityFindingsSeverityModifierRuleActionSet
 
 Sets matched findings to a fixed severity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#set SecurityFindingsSeverityModifierRule#set}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#set SecurityFindingsSeverityModifierRule#set}
 
 ---
 
@@ -862,7 +897,7 @@ Shift SecurityFindingsSeverityModifierRuleActionShift
 
 Shifts matched findings up or down by one severity rank.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#shift SecurityFindingsSeverityModifierRule#shift}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#shift SecurityFindingsSeverityModifierRule#shift}
 
 ---
 
@@ -871,7 +906,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionSet.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 &securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRuleActionSet {
 	Severity: *string,
@@ -900,7 +935,7 @@ The severity to assign to matched findings.
 
 `info_none` is not supported for the `iac_misconfiguration`, `runtime_code_vulnerability`, `secret`, or `static_code_vulnerability` finding types. Valid values are `info_none`, `low`, `medium`, `high`, `critical`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#severity SecurityFindingsSeverityModifierRule#severity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#severity SecurityFindingsSeverityModifierRule#severity}
 
 ---
 
@@ -914,7 +949,7 @@ Description *string
 
 An optional free-form explanation for the severity change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#description SecurityFindingsSeverityModifierRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#description SecurityFindingsSeverityModifierRule#description}
 
 ---
 
@@ -923,7 +958,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionShift.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 &securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRuleActionShift {
 	SeverityDelta: *string,
@@ -950,7 +985,7 @@ SeverityDelta *string
 
 The direction in which to shift the severity of matched findings by one rank. Valid values are `up_one`, `down_one`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#severity_delta SecurityFindingsSeverityModifierRule#severity_delta}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#severity_delta SecurityFindingsSeverityModifierRule#severity_delta}
 
 ---
 
@@ -964,7 +999,7 @@ Description *string
 
 An optional free-form explanation for the severity change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#description SecurityFindingsSeverityModifierRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#description SecurityFindingsSeverityModifierRule#description}
 
 ---
 
@@ -973,7 +1008,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 &securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRuleConfig {
 	Connection: interface{},
@@ -983,9 +1018,9 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindin
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Action: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleAction,
+	Action: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleAction,
 	Name: *string,
-	Rule: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleRule,
+	Rule: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleRule,
 	Enabled: interface{},
 }
 ```
@@ -1090,7 +1125,7 @@ The action to take when a severity modifier rule matches a finding.
 
 This is a discriminated union on `type`: `set` assigns a fixed severity, while `shift` moves the severity up or down by one severity rank. In this resource the union is expressed as the `set` and `shift` blocks; exactly one must be provided. A severity modifier rule's `rule.query` must not filter on `@severity` or on the `@severity_details.user_adjusted.*` namespace. Use `@severity_details.adjusted.value` instead, which reflects the severity before user-defined adjustments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#action SecurityFindingsSeverityModifierRule#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#action SecurityFindingsSeverityModifierRule#action}
 
 ---
 
@@ -1104,7 +1139,7 @@ Name *string
 
 The name of the severity modifier rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#name SecurityFindingsSeverityModifierRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#name SecurityFindingsSeverityModifierRule#name}
 
 ---
 
@@ -1118,7 +1153,7 @@ Rule SecurityFindingsSeverityModifierRuleRule
 
 Defines the scope of findings to which the automation rule applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#rule SecurityFindingsSeverityModifierRule#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#rule SecurityFindingsSeverityModifierRule#rule}
 
 ---
 
@@ -1132,7 +1167,7 @@ Enabled interface{}
 
 Whether the severity modifier rule is enabled. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#enabled SecurityFindingsSeverityModifierRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#enabled SecurityFindingsSeverityModifierRule#enabled}
 
 ---
 
@@ -1141,7 +1176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 &securityfindingsseveritymodifierrule.SecurityFindingsSeverityModifierRuleRule {
 	FindingTypes: *[]*string,
@@ -1170,7 +1205,7 @@ The list of security finding types that the automation rule applies to.
 
 Valid values are `api_security`, `attack_path`, `host_and_container_vulnerability`, `iac_misconfiguration`, `identity_risk`, `library_vulnerability`, `misconfiguration`, `runtime_code_vulnerability`, `secret`, `static_code_vulnerability`, `workload_activity`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#finding_types SecurityFindingsSeverityModifierRule#finding_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#finding_types SecurityFindingsSeverityModifierRule#finding_types}
 
 ---
 
@@ -1186,7 +1221,7 @@ A search query to further filter the findings matched by this rule.
 
 The `@workflow.*` namespace and `@status` fields are not permitted. For a reference of available fields, see the [Security Findings schema documentation](https://docs.datadoghq.com/security/guide/findings-schema/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/security_findings_severity_modifier_rule#query SecurityFindingsSeverityModifierRule#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/security_findings_severity_modifier_rule#query SecurityFindingsSeverityModifierRule#query}
 
 ---
 
@@ -1197,7 +1232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.NewSecurityFindingsSeverityModifierRuleActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecurityFindingsSeverityModifierRuleActionOutputReference
 ```
@@ -1530,7 +1565,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionSetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.NewSecurityFindingsSeverityModifierRuleActionSetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecurityFindingsSeverityModifierRuleActionSetOutputReference
 ```
@@ -1830,7 +1865,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleActionShiftOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.NewSecurityFindingsSeverityModifierRuleActionShiftOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecurityFindingsSeverityModifierRuleActionShiftOutputReference
 ```
@@ -2130,7 +2165,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityFindingsSeverityModifierRule.SecurityFindingsSeverityModifierRuleRuleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/securityfindingsseveritymodifierrule"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/securityfindingsseveritymodifierrule"
 
 securityfindingsseveritymodifierrule.NewSecurityFindingsSeverityModifierRuleRuleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) SecurityFindingsSeverityModifierRuleRuleOutputReference
 ```

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,23 +15,23 @@ export interface SyntheticsTestConfig extends cdktn.TerraformMetaArguments {
   /**
   * Initial application arguments for the mobile test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#config_initial_application_arguments SyntheticsTest#config_initial_application_arguments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#config_initial_application_arguments SyntheticsTest#config_initial_application_arguments}
   */
   readonly configInitialApplicationArguments?: { [key: string]: string };
   /**
   * Required if `type = "browser"`. Array with the different device IDs used to run the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#device_ids SyntheticsTest#device_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#device_ids SyntheticsTest#device_ids}
   */
   readonly deviceIds?: string[];
   /**
   * A boolean indicating whether this synthetics test can be deleted even if it's referenced by other resources (for example, SLOs and composite monitors).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#force_delete_dependencies SyntheticsTest#force_delete_dependencies}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#force_delete_dependencies SyntheticsTest#force_delete_dependencies}
   */
   readonly forceDeleteDependencies?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#id SyntheticsTest#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#id SyntheticsTest#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -40,151 +40,151 @@ export interface SyntheticsTestConfig extends cdktn.TerraformMetaArguments {
   /**
   * Array of locations used to run the test. Refer to [the Datadog Synthetics location data source](https://registry.terraform.io/providers/DataDog/datadog/latest/docs/data-sources/synthetics_locations) to retrieve the list of locations or find the possible values listed in [this API response](https://app.datadoghq.com/api/v1/synthetics/locations?only_public=true).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#locations SyntheticsTest#locations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#locations SyntheticsTest#locations}
   */
   readonly locations: string[];
   /**
   * A message to include with notifications for this synthetics test. Email notifications can be sent to specific users by using the same `@username` notation as events. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#message SyntheticsTest#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#message SyntheticsTest#message}
   */
   readonly message?: string;
   /**
   * Name of Datadog synthetics test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Header name and value map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_headers SyntheticsTest#request_headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_headers SyntheticsTest#request_headers}
   */
   readonly requestHeaders?: { [key: string]: string };
   /**
   * Metadata to include when performing the gRPC request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_metadata SyntheticsTest#request_metadata}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_metadata SyntheticsTest#request_metadata}
   */
   readonly requestMetadata?: { [key: string]: string };
   /**
   * Query arguments name and value map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_query SyntheticsTest#request_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_query SyntheticsTest#request_query}
   */
   readonly requestQuery?: { [key: string]: string };
   /**
   * Cookies to be used for a browser test request, using the [Set-Cookie](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie) syntax.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#set_cookie SyntheticsTest#set_cookie}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#set_cookie SyntheticsTest#set_cookie}
   */
   readonly setCookie?: string;
   /**
   * Define whether you want to start (`live`) or pause (`paused`) a Synthetic test. Valid values are `live`, `paused`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#status SyntheticsTest#status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#status SyntheticsTest#status}
   */
   readonly status: string;
   /**
   * The subtype for API or Network Path tests. For API tests, defaults to `http`. For Network Path tests, only `tcp`, `udp`, `icmp` are available. Valid values are `http`, `ssl`, `tcp`, `dns`, `multi`, `icmp`, `udp`, `websocket`, `grpc`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#subtype SyntheticsTest#subtype}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#subtype SyntheticsTest#subtype}
   */
   readonly subtype?: string;
   /**
   * A list of tags to associate with your synthetics test. This can help you categorize and filter tests in the manage synthetics page of the UI. Default is an empty list (`[]`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tags SyntheticsTest#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tags SyntheticsTest#tags}
   */
   readonly tags?: string[];
   /**
   * The type of Synthetics test. Valid values are `api`, `browser`, `mobile`, `network`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * Variables defined from JavaScript code for API HTTP tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#variables_from_script SyntheticsTest#variables_from_script}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#variables_from_script SyntheticsTest#variables_from_script}
   */
   readonly variablesFromScript?: string;
   /**
   * api_step block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#api_step SyntheticsTest#api_step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#api_step SyntheticsTest#api_step}
   */
   readonly apiStep?: SyntheticsTestApiStep[] | cdktn.IResolvable;
   /**
   * assertion block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#assertion SyntheticsTest#assertion}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#assertion SyntheticsTest#assertion}
   */
   readonly assertion?: SyntheticsTestAssertion[] | cdktn.IResolvable;
   /**
   * browser_step block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#browser_step SyntheticsTest#browser_step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#browser_step SyntheticsTest#browser_step}
   */
   readonly browserStep?: SyntheticsTestBrowserStep[] | cdktn.IResolvable;
   /**
   * browser_variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#browser_variable SyntheticsTest#browser_variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#browser_variable SyntheticsTest#browser_variable}
   */
   readonly browserVariable?: SyntheticsTestBrowserVariable[] | cdktn.IResolvable;
   /**
   * config_variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#config_variable SyntheticsTest#config_variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#config_variable SyntheticsTest#config_variable}
   */
   readonly configVariable?: SyntheticsTestConfigVariable[] | cdktn.IResolvable;
   /**
   * mobile_options_list block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#mobile_options_list SyntheticsTest#mobile_options_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#mobile_options_list SyntheticsTest#mobile_options_list}
   */
   readonly mobileOptionsList?: SyntheticsTestMobileOptionsListStruct;
   /**
   * mobile_step block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#mobile_step SyntheticsTest#mobile_step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#mobile_step SyntheticsTest#mobile_step}
   */
   readonly mobileStep?: SyntheticsTestMobileStep[] | cdktn.IResolvable;
   /**
   * options_list block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#options_list SyntheticsTest#options_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#options_list SyntheticsTest#options_list}
   */
   readonly optionsList?: SyntheticsTestOptionsListStruct;
   /**
   * request_basicauth block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_basicauth SyntheticsTest#request_basicauth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_basicauth SyntheticsTest#request_basicauth}
   */
   readonly requestBasicauth?: SyntheticsTestRequestBasicauth;
   /**
   * request_client_certificate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_client_certificate SyntheticsTest#request_client_certificate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_client_certificate SyntheticsTest#request_client_certificate}
   */
   readonly requestClientCertificate?: SyntheticsTestRequestClientCertificate;
   /**
   * request_definition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_definition SyntheticsTest#request_definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_definition SyntheticsTest#request_definition}
   */
   readonly requestDefinition?: SyntheticsTestRequestDefinition;
   /**
   * request_file block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_file SyntheticsTest#request_file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_file SyntheticsTest#request_file}
   */
   readonly requestFile?: SyntheticsTestRequestFile[] | cdktn.IResolvable;
   /**
   * request_proxy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_proxy SyntheticsTest#request_proxy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_proxy SyntheticsTest#request_proxy}
   */
   readonly requestProxy?: SyntheticsTestRequestProxy;
 }
@@ -192,979 +192,183 @@ export interface SyntheticsTestApiStepAssertionTargetMcpCapabilities {
   /**
   * List of MCP server capabilities to assert against.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#capabilities SyntheticsTest#capabilities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#capabilities SyntheticsTest#capabilities}
   */
   readonly capabilities: string[];
 }
 
-export function syntheticsTestApiStepAssertionTargetMcpCapabilitiesToTerraform(struct?: SyntheticsTestApiStepAssertionTargetMcpCapabilitiesOutputReference | SyntheticsTestApiStepAssertionTargetMcpCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    capabilities: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.capabilities),
-  }
+export function syntheticsTestApiStepAssertionTargetMcpCapabilitiesToTerraform(struct?: SyntheticsTestAssertionTargetMcpCapabilitiesOutputReference | SyntheticsTestApiStepAssertionTargetMcpCapabilities): any {
+  return syntheticsTestAssertionTargetMcpCapabilitiesToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepAssertionTargetMcpCapabilitiesToHclTerraform(struct?: SyntheticsTestApiStepAssertionTargetMcpCapabilitiesOutputReference | SyntheticsTestApiStepAssertionTargetMcpCapabilities): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    capabilities: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.capabilities),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepAssertionTargetMcpCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepAssertionTargetMcpCapabilities | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._capabilities !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.capabilities = this._capabilities;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepAssertionTargetMcpCapabilities | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._capabilities = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._capabilities = value.capabilities;
-    }
-  }
-
-  // capabilities - computed: false, optional: false, required: true
-  private _capabilities?: string[]; 
-  public get capabilities() {
-    return this.getListAttribute('capabilities');
-  }
-  public set capabilities(value: string[]) {
-    this._capabilities = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get capabilitiesInput() {
-    return this._capabilities;
-  }
+export function syntheticsTestApiStepAssertionTargetMcpCapabilitiesToHclTerraform(struct?: SyntheticsTestAssertionTargetMcpCapabilitiesOutputReference | SyntheticsTestApiStepAssertionTargetMcpCapabilities): any {
+  return syntheticsTestAssertionTargetMcpCapabilitiesToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepAssertionTargetjsonpath {
   /**
   * The element from the list of results to assert on. Select from `firstElementMatches` (the first element in the list), `everyElementMatches` (every element in the list), `atLeastOneElementMatches` (at least one element in the list), or `serializationMatches` (the serialized value of the list). Defaults to `"firstElementMatches"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#elementsoperator SyntheticsTest#elementsoperator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#elementsoperator SyntheticsTest#elementsoperator}
   */
   readonly elementsoperator?: string;
   /**
   * The JSON path to assert.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#jsonpath SyntheticsTest#jsonpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#jsonpath SyntheticsTest#jsonpath}
   */
   readonly jsonpath: string;
   /**
   * The specific operator to use on the path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
   */
   readonly operator: string;
   /**
   * Expected matching value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
   */
   readonly targetvalue?: string;
 }
 
-export function syntheticsTestApiStepAssertionTargetjsonpathToTerraform(struct?: SyntheticsTestApiStepAssertionTargetjsonpathOutputReference | SyntheticsTestApiStepAssertionTargetjsonpath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    elementsoperator: cdktn.stringToTerraform(struct!.elementsoperator),
-    jsonpath: cdktn.stringToTerraform(struct!.jsonpath),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    targetvalue: cdktn.stringToTerraform(struct!.targetvalue),
-  }
+export function syntheticsTestApiStepAssertionTargetjsonpathToTerraform(struct?: SyntheticsTestAssertionTargetjsonpathOutputReference | SyntheticsTestApiStepAssertionTargetjsonpath): any {
+  return syntheticsTestAssertionTargetjsonpathToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepAssertionTargetjsonpathToHclTerraform(struct?: SyntheticsTestApiStepAssertionTargetjsonpathOutputReference | SyntheticsTestApiStepAssertionTargetjsonpath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    elementsoperator: {
-      value: cdktn.stringToHclTerraform(struct!.elementsoperator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    jsonpath: {
-      value: cdktn.stringToHclTerraform(struct!.jsonpath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    targetvalue: {
-      value: cdktn.stringToHclTerraform(struct!.targetvalue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepAssertionTargetjsonpathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepAssertionTargetjsonpath | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._elementsoperator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.elementsoperator = this._elementsoperator;
-    }
-    if (this._jsonpath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonpath = this._jsonpath;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._targetvalue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetvalue = this._targetvalue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepAssertionTargetjsonpath | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._elementsoperator = undefined;
-      this._jsonpath = undefined;
-      this._operator = undefined;
-      this._targetvalue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._elementsoperator = value.elementsoperator;
-      this._jsonpath = value.jsonpath;
-      this._operator = value.operator;
-      this._targetvalue = value.targetvalue;
-    }
-  }
-
-  // elementsoperator - computed: false, optional: true, required: false
-  private _elementsoperator?: string; 
-  public get elementsoperator() {
-    return this.getStringAttribute('elementsoperator');
-  }
-  public set elementsoperator(value: string) {
-    this._elementsoperator = value;
-  }
-  public resetElementsoperator() {
-    this._elementsoperator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get elementsoperatorInput() {
-    return this._elementsoperator;
-  }
-
-  // jsonpath - computed: false, optional: false, required: true
-  private _jsonpath?: string; 
-  public get jsonpath() {
-    return this.getStringAttribute('jsonpath');
-  }
-  public set jsonpath(value: string) {
-    this._jsonpath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonpathInput() {
-    return this._jsonpath;
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // targetvalue - computed: false, optional: true, required: false
-  private _targetvalue?: string; 
-  public get targetvalue() {
-    return this.getStringAttribute('targetvalue');
-  }
-  public set targetvalue(value: string) {
-    this._targetvalue = value;
-  }
-  public resetTargetvalue() {
-    this._targetvalue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetvalueInput() {
-    return this._targetvalue;
-  }
+export function syntheticsTestApiStepAssertionTargetjsonpathToHclTerraform(struct?: SyntheticsTestAssertionTargetjsonpathOutputReference | SyntheticsTestApiStepAssertionTargetjsonpath): any {
+  return syntheticsTestAssertionTargetjsonpathToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepAssertionTargetjsonschema {
   /**
   * The JSON Schema to validate the body against.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#jsonschema SyntheticsTest#jsonschema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#jsonschema SyntheticsTest#jsonschema}
   */
   readonly jsonschema: string;
   /**
   * The meta schema to use for the JSON Schema. Defaults to `"draft-07"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#metaschema SyntheticsTest#metaschema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#metaschema SyntheticsTest#metaschema}
   */
   readonly metaschema?: string;
 }
 
-export function syntheticsTestApiStepAssertionTargetjsonschemaToTerraform(struct?: SyntheticsTestApiStepAssertionTargetjsonschemaOutputReference | SyntheticsTestApiStepAssertionTargetjsonschema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    jsonschema: cdktn.stringToTerraform(struct!.jsonschema),
-    metaschema: cdktn.stringToTerraform(struct!.metaschema),
-  }
+export function syntheticsTestApiStepAssertionTargetjsonschemaToTerraform(struct?: SyntheticsTestAssertionTargetjsonschemaOutputReference | SyntheticsTestApiStepAssertionTargetjsonschema): any {
+  return syntheticsTestAssertionTargetjsonschemaToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepAssertionTargetjsonschemaToHclTerraform(struct?: SyntheticsTestApiStepAssertionTargetjsonschemaOutputReference | SyntheticsTestApiStepAssertionTargetjsonschema): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    jsonschema: {
-      value: cdktn.stringToHclTerraform(struct!.jsonschema),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    metaschema: {
-      value: cdktn.stringToHclTerraform(struct!.metaschema),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepAssertionTargetjsonschemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepAssertionTargetjsonschema | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._jsonschema !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.jsonschema = this._jsonschema;
-    }
-    if (this._metaschema !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metaschema = this._metaschema;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepAssertionTargetjsonschema | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._jsonschema = undefined;
-      this._metaschema = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._jsonschema = value.jsonschema;
-      this._metaschema = value.metaschema;
-    }
-  }
-
-  // jsonschema - computed: false, optional: false, required: true
-  private _jsonschema?: string; 
-  public get jsonschema() {
-    return this.getStringAttribute('jsonschema');
-  }
-  public set jsonschema(value: string) {
-    this._jsonschema = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonschemaInput() {
-    return this._jsonschema;
-  }
-
-  // metaschema - computed: false, optional: true, required: false
-  private _metaschema?: string; 
-  public get metaschema() {
-    return this.getStringAttribute('metaschema');
-  }
-  public set metaschema(value: string) {
-    this._metaschema = value;
-  }
-  public resetMetaschema() {
-    this._metaschema = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metaschemaInput() {
-    return this._metaschema;
-  }
+export function syntheticsTestApiStepAssertionTargetjsonschemaToHclTerraform(struct?: SyntheticsTestAssertionTargetjsonschemaOutputReference | SyntheticsTestApiStepAssertionTargetjsonschema): any {
+  return syntheticsTestAssertionTargetjsonschemaToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepAssertionTargetxpath {
   /**
   * The specific operator to use on the path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
   */
   readonly operator: string;
   /**
   * Expected matching value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
   */
   readonly targetvalue?: string;
   /**
   * The xpath to assert.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#xpath SyntheticsTest#xpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#xpath SyntheticsTest#xpath}
   */
   readonly xpath: string;
 }
 
-export function syntheticsTestApiStepAssertionTargetxpathToTerraform(struct?: SyntheticsTestApiStepAssertionTargetxpathOutputReference | SyntheticsTestApiStepAssertionTargetxpath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    targetvalue: cdktn.stringToTerraform(struct!.targetvalue),
-    xpath: cdktn.stringToTerraform(struct!.xpath),
-  }
+export function syntheticsTestApiStepAssertionTargetxpathToTerraform(struct?: SyntheticsTestAssertionTargetxpathOutputReference | SyntheticsTestApiStepAssertionTargetxpath): any {
+  return syntheticsTestAssertionTargetxpathToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepAssertionTargetxpathToHclTerraform(struct?: SyntheticsTestApiStepAssertionTargetxpathOutputReference | SyntheticsTestApiStepAssertionTargetxpath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    targetvalue: {
-      value: cdktn.stringToHclTerraform(struct!.targetvalue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    xpath: {
-      value: cdktn.stringToHclTerraform(struct!.xpath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepAssertionTargetxpathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepAssertionTargetxpath | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._targetvalue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetvalue = this._targetvalue;
-    }
-    if (this._xpath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.xpath = this._xpath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepAssertionTargetxpath | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._operator = undefined;
-      this._targetvalue = undefined;
-      this._xpath = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._operator = value.operator;
-      this._targetvalue = value.targetvalue;
-      this._xpath = value.xpath;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // targetvalue - computed: false, optional: true, required: false
-  private _targetvalue?: string; 
-  public get targetvalue() {
-    return this.getStringAttribute('targetvalue');
-  }
-  public set targetvalue(value: string) {
-    this._targetvalue = value;
-  }
-  public resetTargetvalue() {
-    this._targetvalue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetvalueInput() {
-    return this._targetvalue;
-  }
-
-  // xpath - computed: false, optional: false, required: true
-  private _xpath?: string; 
-  public get xpath() {
-    return this.getStringAttribute('xpath');
-  }
-  public set xpath(value: string) {
-    this._xpath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get xpathInput() {
-    return this._xpath;
-  }
+export function syntheticsTestApiStepAssertionTargetxpathToHclTerraform(struct?: SyntheticsTestAssertionTargetxpathOutputReference | SyntheticsTestApiStepAssertionTargetxpath): any {
+  return syntheticsTestAssertionTargetxpathToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepAssertion {
   /**
   * If assertion type is `javascript`, this is the JavaScript code that performs the assertions.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#code SyntheticsTest#code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#code SyntheticsTest#code}
   */
   readonly code?: string;
   /**
   * Assertion operator. **Note:** Only some combinations of `type` and `operator` are valid. Refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-an-api-test). Valid values are `contains`, `doesNotContain`, `is`, `isNot`, `lessThan`, `lessThanOrEqual`, `moreThan`, `moreThanOrEqual`, `matches`, `doesNotMatch`, `validates`, `isInMoreThan`, `isInLessThan`, `doesNotExist`, `isUndefined`, `validatesJSONPath`, `validatesJSONSchema`, `validatesXPath`, `md5`, `sha1`, `sha256`, `is`, `isNot`, `lessThan`, `lessThanOrEqual`, `moreThan`, `moreThanOrEqual`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
   */
   readonly operator?: string;
   /**
   * If assertion type is `header` or `grpcMetadata`, this is the header name. For other assertion types, this is an aggregation property: `avg`, `min`, `max`, or `stddev`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#property SyntheticsTest#property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#property SyntheticsTest#property}
   */
   readonly property?: string;
   /**
   * Expected value. **Note:** Depends on the assertion type. Refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-an-api-test).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#target SyntheticsTest#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#target SyntheticsTest#target}
   */
   readonly target?: string;
   /**
   * Timings scope for response time assertions. Valid values are `all`, `withoutDNS`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timings_scope SyntheticsTest#timings_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timings_scope SyntheticsTest#timings_scope}
   */
   readonly timingsScope?: string;
   /**
   * Type of assertion. **Note:** Only some combinations of `type` and `operator` are valid. For API tests, refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-an-api-test). For Network Path tests, refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-a-network-path-test). Valid values are `body`, `header`, `statusCode`, `certificate`, `responseTime`, `property`, `recordEvery`, `recordSome`, `tlsVersion`, `minTlsVersion`, `latency`, `packetLossPercentage`, `packetsReceived`, `networkHop`, `receivedMessage`, `grpcHealthcheckStatus`, `grpcMetadata`, `grpcProto`, `connection`, `multiNetworkHop`, `jitter`, `mcpToolNameLength`, `mcpToolCount`, `bodyHash`, `javascript`, `mcpRespectsSpecification`, `mcpServerCapabilities`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * target_mcp_capabilities block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#target_mcp_capabilities SyntheticsTest#target_mcp_capabilities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#target_mcp_capabilities SyntheticsTest#target_mcp_capabilities}
   */
   readonly targetMcpCapabilities?: SyntheticsTestApiStepAssertionTargetMcpCapabilities;
   /**
   * targetjsonpath block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetjsonpath SyntheticsTest#targetjsonpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetjsonpath SyntheticsTest#targetjsonpath}
   */
   readonly targetjsonpath?: SyntheticsTestApiStepAssertionTargetjsonpath;
   /**
   * targetjsonschema block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetjsonschema SyntheticsTest#targetjsonschema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetjsonschema SyntheticsTest#targetjsonschema}
   */
   readonly targetjsonschema?: SyntheticsTestApiStepAssertionTargetjsonschema;
   /**
   * targetxpath block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetxpath SyntheticsTest#targetxpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetxpath SyntheticsTest#targetxpath}
   */
   readonly targetxpath?: SyntheticsTestApiStepAssertionTargetxpath;
 }
 
 export function syntheticsTestApiStepAssertionToTerraform(struct?: SyntheticsTestApiStepAssertion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    code: cdktn.stringToTerraform(struct!.code),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    property: cdktn.stringToTerraform(struct!.property),
-    target: cdktn.stringToTerraform(struct!.target),
-    timings_scope: cdktn.stringToTerraform(struct!.timingsScope),
-    type: cdktn.stringToTerraform(struct!.type),
-    target_mcp_capabilities: syntheticsTestApiStepAssertionTargetMcpCapabilitiesToTerraform(struct!.targetMcpCapabilities),
-    targetjsonpath: syntheticsTestApiStepAssertionTargetjsonpathToTerraform(struct!.targetjsonpath),
-    targetjsonschema: syntheticsTestApiStepAssertionTargetjsonschemaToTerraform(struct!.targetjsonschema),
-    targetxpath: syntheticsTestApiStepAssertionTargetxpathToTerraform(struct!.targetxpath),
-  }
+  return syntheticsTestAssertionToTerraform(struct);
 }
-
 
 export function syntheticsTestApiStepAssertionToHclTerraform(struct?: SyntheticsTestApiStepAssertion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    code: {
-      value: cdktn.stringToHclTerraform(struct!.code),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property: {
-      value: cdktn.stringToHclTerraform(struct!.property),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timings_scope: {
-      value: cdktn.stringToHclTerraform(struct!.timingsScope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_mcp_capabilities: {
-      value: syntheticsTestApiStepAssertionTargetMcpCapabilitiesToHclTerraform(struct!.targetMcpCapabilities),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SyntheticsTestApiStepAssertionTargetMcpCapabilitiesList",
-    },
-    targetjsonpath: {
-      value: syntheticsTestApiStepAssertionTargetjsonpathToHclTerraform(struct!.targetjsonpath),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SyntheticsTestApiStepAssertionTargetjsonpathList",
-    },
-    targetjsonschema: {
-      value: syntheticsTestApiStepAssertionTargetjsonschemaToHclTerraform(struct!.targetjsonschema),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SyntheticsTestApiStepAssertionTargetjsonschemaList",
-    },
-    targetxpath: {
-      value: syntheticsTestApiStepAssertionTargetxpathToHclTerraform(struct!.targetxpath),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SyntheticsTestApiStepAssertionTargetxpathList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepAssertionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepAssertion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._code !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.code = this._code;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._property !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.property = this._property;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._timingsScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timingsScope = this._timingsScope;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._targetMcpCapabilities?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetMcpCapabilities = this._targetMcpCapabilities?.internalValue;
-    }
-    if (this._targetjsonpath?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetjsonpath = this._targetjsonpath?.internalValue;
-    }
-    if (this._targetjsonschema?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetjsonschema = this._targetjsonschema?.internalValue;
-    }
-    if (this._targetxpath?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetxpath = this._targetxpath?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepAssertion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._code = undefined;
-      this._operator = undefined;
-      this._property = undefined;
-      this._target = undefined;
-      this._timingsScope = undefined;
-      this._type = undefined;
-      this._targetMcpCapabilities.internalValue = undefined;
-      this._targetjsonpath.internalValue = undefined;
-      this._targetjsonschema.internalValue = undefined;
-      this._targetxpath.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._code = value.code;
-      this._operator = value.operator;
-      this._property = value.property;
-      this._target = value.target;
-      this._timingsScope = value.timingsScope;
-      this._type = value.type;
-      this._targetMcpCapabilities.internalValue = value.targetMcpCapabilities;
-      this._targetjsonpath.internalValue = value.targetjsonpath;
-      this._targetjsonschema.internalValue = value.targetjsonschema;
-      this._targetxpath.internalValue = value.targetxpath;
-    }
-  }
-
-  // code - computed: false, optional: true, required: false
-  private _code?: string; 
-  public get code() {
-    return this.getStringAttribute('code');
-  }
-  public set code(value: string) {
-    this._code = value;
-  }
-  public resetCode() {
-    this._code = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get codeInput() {
-    return this._code;
-  }
-
-  // operator - computed: false, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // property - computed: false, optional: true, required: false
-  private _property?: string; 
-  public get property() {
-    return this.getStringAttribute('property');
-  }
-  public set property(value: string) {
-    this._property = value;
-  }
-  public resetProperty() {
-    this._property = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyInput() {
-    return this._property;
-  }
-
-  // target - computed: false, optional: true, required: false
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  public resetTarget() {
-    this._target = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // timings_scope - computed: false, optional: true, required: false
-  private _timingsScope?: string; 
-  public get timingsScope() {
-    return this.getStringAttribute('timings_scope');
-  }
-  public set timingsScope(value: string) {
-    this._timingsScope = value;
-  }
-  public resetTimingsScope() {
-    this._timingsScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timingsScopeInput() {
-    return this._timingsScope;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // target_mcp_capabilities - computed: false, optional: true, required: false
-  private _targetMcpCapabilities = new SyntheticsTestApiStepAssertionTargetMcpCapabilitiesOutputReference(this, "target_mcp_capabilities");
-  public get targetMcpCapabilities() {
-    return this._targetMcpCapabilities;
-  }
-  public putTargetMcpCapabilities(value: SyntheticsTestApiStepAssertionTargetMcpCapabilities) {
-    this._targetMcpCapabilities.internalValue = value;
-  }
-  public resetTargetMcpCapabilities() {
-    this._targetMcpCapabilities.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetMcpCapabilitiesInput() {
-    return this._targetMcpCapabilities.internalValue;
-  }
-
-  // targetjsonpath - computed: false, optional: true, required: false
-  private _targetjsonpath = new SyntheticsTestApiStepAssertionTargetjsonpathOutputReference(this, "targetjsonpath");
-  public get targetjsonpath() {
-    return this._targetjsonpath;
-  }
-  public putTargetjsonpath(value: SyntheticsTestApiStepAssertionTargetjsonpath) {
-    this._targetjsonpath.internalValue = value;
-  }
-  public resetTargetjsonpath() {
-    this._targetjsonpath.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetjsonpathInput() {
-    return this._targetjsonpath.internalValue;
-  }
-
-  // targetjsonschema - computed: false, optional: true, required: false
-  private _targetjsonschema = new SyntheticsTestApiStepAssertionTargetjsonschemaOutputReference(this, "targetjsonschema");
-  public get targetjsonschema() {
-    return this._targetjsonschema;
-  }
-  public putTargetjsonschema(value: SyntheticsTestApiStepAssertionTargetjsonschema) {
-    this._targetjsonschema.internalValue = value;
-  }
-  public resetTargetjsonschema() {
-    this._targetjsonschema.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetjsonschemaInput() {
-    return this._targetjsonschema.internalValue;
-  }
-
-  // targetxpath - computed: false, optional: true, required: false
-  private _targetxpath = new SyntheticsTestApiStepAssertionTargetxpathOutputReference(this, "targetxpath");
-  public get targetxpath() {
-    return this._targetxpath;
-  }
-  public putTargetxpath(value: SyntheticsTestApiStepAssertionTargetxpath) {
-    this._targetxpath.internalValue = value;
-  }
-  public resetTargetxpath() {
-    this._targetxpath.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetxpathInput() {
-    return this._targetxpath.internalValue;
-  }
-}
-
-export class SyntheticsTestApiStepAssertionList extends cdktn.ComplexList {
-  public internalValue? : SyntheticsTestApiStepAssertion[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SyntheticsTestApiStepAssertionOutputReference {
-    return new SyntheticsTestApiStepAssertionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return syntheticsTestAssertionToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepExtractedValueParser {
   /**
   * Type of parser for a Synthetics global variable from a synthetics test. Valid values are `raw`, `json_path`, `regex`, `x_path`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * Regex or JSON path used for the parser. Not used with type `raw`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value?: string;
 }
@@ -1276,29 +480,29 @@ export interface SyntheticsTestApiStepExtractedValue {
   /**
   * When type is `http_header` or `grpc_metadata`, name of the header or metadatum to extract.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#field SyntheticsTest#field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#field SyntheticsTest#field}
   */
   readonly field?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Determines whether or not the extracted value will be obfuscated.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
   */
   readonly secure?: boolean | cdktn.IResolvable;
   /**
   * Property of the Synthetics Test Response to use for the variable. Valid values are `grpc_message`, `grpc_metadata`, `http_body`, `http_header`, `http_status_code`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * parser block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#parser SyntheticsTest#parser}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#parser SyntheticsTest#parser}
   */
   readonly parser: SyntheticsTestApiStepExtractedValueParser;
 }
@@ -1523,1506 +727,449 @@ export interface SyntheticsTestApiStepRequestBasicauth {
   /**
   * Access key for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#access_key SyntheticsTest#access_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#access_key SyntheticsTest#access_key}
   */
   readonly accessKey?: string;
   /**
   * Access token url for `oauth-client` or `oauth-rop` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#access_token_url SyntheticsTest#access_token_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#access_token_url SyntheticsTest#access_token_url}
   */
   readonly accessTokenUrl?: string;
   /**
   * Whether to inject the `exp` (expiration) claim automatically, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#add_claims_exp SyntheticsTest#add_claims_exp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#add_claims_exp SyntheticsTest#add_claims_exp}
   */
   readonly addClaimsExp?: boolean | cdktn.IResolvable;
   /**
   * Whether to inject the `iat` (issued at) claim automatically, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#add_claims_iat SyntheticsTest#add_claims_iat}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#add_claims_iat SyntheticsTest#add_claims_iat}
   */
   readonly addClaimsIat?: boolean | cdktn.IResolvable;
   /**
   * Algorithm to use for `jwt` authentication. Valid values are `HS256`, `RS256`, `ES256`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#algorithm SyntheticsTest#algorithm}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#algorithm SyntheticsTest#algorithm}
   */
   readonly algorithm?: string;
   /**
   * Audience for `oauth-client` or `oauth-rop` authentication. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#audience SyntheticsTest#audience}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#audience SyntheticsTest#audience}
   */
   readonly audience?: string;
   /**
   * Client ID for `oauth-client` or `oauth-rop` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#client_id SyntheticsTest#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#client_id SyntheticsTest#client_id}
   */
   readonly clientId?: string;
   /**
   * Client secret for `oauth-client` or `oauth-rop` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#client_secret SyntheticsTest#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#client_secret SyntheticsTest#client_secret}
   */
   readonly clientSecret?: string;
   /**
   * Domain for `ntlm` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#domain SyntheticsTest#domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#domain SyntheticsTest#domain}
   */
   readonly domain?: string;
   /**
   * Token time-to-live in seconds, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#expires_in SyntheticsTest#expires_in}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#expires_in SyntheticsTest#expires_in}
   */
   readonly expiresIn?: number;
   /**
   * Custom JWT header as a JSON string, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#header SyntheticsTest#header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#header SyntheticsTest#header}
   */
   readonly header?: string;
   /**
   * Password for authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#password SyntheticsTest#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#password SyntheticsTest#password}
   */
   readonly password?: string;
   /**
   * JWT claims as a JSON string, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#payload SyntheticsTest#payload}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#payload SyntheticsTest#payload}
   */
   readonly payload?: string;
   /**
   * Region for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#region SyntheticsTest#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#region SyntheticsTest#region}
   */
   readonly region?: string;
   /**
   * Resource for `oauth-client` or `oauth-rop` authentication. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#resource SyntheticsTest#resource}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#resource SyntheticsTest#resource}
   */
   readonly resource?: string;
   /**
   * Scope for `oauth-client` or `oauth-rop` authentication. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#scope SyntheticsTest#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#scope SyntheticsTest#scope}
   */
   readonly scope?: string;
   /**
   * Signing key for `jwt` authentication. Use the shared secret for `HS256` or the private key (PEM format) for `RS256` and `ES256`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secret SyntheticsTest#secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secret SyntheticsTest#secret}
   */
   readonly secret?: string;
   /**
   * Secret key for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secret_key SyntheticsTest#secret_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secret_key SyntheticsTest#secret_key}
   */
   readonly secretKey?: string;
   /**
   * Service name for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#service_name SyntheticsTest#service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#service_name SyntheticsTest#service_name}
   */
   readonly serviceName?: string;
   /**
   * Session token for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#session_token SyntheticsTest#session_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#session_token SyntheticsTest#session_token}
   */
   readonly sessionToken?: string;
   /**
   * Token API Authentication for `oauth-client` or `oauth-rop` authentication. Valid values are `header`, `body`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#token_api_authentication SyntheticsTest#token_api_authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#token_api_authentication SyntheticsTest#token_api_authentication}
   */
   readonly tokenApiAuthentication?: string;
   /**
   * Prefix added before the token in the `Authorization` header for `jwt` authentication. Defaults to `Bearer`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#token_prefix SyntheticsTest#token_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#token_prefix SyntheticsTest#token_prefix}
   */
   readonly tokenPrefix?: string;
   /**
   * Type of basic authentication to use when performing the test. Defaults to `"web"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type?: string;
   /**
   * Username for authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#username SyntheticsTest#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#username SyntheticsTest#username}
   */
   readonly username?: string;
   /**
   * Workstation for `ntlm` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#workstation SyntheticsTest#workstation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#workstation SyntheticsTest#workstation}
   */
   readonly workstation?: string;
 }
 
-export function syntheticsTestApiStepRequestBasicauthToTerraform(struct?: SyntheticsTestApiStepRequestBasicauthOutputReference | SyntheticsTestApiStepRequestBasicauth): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_key: cdktn.stringToTerraform(struct!.accessKey),
-    access_token_url: cdktn.stringToTerraform(struct!.accessTokenUrl),
-    add_claims_exp: cdktn.booleanToTerraform(struct!.addClaimsExp),
-    add_claims_iat: cdktn.booleanToTerraform(struct!.addClaimsIat),
-    algorithm: cdktn.stringToTerraform(struct!.algorithm),
-    audience: cdktn.stringToTerraform(struct!.audience),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    domain: cdktn.stringToTerraform(struct!.domain),
-    expires_in: cdktn.numberToTerraform(struct!.expiresIn),
-    header: cdktn.stringToTerraform(struct!.header),
-    password: cdktn.stringToTerraform(struct!.password),
-    payload: cdktn.stringToTerraform(struct!.payload),
-    region: cdktn.stringToTerraform(struct!.region),
-    resource: cdktn.stringToTerraform(struct!.resource),
-    scope: cdktn.stringToTerraform(struct!.scope),
-    secret: cdktn.stringToTerraform(struct!.secret),
-    secret_key: cdktn.stringToTerraform(struct!.secretKey),
-    service_name: cdktn.stringToTerraform(struct!.serviceName),
-    session_token: cdktn.stringToTerraform(struct!.sessionToken),
-    token_api_authentication: cdktn.stringToTerraform(struct!.tokenApiAuthentication),
-    token_prefix: cdktn.stringToTerraform(struct!.tokenPrefix),
-    type: cdktn.stringToTerraform(struct!.type),
-    username: cdktn.stringToTerraform(struct!.username),
-    workstation: cdktn.stringToTerraform(struct!.workstation),
-  }
+export function syntheticsTestApiStepRequestBasicauthToTerraform(struct?: SyntheticsTestRequestBasicauthOutputReference | SyntheticsTestApiStepRequestBasicauth): any {
+  return syntheticsTestRequestBasicauthToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepRequestBasicauthToHclTerraform(struct?: SyntheticsTestApiStepRequestBasicauthOutputReference | SyntheticsTestApiStepRequestBasicauth): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_key: {
-      value: cdktn.stringToHclTerraform(struct!.accessKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    access_token_url: {
-      value: cdktn.stringToHclTerraform(struct!.accessTokenUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    add_claims_exp: {
-      value: cdktn.booleanToHclTerraform(struct!.addClaimsExp),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    add_claims_iat: {
-      value: cdktn.booleanToHclTerraform(struct!.addClaimsIat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    algorithm: {
-      value: cdktn.stringToHclTerraform(struct!.algorithm),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    domain: {
-      value: cdktn.stringToHclTerraform(struct!.domain),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    expires_in: {
-      value: cdktn.numberToHclTerraform(struct!.expiresIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    header: {
-      value: cdktn.stringToHclTerraform(struct!.header),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    payload: {
-      value: cdktn.stringToHclTerraform(struct!.payload),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource: {
-      value: cdktn.stringToHclTerraform(struct!.resource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope: {
-      value: cdktn.stringToHclTerraform(struct!.scope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret: {
-      value: cdktn.stringToHclTerraform(struct!.secret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_key: {
-      value: cdktn.stringToHclTerraform(struct!.secretKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service_name: {
-      value: cdktn.stringToHclTerraform(struct!.serviceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    session_token: {
-      value: cdktn.stringToHclTerraform(struct!.sessionToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_api_authentication: {
-      value: cdktn.stringToHclTerraform(struct!.tokenApiAuthentication),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.tokenPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    workstation: {
-      value: cdktn.stringToHclTerraform(struct!.workstation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepRequestBasicauthOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepRequestBasicauth | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessKey = this._accessKey;
-    }
-    if (this._accessTokenUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessTokenUrl = this._accessTokenUrl;
-    }
-    if (this._addClaimsExp !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addClaimsExp = this._addClaimsExp;
-    }
-    if (this._addClaimsIat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addClaimsIat = this._addClaimsIat;
-    }
-    if (this._algorithm !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.algorithm = this._algorithm;
-    }
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._domain !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domain = this._domain;
-    }
-    if (this._expiresIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expiresIn = this._expiresIn;
-    }
-    if (this._header !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.header = this._header;
-    }
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._payload !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.payload = this._payload;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._resource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource;
-    }
-    if (this._scope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scope = this._scope;
-    }
-    if (this._secret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secret = this._secret;
-    }
-    if (this._secretKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretKey = this._secretKey;
-    }
-    if (this._serviceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceName = this._serviceName;
-    }
-    if (this._sessionToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sessionToken = this._sessionToken;
-    }
-    if (this._tokenApiAuthentication !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenApiAuthentication = this._tokenApiAuthentication;
-    }
-    if (this._tokenPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenPrefix = this._tokenPrefix;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    if (this._workstation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workstation = this._workstation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepRequestBasicauth | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._accessKey = undefined;
-      this._accessTokenUrl = undefined;
-      this._addClaimsExp = undefined;
-      this._addClaimsIat = undefined;
-      this._algorithm = undefined;
-      this._audience = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._domain = undefined;
-      this._expiresIn = undefined;
-      this._header = undefined;
-      this._password = undefined;
-      this._payload = undefined;
-      this._region = undefined;
-      this._resource = undefined;
-      this._scope = undefined;
-      this._secret = undefined;
-      this._secretKey = undefined;
-      this._serviceName = undefined;
-      this._sessionToken = undefined;
-      this._tokenApiAuthentication = undefined;
-      this._tokenPrefix = undefined;
-      this._type = undefined;
-      this._username = undefined;
-      this._workstation = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._accessKey = value.accessKey;
-      this._accessTokenUrl = value.accessTokenUrl;
-      this._addClaimsExp = value.addClaimsExp;
-      this._addClaimsIat = value.addClaimsIat;
-      this._algorithm = value.algorithm;
-      this._audience = value.audience;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._domain = value.domain;
-      this._expiresIn = value.expiresIn;
-      this._header = value.header;
-      this._password = value.password;
-      this._payload = value.payload;
-      this._region = value.region;
-      this._resource = value.resource;
-      this._scope = value.scope;
-      this._secret = value.secret;
-      this._secretKey = value.secretKey;
-      this._serviceName = value.serviceName;
-      this._sessionToken = value.sessionToken;
-      this._tokenApiAuthentication = value.tokenApiAuthentication;
-      this._tokenPrefix = value.tokenPrefix;
-      this._type = value.type;
-      this._username = value.username;
-      this._workstation = value.workstation;
-    }
-  }
-
-  // access_key - computed: false, optional: true, required: false
-  private _accessKey?: string; 
-  public get accessKey() {
-    return this.getStringAttribute('access_key');
-  }
-  public set accessKey(value: string) {
-    this._accessKey = value;
-  }
-  public resetAccessKey() {
-    this._accessKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessKeyInput() {
-    return this._accessKey;
-  }
-
-  // access_token_url - computed: false, optional: true, required: false
-  private _accessTokenUrl?: string; 
-  public get accessTokenUrl() {
-    return this.getStringAttribute('access_token_url');
-  }
-  public set accessTokenUrl(value: string) {
-    this._accessTokenUrl = value;
-  }
-  public resetAccessTokenUrl() {
-    this._accessTokenUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenUrlInput() {
-    return this._accessTokenUrl;
-  }
-
-  // add_claims_exp - computed: false, optional: true, required: false
-  private _addClaimsExp?: boolean | cdktn.IResolvable; 
-  public get addClaimsExp() {
-    return this.getBooleanAttribute('add_claims_exp');
-  }
-  public set addClaimsExp(value: boolean | cdktn.IResolvable) {
-    this._addClaimsExp = value;
-  }
-  public resetAddClaimsExp() {
-    this._addClaimsExp = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addClaimsExpInput() {
-    return this._addClaimsExp;
-  }
-
-  // add_claims_iat - computed: false, optional: true, required: false
-  private _addClaimsIat?: boolean | cdktn.IResolvable; 
-  public get addClaimsIat() {
-    return this.getBooleanAttribute('add_claims_iat');
-  }
-  public set addClaimsIat(value: boolean | cdktn.IResolvable) {
-    this._addClaimsIat = value;
-  }
-  public resetAddClaimsIat() {
-    this._addClaimsIat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addClaimsIatInput() {
-    return this._addClaimsIat;
-  }
-
-  // algorithm - computed: false, optional: true, required: false
-  private _algorithm?: string; 
-  public get algorithm() {
-    return this.getStringAttribute('algorithm');
-  }
-  public set algorithm(value: string) {
-    this._algorithm = value;
-  }
-  public resetAlgorithm() {
-    this._algorithm = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get algorithmInput() {
-    return this._algorithm;
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // client_id - computed: false, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // domain - computed: false, optional: true, required: false
-  private _domain?: string; 
-  public get domain() {
-    return this.getStringAttribute('domain');
-  }
-  public set domain(value: string) {
-    this._domain = value;
-  }
-  public resetDomain() {
-    this._domain = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainInput() {
-    return this._domain;
-  }
-
-  // expires_in - computed: false, optional: true, required: false
-  private _expiresIn?: number; 
-  public get expiresIn() {
-    return this.getNumberAttribute('expires_in');
-  }
-  public set expiresIn(value: number) {
-    this._expiresIn = value;
-  }
-  public resetExpiresIn() {
-    this._expiresIn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expiresInInput() {
-    return this._expiresIn;
-  }
-
-  // header - computed: false, optional: true, required: false
-  private _header?: string; 
-  public get header() {
-    return this.getStringAttribute('header');
-  }
-  public set header(value: string) {
-    this._header = value;
-  }
-  public resetHeader() {
-    this._header = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerInput() {
-    return this._header;
-  }
-
-  // password - computed: false, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // payload - computed: false, optional: true, required: false
-  private _payload?: string; 
-  public get payload() {
-    return this.getStringAttribute('payload');
-  }
-  public set payload(value: string) {
-    this._payload = value;
-  }
-  public resetPayload() {
-    this._payload = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get payloadInput() {
-    return this._payload;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // resource - computed: false, optional: true, required: false
-  private _resource?: string; 
-  public get resource() {
-    return this.getStringAttribute('resource');
-  }
-  public set resource(value: string) {
-    this._resource = value;
-  }
-  public resetResource() {
-    this._resource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource;
-  }
-
-  // scope - computed: false, optional: true, required: false
-  private _scope?: string; 
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-  public set scope(value: string) {
-    this._scope = value;
-  }
-  public resetScope() {
-    this._scope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeInput() {
-    return this._scope;
-  }
-
-  // secret - computed: false, optional: true, required: false
-  private _secret?: string; 
-  public get secret() {
-    return this.getStringAttribute('secret');
-  }
-  public set secret(value: string) {
-    this._secret = value;
-  }
-  public resetSecret() {
-    this._secret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretInput() {
-    return this._secret;
-  }
-
-  // secret_key - computed: false, optional: true, required: false
-  private _secretKey?: string; 
-  public get secretKey() {
-    return this.getStringAttribute('secret_key');
-  }
-  public set secretKey(value: string) {
-    this._secretKey = value;
-  }
-  public resetSecretKey() {
-    this._secretKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretKeyInput() {
-    return this._secretKey;
-  }
-
-  // service_name - computed: false, optional: true, required: false
-  private _serviceName?: string; 
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-  public set serviceName(value: string) {
-    this._serviceName = value;
-  }
-  public resetServiceName() {
-    this._serviceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceNameInput() {
-    return this._serviceName;
-  }
-
-  // session_token - computed: false, optional: true, required: false
-  private _sessionToken?: string; 
-  public get sessionToken() {
-    return this.getStringAttribute('session_token');
-  }
-  public set sessionToken(value: string) {
-    this._sessionToken = value;
-  }
-  public resetSessionToken() {
-    this._sessionToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sessionTokenInput() {
-    return this._sessionToken;
-  }
-
-  // token_api_authentication - computed: false, optional: true, required: false
-  private _tokenApiAuthentication?: string; 
-  public get tokenApiAuthentication() {
-    return this.getStringAttribute('token_api_authentication');
-  }
-  public set tokenApiAuthentication(value: string) {
-    this._tokenApiAuthentication = value;
-  }
-  public resetTokenApiAuthentication() {
-    this._tokenApiAuthentication = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenApiAuthenticationInput() {
-    return this._tokenApiAuthentication;
-  }
-
-  // token_prefix - computed: false, optional: true, required: false
-  private _tokenPrefix?: string; 
-  public get tokenPrefix() {
-    return this.getStringAttribute('token_prefix');
-  }
-  public set tokenPrefix(value: string) {
-    this._tokenPrefix = value;
-  }
-  public resetTokenPrefix() {
-    this._tokenPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenPrefixInput() {
-    return this._tokenPrefix;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // username - computed: false, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
-
-  // workstation - computed: false, optional: true, required: false
-  private _workstation?: string; 
-  public get workstation() {
-    return this.getStringAttribute('workstation');
-  }
-  public set workstation(value: string) {
-    this._workstation = value;
-  }
-  public resetWorkstation() {
-    this._workstation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workstationInput() {
-    return this._workstation;
-  }
+export function syntheticsTestApiStepRequestBasicauthToHclTerraform(struct?: SyntheticsTestRequestBasicauthOutputReference | SyntheticsTestApiStepRequestBasicauth): any {
+  return syntheticsTestRequestBasicauthToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepRequestClientCertificateCert {
   /**
   * Content of the certificate.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#content SyntheticsTest#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#content SyntheticsTest#content}
   */
   readonly content?: string;
   /**
   * File name for the certificate. Defaults to `"Provided in Terraform config"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
   */
   readonly filename?: string;
 }
 
-export function syntheticsTestApiStepRequestClientCertificateCertToTerraform(struct?: SyntheticsTestApiStepRequestClientCertificateCertOutputReference | SyntheticsTestApiStepRequestClientCertificateCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    filename: cdktn.stringToTerraform(struct!.filename),
-  }
+export function syntheticsTestApiStepRequestClientCertificateCertToTerraform(struct?: SyntheticsTestRequestClientCertificateKeyOutputReference | SyntheticsTestApiStepRequestClientCertificateCert): any {
+  return syntheticsTestRequestClientCertificateKeyToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepRequestClientCertificateCertToHclTerraform(struct?: SyntheticsTestApiStepRequestClientCertificateCertOutputReference | SyntheticsTestApiStepRequestClientCertificateCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filename: {
-      value: cdktn.stringToHclTerraform(struct!.filename),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepRequestClientCertificateCertOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepRequestClientCertificateCert | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._filename !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filename = this._filename;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepRequestClientCertificateCert | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._content = undefined;
-      this._filename = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._content = value.content;
-      this._filename = value.filename;
-    }
-  }
-
-  // content - computed: false, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // filename - computed: false, optional: true, required: false
-  private _filename?: string; 
-  public get filename() {
-    return this.getStringAttribute('filename');
-  }
-  public set filename(value: string) {
-    this._filename = value;
-  }
-  public resetFilename() {
-    this._filename = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filenameInput() {
-    return this._filename;
-  }
+export function syntheticsTestApiStepRequestClientCertificateCertToHclTerraform(struct?: SyntheticsTestRequestClientCertificateKeyOutputReference | SyntheticsTestApiStepRequestClientCertificateCert): any {
+  return syntheticsTestRequestClientCertificateKeyToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepRequestClientCertificateKey {
   /**
   * Content of the certificate.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#content SyntheticsTest#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#content SyntheticsTest#content}
   */
   readonly content?: string;
   /**
   * File name for the certificate. Defaults to `"Provided in Terraform config"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
   */
   readonly filename?: string;
 }
 
-export function syntheticsTestApiStepRequestClientCertificateKeyToTerraform(struct?: SyntheticsTestApiStepRequestClientCertificateKeyOutputReference | SyntheticsTestApiStepRequestClientCertificateKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    filename: cdktn.stringToTerraform(struct!.filename),
-  }
+export function syntheticsTestApiStepRequestClientCertificateKeyToTerraform(struct?: SyntheticsTestRequestClientCertificateKeyOutputReference | SyntheticsTestApiStepRequestClientCertificateKey): any {
+  return syntheticsTestRequestClientCertificateKeyToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepRequestClientCertificateKeyToHclTerraform(struct?: SyntheticsTestApiStepRequestClientCertificateKeyOutputReference | SyntheticsTestApiStepRequestClientCertificateKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filename: {
-      value: cdktn.stringToHclTerraform(struct!.filename),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepRequestClientCertificateKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepRequestClientCertificateKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._filename !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filename = this._filename;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepRequestClientCertificateKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._content = undefined;
-      this._filename = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._content = value.content;
-      this._filename = value.filename;
-    }
-  }
-
-  // content - computed: false, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // filename - computed: false, optional: true, required: false
-  private _filename?: string; 
-  public get filename() {
-    return this.getStringAttribute('filename');
-  }
-  public set filename(value: string) {
-    this._filename = value;
-  }
-  public resetFilename() {
-    this._filename = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filenameInput() {
-    return this._filename;
-  }
+export function syntheticsTestApiStepRequestClientCertificateKeyToHclTerraform(struct?: SyntheticsTestRequestClientCertificateKeyOutputReference | SyntheticsTestApiStepRequestClientCertificateKey): any {
+  return syntheticsTestRequestClientCertificateKeyToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepRequestClientCertificate {
   /**
   * cert block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#cert SyntheticsTest#cert}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#cert SyntheticsTest#cert}
   */
   readonly cert: SyntheticsTestApiStepRequestClientCertificateCert;
   /**
   * key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#key SyntheticsTest#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#key SyntheticsTest#key}
   */
   readonly key: SyntheticsTestApiStepRequestClientCertificateKey;
 }
 
-export function syntheticsTestApiStepRequestClientCertificateToTerraform(struct?: SyntheticsTestApiStepRequestClientCertificateOutputReference | SyntheticsTestApiStepRequestClientCertificate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cert: syntheticsTestApiStepRequestClientCertificateCertToTerraform(struct!.cert),
-    key: syntheticsTestApiStepRequestClientCertificateKeyToTerraform(struct!.key),
-  }
+export function syntheticsTestApiStepRequestClientCertificateToTerraform(struct?: SyntheticsTestRequestClientCertificateOutputReference | SyntheticsTestApiStepRequestClientCertificate): any {
+  return syntheticsTestRequestClientCertificateToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepRequestClientCertificateToHclTerraform(struct?: SyntheticsTestApiStepRequestClientCertificateOutputReference | SyntheticsTestApiStepRequestClientCertificate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cert: {
-      value: syntheticsTestApiStepRequestClientCertificateCertToHclTerraform(struct!.cert),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SyntheticsTestApiStepRequestClientCertificateCertList",
-    },
-    key: {
-      value: syntheticsTestApiStepRequestClientCertificateKeyToHclTerraform(struct!.key),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SyntheticsTestApiStepRequestClientCertificateKeyList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepRequestClientCertificateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepRequestClientCertificate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cert?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cert = this._cert?.internalValue;
-    }
-    if (this._key?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepRequestClientCertificate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cert.internalValue = undefined;
-      this._key.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cert.internalValue = value.cert;
-      this._key.internalValue = value.key;
-    }
-  }
-
-  // cert - computed: false, optional: false, required: true
-  private _cert = new SyntheticsTestApiStepRequestClientCertificateCertOutputReference(this, "cert");
-  public get cert() {
-    return this._cert;
-  }
-  public putCert(value: SyntheticsTestApiStepRequestClientCertificateCert) {
-    this._cert.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certInput() {
-    return this._cert.internalValue;
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key = new SyntheticsTestApiStepRequestClientCertificateKeyOutputReference(this, "key");
-  public get key() {
-    return this._key;
-  }
-  public putKey(value: SyntheticsTestApiStepRequestClientCertificateKey) {
-    this._key.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key.internalValue;
-  }
+export function syntheticsTestApiStepRequestClientCertificateToHclTerraform(struct?: SyntheticsTestRequestClientCertificateOutputReference | SyntheticsTestApiStepRequestClientCertificate): any {
+  return syntheticsTestRequestClientCertificateToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepRequestDefinition {
   /**
   * For SSL tests, whether or not the test should allow self signed certificates.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#accept_self_signed SyntheticsTest#accept_self_signed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#accept_self_signed SyntheticsTest#accept_self_signed}
   */
   readonly acceptSelfSigned?: boolean | cdktn.IResolvable;
   /**
   * Allows loading insecure content for a request in an API test or in a multistep API test step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#allow_insecure SyntheticsTest#allow_insecure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#allow_insecure SyntheticsTest#allow_insecure}
   */
   readonly allowInsecure?: boolean | cdktn.IResolvable;
   /**
   * The request body.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#body SyntheticsTest#body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#body SyntheticsTest#body}
   */
   readonly body?: string;
   /**
   * Type of the request body. Valid values are `text/plain`, `application/json`, `text/xml`, `text/html`, `application/x-www-form-urlencoded`, `graphql`, `application/octet-stream`, `multipart/form-data`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#body_type SyntheticsTest#body_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#body_type SyntheticsTest#body_type}
   */
   readonly bodyType?: string;
   /**
   * The type of gRPC call to perform, or the MCP step call (`init`, `tool_list`, `tool_call`). Valid values are `healthcheck`, `unary`, `init`, `tool_list`, `tool_call`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#call_type SyntheticsTest#call_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#call_type SyntheticsTest#call_type}
   */
   readonly callType?: string;
   /**
   * By default, the client certificate is applied on the domain of the starting URL for browser tests. If you want your client certificate to be applied on other domains instead, add them in `certificate_domains`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#certificate_domains SyntheticsTest#certificate_domains}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#certificate_domains SyntheticsTest#certificate_domains}
   */
   readonly certificateDomains?: string[];
   /**
   * For SSL tests, whether or not the test should fail on revoked certificate in stapled OCSP.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#check_certificate_revocation SyntheticsTest#check_certificate_revocation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#check_certificate_revocation SyntheticsTest#check_certificate_revocation}
   */
   readonly checkCertificateRevocation?: boolean | cdktn.IResolvable;
   /**
   * For Network Path tests, an optional label displayed for the destination host in the Network Path visualization.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#destination_service SyntheticsTest#destination_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#destination_service SyntheticsTest#destination_service}
   */
   readonly destinationService?: string;
   /**
   * For SSL tests, whether or not the test should disable fetching intermediate certificates from AIA
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#disable_aia_intermediate_fetching SyntheticsTest#disable_aia_intermediate_fetching}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#disable_aia_intermediate_fetching SyntheticsTest#disable_aia_intermediate_fetching}
   */
   readonly disableAiaIntermediateFetching?: boolean | cdktn.IResolvable;
   /**
   * DNS server to use for DNS tests (`subtype = "dns"`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#dns_server SyntheticsTest#dns_server}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#dns_server SyntheticsTest#dns_server}
   */
   readonly dnsServer?: string;
   /**
   * DNS server port to use for DNS tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#dns_server_port SyntheticsTest#dns_server_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#dns_server_port SyntheticsTest#dns_server_port}
   */
   readonly dnsServerPort?: string;
   /**
   * For Network Path tests, the number of packets sent to probe the destination to measure packet loss, latency, and jitter.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#e2e_queries SyntheticsTest#e2e_queries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#e2e_queries SyntheticsTest#e2e_queries}
   */
   readonly e2EQueries?: number;
   /**
   * Determines whether or not the API HTTP test should follow redirects.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#follow_redirects SyntheticsTest#follow_redirects}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#follow_redirects SyntheticsTest#follow_redirects}
   */
   readonly followRedirects?: boolean | cdktn.IResolvable;
   /**
   * Form data to be sent when `body_type` is `multipart/form-data`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#form SyntheticsTest#form}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#form SyntheticsTest#form}
   */
   readonly form?: { [key: string]: string };
   /**
   * Host name to perform the test with.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#host SyntheticsTest#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#host SyntheticsTest#host}
   */
   readonly host?: string;
   /**
   * HTTP version to use for an HTTP request in an API test or step. Valid values are `http1`, `http2`, `any`. Defaults to `"any"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#http_version SyntheticsTest#http_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#http_version SyntheticsTest#http_version}
   */
   readonly httpVersion?: string;
   /**
   * For Websocket tests, whether the message is treated as a base64-encoded string in the server.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#is_message_base64_encoded SyntheticsTest#is_message_base64_encoded}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#is_message_base64_encoded SyntheticsTest#is_message_base64_encoded}
   */
   readonly isMessageBase64Encoded?: boolean | cdktn.IResolvable;
   /**
   * For Network Path tests, the maximum time-to-live (max number of hops) used in outgoing probe packets.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#max_ttl SyntheticsTest#max_ttl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#max_ttl SyntheticsTest#max_ttl}
   */
   readonly maxTtl?: number;
   /**
   * For MCP API steps, the MCP protocol version used by the request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#mcp_protocol_version SyntheticsTest#mcp_protocol_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#mcp_protocol_version SyntheticsTest#mcp_protocol_version}
   */
   readonly mcpProtocolVersion?: string;
   /**
   * For gRPC, UDP, and Websocket tests, message to send with the request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#message SyntheticsTest#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#message SyntheticsTest#message}
   */
   readonly message?: string;
   /**
   * Either the HTTP method/verb to use or a gRPC method available on the service set in the `service` field. Required if `subtype` is `HTTP` or if `subtype` is `grpc` and `callType` is `unary`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#method SyntheticsTest#method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#method SyntheticsTest#method}
   */
   readonly method?: string;
   /**
   * Determines whether or not to save the response body.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#no_saving_response_body SyntheticsTest#no_saving_response_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#no_saving_response_body SyntheticsTest#no_saving_response_body}
   */
   readonly noSavingResponseBody?: boolean | cdktn.IResolvable;
   /**
   * Number of pings to use per test for ICMP tests (`subtype = "icmp"`) between 0 and 10.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#number_of_packets SyntheticsTest#number_of_packets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#number_of_packets SyntheticsTest#number_of_packets}
   */
   readonly numberOfPackets?: number;
   /**
   * Persist cookies across redirects.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#persist_cookies SyntheticsTest#persist_cookies}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#persist_cookies SyntheticsTest#persist_cookies}
   */
   readonly persistCookies?: boolean | cdktn.IResolvable;
   /**
   * The content of a proto file as a string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#plain_proto_file SyntheticsTest#plain_proto_file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#plain_proto_file SyntheticsTest#plain_proto_file}
   */
   readonly plainProtoFile?: string;
   /**
   * Port to use when performing the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#port SyntheticsTest#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#port SyntheticsTest#port}
   */
   readonly port?: string;
   /**
   * A protobuf JSON descriptor. **Deprecated.** Use `plain_proto_file` instead.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#proto_json_descriptor SyntheticsTest#proto_json_descriptor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#proto_json_descriptor SyntheticsTest#proto_json_descriptor}
   */
   readonly protoJsonDescriptor?: string;
   /**
   * For SSL tests, it specifies on which server you want to initiate the TLS handshake, allowing the server to present one of multiple possible certificates on the same IP address and TCP port number.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#servername SyntheticsTest#servername}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#servername SyntheticsTest#servername}
   */
   readonly servername?: string;
   /**
   * The gRPC service on which you want to perform the gRPC call.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#service SyntheticsTest#service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#service SyntheticsTest#service}
   */
   readonly service?: string;
   /**
   * This will turn on a traceroute probe to discover all gateways along the path to the host destination. For ICMP tests (`subtype = "icmp"`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#should_track_hops SyntheticsTest#should_track_hops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#should_track_hops SyntheticsTest#should_track_hops}
   */
   readonly shouldTrackHops?: boolean | cdktn.IResolvable;
   /**
   * For Network Path tests, an optional label displayed for the source host in the Network Path visualization
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#source_service SyntheticsTest#source_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#source_service SyntheticsTest#source_service}
   */
   readonly sourceService?: string;
   /**
   * For TCP Network Path tests, the TCP traceroute strategy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tcp_method SyntheticsTest#tcp_method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tcp_method SyntheticsTest#tcp_method}
   */
   readonly tcpMethod?: string;
   /**
   * Timeout in seconds for the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
   */
   readonly timeout?: number;
   /**
   * For MCP API steps, the JSON-encoded arguments to pass to the tool when `call_type` is `tool_call`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tool_args SyntheticsTest#tool_args}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tool_args SyntheticsTest#tool_args}
   */
   readonly toolArgs?: string;
   /**
   * For MCP API steps, the name of the tool to call. Required when `call_type` is `tool_call`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tool_name SyntheticsTest#tool_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tool_name SyntheticsTest#tool_name}
   */
   readonly toolName?: string;
   /**
   * For Network Path tests, the number of traceroute path tracings.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#traceroute_queries SyntheticsTest#traceroute_queries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#traceroute_queries SyntheticsTest#traceroute_queries}
   */
   readonly tracerouteQueries?: number;
   /**
   * The URL to send the request to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#url SyntheticsTest#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#url SyntheticsTest#url}
   */
   readonly url?: string;
 }
@@ -4152,420 +2299,81 @@ export interface SyntheticsTestApiStepRequestFile {
   /**
   * Content of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#content SyntheticsTest#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#content SyntheticsTest#content}
   */
   readonly content?: string;
   /**
   * Encoding of the file content. Must be `base64` when content contains base64-encoded data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#encoding SyntheticsTest#encoding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#encoding SyntheticsTest#encoding}
   */
   readonly encoding?: string;
   /**
   * Name of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Original name of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#original_file_name SyntheticsTest#original_file_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#original_file_name SyntheticsTest#original_file_name}
   */
   readonly originalFileName?: string;
   /**
   * Size of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#size SyntheticsTest#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#size SyntheticsTest#size}
   */
   readonly size: number;
   /**
   * Type of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
 }
 
 export function syntheticsTestApiStepRequestFileToTerraform(struct?: SyntheticsTestApiStepRequestFile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    encoding: cdktn.stringToTerraform(struct!.encoding),
-    name: cdktn.stringToTerraform(struct!.name),
-    original_file_name: cdktn.stringToTerraform(struct!.originalFileName),
-    size: cdktn.numberToTerraform(struct!.size),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return syntheticsTestRequestFileToTerraform(struct);
 }
-
 
 export function syntheticsTestApiStepRequestFileToHclTerraform(struct?: SyntheticsTestApiStepRequestFile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encoding: {
-      value: cdktn.stringToHclTerraform(struct!.encoding),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    original_file_name: {
-      value: cdktn.stringToHclTerraform(struct!.originalFileName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    size: {
-      value: cdktn.numberToHclTerraform(struct!.size),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepRequestFileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepRequestFile | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._encoding !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encoding = this._encoding;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._originalFileName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.originalFileName = this._originalFileName;
-    }
-    if (this._size !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.size = this._size;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepRequestFile | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._encoding = undefined;
-      this._name = undefined;
-      this._originalFileName = undefined;
-      this._size = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._encoding = value.encoding;
-      this._name = value.name;
-      this._originalFileName = value.originalFileName;
-      this._size = value.size;
-      this._type = value.type;
-    }
-  }
-
-  // bucket_key - computed: true, optional: false, required: false
-  public get bucketKey() {
-    return this.getStringAttribute('bucket_key');
-  }
-
-  // content - computed: false, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // encoding - computed: false, optional: true, required: false
-  private _encoding?: string; 
-  public get encoding() {
-    return this.getStringAttribute('encoding');
-  }
-  public set encoding(value: string) {
-    this._encoding = value;
-  }
-  public resetEncoding() {
-    this._encoding = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encodingInput() {
-    return this._encoding;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // original_file_name - computed: false, optional: true, required: false
-  private _originalFileName?: string; 
-  public get originalFileName() {
-    return this.getStringAttribute('original_file_name');
-  }
-  public set originalFileName(value: string) {
-    this._originalFileName = value;
-  }
-  public resetOriginalFileName() {
-    this._originalFileName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get originalFileNameInput() {
-    return this._originalFileName;
-  }
-
-  // size - computed: false, optional: false, required: true
-  private _size?: number; 
-  public get size() {
-    return this.getNumberAttribute('size');
-  }
-  public set size(value: number) {
-    this._size = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInput() {
-    return this._size;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class SyntheticsTestApiStepRequestFileList extends cdktn.ComplexList {
-  public internalValue? : SyntheticsTestApiStepRequestFile[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SyntheticsTestApiStepRequestFileOutputReference {
-    return new SyntheticsTestApiStepRequestFileOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return syntheticsTestRequestFileToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepRequestProxy {
   /**
   * Header name and value map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#headers SyntheticsTest#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#headers SyntheticsTest#headers}
   */
   readonly headers?: { [key: string]: string };
   /**
   * URL of the proxy to perform the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#url SyntheticsTest#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#url SyntheticsTest#url}
   */
   readonly url: string;
 }
 
-export function syntheticsTestApiStepRequestProxyToTerraform(struct?: SyntheticsTestApiStepRequestProxyOutputReference | SyntheticsTestApiStepRequestProxy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    headers: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.headers),
-    url: cdktn.stringToTerraform(struct!.url),
-  }
+export function syntheticsTestApiStepRequestProxyToTerraform(struct?: SyntheticsTestRequestProxyOutputReference | SyntheticsTestApiStepRequestProxy): any {
+  return syntheticsTestRequestProxyToTerraform(struct);
 }
 
-
-export function syntheticsTestApiStepRequestProxyToHclTerraform(struct?: SyntheticsTestApiStepRequestProxyOutputReference | SyntheticsTestApiStepRequestProxy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    headers: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.headers),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    url: {
-      value: cdktn.stringToHclTerraform(struct!.url),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestApiStepRequestProxyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestApiStepRequestProxy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headers = this._headers;
-    }
-    if (this._url !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.url = this._url;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestApiStepRequestProxy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._headers = undefined;
-      this._url = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._headers = value.headers;
-      this._url = value.url;
-    }
-  }
-
-  // headers - computed: false, optional: true, required: false
-  private _headers?: { [key: string]: string }; 
-  public get headers() {
-    return this.getStringMapAttribute('headers');
-  }
-  public set headers(value: { [key: string]: string }) {
-    this._headers = value;
-  }
-  public resetHeaders() {
-    this._headers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headersInput() {
-    return this._headers;
-  }
-
-  // url - computed: false, optional: false, required: true
-  private _url?: string; 
-  public get url() {
-    return this.getStringAttribute('url');
-  }
-  public set url(value: string) {
-    this._url = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlInput() {
-    return this._url;
-  }
+export function syntheticsTestApiStepRequestProxyToHclTerraform(struct?: SyntheticsTestRequestProxyOutputReference | SyntheticsTestApiStepRequestProxy): any {
+  return syntheticsTestRequestProxyToHclTerraform(struct);
 }
 export interface SyntheticsTestApiStepRetry {
   /**
-  * Number of retries needed to consider a location as failed before sending a notification alert. Maximum value: `3` for `api` tests, `2` for `browser` and `mobile` tests. Defaults to `0`.
+  * Number of times to retry the step if it fails. Maximum value: `5`. Defaults to `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#count SyntheticsTest#count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#count SyntheticsTest#count}
   */
   readonly count?: number;
   /**
-  * Interval between a failed test and the next retry in milliseconds. Maximum value: `5000`. Defaults to `300`.
+  * Interval between a failed step and the next retry in milliseconds. Maximum value: `5000`. Defaults to `300`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#interval SyntheticsTest#interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#interval SyntheticsTest#interval}
   */
   readonly interval?: number;
 }
@@ -4680,115 +2488,115 @@ export interface SyntheticsTestApiStep {
   /**
   * Determines whether or not to continue with test if this step fails.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#allow_failure SyntheticsTest#allow_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#allow_failure SyntheticsTest#allow_failure}
   */
   readonly allowFailure?: boolean | cdktn.IResolvable;
   /**
   * Determines whether or not to exit the test if the step succeeds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#exit_if_succeed SyntheticsTest#exit_if_succeed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#exit_if_succeed SyntheticsTest#exit_if_succeed}
   */
   readonly exitIfSucceed?: boolean | cdktn.IResolvable;
   /**
   * Generate variables using JavaScript.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#extracted_values_from_script SyntheticsTest#extracted_values_from_script}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#extracted_values_from_script SyntheticsTest#extracted_values_from_script}
   */
   readonly extractedValuesFromScript?: string;
   /**
   * Determines whether or not to consider the entire test as failed if this step fails. Can be used only if `allow_failure` is `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#is_critical SyntheticsTest#is_critical}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#is_critical SyntheticsTest#is_critical}
   */
   readonly isCritical?: boolean | cdktn.IResolvable;
   /**
   * The name of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Header name and value map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_headers SyntheticsTest#request_headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_headers SyntheticsTest#request_headers}
   */
   readonly requestHeaders?: { [key: string]: string };
   /**
   * Metadata to include when performing the gRPC request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_metadata SyntheticsTest#request_metadata}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_metadata SyntheticsTest#request_metadata}
   */
   readonly requestMetadata?: { [key: string]: string };
   /**
   * Query arguments name and value map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_query SyntheticsTest#request_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_query SyntheticsTest#request_query}
   */
   readonly requestQuery?: { [key: string]: string };
   /**
   * Public ID of the test to be played as part of a `playSubTest` step type.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#subtest_public_id SyntheticsTest#subtest_public_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#subtest_public_id SyntheticsTest#subtest_public_id}
   */
   readonly subtestPublicId?: string;
   /**
   * The subtype of the Synthetic multistep API test step. Valid values are `http`, `grpc`, `ssl`, `dns`, `tcp`, `udp`, `icmp`, `websocket`, `mcp`, `wait`, `playSubTest`. Defaults to `"http"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#subtype SyntheticsTest#subtype}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#subtype SyntheticsTest#subtype}
   */
   readonly subtype?: string;
   /**
   * The time to wait in seconds. Minimum value: 0. Maximum value: 180.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value?: number;
   /**
   * assertion block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#assertion SyntheticsTest#assertion}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#assertion SyntheticsTest#assertion}
   */
   readonly assertion?: SyntheticsTestApiStepAssertion[] | cdktn.IResolvable;
   /**
   * extracted_value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#extracted_value SyntheticsTest#extracted_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#extracted_value SyntheticsTest#extracted_value}
   */
   readonly extractedValue?: SyntheticsTestApiStepExtractedValue[] | cdktn.IResolvable;
   /**
   * request_basicauth block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_basicauth SyntheticsTest#request_basicauth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_basicauth SyntheticsTest#request_basicauth}
   */
   readonly requestBasicauth?: SyntheticsTestApiStepRequestBasicauth;
   /**
   * request_client_certificate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_client_certificate SyntheticsTest#request_client_certificate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_client_certificate SyntheticsTest#request_client_certificate}
   */
   readonly requestClientCertificate?: SyntheticsTestApiStepRequestClientCertificate;
   /**
   * request_definition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_definition SyntheticsTest#request_definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_definition SyntheticsTest#request_definition}
   */
   readonly requestDefinition?: SyntheticsTestApiStepRequestDefinition;
   /**
   * request_file block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_file SyntheticsTest#request_file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_file SyntheticsTest#request_file}
   */
   readonly requestFile?: SyntheticsTestApiStepRequestFile[] | cdktn.IResolvable;
   /**
   * request_proxy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request_proxy SyntheticsTest#request_proxy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request_proxy SyntheticsTest#request_proxy}
   */
   readonly requestProxy?: SyntheticsTestApiStepRequestProxy;
   /**
   * retry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#retry SyntheticsTest#retry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#retry SyntheticsTest#retry}
   */
   readonly retry?: SyntheticsTestApiStepRetry;
 }
@@ -4810,13 +2618,13 @@ export function syntheticsTestApiStepToTerraform(struct?: SyntheticsTestApiStep 
     subtest_public_id: cdktn.stringToTerraform(struct!.subtestPublicId),
     subtype: cdktn.stringToTerraform(struct!.subtype),
     value: cdktn.numberToTerraform(struct!.value),
-    assertion: cdktn.listMapper(syntheticsTestApiStepAssertionToTerraform, true)(struct!.assertion),
+    assertion: cdktn.listMapper(syntheticsTestAssertionToTerraform, true)(struct!.assertion),
     extracted_value: cdktn.listMapper(syntheticsTestApiStepExtractedValueToTerraform, true)(struct!.extractedValue),
-    request_basicauth: syntheticsTestApiStepRequestBasicauthToTerraform(struct!.requestBasicauth),
-    request_client_certificate: syntheticsTestApiStepRequestClientCertificateToTerraform(struct!.requestClientCertificate),
+    request_basicauth: syntheticsTestRequestBasicauthToTerraform(struct!.requestBasicauth),
+    request_client_certificate: syntheticsTestRequestClientCertificateToTerraform(struct!.requestClientCertificate),
     request_definition: syntheticsTestApiStepRequestDefinitionToTerraform(struct!.requestDefinition),
-    request_file: cdktn.listMapper(syntheticsTestApiStepRequestFileToTerraform, true)(struct!.requestFile),
-    request_proxy: syntheticsTestApiStepRequestProxyToTerraform(struct!.requestProxy),
+    request_file: cdktn.listMapper(syntheticsTestRequestFileToTerraform, true)(struct!.requestFile),
+    request_proxy: syntheticsTestRequestProxyToTerraform(struct!.requestProxy),
     retry: syntheticsTestApiStepRetryToTerraform(struct!.retry),
   }
 }
@@ -4895,10 +2703,10 @@ export function syntheticsTestApiStepToHclTerraform(struct?: SyntheticsTestApiSt
       storageClassType: "number",
     },
     assertion: {
-      value: cdktn.listMapperHcl(syntheticsTestApiStepAssertionToHclTerraform, true)(struct!.assertion),
+      value: cdktn.listMapperHcl(syntheticsTestAssertionToHclTerraform, true)(struct!.assertion),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestApiStepAssertionList",
+      storageClassType: "SyntheticsTestAssertionList",
     },
     extracted_value: {
       value: cdktn.listMapperHcl(syntheticsTestApiStepExtractedValueToHclTerraform, true)(struct!.extractedValue),
@@ -4907,16 +2715,16 @@ export function syntheticsTestApiStepToHclTerraform(struct?: SyntheticsTestApiSt
       storageClassType: "SyntheticsTestApiStepExtractedValueList",
     },
     request_basicauth: {
-      value: syntheticsTestApiStepRequestBasicauthToHclTerraform(struct!.requestBasicauth),
+      value: syntheticsTestRequestBasicauthToHclTerraform(struct!.requestBasicauth),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestApiStepRequestBasicauthList",
+      storageClassType: "SyntheticsTestRequestBasicauthList",
     },
     request_client_certificate: {
-      value: syntheticsTestApiStepRequestClientCertificateToHclTerraform(struct!.requestClientCertificate),
+      value: syntheticsTestRequestClientCertificateToHclTerraform(struct!.requestClientCertificate),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestApiStepRequestClientCertificateList",
+      storageClassType: "SyntheticsTestRequestClientCertificateList",
     },
     request_definition: {
       value: syntheticsTestApiStepRequestDefinitionToHclTerraform(struct!.requestDefinition),
@@ -4925,16 +2733,16 @@ export function syntheticsTestApiStepToHclTerraform(struct?: SyntheticsTestApiSt
       storageClassType: "SyntheticsTestApiStepRequestDefinitionList",
     },
     request_file: {
-      value: cdktn.listMapperHcl(syntheticsTestApiStepRequestFileToHclTerraform, true)(struct!.requestFile),
+      value: cdktn.listMapperHcl(syntheticsTestRequestFileToHclTerraform, true)(struct!.requestFile),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestApiStepRequestFileList",
+      storageClassType: "SyntheticsTestRequestFileList",
     },
     request_proxy: {
-      value: syntheticsTestApiStepRequestProxyToHclTerraform(struct!.requestProxy),
+      value: syntheticsTestRequestProxyToHclTerraform(struct!.requestProxy),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestApiStepRequestProxyList",
+      storageClassType: "SyntheticsTestRequestProxyList",
     },
     retry: {
       value: syntheticsTestApiStepRetryToHclTerraform(struct!.retry),
@@ -5279,7 +3087,7 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
   }
 
   // assertion - computed: false, optional: true, required: false
-  private _assertion = new SyntheticsTestApiStepAssertionList(this, "assertion", false);
+  private _assertion = new SyntheticsTestAssertionList(this, "assertion", false);
   public get assertion() {
     return this._assertion;
   }
@@ -5290,7 +3098,7 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
     this._assertion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get assertionInput() {
+  public get assertionInput(): SyntheticsTestApiStepAssertion[] | cdktn.IResolvable | undefined {
     return this._assertion.internalValue;
   }
 
@@ -5311,7 +3119,7 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
   }
 
   // request_basicauth - computed: false, optional: true, required: false
-  private _requestBasicauth = new SyntheticsTestApiStepRequestBasicauthOutputReference(this, "request_basicauth");
+  private _requestBasicauth = new SyntheticsTestRequestBasicauthOutputReference(this, "request_basicauth");
   public get requestBasicauth() {
     return this._requestBasicauth;
   }
@@ -5322,12 +3130,12 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
     this._requestBasicauth.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestBasicauthInput() {
+  public get requestBasicauthInput(): SyntheticsTestApiStepRequestBasicauth | undefined {
     return this._requestBasicauth.internalValue;
   }
 
   // request_client_certificate - computed: false, optional: true, required: false
-  private _requestClientCertificate = new SyntheticsTestApiStepRequestClientCertificateOutputReference(this, "request_client_certificate");
+  private _requestClientCertificate = new SyntheticsTestRequestClientCertificateOutputReference(this, "request_client_certificate");
   public get requestClientCertificate() {
     return this._requestClientCertificate;
   }
@@ -5338,7 +3146,7 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
     this._requestClientCertificate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestClientCertificateInput() {
+  public get requestClientCertificateInput(): SyntheticsTestApiStepRequestClientCertificate | undefined {
     return this._requestClientCertificate.internalValue;
   }
 
@@ -5359,7 +3167,7 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
   }
 
   // request_file - computed: false, optional: true, required: false
-  private _requestFile = new SyntheticsTestApiStepRequestFileList(this, "request_file", false);
+  private _requestFile = new SyntheticsTestRequestFileList(this, "request_file", false);
   public get requestFile() {
     return this._requestFile;
   }
@@ -5370,12 +3178,12 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
     this._requestFile.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestFileInput() {
+  public get requestFileInput(): SyntheticsTestApiStepRequestFile[] | cdktn.IResolvable | undefined {
     return this._requestFile.internalValue;
   }
 
   // request_proxy - computed: false, optional: true, required: false
-  private _requestProxy = new SyntheticsTestApiStepRequestProxyOutputReference(this, "request_proxy");
+  private _requestProxy = new SyntheticsTestRequestProxyOutputReference(this, "request_proxy");
   public get requestProxy() {
     return this._requestProxy;
   }
@@ -5386,7 +3194,7 @@ export class SyntheticsTestApiStepOutputReference extends cdktn.ComplexObject {
     this._requestProxy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestProxyInput() {
+  public get requestProxyInput(): SyntheticsTestApiStepRequestProxy | undefined {
     return this._requestProxy.internalValue;
   }
 
@@ -5430,7 +3238,7 @@ export interface SyntheticsTestAssertionTargetMcpCapabilities {
   /**
   * List of MCP server capabilities to assert against.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#capabilities SyntheticsTest#capabilities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#capabilities SyntheticsTest#capabilities}
   */
   readonly capabilities: string[];
 }
@@ -5513,25 +3321,25 @@ export interface SyntheticsTestAssertionTargetjsonpath {
   /**
   * The element from the list of results to assert on. Select from `firstElementMatches` (the first element in the list), `everyElementMatches` (every element in the list), `atLeastOneElementMatches` (at least one element in the list), or `serializationMatches` (the serialized value of the list). Defaults to `"firstElementMatches"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#elementsoperator SyntheticsTest#elementsoperator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#elementsoperator SyntheticsTest#elementsoperator}
   */
   readonly elementsoperator?: string;
   /**
   * The JSON path to assert.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#jsonpath SyntheticsTest#jsonpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#jsonpath SyntheticsTest#jsonpath}
   */
   readonly jsonpath: string;
   /**
   * The specific operator to use on the path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
   */
   readonly operator: string;
   /**
   * Expected matching value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
   */
   readonly targetvalue?: string;
 }
@@ -5698,13 +3506,13 @@ export interface SyntheticsTestAssertionTargetjsonschema {
   /**
   * The JSON Schema to validate the body against.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#jsonschema SyntheticsTest#jsonschema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#jsonschema SyntheticsTest#jsonschema}
   */
   readonly jsonschema: string;
   /**
   * The meta schema to use for the JSON Schema. Defaults to `"draft-07"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#metaschema SyntheticsTest#metaschema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#metaschema SyntheticsTest#metaschema}
   */
   readonly metaschema?: string;
 }
@@ -5816,19 +3624,19 @@ export interface SyntheticsTestAssertionTargetxpath {
   /**
   * The specific operator to use on the path.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
   */
   readonly operator: string;
   /**
   * Expected matching value.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetvalue SyntheticsTest#targetvalue}
   */
   readonly targetvalue?: string;
   /**
   * The xpath to assert.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#xpath SyntheticsTest#xpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#xpath SyntheticsTest#xpath}
   */
   readonly xpath: string;
 }
@@ -5966,61 +3774,61 @@ export interface SyntheticsTestAssertion {
   /**
   * If assertion type is `javascript`, this is the JavaScript code that performs the assertions.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#code SyntheticsTest#code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#code SyntheticsTest#code}
   */
   readonly code?: string;
   /**
   * Assertion operator. **Note:** Only some combinations of `type` and `operator` are valid. Refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-an-api-test). Valid values are `contains`, `doesNotContain`, `is`, `isNot`, `lessThan`, `lessThanOrEqual`, `moreThan`, `moreThanOrEqual`, `matches`, `doesNotMatch`, `validates`, `isInMoreThan`, `isInLessThan`, `doesNotExist`, `isUndefined`, `validatesJSONPath`, `validatesJSONSchema`, `validatesXPath`, `md5`, `sha1`, `sha256`, `is`, `isNot`, `lessThan`, `lessThanOrEqual`, `moreThan`, `moreThanOrEqual`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#operator SyntheticsTest#operator}
   */
   readonly operator?: string;
   /**
   * If assertion type is `header` or `grpcMetadata`, this is the header name. For other assertion types, this is an aggregation property: `avg`, `min`, `max`, or `stddev`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#property SyntheticsTest#property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#property SyntheticsTest#property}
   */
   readonly property?: string;
   /**
   * Expected value. **Note:** Depends on the assertion type. Refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-an-api-test).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#target SyntheticsTest#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#target SyntheticsTest#target}
   */
   readonly target?: string;
   /**
   * Timings scope for response time assertions. Valid values are `all`, `withoutDNS`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timings_scope SyntheticsTest#timings_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timings_scope SyntheticsTest#timings_scope}
   */
   readonly timingsScope?: string;
   /**
   * Type of assertion. **Note:** Only some combinations of `type` and `operator` are valid. For API tests, refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-an-api-test). For Network Path tests, refer to `config.assertions` in the [Datadog API reference](https://docs.datadoghq.com/api/latest/synthetics/#create-a-network-path-test). Valid values are `body`, `header`, `statusCode`, `certificate`, `responseTime`, `property`, `recordEvery`, `recordSome`, `tlsVersion`, `minTlsVersion`, `latency`, `packetLossPercentage`, `packetsReceived`, `networkHop`, `receivedMessage`, `grpcHealthcheckStatus`, `grpcMetadata`, `grpcProto`, `connection`, `multiNetworkHop`, `jitter`, `mcpToolNameLength`, `mcpToolCount`, `bodyHash`, `javascript`, `mcpRespectsSpecification`, `mcpServerCapabilities`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * target_mcp_capabilities block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#target_mcp_capabilities SyntheticsTest#target_mcp_capabilities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#target_mcp_capabilities SyntheticsTest#target_mcp_capabilities}
   */
   readonly targetMcpCapabilities?: SyntheticsTestAssertionTargetMcpCapabilities;
   /**
   * targetjsonpath block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetjsonpath SyntheticsTest#targetjsonpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetjsonpath SyntheticsTest#targetjsonpath}
   */
   readonly targetjsonpath?: SyntheticsTestAssertionTargetjsonpath;
   /**
   * targetjsonschema block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetjsonschema SyntheticsTest#targetjsonschema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetjsonschema SyntheticsTest#targetjsonschema}
   */
   readonly targetjsonschema?: SyntheticsTestAssertionTargetjsonschema;
   /**
   * targetxpath block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#targetxpath SyntheticsTest#targetxpath}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#targetxpath SyntheticsTest#targetxpath}
   */
   readonly targetxpath?: SyntheticsTestAssertionTargetxpath;
 }
@@ -6396,13 +4204,13 @@ export interface SyntheticsTestBrowserStepParamsDragDropOptionsOffset {
   /**
   * Horizontal offset in pixels.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#x SyntheticsTest#x}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#x SyntheticsTest#x}
   */
   readonly x?: number;
   /**
   * Vertical offset in pixels.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#y SyntheticsTest#y}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#y SyntheticsTest#y}
   */
   readonly y?: number;
 }
@@ -6517,13 +4325,13 @@ export interface SyntheticsTestBrowserStepParamsDragDropOptions {
   /**
   * Delay in milliseconds before performing the action (0–9999).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#delay SyntheticsTest#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#delay SyntheticsTest#delay}
   */
   readonly delay?: number;
   /**
   * offset block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#offset SyntheticsTest#offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#offset SyntheticsTest#offset}
   */
   readonly offset?: SyntheticsTestBrowserStepParamsDragDropOptionsOffset;
 }
@@ -6638,11 +4446,11 @@ export interface SyntheticsTestBrowserStepParamsElementUserLocatorValue {
   /**
   * Defaults to `"css"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value: string;
 }
@@ -6754,13 +4562,13 @@ export interface SyntheticsTestBrowserStepParamsElementUserLocator {
   /**
   * Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#fail_test_on_cannot_locate SyntheticsTest#fail_test_on_cannot_locate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#fail_test_on_cannot_locate SyntheticsTest#fail_test_on_cannot_locate}
   */
   readonly failTestOnCannotLocate?: boolean | cdktn.IResolvable;
   /**
   * value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value: SyntheticsTestBrowserStepParamsElementUserLocatorValue;
 }
@@ -6872,13 +4680,13 @@ export interface SyntheticsTestBrowserStepParamsPattern {
   /**
   * Type of pattern to use for the step. Valid values are `regex`, `x_path`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type?: string;
   /**
   * Pattern to use for the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value?: string;
 }
@@ -6993,19 +4801,19 @@ export interface SyntheticsTestBrowserStepParamsVariable {
   /**
   * Example of the extracted variable. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#example SyntheticsTest#example}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#example SyntheticsTest#example}
   */
   readonly example?: string;
   /**
   * Name of the extracted variable.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name?: string;
   /**
   * Whether the value of this variable will be obfuscated in test results. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
   */
   readonly secure?: boolean | cdktn.IResolvable;
 }
@@ -7149,145 +4957,157 @@ export interface SyntheticsTestBrowserStepParams {
   /**
   * Whether to append the `value` to existing text input content for a "typeText" step. By default, content is cleared before text input.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#append_to_content SyntheticsTest#append_to_content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#append_to_content SyntheticsTest#append_to_content}
   */
   readonly appendToContent?: boolean | cdktn.IResolvable;
   /**
   * Name of the attribute to use for an "assert attribute" step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#attribute SyntheticsTest#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#attribute SyntheticsTest#attribute}
   */
   readonly attribute?: string;
   /**
   * Check type to use for an assertion step. Valid values are `equals`, `notEquals`, `contains`, `notContains`, `startsWith`, `notStartsWith`, `greater`, `lower`, `greaterEquals`, `lowerEquals`, `matchRegex`, `between`, `isEmpty`, `notIsEmpty`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#check SyntheticsTest#check}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#check SyntheticsTest#check}
   */
   readonly check?: string;
   /**
   * Type of click to use for a "click" step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#click_type SyntheticsTest#click_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#click_type SyntheticsTest#click_type}
   */
   readonly clickType?: string;
   /**
   * Whether to use `element.click()` for a "click" step. This is a more reliable way to interact with elements but does not emulate a real user interaction.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#click_with_javascript SyntheticsTest#click_with_javascript}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#click_with_javascript SyntheticsTest#click_with_javascript}
   */
   readonly clickWithJavascript?: boolean | cdktn.IResolvable;
   /**
   * Javascript code to use for the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#code SyntheticsTest#code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#code SyntheticsTest#code}
   */
   readonly code?: string;
   /**
   * Delay between each key stroke for a "type test" step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#delay SyntheticsTest#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#delay SyntheticsTest#delay}
   */
   readonly delay?: number;
   /**
-  * Element to use for the step, JSON encoded string. Refer to the examples for a usage example showing the schema.
+  * Element to use for the step, as a JSON encoded string. Use it to import an element recorded with the browser test recorder, including its `multiLocator`. Steps that interact with an element (for example `click`, `typeText`, `hover`, `assertElementContent`, `assertElementPresent`) require a locator: set either `element` or `element_user_locator`. Refer to the examples for a usage example showing the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#element SyntheticsTest#element}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#element SyntheticsTest#element}
   */
   readonly element?: string;
   /**
   * Details of the email for an "assert email" step, JSON encoded string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#email SyntheticsTest#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#email SyntheticsTest#email}
   */
   readonly email?: string;
   /**
   * JSON encoded string used for an "assert download" step. Refer to the examples for a usage example showing the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#file SyntheticsTest#file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#file SyntheticsTest#file}
   */
   readonly file?: string;
   /**
   * Details of the files for an "upload files" step, JSON encoded string. Refer to the examples for a usage example showing the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#files SyntheticsTest#files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#files SyntheticsTest#files}
   */
   readonly files?: string;
   /**
+  * For an "assert video playing" step, how long in seconds the video can stay frozen before the step fails, from 0.5 to 60. Only used when `keep_playing_for` is greater than 0. Defaults to 1 second.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#freeze_threshold SyntheticsTest#freeze_threshold}
+  */
+  readonly freezeThreshold?: number;
+  /**
+  * For an "assert video playing" step, how long in whole seconds the video must keep playing, from 0 to 60. When 0 or unset, the step only checks that the video is playing.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#keep_playing_for SyntheticsTest#keep_playing_for}
+  */
+  readonly keepPlayingFor?: number;
+  /**
   * Modifier to use for a "press key" step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#modifiers SyntheticsTest#modifiers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#modifiers SyntheticsTest#modifiers}
   */
   readonly modifiers?: string[];
   /**
   * ID of the tab to play the subtest.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#playing_tab_id SyntheticsTest#playing_tab_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#playing_tab_id SyntheticsTest#playing_tab_id}
   */
   readonly playingTabId?: string;
   /**
   * Request for an API step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#request SyntheticsTest#request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#request SyntheticsTest#request}
   */
   readonly request?: string;
   /**
   * Details of the requests for an "assert request" step, JSON encoded string. Refer to the examples for a usage example showing the schema.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#requests SyntheticsTest#requests}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#requests SyntheticsTest#requests}
   */
   readonly requests?: string;
   /**
   * ID of the Synthetics test to use as subtest.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#subtest_public_id SyntheticsTest#subtest_public_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#subtest_public_id SyntheticsTest#subtest_public_id}
   */
   readonly subtestPublicId?: string;
   /**
   * Value of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value?: string;
   /**
   * For "file upload" steps.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#with_click SyntheticsTest#with_click}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#with_click SyntheticsTest#with_click}
   */
   readonly withClick?: boolean | cdktn.IResolvable;
   /**
   * X coordinates for a "scroll step".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#x SyntheticsTest#x}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#x SyntheticsTest#x}
   */
   readonly x?: number;
   /**
   * Y coordinates for a "scroll step".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#y SyntheticsTest#y}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#y SyntheticsTest#y}
   */
   readonly y?: number;
   /**
   * drag_drop_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#drag_drop_options SyntheticsTest#drag_drop_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#drag_drop_options SyntheticsTest#drag_drop_options}
   */
   readonly dragDropOptions?: SyntheticsTestBrowserStepParamsDragDropOptions;
   /**
   * element_user_locator block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#element_user_locator SyntheticsTest#element_user_locator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#element_user_locator SyntheticsTest#element_user_locator}
   */
   readonly elementUserLocator?: SyntheticsTestBrowserStepParamsElementUserLocator;
   /**
   * pattern block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#pattern SyntheticsTest#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#pattern SyntheticsTest#pattern}
   */
   readonly pattern?: SyntheticsTestBrowserStepParamsPattern;
   /**
   * variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#variable SyntheticsTest#variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#variable SyntheticsTest#variable}
   */
   readonly variable?: SyntheticsTestBrowserStepParamsVariable;
 }
@@ -7309,6 +5129,8 @@ export function syntheticsTestBrowserStepParamsToTerraform(struct?: SyntheticsTe
     email: cdktn.stringToTerraform(struct!.email),
     file: cdktn.stringToTerraform(struct!.file),
     files: cdktn.stringToTerraform(struct!.files),
+    freeze_threshold: cdktn.numberToTerraform(struct!.freezeThreshold),
+    keep_playing_for: cdktn.numberToTerraform(struct!.keepPlayingFor),
     modifiers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.modifiers),
     playing_tab_id: cdktn.stringToTerraform(struct!.playingTabId),
     request: cdktn.stringToTerraform(struct!.request),
@@ -7397,6 +5219,18 @@ export function syntheticsTestBrowserStepParamsToHclTerraform(struct?: Synthetic
       isBlock: false,
       type: "simple",
       storageClassType: "string",
+    },
+    freeze_threshold: {
+      value: cdktn.numberToHclTerraform(struct!.freezeThreshold),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    keep_playing_for: {
+      value: cdktn.numberToHclTerraform(struct!.keepPlayingFor),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
     },
     modifiers: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.modifiers),
@@ -7540,6 +5374,14 @@ export class SyntheticsTestBrowserStepParamsOutputReference extends cdktn.Comple
       hasAnyValues = true;
       internalValueResult.files = this._files;
     }
+    if (this._freezeThreshold !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.freezeThreshold = this._freezeThreshold;
+    }
+    if (this._keepPlayingFor !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.keepPlayingFor = this._keepPlayingFor;
+    }
     if (this._modifiers !== undefined) {
       hasAnyValues = true;
       internalValueResult.modifiers = this._modifiers;
@@ -7609,6 +5451,8 @@ export class SyntheticsTestBrowserStepParamsOutputReference extends cdktn.Comple
       this._email = undefined;
       this._file = undefined;
       this._files = undefined;
+      this._freezeThreshold = undefined;
+      this._keepPlayingFor = undefined;
       this._modifiers = undefined;
       this._playingTabId = undefined;
       this._request = undefined;
@@ -7636,6 +5480,8 @@ export class SyntheticsTestBrowserStepParamsOutputReference extends cdktn.Comple
       this._email = value.email;
       this._file = value.file;
       this._files = value.files;
+      this._freezeThreshold = value.freezeThreshold;
+      this._keepPlayingFor = value.keepPlayingFor;
       this._modifiers = value.modifiers;
       this._playingTabId = value.playingTabId;
       this._request = value.request;
@@ -7826,6 +5672,38 @@ export class SyntheticsTestBrowserStepParamsOutputReference extends cdktn.Comple
   // Temporarily expose input value. Use with caution.
   public get filesInput() {
     return this._files;
+  }
+
+  // freeze_threshold - computed: false, optional: true, required: false
+  private _freezeThreshold?: number; 
+  public get freezeThreshold() {
+    return this.getNumberAttribute('freeze_threshold');
+  }
+  public set freezeThreshold(value: number) {
+    this._freezeThreshold = value;
+  }
+  public resetFreezeThreshold() {
+    this._freezeThreshold = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get freezeThresholdInput() {
+    return this._freezeThreshold;
+  }
+
+  // keep_playing_for - computed: false, optional: true, required: false
+  private _keepPlayingFor?: number; 
+  public get keepPlayingFor() {
+    return this.getNumberAttribute('keep_playing_for');
+  }
+  public set keepPlayingFor(value: number) {
+    this._keepPlayingFor = value;
+  }
+  public resetKeepPlayingFor() {
+    this._keepPlayingFor = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get keepPlayingForInput() {
+    return this._keepPlayingFor;
   }
 
   // modifiers - computed: false, optional: true, required: false
@@ -8040,67 +5918,67 @@ export interface SyntheticsTestBrowserStep {
   /**
   * Determines if the step should be allowed to fail.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#allow_failure SyntheticsTest#allow_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#allow_failure SyntheticsTest#allow_failure}
   */
   readonly allowFailure?: boolean | cdktn.IResolvable;
   /**
   * Determines whether or not to always execute this step even if the previous step failed or was skipped.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#always_execute SyntheticsTest#always_execute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#always_execute SyntheticsTest#always_execute}
   */
   readonly alwaysExecute?: boolean | cdktn.IResolvable;
   /**
   * Determines whether or not to exit the test if the step succeeds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#exit_if_succeed SyntheticsTest#exit_if_succeed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#exit_if_succeed SyntheticsTest#exit_if_succeed}
   */
   readonly exitIfSucceed?: boolean | cdktn.IResolvable;
   /**
   * Force update of the "element" parameter for the step
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#force_element_update SyntheticsTest#force_element_update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#force_element_update SyntheticsTest#force_element_update}
   */
   readonly forceElementUpdate?: boolean | cdktn.IResolvable;
   /**
   * Determines whether or not to consider the entire test as failed if this step fails. Can be used only if `allow_failure` is `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#is_critical SyntheticsTest#is_critical}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#is_critical SyntheticsTest#is_critical}
   */
   readonly isCritical?: boolean | cdktn.IResolvable;
   /**
   * A unique identifier used to track steps after reordering.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#local_key SyntheticsTest#local_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#local_key SyntheticsTest#local_key}
   */
   readonly localKey?: string;
   /**
   * Name of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Prevents saving screenshots of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
   */
   readonly noScreenshot?: boolean | cdktn.IResolvable;
   /**
   * Used to override the default timeout of a step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
   */
   readonly timeout?: number;
   /**
-  * Type of the step. Valid values are `assertCurrentUrl`, `assertElementAttribute`, `assertElementContent`, `assertElementPresent`, `assertEmail`, `assertFileDownload`, `assertFromJavascript`, `assertPageContains`, `assertPageLacks`, `assertRequests`, `click`, `drag`, `drop`, `extractFromJavascript`, `extractFromEmailBody`, `extractVariable`, `goToEmailLink`, `goToUrl`, `goToUrlAndMeasureTti`, `hover`, `playSubTest`, `pressKey`, `refresh`, `runApiTest`, `scroll`, `selectOption`, `typeText`, `uploadFiles`, `wait`.
+  * Type of the step. Valid values are `assertCurrentUrl`, `assertElementAttribute`, `assertElementContent`, `assertElementPresent`, `assertEmail`, `assertFileDownload`, `assertFromJavascript`, `assertPageContains`, `assertPageLacks`, `assertRequests`, `assertVideoPlaying`, `click`, `drag`, `drop`, `extractFromJavascript`, `extractFromEmailBody`, `extractVariable`, `goToEmailLink`, `goToUrl`, `goToUrlAndMeasureTti`, `hover`, `playSubTest`, `pressKey`, `refresh`, `runApiTest`, `scroll`, `selectOption`, `typeText`, `uploadFiles`, `wait`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * params block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#params SyntheticsTest#params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#params SyntheticsTest#params}
   */
   readonly params: SyntheticsTestBrowserStepParams;
 }
@@ -8504,13 +6382,13 @@ export interface SyntheticsTestBrowserVariable {
   /**
   * Example for the variable. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#example SyntheticsTest#example}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#example SyntheticsTest#example}
   */
   readonly example?: string;
   /**
   * ID of the global variable to use. This is actually only used (and required) in the case of using a variable of type `global`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#id SyntheticsTest#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#id SyntheticsTest#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -8519,288 +6397,47 @@ export interface SyntheticsTestBrowserVariable {
   /**
   * Name of the variable.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Pattern of the variable. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#pattern SyntheticsTest#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#pattern SyntheticsTest#pattern}
   */
   readonly pattern?: string;
   /**
   * Determines whether or not the browser test variable is obfuscated. Can only be used with a browser variable of type `text`
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
   */
   readonly secure?: boolean | cdktn.IResolvable;
   /**
   * Type of browser test variable. Valid values are `element`, `email`, `global`, `text`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
 }
 
 export function syntheticsTestBrowserVariableToTerraform(struct?: SyntheticsTestBrowserVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    example: cdktn.stringToTerraform(struct!.example),
-    id: cdktn.stringToTerraform(struct!.id),
-    name: cdktn.stringToTerraform(struct!.name),
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-    secure: cdktn.booleanToTerraform(struct!.secure),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return syntheticsTestConfigVariableToTerraform(struct);
 }
-
 
 export function syntheticsTestBrowserVariableToHclTerraform(struct?: SyntheticsTestBrowserVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    example: {
-      value: cdktn.stringToHclTerraform(struct!.example),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secure: {
-      value: cdktn.booleanToHclTerraform(struct!.secure),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestBrowserVariableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SyntheticsTestBrowserVariable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._example !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.example = this._example;
-    }
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    if (this._secure !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secure = this._secure;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestBrowserVariable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._example = undefined;
-      this._id = undefined;
-      this._name = undefined;
-      this._pattern = undefined;
-      this._secure = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._example = value.example;
-      this._id = value.id;
-      this._name = value.name;
-      this._pattern = value.pattern;
-      this._secure = value.secure;
-      this._type = value.type;
-    }
-  }
-
-  // example - computed: false, optional: true, required: false
-  private _example?: string; 
-  public get example() {
-    return this.getStringAttribute('example');
-  }
-  public set example(value: string) {
-    this._example = value;
-  }
-  public resetExample() {
-    this._example = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exampleInput() {
-    return this._example;
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // pattern - computed: false, optional: true, required: false
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  public resetPattern() {
-    this._pattern = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
-
-  // secure - computed: false, optional: true, required: false
-  private _secure?: boolean | cdktn.IResolvable; 
-  public get secure() {
-    return this.getBooleanAttribute('secure');
-  }
-  public set secure(value: boolean | cdktn.IResolvable) {
-    this._secure = value;
-  }
-  public resetSecure() {
-    this._secure = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secureInput() {
-    return this._secure;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class SyntheticsTestBrowserVariableList extends cdktn.ComplexList {
-  public internalValue? : SyntheticsTestBrowserVariable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SyntheticsTestBrowserVariableOutputReference {
-    return new SyntheticsTestBrowserVariableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return syntheticsTestConfigVariableToHclTerraform(struct);
 }
 export interface SyntheticsTestConfigVariable {
   /**
   * Example for the variable. This value is not returned by the API when `secure = true`. Avoid drift by only making updates to this value from within Terraform.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#example SyntheticsTest#example}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#example SyntheticsTest#example}
   */
   readonly example?: string;
   /**
   * When type = `global`, ID of the global variable to use.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#id SyntheticsTest#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#id SyntheticsTest#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -8809,25 +6446,25 @@ export interface SyntheticsTestConfigVariable {
   /**
   * Name of the variable.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Pattern of the variable. This value is not returned by the API when `secure = true`. Avoid drift by only making updates to this value from within Terraform.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#pattern SyntheticsTest#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#pattern SyntheticsTest#pattern}
   */
   readonly pattern?: string;
   /**
   * Whether the value of this variable will be obfuscated in test results. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secure SyntheticsTest#secure}
   */
   readonly secure?: boolean | cdktn.IResolvable;
   /**
   * Type of test configuration variable. Valid values are `global`, `text`, `email`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
 }
@@ -9082,13 +6719,13 @@ export class SyntheticsTestConfigVariableList extends cdktn.ComplexList {
 }
 export interface SyntheticsTestMobileOptionsListBindings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#principals SyntheticsTest#principals}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#principals SyntheticsTest#principals}
   */
   readonly principals?: string[];
   /**
   * Valid values are `editor`, `viewer`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#relation SyntheticsTest#relation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#relation SyntheticsTest#relation}
   */
   readonly relation?: string;
 }
@@ -9235,7 +6872,7 @@ export interface SyntheticsTestMobileOptionsListCi {
   /**
   * Execution rule for a Synthetics test. Valid values are `blocking`, `non_blocking`, `skipped`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#execution_rule SyntheticsTest#execution_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#execution_rule SyntheticsTest#execution_rule}
   */
   readonly executionRule: string;
 }
@@ -9316,17 +6953,17 @@ export class SyntheticsTestMobileOptionsListCiOutputReference extends cdktn.Comp
 }
 export interface SyntheticsTestMobileOptionsListMobileApplication {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#application_id SyntheticsTest#application_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#application_id SyntheticsTest#application_id}
   */
   readonly applicationId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#reference_id SyntheticsTest#reference_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#reference_id SyntheticsTest#reference_id}
   */
   readonly referenceId: string;
   /**
   * Valid values are `latest`, `version`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#reference_type SyntheticsTest#reference_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#reference_type SyntheticsTest#reference_type}
   */
   readonly referenceType: string;
 }
@@ -9461,697 +7098,197 @@ export interface SyntheticsTestMobileOptionsListMonitorOptions {
   /**
   * A message to include with a re-notification.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#escalation_message SyntheticsTest#escalation_message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#escalation_message SyntheticsTest#escalation_message}
   */
   readonly escalationMessage?: string;
   /**
   * The name of the preset for the notification for the monitor. Valid values are `show_all`, `hide_all`, `hide_query`, `hide_handles`, `hide_query_and_handles`, `show_only_snapshot`, `hide_handles_and_footer`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#notification_preset_name SyntheticsTest#notification_preset_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#notification_preset_name SyntheticsTest#notification_preset_name}
   */
   readonly notificationPresetName?: string;
   /**
   * Specify a renotification frequency in minutes. Values available by default are `0`, `10`, `20`, `30`, `40`, `50`, `60`, `90`, `120`, `180`, `240`, `300`, `360`, `720`, `1440`. Defaults to `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#renotify_interval SyntheticsTest#renotify_interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#renotify_interval SyntheticsTest#renotify_interval}
   */
   readonly renotifyInterval?: number;
   /**
   * The number of times a monitor renotifies. It can only be set if `renotify_interval` is set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#renotify_occurrences SyntheticsTest#renotify_occurrences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#renotify_occurrences SyntheticsTest#renotify_occurrences}
   */
   readonly renotifyOccurrences?: number;
 }
 
-export function syntheticsTestMobileOptionsListMonitorOptionsToTerraform(struct?: SyntheticsTestMobileOptionsListMonitorOptionsOutputReference | SyntheticsTestMobileOptionsListMonitorOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    escalation_message: cdktn.stringToTerraform(struct!.escalationMessage),
-    notification_preset_name: cdktn.stringToTerraform(struct!.notificationPresetName),
-    renotify_interval: cdktn.numberToTerraform(struct!.renotifyInterval),
-    renotify_occurrences: cdktn.numberToTerraform(struct!.renotifyOccurrences),
-  }
+export function syntheticsTestMobileOptionsListMonitorOptionsToTerraform(struct?: SyntheticsTestOptionsListMonitorOptionsOutputReference | SyntheticsTestMobileOptionsListMonitorOptions): any {
+  return syntheticsTestOptionsListMonitorOptionsToTerraform(struct);
 }
 
-
-export function syntheticsTestMobileOptionsListMonitorOptionsToHclTerraform(struct?: SyntheticsTestMobileOptionsListMonitorOptionsOutputReference | SyntheticsTestMobileOptionsListMonitorOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    escalation_message: {
-      value: cdktn.stringToHclTerraform(struct!.escalationMessage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    notification_preset_name: {
-      value: cdktn.stringToHclTerraform(struct!.notificationPresetName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    renotify_interval: {
-      value: cdktn.numberToHclTerraform(struct!.renotifyInterval),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    renotify_occurrences: {
-      value: cdktn.numberToHclTerraform(struct!.renotifyOccurrences),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestMobileOptionsListMonitorOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestMobileOptionsListMonitorOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._escalationMessage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.escalationMessage = this._escalationMessage;
-    }
-    if (this._notificationPresetName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.notificationPresetName = this._notificationPresetName;
-    }
-    if (this._renotifyInterval !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.renotifyInterval = this._renotifyInterval;
-    }
-    if (this._renotifyOccurrences !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.renotifyOccurrences = this._renotifyOccurrences;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestMobileOptionsListMonitorOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._escalationMessage = undefined;
-      this._notificationPresetName = undefined;
-      this._renotifyInterval = undefined;
-      this._renotifyOccurrences = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._escalationMessage = value.escalationMessage;
-      this._notificationPresetName = value.notificationPresetName;
-      this._renotifyInterval = value.renotifyInterval;
-      this._renotifyOccurrences = value.renotifyOccurrences;
-    }
-  }
-
-  // escalation_message - computed: false, optional: true, required: false
-  private _escalationMessage?: string; 
-  public get escalationMessage() {
-    return this.getStringAttribute('escalation_message');
-  }
-  public set escalationMessage(value: string) {
-    this._escalationMessage = value;
-  }
-  public resetEscalationMessage() {
-    this._escalationMessage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get escalationMessageInput() {
-    return this._escalationMessage;
-  }
-
-  // notification_preset_name - computed: false, optional: true, required: false
-  private _notificationPresetName?: string; 
-  public get notificationPresetName() {
-    return this.getStringAttribute('notification_preset_name');
-  }
-  public set notificationPresetName(value: string) {
-    this._notificationPresetName = value;
-  }
-  public resetNotificationPresetName() {
-    this._notificationPresetName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notificationPresetNameInput() {
-    return this._notificationPresetName;
-  }
-
-  // renotify_interval - computed: false, optional: true, required: false
-  private _renotifyInterval?: number; 
-  public get renotifyInterval() {
-    return this.getNumberAttribute('renotify_interval');
-  }
-  public set renotifyInterval(value: number) {
-    this._renotifyInterval = value;
-  }
-  public resetRenotifyInterval() {
-    this._renotifyInterval = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get renotifyIntervalInput() {
-    return this._renotifyInterval;
-  }
-
-  // renotify_occurrences - computed: false, optional: true, required: false
-  private _renotifyOccurrences?: number; 
-  public get renotifyOccurrences() {
-    return this.getNumberAttribute('renotify_occurrences');
-  }
-  public set renotifyOccurrences(value: number) {
-    this._renotifyOccurrences = value;
-  }
-  public resetRenotifyOccurrences() {
-    this._renotifyOccurrences = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get renotifyOccurrencesInput() {
-    return this._renotifyOccurrences;
-  }
+export function syntheticsTestMobileOptionsListMonitorOptionsToHclTerraform(struct?: SyntheticsTestOptionsListMonitorOptionsOutputReference | SyntheticsTestMobileOptionsListMonitorOptions): any {
+  return syntheticsTestOptionsListMonitorOptionsToHclTerraform(struct);
 }
 export interface SyntheticsTestMobileOptionsListRetry {
   /**
   * Number of retries needed to consider a location as failed before sending a notification alert. Maximum value: `3` for `api` tests, `2` for `browser` and `mobile` tests. Defaults to `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#count SyntheticsTest#count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#count SyntheticsTest#count}
   */
   readonly count?: number;
   /**
-  * Interval between a failed test and the next retry in milliseconds. Maximum value: `5000`. Defaults to `300`.
+  * Interval between a failed test and the next retry in milliseconds. Maximum value: `900000`. Defaults to `300`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#interval SyntheticsTest#interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#interval SyntheticsTest#interval}
   */
   readonly interval?: number;
 }
 
-export function syntheticsTestMobileOptionsListRetryToTerraform(struct?: SyntheticsTestMobileOptionsListRetryOutputReference | SyntheticsTestMobileOptionsListRetry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    interval: cdktn.numberToTerraform(struct!.interval),
-  }
+export function syntheticsTestMobileOptionsListRetryToTerraform(struct?: SyntheticsTestApiStepRetryOutputReference | SyntheticsTestMobileOptionsListRetry): any {
+  return syntheticsTestApiStepRetryToTerraform(struct);
 }
 
-
-export function syntheticsTestMobileOptionsListRetryToHclTerraform(struct?: SyntheticsTestMobileOptionsListRetryOutputReference | SyntheticsTestMobileOptionsListRetry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    interval: {
-      value: cdktn.numberToHclTerraform(struct!.interval),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestMobileOptionsListRetryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestMobileOptionsListRetry | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._interval !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interval = this._interval;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestMobileOptionsListRetry | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._interval = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._interval = value.interval;
-    }
-  }
-
-  // count - computed: false, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // interval - computed: false, optional: true, required: false
-  private _interval?: number; 
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-  public set interval(value: number) {
-    this._interval = value;
-  }
-  public resetInterval() {
-    this._interval = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInput() {
-    return this._interval;
-  }
+export function syntheticsTestMobileOptionsListRetryToHclTerraform(struct?: SyntheticsTestApiStepRetryOutputReference | SyntheticsTestMobileOptionsListRetry): any {
+  return syntheticsTestApiStepRetryToHclTerraform(struct);
 }
 export interface SyntheticsTestMobileOptionsListSchedulingTimeframes {
   /**
   * Number representing the day of the week
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#day SyntheticsTest#day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#day SyntheticsTest#day}
   */
   readonly day: number;
   /**
   * The hour of the day on which scheduling starts.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#from SyntheticsTest#from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#from SyntheticsTest#from}
   */
   readonly from: string;
   /**
   * The hour of the day on which scheduling ends.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#to SyntheticsTest#to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#to SyntheticsTest#to}
   */
   readonly to: string;
 }
 
 export function syntheticsTestMobileOptionsListSchedulingTimeframesToTerraform(struct?: SyntheticsTestMobileOptionsListSchedulingTimeframes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    from: cdktn.stringToTerraform(struct!.from),
-    to: cdktn.stringToTerraform(struct!.to),
-  }
+  return syntheticsTestOptionsListSchedulingTimeframesToTerraform(struct);
 }
-
 
 export function syntheticsTestMobileOptionsListSchedulingTimeframesToHclTerraform(struct?: SyntheticsTestMobileOptionsListSchedulingTimeframes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    from: {
-      value: cdktn.stringToHclTerraform(struct!.from),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    to: {
-      value: cdktn.stringToHclTerraform(struct!.to),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestMobileOptionsListSchedulingTimeframesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SyntheticsTestMobileOptionsListSchedulingTimeframes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._from !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.from = this._from;
-    }
-    if (this._to !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.to = this._to;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestMobileOptionsListSchedulingTimeframes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._day = undefined;
-      this._from = undefined;
-      this._to = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._day = value.day;
-      this._from = value.from;
-      this._to = value.to;
-    }
-  }
-
-  // day - computed: false, optional: false, required: true
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // from - computed: false, optional: false, required: true
-  private _from?: string; 
-  public get from() {
-    return this.getStringAttribute('from');
-  }
-  public set from(value: string) {
-    this._from = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromInput() {
-    return this._from;
-  }
-
-  // to - computed: false, optional: false, required: true
-  private _to?: string; 
-  public get to() {
-    return this.getStringAttribute('to');
-  }
-  public set to(value: string) {
-    this._to = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toInput() {
-    return this._to;
-  }
-}
-
-export class SyntheticsTestMobileOptionsListSchedulingTimeframesList extends cdktn.ComplexList {
-  public internalValue? : SyntheticsTestMobileOptionsListSchedulingTimeframes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SyntheticsTestMobileOptionsListSchedulingTimeframesOutputReference {
-    return new SyntheticsTestMobileOptionsListSchedulingTimeframesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return syntheticsTestOptionsListSchedulingTimeframesToHclTerraform(struct);
 }
 export interface SyntheticsTestMobileOptionsListScheduling {
   /**
   * Timezone in which the timeframe is based.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timezone SyntheticsTest#timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timezone SyntheticsTest#timezone}
   */
   readonly timezone: string;
   /**
   * timeframes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timeframes SyntheticsTest#timeframes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timeframes SyntheticsTest#timeframes}
   */
   readonly timeframes: SyntheticsTestMobileOptionsListSchedulingTimeframes[] | cdktn.IResolvable;
 }
 
-export function syntheticsTestMobileOptionsListSchedulingToTerraform(struct?: SyntheticsTestMobileOptionsListSchedulingOutputReference | SyntheticsTestMobileOptionsListScheduling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    timezone: cdktn.stringToTerraform(struct!.timezone),
-    timeframes: cdktn.listMapper(syntheticsTestMobileOptionsListSchedulingTimeframesToTerraform, true)(struct!.timeframes),
-  }
+export function syntheticsTestMobileOptionsListSchedulingToTerraform(struct?: SyntheticsTestOptionsListSchedulingOutputReference | SyntheticsTestMobileOptionsListScheduling): any {
+  return syntheticsTestOptionsListSchedulingToTerraform(struct);
 }
 
-
-export function syntheticsTestMobileOptionsListSchedulingToHclTerraform(struct?: SyntheticsTestMobileOptionsListSchedulingOutputReference | SyntheticsTestMobileOptionsListScheduling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    timezone: {
-      value: cdktn.stringToHclTerraform(struct!.timezone),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeframes: {
-      value: cdktn.listMapperHcl(syntheticsTestMobileOptionsListSchedulingTimeframesToHclTerraform, true)(struct!.timeframes),
-      isBlock: true,
-      type: "set",
-      storageClassType: "SyntheticsTestMobileOptionsListSchedulingTimeframesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestMobileOptionsListSchedulingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestMobileOptionsListScheduling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._timezone !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timezone = this._timezone;
-    }
-    if (this._timeframes?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeframes = this._timeframes?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestMobileOptionsListScheduling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._timezone = undefined;
-      this._timeframes.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._timezone = value.timezone;
-      this._timeframes.internalValue = value.timeframes;
-    }
-  }
-
-  // timezone - computed: false, optional: false, required: true
-  private _timezone?: string; 
-  public get timezone() {
-    return this.getStringAttribute('timezone');
-  }
-  public set timezone(value: string) {
-    this._timezone = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timezoneInput() {
-    return this._timezone;
-  }
-
-  // timeframes - computed: false, optional: false, required: true
-  private _timeframes = new SyntheticsTestMobileOptionsListSchedulingTimeframesList(this, "timeframes", true);
-  public get timeframes() {
-    return this._timeframes;
-  }
-  public putTimeframes(value: SyntheticsTestMobileOptionsListSchedulingTimeframes[] | cdktn.IResolvable) {
-    this._timeframes.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeframesInput() {
-    return this._timeframes.internalValue;
-  }
+export function syntheticsTestMobileOptionsListSchedulingToHclTerraform(struct?: SyntheticsTestOptionsListSchedulingOutputReference | SyntheticsTestMobileOptionsListScheduling): any {
+  return syntheticsTestOptionsListSchedulingToHclTerraform(struct);
 }
 export interface SyntheticsTestMobileOptionsListStruct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#allow_application_crash SyntheticsTest#allow_application_crash}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#allow_application_crash SyntheticsTest#allow_application_crash}
   */
   readonly allowApplicationCrash?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#default_step_timeout SyntheticsTest#default_step_timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#default_step_timeout SyntheticsTest#default_step_timeout}
   */
   readonly defaultStepTimeout?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#device_ids SyntheticsTest#device_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#device_ids SyntheticsTest#device_ids}
   */
   readonly deviceIds: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#disable_auto_accept_alert SyntheticsTest#disable_auto_accept_alert}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#disable_auto_accept_alert SyntheticsTest#disable_auto_accept_alert}
   */
   readonly disableAutoAcceptAlert?: boolean | cdktn.IResolvable;
   /**
   * Minimum amount of time in failure required to trigger an alert (in seconds). Default is `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#min_failure_duration SyntheticsTest#min_failure_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#min_failure_duration SyntheticsTest#min_failure_duration}
   */
   readonly minFailureDuration?: number;
   /**
   * The monitor name is used for the alert title as well as for all monitor dashboard widgets and SLOs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#monitor_name SyntheticsTest#monitor_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#monitor_name SyntheticsTest#monitor_name}
   */
   readonly monitorName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#monitor_priority SyntheticsTest#monitor_priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#monitor_priority SyntheticsTest#monitor_priority}
   */
   readonly monitorPriority?: number;
   /**
   * Prevents saving screenshots of the steps.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
   */
   readonly noScreenshot?: boolean | cdktn.IResolvable;
   /**
   * A list of role identifiers pulled from the Roles API to restrict read and write access. **Deprecated.** This field is no longer supported by the Datadog API. Please use `datadog_restriction_policy` instead.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#restricted_roles SyntheticsTest#restricted_roles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#restricted_roles SyntheticsTest#restricted_roles}
   */
   readonly restrictedRoles?: string[];
   /**
   * How often the test should run (in seconds). Valid range is `300-604800` for mobile tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tick_every SyntheticsTest#tick_every}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tick_every SyntheticsTest#tick_every}
   */
   readonly tickEvery: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#verbosity SyntheticsTest#verbosity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#verbosity SyntheticsTest#verbosity}
   */
   readonly verbosity?: number;
   /**
   * bindings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#bindings SyntheticsTest#bindings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#bindings SyntheticsTest#bindings}
   */
   readonly bindings?: SyntheticsTestMobileOptionsListBindings[] | cdktn.IResolvable;
   /**
   * ci block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#ci SyntheticsTest#ci}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#ci SyntheticsTest#ci}
   */
   readonly ci?: SyntheticsTestMobileOptionsListCi;
   /**
   * mobile_application block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#mobile_application SyntheticsTest#mobile_application}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#mobile_application SyntheticsTest#mobile_application}
   */
   readonly mobileApplication: SyntheticsTestMobileOptionsListMobileApplication;
   /**
   * monitor_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#monitor_options SyntheticsTest#monitor_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#monitor_options SyntheticsTest#monitor_options}
   */
   readonly monitorOptions?: SyntheticsTestMobileOptionsListMonitorOptions;
   /**
   * retry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#retry SyntheticsTest#retry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#retry SyntheticsTest#retry}
   */
   readonly retry?: SyntheticsTestMobileOptionsListRetry;
   /**
   * scheduling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#scheduling SyntheticsTest#scheduling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#scheduling SyntheticsTest#scheduling}
   */
   readonly scheduling?: SyntheticsTestMobileOptionsListScheduling;
 }
@@ -10176,9 +7313,9 @@ export function syntheticsTestMobileOptionsListStructToTerraform(struct?: Synthe
     bindings: cdktn.listMapper(syntheticsTestMobileOptionsListBindingsToTerraform, true)(struct!.bindings),
     ci: syntheticsTestMobileOptionsListCiToTerraform(struct!.ci),
     mobile_application: syntheticsTestMobileOptionsListMobileApplicationToTerraform(struct!.mobileApplication),
-    monitor_options: syntheticsTestMobileOptionsListMonitorOptionsToTerraform(struct!.monitorOptions),
-    retry: syntheticsTestMobileOptionsListRetryToTerraform(struct!.retry),
-    scheduling: syntheticsTestMobileOptionsListSchedulingToTerraform(struct!.scheduling),
+    monitor_options: syntheticsTestOptionsListMonitorOptionsToTerraform(struct!.monitorOptions),
+    retry: syntheticsTestApiStepRetryToTerraform(struct!.retry),
+    scheduling: syntheticsTestOptionsListSchedulingToTerraform(struct!.scheduling),
   }
 }
 
@@ -10274,22 +7411,22 @@ export function syntheticsTestMobileOptionsListStructToHclTerraform(struct?: Syn
       storageClassType: "SyntheticsTestMobileOptionsListMobileApplicationList",
     },
     monitor_options: {
-      value: syntheticsTestMobileOptionsListMonitorOptionsToHclTerraform(struct!.monitorOptions),
+      value: syntheticsTestOptionsListMonitorOptionsToHclTerraform(struct!.monitorOptions),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestMobileOptionsListMonitorOptionsList",
+      storageClassType: "SyntheticsTestOptionsListMonitorOptionsList",
     },
     retry: {
-      value: syntheticsTestMobileOptionsListRetryToHclTerraform(struct!.retry),
+      value: syntheticsTestApiStepRetryToHclTerraform(struct!.retry),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestMobileOptionsListRetryList",
+      storageClassType: "SyntheticsTestApiStepRetryList",
     },
     scheduling: {
-      value: syntheticsTestMobileOptionsListSchedulingToHclTerraform(struct!.scheduling),
+      value: syntheticsTestOptionsListSchedulingToHclTerraform(struct!.scheduling),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestMobileOptionsListSchedulingList",
+      storageClassType: "SyntheticsTestOptionsListSchedulingList",
     },
   };
 
@@ -10641,7 +7778,7 @@ export class SyntheticsTestMobileOptionsListStructOutputReference extends cdktn.
   }
 
   // monitor_options - computed: false, optional: true, required: false
-  private _monitorOptions = new SyntheticsTestMobileOptionsListMonitorOptionsOutputReference(this, "monitor_options");
+  private _monitorOptions = new SyntheticsTestOptionsListMonitorOptionsOutputReference(this, "monitor_options");
   public get monitorOptions() {
     return this._monitorOptions;
   }
@@ -10652,12 +7789,12 @@ export class SyntheticsTestMobileOptionsListStructOutputReference extends cdktn.
     this._monitorOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get monitorOptionsInput() {
+  public get monitorOptionsInput(): SyntheticsTestMobileOptionsListMonitorOptions | undefined {
     return this._monitorOptions.internalValue;
   }
 
   // retry - computed: false, optional: true, required: false
-  private _retry = new SyntheticsTestMobileOptionsListRetryOutputReference(this, "retry");
+  private _retry = new SyntheticsTestApiStepRetryOutputReference(this, "retry");
   public get retry() {
     return this._retry;
   }
@@ -10668,12 +7805,12 @@ export class SyntheticsTestMobileOptionsListStructOutputReference extends cdktn.
     this._retry.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryInput() {
+  public get retryInput(): SyntheticsTestMobileOptionsListRetry | undefined {
     return this._retry.internalValue;
   }
 
   // scheduling - computed: false, optional: true, required: false
-  private _scheduling = new SyntheticsTestMobileOptionsListSchedulingOutputReference(this, "scheduling");
+  private _scheduling = new SyntheticsTestOptionsListSchedulingOutputReference(this, "scheduling");
   public get scheduling() {
     return this._scheduling;
   }
@@ -10684,136 +7821,37 @@ export class SyntheticsTestMobileOptionsListStructOutputReference extends cdktn.
     this._scheduling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get schedulingInput() {
+  public get schedulingInput(): SyntheticsTestMobileOptionsListScheduling | undefined {
     return this._scheduling.internalValue;
   }
 }
 export interface SyntheticsTestMobileStepParamsElementRelativePosition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#x SyntheticsTest#x}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#x SyntheticsTest#x}
   */
   readonly x?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#y SyntheticsTest#y}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#y SyntheticsTest#y}
   */
   readonly y?: number;
 }
 
-export function syntheticsTestMobileStepParamsElementRelativePositionToTerraform(struct?: SyntheticsTestMobileStepParamsElementRelativePositionOutputReference | SyntheticsTestMobileStepParamsElementRelativePosition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    x: cdktn.numberToTerraform(struct!.x),
-    y: cdktn.numberToTerraform(struct!.y),
-  }
+export function syntheticsTestMobileStepParamsElementRelativePositionToTerraform(struct?: SyntheticsTestBrowserStepParamsDragDropOptionsOffsetOutputReference | SyntheticsTestMobileStepParamsElementRelativePosition): any {
+  return syntheticsTestBrowserStepParamsDragDropOptionsOffsetToTerraform(struct);
 }
 
-
-export function syntheticsTestMobileStepParamsElementRelativePositionToHclTerraform(struct?: SyntheticsTestMobileStepParamsElementRelativePositionOutputReference | SyntheticsTestMobileStepParamsElementRelativePosition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    x: {
-      value: cdktn.numberToHclTerraform(struct!.x),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    y: {
-      value: cdktn.numberToHclTerraform(struct!.y),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestMobileStepParamsElementRelativePositionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestMobileStepParamsElementRelativePosition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._x !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.x = this._x;
-    }
-    if (this._y !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.y = this._y;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestMobileStepParamsElementRelativePosition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._x = undefined;
-      this._y = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._x = value.x;
-      this._y = value.y;
-    }
-  }
-
-  // x - computed: false, optional: true, required: false
-  private _x?: number; 
-  public get x() {
-    return this.getNumberAttribute('x');
-  }
-  public set x(value: number) {
-    this._x = value;
-  }
-  public resetX() {
-    this._x = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get xInput() {
-    return this._x;
-  }
-
-  // y - computed: false, optional: true, required: false
-  private _y?: number; 
-  public get y() {
-    return this.getNumberAttribute('y');
-  }
-  public set y(value: number) {
-    this._y = value;
-  }
-  public resetY() {
-    this._y = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yInput() {
-    return this._y;
-  }
+export function syntheticsTestMobileStepParamsElementRelativePositionToHclTerraform(struct?: SyntheticsTestBrowserStepParamsDragDropOptionsOffsetOutputReference | SyntheticsTestMobileStepParamsElementRelativePosition): any {
+  return syntheticsTestBrowserStepParamsDragDropOptionsOffsetToHclTerraform(struct);
 }
 export interface SyntheticsTestMobileStepParamsElementUserLocatorValues {
   /**
   * Valid values are `accessibility-id`, `id`, `ios-predicate-string`, `ios-class-chain`, `xpath`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value?: string;
 }
@@ -10958,13 +7996,13 @@ export class SyntheticsTestMobileStepParamsElementUserLocatorValuesList extends 
 }
 export interface SyntheticsTestMobileStepParamsElementUserLocator {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#fail_test_on_cannot_locate SyntheticsTest#fail_test_on_cannot_locate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#fail_test_on_cannot_locate SyntheticsTest#fail_test_on_cannot_locate}
   */
   readonly failTestOnCannotLocate?: boolean | cdktn.IResolvable;
   /**
   * values block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#values SyntheticsTest#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#values SyntheticsTest#values}
   */
   readonly values?: SyntheticsTestMobileStepParamsElementUserLocatorValues[] | cdktn.IResolvable;
 }
@@ -11077,41 +8115,41 @@ export class SyntheticsTestMobileStepParamsElementUserLocatorOutputReference ext
 }
 export interface SyntheticsTestMobileStepParamsElement {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#context SyntheticsTest#context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#context SyntheticsTest#context}
   */
   readonly context?: string;
   /**
   * Valid values are `native`, `web`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#context_type SyntheticsTest#context_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#context_type SyntheticsTest#context_type}
   */
   readonly contextType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#element_description SyntheticsTest#element_description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#element_description SyntheticsTest#element_description}
   */
   readonly elementDescription?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#multi_locator SyntheticsTest#multi_locator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#multi_locator SyntheticsTest#multi_locator}
   */
   readonly multiLocator?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#text_content SyntheticsTest#text_content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#text_content SyntheticsTest#text_content}
   */
   readonly textContent?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#view_name SyntheticsTest#view_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#view_name SyntheticsTest#view_name}
   */
   readonly viewName?: string;
   /**
   * relative_position block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#relative_position SyntheticsTest#relative_position}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#relative_position SyntheticsTest#relative_position}
   */
   readonly relativePosition?: SyntheticsTestMobileStepParamsElementRelativePosition;
   /**
   * user_locator block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#user_locator SyntheticsTest#user_locator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#user_locator SyntheticsTest#user_locator}
   */
   readonly userLocator?: SyntheticsTestMobileStepParamsElementUserLocator;
 }
@@ -11128,7 +8166,7 @@ export function syntheticsTestMobileStepParamsElementToTerraform(struct?: Synthe
     multi_locator: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.multiLocator),
     text_content: cdktn.stringToTerraform(struct!.textContent),
     view_name: cdktn.stringToTerraform(struct!.viewName),
-    relative_position: syntheticsTestMobileStepParamsElementRelativePositionToTerraform(struct!.relativePosition),
+    relative_position: syntheticsTestBrowserStepParamsDragDropOptionsOffsetToTerraform(struct!.relativePosition),
     user_locator: syntheticsTestMobileStepParamsElementUserLocatorToTerraform(struct!.userLocator),
   }
 }
@@ -11177,10 +8215,10 @@ export function syntheticsTestMobileStepParamsElementToHclTerraform(struct?: Syn
       storageClassType: "string",
     },
     relative_position: {
-      value: syntheticsTestMobileStepParamsElementRelativePositionToHclTerraform(struct!.relativePosition),
+      value: syntheticsTestBrowserStepParamsDragDropOptionsOffsetToHclTerraform(struct!.relativePosition),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestMobileStepParamsElementRelativePositionList",
+      storageClassType: "SyntheticsTestBrowserStepParamsDragDropOptionsOffsetList",
     },
     user_locator: {
       value: syntheticsTestMobileStepParamsElementUserLocatorToHclTerraform(struct!.userLocator),
@@ -11365,7 +8403,7 @@ export class SyntheticsTestMobileStepParamsElementOutputReference extends cdktn.
   }
 
   // relative_position - computed: false, optional: true, required: false
-  private _relativePosition = new SyntheticsTestMobileStepParamsElementRelativePositionOutputReference(this, "relative_position");
+  private _relativePosition = new SyntheticsTestBrowserStepParamsDragDropOptionsOffsetOutputReference(this, "relative_position");
   public get relativePosition() {
     return this._relativePosition;
   }
@@ -11376,7 +8414,7 @@ export class SyntheticsTestMobileStepParamsElementOutputReference extends cdktn.
     this._relativePosition.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relativePositionInput() {
+  public get relativePositionInput(): SyntheticsTestMobileStepParamsElementRelativePosition | undefined {
     return this._relativePosition.internalValue;
   }
 
@@ -11398,11 +8436,11 @@ export class SyntheticsTestMobileStepParamsElementOutputReference extends cdktn.
 }
 export interface SyntheticsTestMobileStepParamsPositions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#x SyntheticsTest#x}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#x SyntheticsTest#x}
   */
   readonly x?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#y SyntheticsTest#y}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#y SyntheticsTest#y}
   */
   readonly y?: number;
 }
@@ -11549,13 +8587,13 @@ export interface SyntheticsTestMobileStepParamsVariable {
   /**
   * Example of the extracted variable. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#example SyntheticsTest#example}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#example SyntheticsTest#example}
   */
   readonly example?: string;
   /**
   * Name of the extracted variable.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
 }
@@ -11667,73 +8705,73 @@ export interface SyntheticsTestMobileStepParams {
   /**
   * Check type to use for an assertion step. Valid values are `equals`, `notEquals`, `contains`, `notContains`, `startsWith`, `notStartsWith`, `greater`, `lower`, `greaterEquals`, `lowerEquals`, `matchRegex`, `between`, `isEmpty`, `notIsEmpty`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#check SyntheticsTest#check}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#check SyntheticsTest#check}
   */
   readonly check?: string;
   /**
   * Delay between each key stroke for a "type test" step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#delay SyntheticsTest#delay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#delay SyntheticsTest#delay}
   */
   readonly delay?: number;
   /**
   * Valid values are `up`, `down`, `left`, `right`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#direction SyntheticsTest#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#direction SyntheticsTest#direction}
   */
   readonly direction?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#enable SyntheticsTest#enable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#enable SyntheticsTest#enable}
   */
   readonly enable?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#max_scrolls SyntheticsTest#max_scrolls}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#max_scrolls SyntheticsTest#max_scrolls}
   */
   readonly maxScrolls?: number;
   /**
   * ID of the Synthetics test to use as subtest.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#subtest_public_id SyntheticsTest#subtest_public_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#subtest_public_id SyntheticsTest#subtest_public_id}
   */
   readonly subtestPublicId?: string;
   /**
   * Value of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#value SyntheticsTest#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#value SyntheticsTest#value}
   */
   readonly value?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#with_enter SyntheticsTest#with_enter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#with_enter SyntheticsTest#with_enter}
   */
   readonly withEnter?: boolean | cdktn.IResolvable;
   /**
   * X coordinates for a "scroll step".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#x SyntheticsTest#x}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#x SyntheticsTest#x}
   */
   readonly x?: number;
   /**
   * Y coordinates for a "scroll step".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#y SyntheticsTest#y}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#y SyntheticsTest#y}
   */
   readonly y?: number;
   /**
   * element block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#element SyntheticsTest#element}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#element SyntheticsTest#element}
   */
   readonly element?: SyntheticsTestMobileStepParamsElement;
   /**
   * positions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#positions SyntheticsTest#positions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#positions SyntheticsTest#positions}
   */
   readonly positions?: SyntheticsTestMobileStepParamsPositions[] | cdktn.IResolvable;
   /**
   * variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#variable SyntheticsTest#variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#variable SyntheticsTest#variable}
   */
   readonly variable?: SyntheticsTestMobileStepParamsVariable;
 }
@@ -12167,55 +9205,55 @@ export interface SyntheticsTestMobileStep {
   /**
   * A boolean set to allow this step to fail.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#allow_failure SyntheticsTest#allow_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#allow_failure SyntheticsTest#allow_failure}
   */
   readonly allowFailure?: boolean | cdktn.IResolvable;
   /**
   * A boolean set to determine if the step has a new step element.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#has_new_step_element SyntheticsTest#has_new_step_element}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#has_new_step_element SyntheticsTest#has_new_step_element}
   */
   readonly hasNewStepElement?: boolean | cdktn.IResolvable;
   /**
   * A boolean to use in addition to `allowFailure` to determine if the test should be marked as failed when the step fails.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#is_critical SyntheticsTest#is_critical}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#is_critical SyntheticsTest#is_critical}
   */
   readonly isCritical?: boolean | cdktn.IResolvable;
   /**
   * The name of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * A boolean set to not take a screenshot for the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
   */
   readonly noScreenshot?: boolean | cdktn.IResolvable;
   /**
   * The public ID of the step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#public_id SyntheticsTest#public_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#public_id SyntheticsTest#public_id}
   */
   readonly publicId?: string;
   /**
   * The time before declaring a step failed.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
   */
   readonly timeout?: number;
   /**
   * The type of the step. Valid values are `assertElementContent`, `assertScreenContains`, `assertScreenLacks`, `doubleTap`, `extractVariable`, `flick`, `openDeeplink`, `playSubTest`, `pressBack`, `restartApplication`, `rotate`, `scroll`, `scrollToElement`, `tap`, `toggleWiFi`, `typeText`, `wait`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
   /**
   * params block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#params SyntheticsTest#params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#params SyntheticsTest#params}
   */
   readonly params: SyntheticsTestMobileStepParams;
 }
@@ -12556,7 +9594,7 @@ export interface SyntheticsTestOptionsListCi {
   /**
   * Execution rule for a Synthetics test. Valid values are `blocking`, `non_blocking`, `skipped`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#execution_rule SyntheticsTest#execution_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#execution_rule SyntheticsTest#execution_rule}
   */
   readonly executionRule?: string;
 }
@@ -12642,25 +9680,25 @@ export interface SyntheticsTestOptionsListMonitorOptions {
   /**
   * A message to include with a re-notification.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#escalation_message SyntheticsTest#escalation_message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#escalation_message SyntheticsTest#escalation_message}
   */
   readonly escalationMessage?: string;
   /**
   * The name of the preset for the notification for the monitor. Valid values are `show_all`, `hide_all`, `hide_query`, `hide_handles`, `hide_query_and_handles`, `show_only_snapshot`, `hide_handles_and_footer`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#notification_preset_name SyntheticsTest#notification_preset_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#notification_preset_name SyntheticsTest#notification_preset_name}
   */
   readonly notificationPresetName?: string;
   /**
   * Specify a renotification frequency in minutes. Values available by default are `0`, `10`, `20`, `30`, `40`, `50`, `60`, `90`, `120`, `180`, `240`, `300`, `360`, `720`, `1440`. Defaults to `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#renotify_interval SyntheticsTest#renotify_interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#renotify_interval SyntheticsTest#renotify_interval}
   */
   readonly renotifyInterval?: number;
   /**
   * The number of times a monitor renotifies. It can only be set if `renotify_interval` is set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#renotify_occurrences SyntheticsTest#renotify_occurrences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#renotify_occurrences SyntheticsTest#renotify_occurrences}
   */
   readonly renotifyOccurrences?: number;
 }
@@ -12833,140 +9871,41 @@ export interface SyntheticsTestOptionsListRetry {
   /**
   * Number of retries needed to consider a location as failed before sending a notification alert. Maximum value: `3` for `api` tests, `2` for `browser` and `mobile` tests. Defaults to `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#count SyntheticsTest#count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#count SyntheticsTest#count}
   */
   readonly count?: number;
   /**
-  * Interval between a failed test and the next retry in milliseconds. Maximum value: `5000`. Defaults to `300`.
+  * Interval between a failed test and the next retry in milliseconds. Maximum value: `900000`. Defaults to `300`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#interval SyntheticsTest#interval}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#interval SyntheticsTest#interval}
   */
   readonly interval?: number;
 }
 
-export function syntheticsTestOptionsListRetryToTerraform(struct?: SyntheticsTestOptionsListRetryOutputReference | SyntheticsTestOptionsListRetry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    interval: cdktn.numberToTerraform(struct!.interval),
-  }
+export function syntheticsTestOptionsListRetryToTerraform(struct?: SyntheticsTestApiStepRetryOutputReference | SyntheticsTestOptionsListRetry): any {
+  return syntheticsTestApiStepRetryToTerraform(struct);
 }
 
-
-export function syntheticsTestOptionsListRetryToHclTerraform(struct?: SyntheticsTestOptionsListRetryOutputReference | SyntheticsTestOptionsListRetry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    interval: {
-      value: cdktn.numberToHclTerraform(struct!.interval),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestOptionsListRetryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestOptionsListRetry | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._interval !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interval = this._interval;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestOptionsListRetry | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._interval = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._interval = value.interval;
-    }
-  }
-
-  // count - computed: false, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // interval - computed: false, optional: true, required: false
-  private _interval?: number; 
-  public get interval() {
-    return this.getNumberAttribute('interval');
-  }
-  public set interval(value: number) {
-    this._interval = value;
-  }
-  public resetInterval() {
-    this._interval = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInput() {
-    return this._interval;
-  }
+export function syntheticsTestOptionsListRetryToHclTerraform(struct?: SyntheticsTestApiStepRetryOutputReference | SyntheticsTestOptionsListRetry): any {
+  return syntheticsTestApiStepRetryToHclTerraform(struct);
 }
 export interface SyntheticsTestOptionsListRumSettings {
   /**
   * RUM application ID used to collect RUM data for the browser test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#application_id SyntheticsTest#application_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#application_id SyntheticsTest#application_id}
   */
   readonly applicationId?: string;
   /**
   * RUM application API key ID used to collect RUM data for the browser test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#client_token_id SyntheticsTest#client_token_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#client_token_id SyntheticsTest#client_token_id}
   */
   readonly clientTokenId?: number;
   /**
   * Determines whether RUM data is collected during test runs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#is_enabled SyntheticsTest#is_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#is_enabled SyntheticsTest#is_enabled}
   */
   readonly isEnabled: boolean | cdktn.IResolvable;
 }
@@ -13107,19 +10046,19 @@ export interface SyntheticsTestOptionsListSchedulingTimeframes {
   /**
   * Number representing the day of the week
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#day SyntheticsTest#day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#day SyntheticsTest#day}
   */
   readonly day: number;
   /**
   * The hour of the day on which scheduling starts.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#from SyntheticsTest#from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#from SyntheticsTest#from}
   */
   readonly from: string;
   /**
   * The hour of the day on which scheduling ends.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#to SyntheticsTest#to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#to SyntheticsTest#to}
   */
   readonly to: string;
 }
@@ -13286,13 +10225,13 @@ export interface SyntheticsTestOptionsListScheduling {
   /**
   * Timezone in which the timeframe is based.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timezone SyntheticsTest#timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timezone SyntheticsTest#timezone}
   */
   readonly timezone: string;
   /**
   * timeframes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timeframes SyntheticsTest#timeframes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timeframes SyntheticsTest#timeframes}
   */
   readonly timeframes: SyntheticsTestOptionsListSchedulingTimeframes[] | cdktn.IResolvable;
 }
@@ -13401,155 +10340,155 @@ export interface SyntheticsTestOptionsListStruct {
   /**
   * For SSL tests, whether or not the test should allow self signed certificates.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#accept_self_signed SyntheticsTest#accept_self_signed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#accept_self_signed SyntheticsTest#accept_self_signed}
   */
   readonly acceptSelfSigned?: boolean | cdktn.IResolvable;
   /**
   * Allows loading insecure content for a request in an API test or in a multistep API test step.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#allow_insecure SyntheticsTest#allow_insecure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#allow_insecure SyntheticsTest#allow_insecure}
   */
   readonly allowInsecure?: boolean | cdktn.IResolvable;
   /**
   * Whether Bits AI automatically investigates alerts from the test monitor. When omitted, the current value is left unchanged.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#bits_ai_auto_investigate SyntheticsTest#bits_ai_auto_investigate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#bits_ai_auto_investigate SyntheticsTest#bits_ai_auto_investigate}
   */
   readonly bitsAiAutoInvestigate?: boolean | cdktn.IResolvable;
   /**
   * Blocked URL patterns. Requests made to URLs matching any of the patterns listed here will be blocked.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#blocked_request_patterns SyntheticsTest#blocked_request_patterns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#blocked_request_patterns SyntheticsTest#blocked_request_patterns}
   */
   readonly blockedRequestPatterns?: string[];
   /**
   * Capture HTTP request/response headers and bodies for Fetch/XHR calls made during browser tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#capture_network_payloads SyntheticsTest#capture_network_payloads}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#capture_network_payloads SyntheticsTest#capture_network_payloads}
   */
   readonly captureNetworkPayloads?: boolean | cdktn.IResolvable;
   /**
   * For SSL tests, whether or not the test should fail on revoked certificate in stapled OCSP.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#check_certificate_revocation SyntheticsTest#check_certificate_revocation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#check_certificate_revocation SyntheticsTest#check_certificate_revocation}
   */
   readonly checkCertificateRevocation?: boolean | cdktn.IResolvable;
   /**
   * For SSL tests, whether or not the test should disable fetching intermediate certificates from AIA
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#disable_aia_intermediate_fetching SyntheticsTest#disable_aia_intermediate_fetching}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#disable_aia_intermediate_fetching SyntheticsTest#disable_aia_intermediate_fetching}
   */
   readonly disableAiaIntermediateFetching?: boolean | cdktn.IResolvable;
   /**
   * Disable Cross-Origin Resource Sharing for browser tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#disable_cors SyntheticsTest#disable_cors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#disable_cors SyntheticsTest#disable_cors}
   */
   readonly disableCors?: boolean | cdktn.IResolvable;
   /**
   * Disable Content Security Policy for browser tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#disable_csp SyntheticsTest#disable_csp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#disable_csp SyntheticsTest#disable_csp}
   */
   readonly disableCsp?: boolean | cdktn.IResolvable;
   /**
   * Determines whether or not the API HTTP test should follow redirects.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#follow_redirects SyntheticsTest#follow_redirects}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#follow_redirects SyntheticsTest#follow_redirects}
   */
   readonly followRedirects?: boolean | cdktn.IResolvable;
   /**
   * HTTP version to use for an HTTP request in an API test or step. Valid values are `http1`, `http2`, `any`. Defaults to `"any"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#http_version SyntheticsTest#http_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#http_version SyntheticsTest#http_version}
   */
   readonly httpVersion?: string;
   /**
   * Ignore server certificate error for SSL tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#ignore_certificate_validation SyntheticsTest#ignore_certificate_validation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#ignore_certificate_validation SyntheticsTest#ignore_certificate_validation}
   */
   readonly ignoreCertificateValidation?: boolean | cdktn.IResolvable;
   /**
   * Ignore server certificate error for browser tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#ignore_server_certificate_error SyntheticsTest#ignore_server_certificate_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#ignore_server_certificate_error SyntheticsTest#ignore_server_certificate_error}
   */
   readonly ignoreServerCertificateError?: boolean | cdktn.IResolvable;
   /**
   * Timeout before declaring the initial step as failed (in seconds) for browser tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#initial_navigation_timeout SyntheticsTest#initial_navigation_timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#initial_navigation_timeout SyntheticsTest#initial_navigation_timeout}
   */
   readonly initialNavigationTimeout?: number;
   /**
   * Minimum amount of time in failure required to trigger an alert (in seconds). Default is `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#min_failure_duration SyntheticsTest#min_failure_duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#min_failure_duration SyntheticsTest#min_failure_duration}
   */
   readonly minFailureDuration?: number;
   /**
   * Minimum number of locations in failure required to trigger an alert. Defaults to `1`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#min_location_failed SyntheticsTest#min_location_failed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#min_location_failed SyntheticsTest#min_location_failed}
   */
   readonly minLocationFailed?: number;
   /**
   * The monitor name is used for the alert title as well as for all monitor dashboard widgets and SLOs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#monitor_name SyntheticsTest#monitor_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#monitor_name SyntheticsTest#monitor_name}
   */
   readonly monitorName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#monitor_priority SyntheticsTest#monitor_priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#monitor_priority SyntheticsTest#monitor_priority}
   */
   readonly monitorPriority?: number;
   /**
   * Prevents saving screenshots of the steps.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#no_screenshot SyntheticsTest#no_screenshot}
   */
   readonly noScreenshot?: boolean | cdktn.IResolvable;
   /**
   * A list of role identifiers pulled from the Roles API to restrict read and write access. **Deprecated.** This field is no longer supported by the Datadog API. Please use `datadog_restriction_policy` instead.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#restricted_roles SyntheticsTest#restricted_roles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#restricted_roles SyntheticsTest#restricted_roles}
   */
   readonly restrictedRoles?: string[];
   /**
   * How often the test should run (in seconds). Valid range is `30-604800` for API tests and `60-604800` for browser tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tick_every SyntheticsTest#tick_every}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tick_every SyntheticsTest#tick_every}
   */
   readonly tickEvery: number;
   /**
   * ci block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#ci SyntheticsTest#ci}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#ci SyntheticsTest#ci}
   */
   readonly ci?: SyntheticsTestOptionsListCi;
   /**
   * monitor_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#monitor_options SyntheticsTest#monitor_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#monitor_options SyntheticsTest#monitor_options}
   */
   readonly monitorOptions?: SyntheticsTestOptionsListMonitorOptions;
   /**
   * retry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#retry SyntheticsTest#retry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#retry SyntheticsTest#retry}
   */
   readonly retry?: SyntheticsTestOptionsListRetry;
   /**
   * rum_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#rum_settings SyntheticsTest#rum_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#rum_settings SyntheticsTest#rum_settings}
   */
   readonly rumSettings?: SyntheticsTestOptionsListRumSettings;
   /**
   * scheduling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#scheduling SyntheticsTest#scheduling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#scheduling SyntheticsTest#scheduling}
   */
   readonly scheduling?: SyntheticsTestOptionsListScheduling;
 }
@@ -13583,7 +10522,7 @@ export function syntheticsTestOptionsListStructToTerraform(struct?: SyntheticsTe
     tick_every: cdktn.numberToTerraform(struct!.tickEvery),
     ci: syntheticsTestOptionsListCiToTerraform(struct!.ci),
     monitor_options: syntheticsTestOptionsListMonitorOptionsToTerraform(struct!.monitorOptions),
-    retry: syntheticsTestOptionsListRetryToTerraform(struct!.retry),
+    retry: syntheticsTestApiStepRetryToTerraform(struct!.retry),
     rum_settings: syntheticsTestOptionsListRumSettingsToTerraform(struct!.rumSettings),
     scheduling: syntheticsTestOptionsListSchedulingToTerraform(struct!.scheduling),
   }
@@ -13735,10 +10674,10 @@ export function syntheticsTestOptionsListStructToHclTerraform(struct?: Synthetic
       storageClassType: "SyntheticsTestOptionsListMonitorOptionsList",
     },
     retry: {
-      value: syntheticsTestOptionsListRetryToHclTerraform(struct!.retry),
+      value: syntheticsTestApiStepRetryToHclTerraform(struct!.retry),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestOptionsListRetryList",
+      storageClassType: "SyntheticsTestApiStepRetryList",
     },
     rum_settings: {
       value: syntheticsTestOptionsListRumSettingsToHclTerraform(struct!.rumSettings),
@@ -14306,7 +11245,7 @@ export class SyntheticsTestOptionsListStructOutputReference extends cdktn.Comple
   }
 
   // retry - computed: false, optional: true, required: false
-  private _retry = new SyntheticsTestOptionsListRetryOutputReference(this, "retry");
+  private _retry = new SyntheticsTestApiStepRetryOutputReference(this, "retry");
   public get retry() {
     return this._retry;
   }
@@ -14317,7 +11256,7 @@ export class SyntheticsTestOptionsListStructOutputReference extends cdktn.Comple
     this._retry.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryInput() {
+  public get retryInput(): SyntheticsTestOptionsListRetry | undefined {
     return this._retry.internalValue;
   }
 
@@ -14357,151 +11296,151 @@ export interface SyntheticsTestRequestBasicauth {
   /**
   * Access key for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#access_key SyntheticsTest#access_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#access_key SyntheticsTest#access_key}
   */
   readonly accessKey?: string;
   /**
   * Access token url for `oauth-client` or `oauth-rop` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#access_token_url SyntheticsTest#access_token_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#access_token_url SyntheticsTest#access_token_url}
   */
   readonly accessTokenUrl?: string;
   /**
   * Whether to inject the `exp` (expiration) claim automatically, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#add_claims_exp SyntheticsTest#add_claims_exp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#add_claims_exp SyntheticsTest#add_claims_exp}
   */
   readonly addClaimsExp?: boolean | cdktn.IResolvable;
   /**
   * Whether to inject the `iat` (issued at) claim automatically, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#add_claims_iat SyntheticsTest#add_claims_iat}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#add_claims_iat SyntheticsTest#add_claims_iat}
   */
   readonly addClaimsIat?: boolean | cdktn.IResolvable;
   /**
   * Algorithm to use for `jwt` authentication. Valid values are `HS256`, `RS256`, `ES256`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#algorithm SyntheticsTest#algorithm}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#algorithm SyntheticsTest#algorithm}
   */
   readonly algorithm?: string;
   /**
   * Audience for `oauth-client` or `oauth-rop` authentication. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#audience SyntheticsTest#audience}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#audience SyntheticsTest#audience}
   */
   readonly audience?: string;
   /**
   * Client ID for `oauth-client` or `oauth-rop` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#client_id SyntheticsTest#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#client_id SyntheticsTest#client_id}
   */
   readonly clientId?: string;
   /**
   * Client secret for `oauth-client` or `oauth-rop` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#client_secret SyntheticsTest#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#client_secret SyntheticsTest#client_secret}
   */
   readonly clientSecret?: string;
   /**
   * Domain for `ntlm` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#domain SyntheticsTest#domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#domain SyntheticsTest#domain}
   */
   readonly domain?: string;
   /**
   * Token time-to-live in seconds, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#expires_in SyntheticsTest#expires_in}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#expires_in SyntheticsTest#expires_in}
   */
   readonly expiresIn?: number;
   /**
   * Custom JWT header as a JSON string, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#header SyntheticsTest#header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#header SyntheticsTest#header}
   */
   readonly header?: string;
   /**
   * Password for authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#password SyntheticsTest#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#password SyntheticsTest#password}
   */
   readonly password?: string;
   /**
   * JWT claims as a JSON string, for `jwt` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#payload SyntheticsTest#payload}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#payload SyntheticsTest#payload}
   */
   readonly payload?: string;
   /**
   * Region for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#region SyntheticsTest#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#region SyntheticsTest#region}
   */
   readonly region?: string;
   /**
   * Resource for `oauth-client` or `oauth-rop` authentication. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#resource SyntheticsTest#resource}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#resource SyntheticsTest#resource}
   */
   readonly resource?: string;
   /**
   * Scope for `oauth-client` or `oauth-rop` authentication. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#scope SyntheticsTest#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#scope SyntheticsTest#scope}
   */
   readonly scope?: string;
   /**
   * Signing key for `jwt` authentication. Use the shared secret for `HS256` or the private key (PEM format) for `RS256` and `ES256`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secret SyntheticsTest#secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secret SyntheticsTest#secret}
   */
   readonly secret?: string;
   /**
   * Secret key for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#secret_key SyntheticsTest#secret_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#secret_key SyntheticsTest#secret_key}
   */
   readonly secretKey?: string;
   /**
   * Service name for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#service_name SyntheticsTest#service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#service_name SyntheticsTest#service_name}
   */
   readonly serviceName?: string;
   /**
   * Session token for `SIGV4` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#session_token SyntheticsTest#session_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#session_token SyntheticsTest#session_token}
   */
   readonly sessionToken?: string;
   /**
   * Token API Authentication for `oauth-client` or `oauth-rop` authentication. Valid values are `header`, `body`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#token_api_authentication SyntheticsTest#token_api_authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#token_api_authentication SyntheticsTest#token_api_authentication}
   */
   readonly tokenApiAuthentication?: string;
   /**
   * Prefix added before the token in the `Authorization` header for `jwt` authentication. Defaults to `Bearer`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#token_prefix SyntheticsTest#token_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#token_prefix SyntheticsTest#token_prefix}
   */
   readonly tokenPrefix?: string;
   /**
   * Type of basic authentication to use when performing the test. Defaults to `"web"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type?: string;
   /**
   * Username for authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#username SyntheticsTest#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#username SyntheticsTest#username}
   */
   readonly username?: string;
   /**
   * Workstation for `ntlm` authentication.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#workstation SyntheticsTest#workstation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#workstation SyntheticsTest#workstation}
   */
   readonly workstation?: string;
 }
@@ -15283,134 +12222,35 @@ export interface SyntheticsTestRequestClientCertificateCert {
   /**
   * Content of the certificate.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#content SyntheticsTest#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#content SyntheticsTest#content}
   */
   readonly content?: string;
   /**
   * File name for the certificate. Defaults to `"Provided in Terraform config"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
   */
   readonly filename?: string;
 }
 
-export function syntheticsTestRequestClientCertificateCertToTerraform(struct?: SyntheticsTestRequestClientCertificateCertOutputReference | SyntheticsTestRequestClientCertificateCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    filename: cdktn.stringToTerraform(struct!.filename),
-  }
+export function syntheticsTestRequestClientCertificateCertToTerraform(struct?: SyntheticsTestRequestClientCertificateKeyOutputReference | SyntheticsTestRequestClientCertificateCert): any {
+  return syntheticsTestRequestClientCertificateKeyToTerraform(struct);
 }
 
-
-export function syntheticsTestRequestClientCertificateCertToHclTerraform(struct?: SyntheticsTestRequestClientCertificateCertOutputReference | SyntheticsTestRequestClientCertificateCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filename: {
-      value: cdktn.stringToHclTerraform(struct!.filename),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsTestRequestClientCertificateCertOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SyntheticsTestRequestClientCertificateCert | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._filename !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filename = this._filename;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsTestRequestClientCertificateCert | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._content = undefined;
-      this._filename = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._content = value.content;
-      this._filename = value.filename;
-    }
-  }
-
-  // content - computed: false, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // filename - computed: false, optional: true, required: false
-  private _filename?: string; 
-  public get filename() {
-    return this.getStringAttribute('filename');
-  }
-  public set filename(value: string) {
-    this._filename = value;
-  }
-  public resetFilename() {
-    this._filename = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filenameInput() {
-    return this._filename;
-  }
+export function syntheticsTestRequestClientCertificateCertToHclTerraform(struct?: SyntheticsTestRequestClientCertificateKeyOutputReference | SyntheticsTestRequestClientCertificateCert): any {
+  return syntheticsTestRequestClientCertificateKeyToHclTerraform(struct);
 }
 export interface SyntheticsTestRequestClientCertificateKey {
   /**
   * Content of the certificate.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#content SyntheticsTest#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#content SyntheticsTest#content}
   */
   readonly content?: string;
   /**
   * File name for the certificate. Defaults to `"Provided in Terraform config"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#filename SyntheticsTest#filename}
   */
   readonly filename?: string;
 }
@@ -15525,13 +12365,13 @@ export interface SyntheticsTestRequestClientCertificate {
   /**
   * cert block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#cert SyntheticsTest#cert}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#cert SyntheticsTest#cert}
   */
   readonly cert: SyntheticsTestRequestClientCertificateCert;
   /**
   * key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#key SyntheticsTest#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#key SyntheticsTest#key}
   */
   readonly key: SyntheticsTestRequestClientCertificateKey;
 }
@@ -15542,7 +12382,7 @@ export function syntheticsTestRequestClientCertificateToTerraform(struct?: Synth
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cert: syntheticsTestRequestClientCertificateCertToTerraform(struct!.cert),
+    cert: syntheticsTestRequestClientCertificateKeyToTerraform(struct!.cert),
     key: syntheticsTestRequestClientCertificateKeyToTerraform(struct!.key),
   }
 }
@@ -15555,10 +12395,10 @@ export function syntheticsTestRequestClientCertificateToHclTerraform(struct?: Sy
   }
   const attrs = {
     cert: {
-      value: syntheticsTestRequestClientCertificateCertToHclTerraform(struct!.cert),
+      value: syntheticsTestRequestClientCertificateKeyToHclTerraform(struct!.cert),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsTestRequestClientCertificateCertList",
+      storageClassType: "SyntheticsTestRequestClientCertificateKeyList",
     },
     key: {
       value: syntheticsTestRequestClientCertificateKeyToHclTerraform(struct!.key),
@@ -15611,7 +12451,7 @@ export class SyntheticsTestRequestClientCertificateOutputReference extends cdktn
   }
 
   // cert - computed: false, optional: false, required: true
-  private _cert = new SyntheticsTestRequestClientCertificateCertOutputReference(this, "cert");
+  private _cert = new SyntheticsTestRequestClientCertificateKeyOutputReference(this, "cert");
   public get cert() {
     return this._cert;
   }
@@ -15619,7 +12459,7 @@ export class SyntheticsTestRequestClientCertificateOutputReference extends cdktn
     this._cert.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get certInput() {
+  public get certInput(): SyntheticsTestRequestClientCertificateCert | undefined {
     return this._cert.internalValue;
   }
 
@@ -15640,193 +12480,193 @@ export interface SyntheticsTestRequestDefinition {
   /**
   * The request body.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#body SyntheticsTest#body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#body SyntheticsTest#body}
   */
   readonly body?: string;
   /**
   * Type of the request body. Valid values are `text/plain`, `application/json`, `text/xml`, `text/html`, `application/x-www-form-urlencoded`, `graphql`, `application/octet-stream`, `multipart/form-data`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#body_type SyntheticsTest#body_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#body_type SyntheticsTest#body_type}
   */
   readonly bodyType?: string;
   /**
   * The type of gRPC call to perform, or the MCP step call (`init`, `tool_list`, `tool_call`). Valid values are `healthcheck`, `unary`, `init`, `tool_list`, `tool_call`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#call_type SyntheticsTest#call_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#call_type SyntheticsTest#call_type}
   */
   readonly callType?: string;
   /**
   * By default, the client certificate is applied on the domain of the starting URL for browser tests. If you want your client certificate to be applied on other domains instead, add them in `certificate_domains`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#certificate_domains SyntheticsTest#certificate_domains}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#certificate_domains SyntheticsTest#certificate_domains}
   */
   readonly certificateDomains?: string[];
   /**
   * For Network Path tests, an optional label displayed for the destination host in the Network Path visualization.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#destination_service SyntheticsTest#destination_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#destination_service SyntheticsTest#destination_service}
   */
   readonly destinationService?: string;
   /**
   * DNS server to use for DNS tests (`subtype = "dns"`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#dns_server SyntheticsTest#dns_server}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#dns_server SyntheticsTest#dns_server}
   */
   readonly dnsServer?: string;
   /**
   * DNS server port to use for DNS tests.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#dns_server_port SyntheticsTest#dns_server_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#dns_server_port SyntheticsTest#dns_server_port}
   */
   readonly dnsServerPort?: string;
   /**
   * For Network Path tests, the number of packets sent to probe the destination to measure packet loss, latency, and jitter.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#e2e_queries SyntheticsTest#e2e_queries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#e2e_queries SyntheticsTest#e2e_queries}
   */
   readonly e2EQueries?: number;
   /**
   * Form data to be sent when `body_type` is `multipart/form-data`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#form SyntheticsTest#form}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#form SyntheticsTest#form}
   */
   readonly form?: { [key: string]: string };
   /**
   * Host name to perform the test with.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#host SyntheticsTest#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#host SyntheticsTest#host}
   */
   readonly host?: string;
   /**
   * HTTP version to use for an HTTP request in an API test or step. **Deprecated.** Use `http_version` in the `options_list` field instead.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#http_version SyntheticsTest#http_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#http_version SyntheticsTest#http_version}
   */
   readonly httpVersion?: string;
   /**
   * For Websocket tests, whether the message is treated as a base64-encoded string in the server.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#is_message_base64_encoded SyntheticsTest#is_message_base64_encoded}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#is_message_base64_encoded SyntheticsTest#is_message_base64_encoded}
   */
   readonly isMessageBase64Encoded?: boolean | cdktn.IResolvable;
   /**
   * For Network Path tests, the maximum time-to-live (max number of hops) used in outgoing probe packets.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#max_ttl SyntheticsTest#max_ttl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#max_ttl SyntheticsTest#max_ttl}
   */
   readonly maxTtl?: number;
   /**
   * For MCP API steps, the MCP protocol version used by the request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#mcp_protocol_version SyntheticsTest#mcp_protocol_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#mcp_protocol_version SyntheticsTest#mcp_protocol_version}
   */
   readonly mcpProtocolVersion?: string;
   /**
   * For gRPC, UDP, and Websocket tests, message to send with the request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#message SyntheticsTest#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#message SyntheticsTest#message}
   */
   readonly message?: string;
   /**
   * Either the HTTP method/verb to use or a gRPC method available on the service set in the `service` field. Required if `subtype` is `HTTP` or if `subtype` is `grpc` and `callType` is `unary`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#method SyntheticsTest#method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#method SyntheticsTest#method}
   */
   readonly method?: string;
   /**
   * Determines whether or not to save the response body.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#no_saving_response_body SyntheticsTest#no_saving_response_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#no_saving_response_body SyntheticsTest#no_saving_response_body}
   */
   readonly noSavingResponseBody?: boolean | cdktn.IResolvable;
   /**
   * Number of pings to use per test for ICMP tests (`subtype = "icmp"`) between 0 and 10.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#number_of_packets SyntheticsTest#number_of_packets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#number_of_packets SyntheticsTest#number_of_packets}
   */
   readonly numberOfPackets?: number;
   /**
   * Persist cookies across redirects.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#persist_cookies SyntheticsTest#persist_cookies}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#persist_cookies SyntheticsTest#persist_cookies}
   */
   readonly persistCookies?: boolean | cdktn.IResolvable;
   /**
   * The content of a proto file as a string.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#plain_proto_file SyntheticsTest#plain_proto_file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#plain_proto_file SyntheticsTest#plain_proto_file}
   */
   readonly plainProtoFile?: string;
   /**
   * Port to use when performing the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#port SyntheticsTest#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#port SyntheticsTest#port}
   */
   readonly port?: string;
   /**
   * A protobuf JSON descriptor. **Deprecated.** Use `plain_proto_file` instead.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#proto_json_descriptor SyntheticsTest#proto_json_descriptor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#proto_json_descriptor SyntheticsTest#proto_json_descriptor}
   */
   readonly protoJsonDescriptor?: string;
   /**
   * For SSL tests, it specifies on which server you want to initiate the TLS handshake, allowing the server to present one of multiple possible certificates on the same IP address and TCP port number.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#servername SyntheticsTest#servername}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#servername SyntheticsTest#servername}
   */
   readonly servername?: string;
   /**
   * The gRPC service on which you want to perform the gRPC call.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#service SyntheticsTest#service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#service SyntheticsTest#service}
   */
   readonly service?: string;
   /**
   * This will turn on a traceroute probe to discover all gateways along the path to the host destination. For ICMP tests (`subtype = "icmp"`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#should_track_hops SyntheticsTest#should_track_hops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#should_track_hops SyntheticsTest#should_track_hops}
   */
   readonly shouldTrackHops?: boolean | cdktn.IResolvable;
   /**
   * For Network Path tests, an optional label displayed for the source host in the Network Path visualization
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#source_service SyntheticsTest#source_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#source_service SyntheticsTest#source_service}
   */
   readonly sourceService?: string;
   /**
   * For TCP Network Path tests, the TCP traceroute strategy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tcp_method SyntheticsTest#tcp_method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tcp_method SyntheticsTest#tcp_method}
   */
   readonly tcpMethod?: string;
   /**
   * Timeout in seconds for the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#timeout SyntheticsTest#timeout}
   */
   readonly timeout?: number;
   /**
   * For MCP API steps, the JSON-encoded arguments to pass to the tool when `call_type` is `tool_call`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tool_args SyntheticsTest#tool_args}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tool_args SyntheticsTest#tool_args}
   */
   readonly toolArgs?: string;
   /**
   * For MCP API steps, the name of the tool to call. Required when `call_type` is `tool_call`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#tool_name SyntheticsTest#tool_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#tool_name SyntheticsTest#tool_name}
   */
   readonly toolName?: string;
   /**
   * For Network Path tests, the number of traceroute path tracings.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#traceroute_queries SyntheticsTest#traceroute_queries}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#traceroute_queries SyntheticsTest#traceroute_queries}
   */
   readonly tracerouteQueries?: number;
   /**
   * The URL to send the request to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#url SyntheticsTest#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#url SyntheticsTest#url}
   */
   readonly url?: string;
 }
@@ -16811,37 +13651,37 @@ export interface SyntheticsTestRequestFile {
   /**
   * Content of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#content SyntheticsTest#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#content SyntheticsTest#content}
   */
   readonly content?: string;
   /**
   * Encoding of the file content. Must be `base64` when content contains base64-encoded data.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#encoding SyntheticsTest#encoding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#encoding SyntheticsTest#encoding}
   */
   readonly encoding?: string;
   /**
   * Name of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#name SyntheticsTest#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#name SyntheticsTest#name}
   */
   readonly name: string;
   /**
   * Original name of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#original_file_name SyntheticsTest#original_file_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#original_file_name SyntheticsTest#original_file_name}
   */
   readonly originalFileName?: string;
   /**
   * Size of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#size SyntheticsTest#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#size SyntheticsTest#size}
   */
   readonly size: number;
   /**
   * Type of the file.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#type SyntheticsTest#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#type SyntheticsTest#type}
   */
   readonly type: string;
 }
@@ -17100,13 +13940,13 @@ export interface SyntheticsTestRequestProxy {
   /**
   * Header name and value map.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#headers SyntheticsTest#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#headers SyntheticsTest#headers}
   */
   readonly headers?: { [key: string]: string };
   /**
   * URL of the proxy to perform the test.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#url SyntheticsTest#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#url SyntheticsTest#url}
   */
   readonly url: string;
 }
@@ -17216,7 +14056,7 @@ export class SyntheticsTestRequestProxyOutputReference extends cdktn.ComplexObje
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test datadog_synthetics_test}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test datadog_synthetics_test}
 */
 export class SyntheticsTest extends cdktn.TerraformResource {
 
@@ -17232,7 +14072,7 @@ export class SyntheticsTest extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a SyntheticsTest resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the SyntheticsTest to import
-  * @param importFromId The id of the existing SyntheticsTest that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing SyntheticsTest that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the SyntheticsTest to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -17244,7 +14084,7 @@ export class SyntheticsTest extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/synthetics_test datadog_synthetics_test} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/synthetics_test datadog_synthetics_test} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -17255,7 +14095,7 @@ export class SyntheticsTest extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_synthetics_test',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -17599,7 +14439,7 @@ export class SyntheticsTest extends cdktn.TerraformResource {
   }
 
   // browser_variable - computed: false, optional: true, required: false
-  private _browserVariable = new SyntheticsTestBrowserVariableList(this, "browser_variable", false);
+  private _browserVariable = new SyntheticsTestConfigVariableList(this, "browser_variable", false);
   public get browserVariable() {
     return this._browserVariable;
   }
@@ -17610,7 +14450,7 @@ export class SyntheticsTest extends cdktn.TerraformResource {
     this._browserVariable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get browserVariableInput() {
+  public get browserVariableInput(): SyntheticsTestBrowserVariable[] | cdktn.IResolvable | undefined {
     return this._browserVariable.internalValue;
   }
 
@@ -17783,7 +14623,7 @@ export class SyntheticsTest extends cdktn.TerraformResource {
       api_step: cdktn.listMapper(syntheticsTestApiStepToTerraform, true)(this._apiStep.internalValue),
       assertion: cdktn.listMapper(syntheticsTestAssertionToTerraform, true)(this._assertion.internalValue),
       browser_step: cdktn.listMapper(syntheticsTestBrowserStepToTerraform, true)(this._browserStep.internalValue),
-      browser_variable: cdktn.listMapper(syntheticsTestBrowserVariableToTerraform, true)(this._browserVariable.internalValue),
+      browser_variable: cdktn.listMapper(syntheticsTestConfigVariableToTerraform, true)(this._browserVariable.internalValue),
       config_variable: cdktn.listMapper(syntheticsTestConfigVariableToTerraform, true)(this._configVariable.internalValue),
       mobile_options_list: syntheticsTestMobileOptionsListStructToTerraform(this._mobileOptionsList.internalValue),
       mobile_step: cdktn.listMapper(syntheticsTestMobileStepToTerraform, true)(this._mobileStep.internalValue),
@@ -17913,10 +14753,10 @@ export class SyntheticsTest extends cdktn.TerraformResource {
         storageClassType: "SyntheticsTestBrowserStepList",
       },
       browser_variable: {
-        value: cdktn.listMapperHcl(syntheticsTestBrowserVariableToHclTerraform, true)(this._browserVariable.internalValue),
+        value: cdktn.listMapperHcl(syntheticsTestConfigVariableToHclTerraform, true)(this._browserVariable.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "SyntheticsTestBrowserVariableList",
+        storageClassType: "SyntheticsTestConfigVariableList",
       },
       config_variable: {
         value: cdktn.listMapperHcl(syntheticsTestConfigVariableToHclTerraform, true)(this._configVariable.internalValue),

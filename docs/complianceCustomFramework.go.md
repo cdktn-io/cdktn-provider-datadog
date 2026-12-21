@@ -4,12 +4,12 @@
 
 ### ComplianceCustomFramework <a name="ComplianceCustomFramework" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework datadog_compliance_custom_framework}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework datadog_compliance_custom_framework}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.NewComplianceCustomFramework(scope Construct, id *string, config ComplianceCustomFrameworkConfig) ComplianceCustomFramework
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -170,6 +172,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.addMoveTarget"></a>
 
@@ -319,6 +335,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.interpolationForAttribute"></a>
 
 ```go
@@ -427,7 +462,7 @@ func ResetRequirements()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.ComplianceCustomFramework_IsConstruct(x interface{}) *bool
 ```
@@ -459,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.ComplianceCustomFramework_IsTerraformElement(x interface{}) *bool
 ```
@@ -473,7 +508,7 @@ compliancecustomframework.ComplianceCustomFramework_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.ComplianceCustomFramework_IsTerraformResource(x interface{}) *bool
 ```
@@ -487,7 +522,7 @@ compliancecustomframework.ComplianceCustomFramework_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFramework.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.ComplianceCustomFramework_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -516,7 +551,7 @@ The construct id used in the generated config for the ComplianceCustomFramework 
 
 The id of the existing ComplianceCustomFramework that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -837,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 &compliancecustomframework.ComplianceCustomFrameworkConfig {
 	Connection: interface{},
@@ -954,7 +989,7 @@ Handle *string
 
 The framework handle. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#handle ComplianceCustomFramework#handle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#handle ComplianceCustomFramework#handle}
 
 ---
 
@@ -968,7 +1003,7 @@ Name *string
 
 The framework name. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#name ComplianceCustomFramework#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#name ComplianceCustomFramework#name}
 
 ---
 
@@ -982,7 +1017,7 @@ Version *string
 
 The framework version. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#version ComplianceCustomFramework#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#version ComplianceCustomFramework#version}
 
 ---
 
@@ -996,7 +1031,7 @@ IconUrl *string
 
 The URL of the icon representing the framework.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#icon_url ComplianceCustomFramework#icon_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#icon_url ComplianceCustomFramework#icon_url}
 
 ---
 
@@ -1010,7 +1045,7 @@ Requirements interface{}
 
 requirements block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#requirements ComplianceCustomFramework#requirements}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#requirements ComplianceCustomFramework#requirements}
 
 ---
 
@@ -1019,7 +1054,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkRequirements.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 &compliancecustomframework.ComplianceCustomFrameworkRequirements {
 	Name: *string,
@@ -1046,7 +1081,7 @@ Name *string
 
 The name of the requirement. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#name ComplianceCustomFramework#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#name ComplianceCustomFramework#name}
 
 ---
 
@@ -1060,7 +1095,7 @@ Controls interface{}
 
 controls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#controls ComplianceCustomFramework#controls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#controls ComplianceCustomFramework#controls}
 
 ---
 
@@ -1069,7 +1104,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkRequirementsControls.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 &compliancecustomframework.ComplianceCustomFrameworkRequirementsControls {
 	Name: *string,
@@ -1096,7 +1131,7 @@ Name *string
 
 The name of the control. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#name ComplianceCustomFramework#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#name ComplianceCustomFramework#name}
 
 ---
 
@@ -1110,7 +1145,7 @@ RulesId *[]*string
 
 The set of rules IDs for the control.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/compliance_custom_framework#rules_id ComplianceCustomFramework#rules_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/compliance_custom_framework#rules_id ComplianceCustomFramework#rules_id}
 
 ---
 
@@ -1121,7 +1156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkRequirementsControlsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.NewComplianceCustomFrameworkRequirementsControlsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComplianceCustomFrameworkRequirementsControlsList
 ```
@@ -1281,7 +1316,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkRequirementsControlsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.NewComplianceCustomFrameworkRequirementsControlsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComplianceCustomFrameworkRequirementsControlsOutputReference
 ```
@@ -1592,7 +1627,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkRequirementsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.NewComplianceCustomFrameworkRequirementsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) ComplianceCustomFrameworkRequirementsList
 ```
@@ -1752,7 +1787,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.complianceCustomFramework.ComplianceCustomFrameworkRequirementsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/compliancecustomframework"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/compliancecustomframework"
 
 compliancecustomframework.NewComplianceCustomFrameworkRequirementsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) ComplianceCustomFrameworkRequirementsOutputReference
 ```

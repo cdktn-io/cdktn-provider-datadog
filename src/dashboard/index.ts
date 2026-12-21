@@ -5,7 +5,11 @@
 
 // generated from terraform resource schema
 
-import { DashboardTab, 
+import { DashboardDefaultTimeframe, 
+dashboardDefaultTimeframeToTerraform, 
+dashboardDefaultTimeframeToHclTerraform, 
+DashboardDefaultTimeframeOutputReference, 
+DashboardTab, 
 dashboardTabToTerraform, 
 dashboardTabToHclTerraform, 
 DashboardTabList, 
@@ -28,23 +32,23 @@ export interface DashboardConfig extends cdktn.TerraformMetaArguments {
   /**
   * A list of dashboard lists this dashboard belongs to. This attribute should not be set if managing the corresponding dashboard lists using Terraform as it causes inconsistent behavior.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#dashboard_lists Dashboard#dashboard_lists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#dashboard_lists Dashboard#dashboard_lists}
   */
   readonly dashboardLists?: number[];
   /**
   * A list of dashboard lists this dashboard should be removed from. Internal only.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#dashboard_lists_removed Dashboard#dashboard_lists_removed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#dashboard_lists_removed Dashboard#dashboard_lists_removed}
   */
   readonly dashboardListsRemoved?: number[];
   /**
   * The description of the dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#description Dashboard#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#description Dashboard#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#id Dashboard#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#id Dashboard#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -53,85 +57,91 @@ export interface DashboardConfig extends cdktn.TerraformMetaArguments {
   /**
   * Whether this dashboard is read-only. **Deprecated.** This field is deprecated and non-functional. Use `restricted_roles` instead to define which roles are required to edit the dashboard. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#is_read_only Dashboard#is_read_only}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#is_read_only Dashboard#is_read_only}
   */
   readonly isReadOnly?: boolean | cdktn.IResolvable;
   /**
   * The layout type of the dashboard. Valid values are `ordered`, `free`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#layout_type Dashboard#layout_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#layout_type Dashboard#layout_type}
   */
   readonly layoutType: string;
   /**
   * The list of handles for the users to notify when changes are made to this dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#notify_list Dashboard#notify_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#notify_list Dashboard#notify_list}
   */
   readonly notifyList?: string[];
   /**
   * The reflow type of a new dashboard layout. Set this only when layout type is `ordered`. If set to `fixed`, the dashboard expects all widgets to have a layout, and if it's set to `auto`, widgets should not have layouts. Valid values are `auto`, `fixed`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#reflow_type Dashboard#reflow_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#reflow_type Dashboard#reflow_type}
   */
   readonly reflowType?: string;
   /**
   * A list of role identifiers. Only the author and users associated with at least one of these roles can edit this dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#restricted_roles Dashboard#restricted_roles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#restricted_roles Dashboard#restricted_roles}
   */
   readonly restrictedRoles?: string[];
   /**
   * A list of tags assigned to the Dashboard. Only team names of the form `team:<name>` are supported.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#tags Dashboard#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#tags Dashboard#tags}
   */
   readonly tags?: string[];
   /**
   * The title of the dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#title Dashboard#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#title Dashboard#title}
   */
   readonly title: string;
   /**
   * The URL of the dashboard.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#url Dashboard#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#url Dashboard#url}
   */
   readonly url?: string;
   /**
   * Whether to send widgets to the Datadog API to validate widget configuration and query values during `terraform plan`. Defaults to `true`. Setting this to `false` skips only the Datadog API validation; local Terraform schema and checks for conflicting fields still run.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#validate Dashboard#validate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#validate Dashboard#validate}
   */
   readonly validate?: boolean | cdktn.IResolvable;
   /**
+  * default_timeframe block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#default_timeframe Dashboard#default_timeframe}
+  */
+  readonly defaultTimeframe?: DashboardDefaultTimeframe;
+  /**
   * tab block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#tab Dashboard#tab}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#tab Dashboard#tab}
   */
   readonly tab?: DashboardTab[] | cdktn.IResolvable;
   /**
   * template_variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#template_variable Dashboard#template_variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#template_variable Dashboard#template_variable}
   */
   readonly templateVariable?: DashboardTemplateVariable[] | cdktn.IResolvable;
   /**
   * template_variable_preset block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#template_variable_preset Dashboard#template_variable_preset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#template_variable_preset Dashboard#template_variable_preset}
   */
   readonly templateVariablePreset?: DashboardTemplateVariablePreset[] | cdktn.IResolvable;
   /**
   * widget block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#widget Dashboard#widget}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#widget Dashboard#widget}
   */
   readonly widget?: DashboardWidget[] | cdktn.IResolvable;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard datadog_dashboard}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard datadog_dashboard}
 */
 export class Dashboard extends cdktn.TerraformResource {
 
@@ -147,7 +157,7 @@ export class Dashboard extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Dashboard resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Dashboard to import
-  * @param importFromId The id of the existing Dashboard that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Dashboard that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Dashboard to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -159,7 +169,7 @@ export class Dashboard extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/dashboard datadog_dashboard} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard datadog_dashboard} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -170,7 +180,7 @@ export class Dashboard extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_dashboard',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -194,6 +204,7 @@ export class Dashboard extends cdktn.TerraformResource {
     this._title = config.title;
     this._url = config.url;
     this._validate = config.validate;
+    this._defaultTimeframe.internalValue = config.defaultTimeframe;
     this._tab.internalValue = config.tab;
     this._templateVariable.internalValue = config.templateVariable;
     this._templateVariablePreset.internalValue = config.templateVariablePreset;
@@ -406,6 +417,22 @@ export class Dashboard extends cdktn.TerraformResource {
     return this._validate;
   }
 
+  // default_timeframe - computed: false, optional: true, required: false
+  private _defaultTimeframe = new DashboardDefaultTimeframeOutputReference(this, "default_timeframe");
+  public get defaultTimeframe() {
+    return this._defaultTimeframe;
+  }
+  public putDefaultTimeframe(value: DashboardDefaultTimeframe) {
+    this._defaultTimeframe.internalValue = value;
+  }
+  public resetDefaultTimeframe() {
+    this._defaultTimeframe.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get defaultTimeframeInput() {
+    return this._defaultTimeframe.internalValue;
+  }
+
   // tab - computed: false, optional: true, required: false
   private _tab = new DashboardTabList(this, "tab", false);
   public get tab() {
@@ -489,6 +516,7 @@ export class Dashboard extends cdktn.TerraformResource {
       title: cdktn.stringToTerraform(this._title),
       url: cdktn.stringToTerraform(this._url),
       validate: cdktn.booleanToTerraform(this._validate),
+      default_timeframe: dashboardDefaultTimeframeToTerraform(this._defaultTimeframe.internalValue),
       tab: cdktn.listMapper(dashboardTabToTerraform, true)(this._tab.internalValue),
       template_variable: cdktn.listMapper(dashboardTemplateVariableToTerraform, true)(this._templateVariable.internalValue),
       template_variable_preset: cdktn.listMapper(dashboardTemplateVariablePresetToTerraform, true)(this._templateVariablePreset.internalValue),
@@ -575,6 +603,12 @@ export class Dashboard extends cdktn.TerraformResource {
         isBlock: false,
         type: "simple",
         storageClassType: "boolean",
+      },
+      default_timeframe: {
+        value: dashboardDefaultTimeframeToHclTerraform(this._defaultTimeframe.internalValue),
+        isBlock: true,
+        type: "list",
+        storageClassType: "DashboardDefaultTimeframeList",
       },
       tab: {
         value: cdktn.listMapperHcl(dashboardTabToHclTerraform, true)(this._tab.internalValue),

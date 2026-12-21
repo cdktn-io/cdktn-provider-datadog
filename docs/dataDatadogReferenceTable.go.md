@@ -4,12 +4,12 @@
 
 ### DataDatadogReferenceTable <a name="DataDatadogReferenceTable" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/reference_table datadog_reference_table}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/reference_table datadog_reference_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTable(scope Construct, id *string, config DataDatadogReferenceTableConfig) DataDatadogReferenceTable
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.putSchema">PutSchema</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.resetId">ResetId</a></code> | *No description.* |
@@ -167,6 +169,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.getAnyMapAttribute"></a>
 
@@ -276,6 +292,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.interpolationForAttribute"></a>
 
 ```go
@@ -332,7 +367,7 @@ func ResetTableName()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.DataDatadogReferenceTable_IsConstruct(x interface{}) *bool
 ```
@@ -364,7 +399,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.DataDatadogReferenceTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -378,7 +413,7 @@ datadatadogreferencetable.DataDatadogReferenceTable_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.DataDatadogReferenceTable_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -392,7 +427,7 @@ datadatadogreferencetable.DataDatadogReferenceTable_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.DataDatadogReferenceTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -421,7 +456,7 @@ The construct id used in the generated config for the DataDatadogReferenceTable 
 
 The id of the existing DataDatadogReferenceTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/reference_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/reference_table#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -764,7 +799,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableConfig {
 	Connection: interface{},
@@ -775,7 +810,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Id: *string,
-	Schema: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17.dataDatadogReferenceTable.DataDatadogReferenceTableSchema,
+	Schema: github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18.dataDatadogReferenceTable.DataDatadogReferenceTableSchema,
 	TableName: *string,
 }
 ```
@@ -877,7 +912,7 @@ Id *string
 
 The UUID of the reference table. Either id or table_name must be specified, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/reference_table#id DataDatadogReferenceTable#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/reference_table#id DataDatadogReferenceTable#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -894,7 +929,7 @@ Schema DataDatadogReferenceTableSchema
 
 schema block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/reference_table#schema DataDatadogReferenceTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/reference_table#schema DataDatadogReferenceTable#schema}
 
 ---
 
@@ -908,7 +943,7 @@ TableName *string
 
 The name of the reference table. Either id or table_name must be specified, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/reference_table#table_name DataDatadogReferenceTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/reference_table#table_name DataDatadogReferenceTable#table_name}
 
 ---
 
@@ -917,7 +952,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableFileMetadata {
 
@@ -930,7 +965,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableFileMetadataAccessDetails {
 
@@ -943,7 +978,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsAwsDetail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableFileMetadataAccessDetailsAwsDetail {
 
@@ -956,7 +991,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsAzureDetail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableFileMetadataAccessDetailsAzureDetail {
 
@@ -969,7 +1004,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsGcpDetail.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableFileMetadataAccessDetailsGcpDetail {
 
@@ -982,7 +1017,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableSchema.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableSchema {
 	Fields: interface{},
@@ -1007,7 +1042,7 @@ Fields interface{}
 
 fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/reference_table#fields DataDatadogReferenceTable#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/reference_table#fields DataDatadogReferenceTable#fields}
 
 ---
 
@@ -1016,7 +1051,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableSchemaFields.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 &datadatadogreferencetable.DataDatadogReferenceTableSchemaFields {
 
@@ -1031,7 +1066,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogref
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsAwsDetailOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableFileMetadataAccessDetailsAwsDetailOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataDatadogReferenceTableFileMetadataAccessDetailsAwsDetailOutputReference
 ```
@@ -1313,7 +1348,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsAzureDetailOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableFileMetadataAccessDetailsAzureDetailOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataDatadogReferenceTableFileMetadataAccessDetailsAzureDetailOutputReference
 ```
@@ -1617,7 +1652,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsGcpDetailOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableFileMetadataAccessDetailsGcpDetailOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataDatadogReferenceTableFileMetadataAccessDetailsGcpDetailOutputReference
 ```
@@ -1910,7 +1945,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataAccessDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableFileMetadataAccessDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataDatadogReferenceTableFileMetadataAccessDetailsOutputReference
 ```
@@ -2192,7 +2227,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableFileMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableFileMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataDatadogReferenceTableFileMetadataOutputReference
 ```
@@ -2496,7 +2531,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableSchemaFieldsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableSchemaFieldsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataDatadogReferenceTableSchemaFieldsList
 ```
@@ -2656,7 +2691,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableSchemaFieldsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableSchemaFieldsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataDatadogReferenceTableSchemaFieldsOutputReference
 ```
@@ -2945,7 +2980,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTable.DataDatadogReferenceTableSchemaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogreferencetable"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogreferencetable"
 
 datadatadogreferencetable.NewDataDatadogReferenceTableSchemaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataDatadogReferenceTableSchemaOutputReference
 ```

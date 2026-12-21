@@ -4,12 +4,12 @@
 
 ### IntegrationPagerdutyServiceObject <a name="IntegrationPagerdutyServiceObject" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object datadog_integration_pagerduty_service_object}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpagerdutyserviceobject"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject"
 
 integrationpagerdutyserviceobject.NewIntegrationPagerdutyServiceObject(scope Construct, id *string, config IntegrationPagerdutyServiceObjectConfig) IntegrationPagerdutyServiceObject
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,11 +71,15 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.moveToId">MoveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetId">ResetId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetServiceKey">ResetServiceKey</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetServiceKeyWo">ResetServiceKeyWo</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetServiceKeyWoVersion">ResetServiceKeyWoVersion</a></code> | *No description.* |
 
 ---
 
@@ -168,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.addMoveTarget"></a>
 
@@ -317,6 +336,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.interpolationForAttribute"></a>
 
 ```go
@@ -393,6 +431,24 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 func ResetId()
 ```
 
+##### `ResetServiceKey` <a name="ResetServiceKey" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetServiceKey"></a>
+
+```go
+func ResetServiceKey()
+```
+
+##### `ResetServiceKeyWo` <a name="ResetServiceKeyWo" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetServiceKeyWo"></a>
+
+```go
+func ResetServiceKeyWo()
+```
+
+##### `ResetServiceKeyWoVersion` <a name="ResetServiceKeyWoVersion" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.resetServiceKeyWoVersion"></a>
+
+```go
+func ResetServiceKeyWoVersion()
+```
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -407,7 +463,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpagerdutyserviceobject"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject"
 
 integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObject_IsConstruct(x interface{}) *bool
 ```
@@ -439,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpagerdutyserviceobject"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject"
 
 integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObject_IsTerraformElement(x interface{}) *bool
 ```
@@ -453,7 +509,7 @@ integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObject_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpagerdutyserviceobject"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject"
 
 integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObject_IsTerraformResource(x interface{}) *bool
 ```
@@ -467,7 +523,7 @@ integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObject_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpagerdutyserviceobject"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject"
 
 integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObject_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -496,7 +552,7 @@ The construct id used in the generated config for the IntegrationPagerdutyServic
 
 The id of the existing IntegrationPagerdutyServiceObject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_pagerduty_service_object#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -528,9 +584,13 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.idInput">IdInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyInput">ServiceKeyInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWoInput">ServiceKeyWoInput</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWoVersionInput">ServiceKeyWoVersionInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceNameInput">ServiceNameInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.id">Id</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKey">ServiceKey</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWo">ServiceKeyWo</a></code> | <code>*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWoVersion">ServiceKeyWoVersion</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceName">ServiceName</a></code> | <code>*string</code> | *No description.* |
 
 ---
@@ -697,6 +757,26 @@ func ServiceKeyInput() *string
 
 ---
 
+##### `ServiceKeyWoInput`<sup>Optional</sup> <a name="ServiceKeyWoInput" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWoInput"></a>
+
+```go
+func ServiceKeyWoInput() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `ServiceKeyWoVersionInput`<sup>Optional</sup> <a name="ServiceKeyWoVersionInput" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWoVersionInput"></a>
+
+```go
+func ServiceKeyWoVersionInput() *string
+```
+
+- *Type:* *string
+
+---
+
 ##### `ServiceNameInput`<sup>Optional</sup> <a name="ServiceNameInput" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceNameInput"></a>
 
 ```go
@@ -721,6 +801,28 @@ func Id() *string
 
 ```go
 func ServiceKey() *string
+```
+
+- *Type:* *string
+
+---
+
+##### ~~`ServiceKeyWo`~~<sup>Required</sup> <a name="ServiceKeyWo" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWo"></a>
+
+- *Deprecated:* Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+
+```go
+func ServiceKeyWo() *string
+```
+
+- *Type:* *string
+
+---
+
+##### `ServiceKeyWoVersion`<sup>Required</sup> <a name="ServiceKeyWoVersion" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObject.property.serviceKeyWoVersion"></a>
+
+```go
+func ServiceKeyWoVersion() *string
 ```
 
 - *Type:* *string
@@ -762,7 +864,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpagerdutyserviceobject"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/integrationpagerdutyserviceobject"
 
 &integrationpagerdutyserviceobject.IntegrationPagerdutyServiceObjectConfig {
 	Connection: interface{},
@@ -772,9 +874,11 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpag
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	ServiceKey: *string,
 	ServiceName: *string,
 	Id: *string,
+	ServiceKey: *string,
+	ServiceKeyWo: *string,
+	ServiceKeyWoVersion: *string,
 }
 ```
 
@@ -789,9 +893,11 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/integrationpag
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKey">ServiceKey</a></code> | <code>*string</code> | Your Service name associated service key in PagerDuty. |
 | <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceName">ServiceName</a></code> | <code>*string</code> | Your Service name in PagerDuty. |
-| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_pagerduty_service_object#id IntegrationPagerdutyServiceObject#id}. |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#id IntegrationPagerdutyServiceObject#id}. |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKey">ServiceKey</a></code> | <code>*string</code> | Your Service name associated service key in PagerDuty. |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKeyWo">ServiceKeyWo</a></code> | <code>*string</code> | Write-only service key for the PagerDuty service. |
+| <code><a href="#@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKeyWoVersion">ServiceKeyWoVersion</a></code> | <code>*string</code> | Version for `service_key_wo` rotation. Changing this triggers an update. |
 
 ---
 
@@ -865,22 +971,6 @@ Provisioners *[]interface{}
 
 ---
 
-##### `ServiceKey`<sup>Required</sup> <a name="ServiceKey" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKey"></a>
-
-```go
-ServiceKey *string
-```
-
-- *Type:* *string
-
-Your Service name associated service key in PagerDuty.
-
-This key may also be referred to as an Integration Key or Routing Key in the Pagerduty Integration [documentation](https://www.pagerduty.com/docs/guides/datadog-integration-guide/), UI, and within the [Pagerduty Provider for Terraform](https://registry.terraform.io/providers/PagerDuty/pagerduty/latest/docs/resources/service_integration#integration_key) Note: Since the Datadog API never returns service keys, it is impossible to detect [drifts](https://www.hashicorp.com/blog/detecting-and-managing-drift-with-terraform). The best way to solve a drift is to manually mark the Service Object resource with [terraform taint](https://www.terraform.io/docs/commands/taint.html) to have it destroyed and recreated.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_pagerduty_service_object#service_key IntegrationPagerdutyServiceObject#service_key}
-
----
-
 ##### `ServiceName`<sup>Required</sup> <a name="ServiceName" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceName"></a>
 
 ```go
@@ -891,7 +981,7 @@ ServiceName *string
 
 Your Service name in PagerDuty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_pagerduty_service_object#service_name IntegrationPagerdutyServiceObject#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#service_name IntegrationPagerdutyServiceObject#service_name}
 
 ---
 
@@ -903,10 +993,56 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/integration_pagerduty_service_object#id IntegrationPagerdutyServiceObject#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#id IntegrationPagerdutyServiceObject#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+
+---
+
+##### `ServiceKey`<sup>Optional</sup> <a name="ServiceKey" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKey"></a>
+
+```go
+ServiceKey *string
+```
+
+- *Type:* *string
+
+Your Service name associated service key in PagerDuty.
+
+This key may also be referred to as an Integration Key or Routing Key in the Pagerduty Integration [documentation](https://www.pagerduty.com/docs/guides/datadog-integration-guide/), UI, and within the [Pagerduty Provider for Terraform](https://registry.terraform.io/providers/PagerDuty/pagerduty/latest/docs/resources/service_integration#integration_key) Note: Since the Datadog API never returns service keys, it is impossible to detect [drifts](https://www.hashicorp.com/blog/detecting-and-managing-drift-with-terraform). The best way to solve a drift is to manually mark the Service Object resource with [terraform taint](https://www.terraform.io/docs/commands/taint.html) to have it destroyed and recreated. Exactly one of `service_key` or `service_key_wo` must be set.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#service_key IntegrationPagerdutyServiceObject#service_key}
+
+---
+
+##### `ServiceKeyWo`<sup>Optional</sup> <a name="ServiceKeyWo" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKeyWo"></a>
+
+```go
+ServiceKeyWo *string
+```
+
+- *Type:* *string
+
+Write-only service key for the PagerDuty service.
+
+The value is not stored in the Terraform state. Exactly one of `service_key` or `service_key_wo` must be set. Must be used with `service_key_wo_version`.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#service_key_wo IntegrationPagerdutyServiceObject#service_key_wo}
+
+---
+
+##### `ServiceKeyWoVersion`<sup>Optional</sup> <a name="ServiceKeyWoVersion" id="@cdktn/provider-datadog.integrationPagerdutyServiceObject.IntegrationPagerdutyServiceObjectConfig.property.serviceKeyWoVersion"></a>
+
+```go
+ServiceKeyWoVersion *string
+```
+
+- *Type:* *string
+
+Version for `service_key_wo` rotation. Changing this triggers an update.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_pagerduty_service_object#service_key_wo_version IntegrationPagerdutyServiceObject#service_key_wo_version}
 
 ---
 

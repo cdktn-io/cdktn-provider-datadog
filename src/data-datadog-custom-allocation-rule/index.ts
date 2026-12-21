@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface DataDatadogCustomAllocationRuleConfig extends cdktn.TerraformMe
   /**
   * The ID of the custom allocation rule to retrieve.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#rule_id DataDatadogCustomAllocationRule#rule_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#rule_id DataDatadogCustomAllocationRule#rule_id}
   */
   readonly ruleId?: number;
   /**
   * costs_to_allocate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#costs_to_allocate DataDatadogCustomAllocationRule#costs_to_allocate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#costs_to_allocate DataDatadogCustomAllocationRule#costs_to_allocate}
   */
   readonly costsToAllocate?: DataDatadogCustomAllocationRuleCostsToAllocate[] | cdktn.IResolvable;
   /**
   * strategy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#strategy DataDatadogCustomAllocationRule#strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#strategy DataDatadogCustomAllocationRule#strategy}
   */
   readonly strategy?: DataDatadogCustomAllocationRuleStrategy;
 }
@@ -227,7 +227,7 @@ export interface DataDatadogCustomAllocationRuleStrategyAllocatedBy {
   /**
   * allocated_tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#allocated_tags DataDatadogCustomAllocationRule#allocated_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#allocated_tags DataDatadogCustomAllocationRule#allocated_tags}
   */
   readonly allocatedTags?: DataDatadogCustomAllocationRuleStrategyAllocatedByAllocatedTags[] | cdktn.IResolvable;
 }
@@ -350,203 +350,21 @@ export interface DataDatadogCustomAllocationRuleStrategyAllocatedByFilters {
 }
 
 export function dataDatadogCustomAllocationRuleStrategyAllocatedByFiltersToTerraform(struct?: DataDatadogCustomAllocationRuleStrategyAllocatedByFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogCustomAllocationRuleCostsToAllocateToTerraform(struct);
 }
-
 
 export function dataDatadogCustomAllocationRuleStrategyAllocatedByFiltersToHclTerraform(struct?: DataDatadogCustomAllocationRuleStrategyAllocatedByFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogCustomAllocationRuleStrategyAllocatedByFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogCustomAllocationRuleStrategyAllocatedByFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // condition - computed: true, optional: false, required: false
-  public get condition() {
-    return this.getStringAttribute('condition');
-  }
-
-  // tag - computed: true, optional: false, required: false
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogCustomAllocationRuleStrategyAllocatedByFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersOutputReference {
-    return new DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogCustomAllocationRuleCostsToAllocateToHclTerraform(struct);
 }
 export interface DataDatadogCustomAllocationRuleStrategyBasedOnCosts {
 }
 
 export function dataDatadogCustomAllocationRuleStrategyBasedOnCostsToTerraform(struct?: DataDatadogCustomAllocationRuleStrategyBasedOnCosts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogCustomAllocationRuleCostsToAllocateToTerraform(struct);
 }
-
 
 export function dataDatadogCustomAllocationRuleStrategyBasedOnCostsToHclTerraform(struct?: DataDatadogCustomAllocationRuleStrategyBasedOnCosts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogCustomAllocationRuleStrategyBasedOnCostsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogCustomAllocationRuleStrategyBasedOnCosts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogCustomAllocationRuleStrategyBasedOnCosts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // condition - computed: true, optional: false, required: false
-  public get condition() {
-    return this.getStringAttribute('condition');
-  }
-
-  // tag - computed: true, optional: false, required: false
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataDatadogCustomAllocationRuleStrategyBasedOnCostsList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogCustomAllocationRuleStrategyBasedOnCosts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogCustomAllocationRuleStrategyBasedOnCostsOutputReference {
-    return new DataDatadogCustomAllocationRuleStrategyBasedOnCostsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogCustomAllocationRuleCostsToAllocateToHclTerraform(struct);
 }
 export interface DataDatadogCustomAllocationRuleStrategyBasedOnTimeseries {
 }
@@ -616,126 +434,35 @@ export interface DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters
 }
 
 export function dataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersToTerraform(struct?: DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataDatadogCustomAllocationRuleCostsToAllocateToTerraform(struct);
 }
-
 
 export function dataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersToHclTerraform(struct?: DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // condition - computed: true, optional: false, required: false
-  public get condition() {
-    return this.getStringAttribute('condition');
-  }
-
-  // tag - computed: true, optional: false, required: false
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersList extends cdktn.ComplexList {
-  public internalValue? : DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersOutputReference {
-    return new DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataDatadogCustomAllocationRuleCostsToAllocateToHclTerraform(struct);
 }
 export interface DataDatadogCustomAllocationRuleStrategy {
   /**
   * allocated_by block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#allocated_by DataDatadogCustomAllocationRule#allocated_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#allocated_by DataDatadogCustomAllocationRule#allocated_by}
   */
   readonly allocatedBy?: DataDatadogCustomAllocationRuleStrategyAllocatedBy[] | cdktn.IResolvable;
   /**
   * allocated_by_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#allocated_by_filters DataDatadogCustomAllocationRule#allocated_by_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#allocated_by_filters DataDatadogCustomAllocationRule#allocated_by_filters}
   */
   readonly allocatedByFilters?: DataDatadogCustomAllocationRuleStrategyAllocatedByFilters[] | cdktn.IResolvable;
   /**
   * based_on_costs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#based_on_costs DataDatadogCustomAllocationRule#based_on_costs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#based_on_costs DataDatadogCustomAllocationRule#based_on_costs}
   */
   readonly basedOnCosts?: DataDatadogCustomAllocationRuleStrategyBasedOnCosts[] | cdktn.IResolvable;
   /**
   * evaluate_grouped_by_filters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#evaluate_grouped_by_filters DataDatadogCustomAllocationRule#evaluate_grouped_by_filters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#evaluate_grouped_by_filters DataDatadogCustomAllocationRule#evaluate_grouped_by_filters}
   */
   readonly evaluateGroupedByFilters?: DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters[] | cdktn.IResolvable;
 }
@@ -747,9 +474,9 @@ export function dataDatadogCustomAllocationRuleStrategyToTerraform(struct?: Data
   }
   return {
     allocated_by: cdktn.listMapper(dataDatadogCustomAllocationRuleStrategyAllocatedByToTerraform, true)(struct!.allocatedBy),
-    allocated_by_filters: cdktn.listMapper(dataDatadogCustomAllocationRuleStrategyAllocatedByFiltersToTerraform, true)(struct!.allocatedByFilters),
-    based_on_costs: cdktn.listMapper(dataDatadogCustomAllocationRuleStrategyBasedOnCostsToTerraform, true)(struct!.basedOnCosts),
-    evaluate_grouped_by_filters: cdktn.listMapper(dataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersToTerraform, true)(struct!.evaluateGroupedByFilters),
+    allocated_by_filters: cdktn.listMapper(dataDatadogCustomAllocationRuleCostsToAllocateToTerraform, true)(struct!.allocatedByFilters),
+    based_on_costs: cdktn.listMapper(dataDatadogCustomAllocationRuleCostsToAllocateToTerraform, true)(struct!.basedOnCosts),
+    evaluate_grouped_by_filters: cdktn.listMapper(dataDatadogCustomAllocationRuleCostsToAllocateToTerraform, true)(struct!.evaluateGroupedByFilters),
   }
 }
 
@@ -767,22 +494,22 @@ export function dataDatadogCustomAllocationRuleStrategyToHclTerraform(struct?: D
       storageClassType: "DataDatadogCustomAllocationRuleStrategyAllocatedByList",
     },
     allocated_by_filters: {
-      value: cdktn.listMapperHcl(dataDatadogCustomAllocationRuleStrategyAllocatedByFiltersToHclTerraform, true)(struct!.allocatedByFilters),
+      value: cdktn.listMapperHcl(dataDatadogCustomAllocationRuleCostsToAllocateToHclTerraform, true)(struct!.allocatedByFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersList",
+      storageClassType: "DataDatadogCustomAllocationRuleCostsToAllocateList",
     },
     based_on_costs: {
-      value: cdktn.listMapperHcl(dataDatadogCustomAllocationRuleStrategyBasedOnCostsToHclTerraform, true)(struct!.basedOnCosts),
+      value: cdktn.listMapperHcl(dataDatadogCustomAllocationRuleCostsToAllocateToHclTerraform, true)(struct!.basedOnCosts),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogCustomAllocationRuleStrategyBasedOnCostsList",
+      storageClassType: "DataDatadogCustomAllocationRuleCostsToAllocateList",
     },
     evaluate_grouped_by_filters: {
-      value: cdktn.listMapperHcl(dataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersToHclTerraform, true)(struct!.evaluateGroupedByFilters),
+      value: cdktn.listMapperHcl(dataDatadogCustomAllocationRuleCostsToAllocateToHclTerraform, true)(struct!.evaluateGroupedByFilters),
       isBlock: true,
       type: "list",
-      storageClassType: "DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersList",
+      storageClassType: "DataDatadogCustomAllocationRuleCostsToAllocateList",
     },
   };
 
@@ -887,7 +614,7 @@ export class DataDatadogCustomAllocationRuleStrategyOutputReference extends cdkt
   }
 
   // allocated_by_filters - computed: false, optional: true, required: false
-  private _allocatedByFilters = new DataDatadogCustomAllocationRuleStrategyAllocatedByFiltersList(this, "allocated_by_filters", false);
+  private _allocatedByFilters = new DataDatadogCustomAllocationRuleCostsToAllocateList(this, "allocated_by_filters", false);
   public get allocatedByFilters() {
     return this._allocatedByFilters;
   }
@@ -898,12 +625,12 @@ export class DataDatadogCustomAllocationRuleStrategyOutputReference extends cdkt
     this._allocatedByFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allocatedByFiltersInput() {
+  public get allocatedByFiltersInput(): DataDatadogCustomAllocationRuleStrategyAllocatedByFilters[] | cdktn.IResolvable | undefined {
     return this._allocatedByFilters.internalValue;
   }
 
   // based_on_costs - computed: false, optional: true, required: false
-  private _basedOnCosts = new DataDatadogCustomAllocationRuleStrategyBasedOnCostsList(this, "based_on_costs", false);
+  private _basedOnCosts = new DataDatadogCustomAllocationRuleCostsToAllocateList(this, "based_on_costs", false);
   public get basedOnCosts() {
     return this._basedOnCosts;
   }
@@ -914,7 +641,7 @@ export class DataDatadogCustomAllocationRuleStrategyOutputReference extends cdkt
     this._basedOnCosts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basedOnCostsInput() {
+  public get basedOnCostsInput(): DataDatadogCustomAllocationRuleStrategyBasedOnCosts[] | cdktn.IResolvable | undefined {
     return this._basedOnCosts.internalValue;
   }
 
@@ -925,7 +652,7 @@ export class DataDatadogCustomAllocationRuleStrategyOutputReference extends cdkt
   }
 
   // evaluate_grouped_by_filters - computed: false, optional: true, required: false
-  private _evaluateGroupedByFilters = new DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFiltersList(this, "evaluate_grouped_by_filters", false);
+  private _evaluateGroupedByFilters = new DataDatadogCustomAllocationRuleCostsToAllocateList(this, "evaluate_grouped_by_filters", false);
   public get evaluateGroupedByFilters() {
     return this._evaluateGroupedByFilters;
   }
@@ -936,13 +663,13 @@ export class DataDatadogCustomAllocationRuleStrategyOutputReference extends cdkt
     this._evaluateGroupedByFilters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evaluateGroupedByFiltersInput() {
+  public get evaluateGroupedByFiltersInput(): DataDatadogCustomAllocationRuleStrategyEvaluateGroupedByFilters[] | cdktn.IResolvable | undefined {
     return this._evaluateGroupedByFilters.internalValue;
   }
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule datadog_custom_allocation_rule}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule datadog_custom_allocation_rule}
 */
 export class DataDatadogCustomAllocationRule extends cdktn.TerraformDataSource {
 
@@ -958,7 +685,7 @@ export class DataDatadogCustomAllocationRule extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogCustomAllocationRule resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogCustomAllocationRule to import
-  * @param importFromId The id of the existing DataDatadogCustomAllocationRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogCustomAllocationRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogCustomAllocationRule to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -970,7 +697,7 @@ export class DataDatadogCustomAllocationRule extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/custom_allocation_rule datadog_custom_allocation_rule} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/custom_allocation_rule datadog_custom_allocation_rule} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -981,7 +708,7 @@ export class DataDatadogCustomAllocationRule extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_custom_allocation_rule',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

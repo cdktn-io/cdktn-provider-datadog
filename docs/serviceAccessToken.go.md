@@ -4,12 +4,12 @@
 
 ### ServiceAccessToken <a name="ServiceAccessToken" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/service_access_token datadog_service_access_token}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/service_access_token datadog_service_access_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/serviceaccesstoken"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/serviceaccesstoken"
 
 serviceaccesstoken.NewServiceAccessToken(scope Construct, id *string, config ServiceAccessTokenConfig) ServiceAccessToken
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -168,6 +170,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.addMoveTarget"></a>
 
@@ -317,6 +333,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.interpolationForAttribute"></a>
 
 ```go
@@ -407,7 +442,7 @@ func ResetExpiresAt()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/serviceaccesstoken"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/serviceaccesstoken"
 
 serviceaccesstoken.ServiceAccessToken_IsConstruct(x interface{}) *bool
 ```
@@ -439,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/serviceaccesstoken"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/serviceaccesstoken"
 
 serviceaccesstoken.ServiceAccessToken_IsTerraformElement(x interface{}) *bool
 ```
@@ -453,7 +488,7 @@ serviceaccesstoken.ServiceAccessToken_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/serviceaccesstoken"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/serviceaccesstoken"
 
 serviceaccesstoken.ServiceAccessToken_IsTerraformResource(x interface{}) *bool
 ```
@@ -467,7 +502,7 @@ serviceaccesstoken.ServiceAccessToken_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessToken.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/serviceaccesstoken"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/serviceaccesstoken"
 
 serviceaccesstoken.ServiceAccessToken_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -496,7 +531,7 @@ The construct id used in the generated config for the ServiceAccessToken to impo
 
 The id of the existing ServiceAccessToken that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/service_access_token#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/service_access_token#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -839,7 +874,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.serviceAccessToken.ServiceAccessTokenConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/serviceaccesstoken"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/serviceaccesstoken"
 
 &serviceaccesstoken.ServiceAccessTokenConfig {
 	Connection: interface{},
@@ -954,7 +989,7 @@ Name *string
 
 Name of the service access token. Must be non-empty. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/service_access_token#name ServiceAccessToken#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/service_access_token#name ServiceAccessToken#name}
 
 ---
 
@@ -968,7 +1003,7 @@ Scopes *[]*string
 
 Authorization scopes granted to the service access token. At least one scope is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/service_access_token#scopes ServiceAccessToken#scopes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/service_access_token#scopes ServiceAccessToken#scopes}
 
 ---
 
@@ -982,7 +1017,7 @@ ServiceAccountId *string
 
 ID of the service account that owns this access token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/service_access_token#service_account_id ServiceAccessToken#service_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/service_access_token#service_account_id ServiceAccessToken#service_account_id}
 
 ---
 
@@ -998,7 +1033,7 @@ Expiration date of the service access token, in RFC3339 format.
 
 Omit for a non-expiring token. The Datadog API caps expirations to within 365 days from creation. This attribute is immutable: it cannot be added, changed, or removed after creation. To rotate the expiration, destroy and re-create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/service_access_token#expires_at ServiceAccessToken#expires_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/service_access_token#expires_at ServiceAccessToken#expires_at}
 
 ---
 

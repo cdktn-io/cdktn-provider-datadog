@@ -4,12 +4,12 @@
 
 ### RumOperationJourneyLink <a name="RumOperationJourneyLink" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/rumoperationjourneylink"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumoperationjourneylink"
 
 rumoperationjourneylink.NewRumOperationJourneyLink(scope Construct, id *string, config RumOperationJourneyLinkConfig) RumOperationJourneyLink
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -167,6 +169,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.addMoveTarget"></a>
 
@@ -316,6 +332,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.interpolationForAttribute"></a>
 
 ```go
@@ -400,7 +435,7 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/rumoperationjourneylink"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumoperationjourneylink"
 
 rumoperationjourneylink.RumOperationJourneyLink_IsConstruct(x interface{}) *bool
 ```
@@ -432,7 +467,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/rumoperationjourneylink"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumoperationjourneylink"
 
 rumoperationjourneylink.RumOperationJourneyLink_IsTerraformElement(x interface{}) *bool
 ```
@@ -446,7 +481,7 @@ rumoperationjourneylink.RumOperationJourneyLink_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/rumoperationjourneylink"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumoperationjourneylink"
 
 rumoperationjourneylink.RumOperationJourneyLink_IsTerraformResource(x interface{}) *bool
 ```
@@ -460,7 +495,7 @@ rumoperationjourneylink.RumOperationJourneyLink_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/rumoperationjourneylink"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumoperationjourneylink"
 
 rumoperationjourneylink.RumOperationJourneyLink_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -489,7 +524,7 @@ The construct id used in the generated config for the RumOperationJourneyLink to
 
 The id of the existing RumOperationJourneyLink that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation_journey_link#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -744,7 +779,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLinkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/rumoperationjourneylink"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/rumoperationjourneylink"
 
 &rumoperationjourneylink.RumOperationJourneyLinkConfig {
 	Connection: interface{},
@@ -855,7 +890,7 @@ JourneyId *string
 
 ID of the journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation_journey_link#journey_id RumOperationJourneyLink#journey_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link#journey_id RumOperationJourneyLink#journey_id}
 
 ---
 
@@ -869,7 +904,7 @@ OperationId *string
 
 ID of the RUM operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/rum_operation_journey_link#operation_id RumOperationJourneyLink#operation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_operation_journey_link#operation_id RumOperationJourneyLink#operation_id}
 
 ---
 

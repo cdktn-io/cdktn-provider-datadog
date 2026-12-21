@@ -4,12 +4,12 @@
 
 ### DataDatadogStatusPageComponent <a name="DataDatadogStatusPageComponent" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_page_component datadog_status_page_component}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component datadog_status_page_component}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.NewDataDatadogStatusPageComponent(scope Construct, id *string, config DataDatadogStatusPageComponentConfig) DataDatadogStatusPageComponent
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 
 ---
@@ -163,6 +165,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.getAnyMapAttribute"></a>
 
@@ -272,6 +288,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.interpolationForAttribute"></a>
 
 ```go
@@ -298,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.DataDatadogStatusPageComponent_IsConstruct(x interface{}) *bool
 ```
@@ -330,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.DataDatadogStatusPageComponent_IsTerraformElement(x interface{}) *bool
 ```
@@ -344,7 +379,7 @@ datadatadogstatuspagecomponent.DataDatadogStatusPageComponent_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.DataDatadogStatusPageComponent_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -358,7 +393,7 @@ datadatadogstatuspagecomponent.DataDatadogStatusPageComponent_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.DataDatadogStatusPageComponent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -387,7 +422,7 @@ The construct id used in the generated config for the DataDatadogStatusPageCompo
 
 The id of the existing DataDatadogStatusPageComponent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_page_component#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -686,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponentComponents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 &datadatadogstatuspagecomponent.DataDatadogStatusPageComponentComponents {
 
@@ -699,7 +734,7 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogsta
 #### Initializer <a name="Initializer" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 &datadatadogstatuspagecomponent.DataDatadogStatusPageComponentConfig {
 	Connection: interface{},
@@ -810,7 +845,7 @@ Id *string
 
 The ID of the component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_page_component#id DataDatadogStatusPageComponent#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component#id DataDatadogStatusPageComponent#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -827,7 +862,7 @@ PageId *string
 
 The ID of the status page this component belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/data-sources/status_page_component#page_id DataDatadogStatusPageComponent#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/status_page_component#page_id DataDatadogStatusPageComponent#page_id}
 
 ---
 
@@ -838,7 +873,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponentComponentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.NewDataDatadogStatusPageComponentComponentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataDatadogStatusPageComponentComponentsList
 ```
@@ -987,7 +1022,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPageComponent.DataDatadogStatusPageComponentComponentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v17/datadatadogstatuspagecomponent"
+import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogstatuspagecomponent"
 
 datadatadogstatuspagecomponent.NewDataDatadogStatusPageComponentComponentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataDatadogStatusPageComponentComponentsOutputReference
 ```

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule
+// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,49 +15,49 @@ export interface CsmThreatsAgentRuleConfig extends cdktn.TerraformMetaArguments 
   /**
   * A description for the Agent rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#description CsmThreatsAgentRule#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#description CsmThreatsAgentRule#description}
   */
   readonly description?: string;
   /**
   * Indicates whether the Agent rule is enabled. Must not be used without policy_id.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#enabled CsmThreatsAgentRule#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#enabled CsmThreatsAgentRule#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The SECL expression of the Agent rule
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#expression CsmThreatsAgentRule#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#expression CsmThreatsAgentRule#expression}
   */
   readonly expression: string;
   /**
   * The name of the Agent rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#name CsmThreatsAgentRule#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#name CsmThreatsAgentRule#name}
   */
   readonly name: string;
   /**
   * The ID of the agent policy in which the rule is saved
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#policy_id CsmThreatsAgentRule#policy_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#policy_id CsmThreatsAgentRule#policy_id}
   */
   readonly policyId?: string;
   /**
   * The list of product tags associated with the rule
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#product_tags CsmThreatsAgentRule#product_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#product_tags CsmThreatsAgentRule#product_tags}
   */
   readonly productTags?: string[];
   /**
   * Indicates whether the Agent rule is silent.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#silent CsmThreatsAgentRule#silent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#silent CsmThreatsAgentRule#silent}
   */
   readonly silent?: boolean | cdktn.IResolvable;
   /**
   * actions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#actions CsmThreatsAgentRule#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#actions CsmThreatsAgentRule#actions}
   */
   readonly actions?: CsmThreatsAgentRuleActions[] | cdktn.IResolvable;
 }
@@ -65,7 +65,7 @@ export interface CsmThreatsAgentRuleActionsHash {
   /**
   * The field to hash
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#field CsmThreatsAgentRule#field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#field CsmThreatsAgentRule#field}
   */
   readonly field?: string;
 }
@@ -157,65 +157,432 @@ export class CsmThreatsAgentRuleActionsHashOutputReference extends cdktn.Complex
     return this._field;
   }
 }
+export interface CsmThreatsAgentRuleActionsKill {
+  /**
+  * Whether to disable the container disarmer, which stops the kill action when too many distinct containers trigger it.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#disable_container_disarmer CsmThreatsAgentRule#disable_container_disarmer}
+  */
+  readonly disableContainerDisarmer?: boolean | cdktn.IResolvable;
+  /**
+  * Whether to disable the executable disarmer, which stops the kill action when too many distinct executables trigger it.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#disable_executable_disarmer CsmThreatsAgentRule#disable_executable_disarmer}
+  */
+  readonly disableExecutableDisarmer?: boolean | cdktn.IResolvable;
+  /**
+  * The scope of the kill action. Valid values are `process`, `cgroup`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#scope CsmThreatsAgentRule#scope}
+  */
+  readonly scope?: string;
+  /**
+  * The signal to send to the process, for example SIGKILL or SIGTERM. Required in a kill action.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#signal CsmThreatsAgentRule#signal}
+  */
+  readonly signal?: string;
+}
+
+export function csmThreatsAgentRuleActionsKillToTerraform(struct?: CsmThreatsAgentRuleActionsKill | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    disable_container_disarmer: cdktn.booleanToTerraform(struct!.disableContainerDisarmer),
+    disable_executable_disarmer: cdktn.booleanToTerraform(struct!.disableExecutableDisarmer),
+    scope: cdktn.stringToTerraform(struct!.scope),
+    signal: cdktn.stringToTerraform(struct!.signal),
+  }
+}
+
+
+export function csmThreatsAgentRuleActionsKillToHclTerraform(struct?: CsmThreatsAgentRuleActionsKill | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    disable_container_disarmer: {
+      value: cdktn.booleanToHclTerraform(struct!.disableContainerDisarmer),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    disable_executable_disarmer: {
+      value: cdktn.booleanToHclTerraform(struct!.disableExecutableDisarmer),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    scope: {
+      value: cdktn.stringToHclTerraform(struct!.scope),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    signal: {
+      value: cdktn.stringToHclTerraform(struct!.signal),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class CsmThreatsAgentRuleActionsKillOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): CsmThreatsAgentRuleActionsKill | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._disableContainerDisarmer !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.disableContainerDisarmer = this._disableContainerDisarmer;
+    }
+    if (this._disableExecutableDisarmer !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.disableExecutableDisarmer = this._disableExecutableDisarmer;
+    }
+    if (this._scope !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.scope = this._scope;
+    }
+    if (this._signal !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.signal = this._signal;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CsmThreatsAgentRuleActionsKill | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._disableContainerDisarmer = undefined;
+      this._disableExecutableDisarmer = undefined;
+      this._scope = undefined;
+      this._signal = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._disableContainerDisarmer = value.disableContainerDisarmer;
+      this._disableExecutableDisarmer = value.disableExecutableDisarmer;
+      this._scope = value.scope;
+      this._signal = value.signal;
+    }
+  }
+
+  // disable_container_disarmer - computed: true, optional: true, required: false
+  private _disableContainerDisarmer?: boolean | cdktn.IResolvable; 
+  public get disableContainerDisarmer() {
+    return this.getBooleanAttribute('disable_container_disarmer');
+  }
+  public set disableContainerDisarmer(value: boolean | cdktn.IResolvable) {
+    this._disableContainerDisarmer = value;
+  }
+  public resetDisableContainerDisarmer() {
+    this._disableContainerDisarmer = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get disableContainerDisarmerInput() {
+    return this._disableContainerDisarmer;
+  }
+
+  // disable_executable_disarmer - computed: true, optional: true, required: false
+  private _disableExecutableDisarmer?: boolean | cdktn.IResolvable; 
+  public get disableExecutableDisarmer() {
+    return this.getBooleanAttribute('disable_executable_disarmer');
+  }
+  public set disableExecutableDisarmer(value: boolean | cdktn.IResolvable) {
+    this._disableExecutableDisarmer = value;
+  }
+  public resetDisableExecutableDisarmer() {
+    this._disableExecutableDisarmer = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get disableExecutableDisarmerInput() {
+    return this._disableExecutableDisarmer;
+  }
+
+  // scope - computed: true, optional: true, required: false
+  private _scope?: string; 
+  public get scope() {
+    return this.getStringAttribute('scope');
+  }
+  public set scope(value: string) {
+    this._scope = value;
+  }
+  public resetScope() {
+    this._scope = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get scopeInput() {
+    return this._scope;
+  }
+
+  // signal - computed: false, optional: true, required: false
+  private _signal?: string; 
+  public get signal() {
+    return this.getStringAttribute('signal');
+  }
+  public set signal(value: string) {
+    this._signal = value;
+  }
+  public resetSignal() {
+    this._signal = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get signalInput() {
+    return this._signal;
+  }
+}
+export interface CsmThreatsAgentRuleActionsNetworkFilter {
+  /**
+  * The BPF filter expression that selects the network traffic, for example `tcp port 4444`. Required in a network_filter action.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#filter CsmThreatsAgentRule#filter}
+  */
+  readonly filter?: string;
+  /**
+  * The policy to apply to the matching network traffic. Valid values are `drop`, `allow`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#policy CsmThreatsAgentRule#policy}
+  */
+  readonly policy?: string;
+  /**
+  * The scope of the network filter action. Valid values are `process`, `cgroup`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#scope CsmThreatsAgentRule#scope}
+  */
+  readonly scope?: string;
+}
+
+export function csmThreatsAgentRuleActionsNetworkFilterToTerraform(struct?: CsmThreatsAgentRuleActionsNetworkFilter | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    filter: cdktn.stringToTerraform(struct!.filter),
+    policy: cdktn.stringToTerraform(struct!.policy),
+    scope: cdktn.stringToTerraform(struct!.scope),
+  }
+}
+
+
+export function csmThreatsAgentRuleActionsNetworkFilterToHclTerraform(struct?: CsmThreatsAgentRuleActionsNetworkFilter | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    filter: {
+      value: cdktn.stringToHclTerraform(struct!.filter),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    policy: {
+      value: cdktn.stringToHclTerraform(struct!.policy),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    scope: {
+      value: cdktn.stringToHclTerraform(struct!.scope),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class CsmThreatsAgentRuleActionsNetworkFilterOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): CsmThreatsAgentRuleActionsNetworkFilter | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._filter !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.filter = this._filter;
+    }
+    if (this._policy !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.policy = this._policy;
+    }
+    if (this._scope !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.scope = this._scope;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: CsmThreatsAgentRuleActionsNetworkFilter | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._filter = undefined;
+      this._policy = undefined;
+      this._scope = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._filter = value.filter;
+      this._policy = value.policy;
+      this._scope = value.scope;
+    }
+  }
+
+  // filter - computed: false, optional: true, required: false
+  private _filter?: string; 
+  public get filter() {
+    return this.getStringAttribute('filter');
+  }
+  public set filter(value: string) {
+    this._filter = value;
+  }
+  public resetFilter() {
+    this._filter = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get filterInput() {
+    return this._filter;
+  }
+
+  // policy - computed: true, optional: true, required: false
+  private _policy?: string; 
+  public get policy() {
+    return this.getStringAttribute('policy');
+  }
+  public set policy(value: string) {
+    this._policy = value;
+  }
+  public resetPolicy() {
+    this._policy = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get policyInput() {
+    return this._policy;
+  }
+
+  // scope - computed: true, optional: true, required: false
+  private _scope?: string; 
+  public get scope() {
+    return this.getStringAttribute('scope');
+  }
+  public set scope(value: string) {
+    this._scope = value;
+  }
+  public resetScope() {
+    this._scope = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get scopeInput() {
+    return this._scope;
+  }
+}
 export interface CsmThreatsAgentRuleActionsSet {
   /**
   * Whether to append to the set
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#append CsmThreatsAgentRule#append}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#append CsmThreatsAgentRule#append}
   */
   readonly append?: boolean | cdktn.IResolvable;
   /**
   * The default value to set
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#default_value CsmThreatsAgentRule#default_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#default_value CsmThreatsAgentRule#default_value}
   */
   readonly defaultValue?: string;
   /**
   * The expression to use for the set action
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#expression CsmThreatsAgentRule#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#expression CsmThreatsAgentRule#expression}
   */
   readonly expression?: string;
   /**
   * The field to get the value from
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#field CsmThreatsAgentRule#field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#field CsmThreatsAgentRule#field}
   */
   readonly field?: string;
   /**
   * Whether the set action is inherited
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#inherited CsmThreatsAgentRule#inherited}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#inherited CsmThreatsAgentRule#inherited}
   */
   readonly inherited?: boolean | cdktn.IResolvable;
   /**
   * The name of the set action
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#name CsmThreatsAgentRule#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#name CsmThreatsAgentRule#name}
   */
   readonly name?: string;
   /**
   * The scope of the set action (process, container, cgroup, or empty)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#scope CsmThreatsAgentRule#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#scope CsmThreatsAgentRule#scope}
   */
   readonly scope?: string;
   /**
   * The maximum size of the set
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#size CsmThreatsAgentRule#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#size CsmThreatsAgentRule#size}
   */
   readonly size?: number;
   /**
   * The time to live for the set in nanoseconds
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#ttl CsmThreatsAgentRule#ttl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#ttl CsmThreatsAgentRule#ttl}
   */
   readonly ttl?: number;
   /**
   * The value to set
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#value CsmThreatsAgentRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#value CsmThreatsAgentRule#value}
   */
   readonly value?: string;
 }
@@ -572,13 +939,25 @@ export interface CsmThreatsAgentRuleActions {
   /**
   * hash block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#hash CsmThreatsAgentRule#hash}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#hash CsmThreatsAgentRule#hash}
   */
   readonly hash?: CsmThreatsAgentRuleActionsHash;
   /**
+  * kill block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#kill CsmThreatsAgentRule#kill}
+  */
+  readonly kill?: CsmThreatsAgentRuleActionsKill;
+  /**
+  * network_filter block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#network_filter CsmThreatsAgentRule#network_filter}
+  */
+  readonly networkFilter?: CsmThreatsAgentRuleActionsNetworkFilter;
+  /**
   * set block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#set CsmThreatsAgentRule#set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#set CsmThreatsAgentRule#set}
   */
   readonly set?: CsmThreatsAgentRuleActionsSet;
 }
@@ -590,6 +969,8 @@ export function csmThreatsAgentRuleActionsToTerraform(struct?: CsmThreatsAgentRu
   }
   return {
     hash: csmThreatsAgentRuleActionsHashToTerraform(struct!.hash),
+    kill: csmThreatsAgentRuleActionsKillToTerraform(struct!.kill),
+    network_filter: csmThreatsAgentRuleActionsNetworkFilterToTerraform(struct!.networkFilter),
     set: csmThreatsAgentRuleActionsSetToTerraform(struct!.set),
   }
 }
@@ -606,6 +987,18 @@ export function csmThreatsAgentRuleActionsToHclTerraform(struct?: CsmThreatsAgen
       isBlock: true,
       type: "struct",
       storageClassType: "CsmThreatsAgentRuleActionsHash",
+    },
+    kill: {
+      value: csmThreatsAgentRuleActionsKillToHclTerraform(struct!.kill),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "CsmThreatsAgentRuleActionsKill",
+    },
+    network_filter: {
+      value: csmThreatsAgentRuleActionsNetworkFilterToHclTerraform(struct!.networkFilter),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "CsmThreatsAgentRuleActionsNetworkFilter",
     },
     set: {
       value: csmThreatsAgentRuleActionsSetToHclTerraform(struct!.set),
@@ -643,6 +1036,14 @@ export class CsmThreatsAgentRuleActionsOutputReference extends cdktn.ComplexObje
       hasAnyValues = true;
       internalValueResult.hash = this._hash?.internalValue;
     }
+    if (this._kill?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.kill = this._kill?.internalValue;
+    }
+    if (this._networkFilter?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.networkFilter = this._networkFilter?.internalValue;
+    }
     if (this._set?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.set = this._set?.internalValue;
@@ -655,6 +1056,8 @@ export class CsmThreatsAgentRuleActionsOutputReference extends cdktn.ComplexObje
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
       this._hash.internalValue = undefined;
+      this._kill.internalValue = undefined;
+      this._networkFilter.internalValue = undefined;
       this._set.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -665,6 +1068,8 @@ export class CsmThreatsAgentRuleActionsOutputReference extends cdktn.ComplexObje
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
       this._hash.internalValue = value.hash;
+      this._kill.internalValue = value.kill;
+      this._networkFilter.internalValue = value.networkFilter;
       this._set.internalValue = value.set;
     }
   }
@@ -683,6 +1088,38 @@ export class CsmThreatsAgentRuleActionsOutputReference extends cdktn.ComplexObje
   // Temporarily expose input value. Use with caution.
   public get hashInput() {
     return this._hash.internalValue;
+  }
+
+  // kill - computed: false, optional: true, required: false
+  private _kill = new CsmThreatsAgentRuleActionsKillOutputReference(this, "kill");
+  public get kill() {
+    return this._kill;
+  }
+  public putKill(value: CsmThreatsAgentRuleActionsKill) {
+    this._kill.internalValue = value;
+  }
+  public resetKill() {
+    this._kill.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get killInput() {
+    return this._kill.internalValue;
+  }
+
+  // network_filter - computed: false, optional: true, required: false
+  private _networkFilter = new CsmThreatsAgentRuleActionsNetworkFilterOutputReference(this, "network_filter");
+  public get networkFilter() {
+    return this._networkFilter;
+  }
+  public putNetworkFilter(value: CsmThreatsAgentRuleActionsNetworkFilter) {
+    this._networkFilter.internalValue = value;
+  }
+  public resetNetworkFilter() {
+    this._networkFilter.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get networkFilterInput() {
+    return this._networkFilter.internalValue;
   }
 
   // set - computed: false, optional: true, required: false
@@ -723,7 +1160,7 @@ export class CsmThreatsAgentRuleActionsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule datadog_csm_threats_agent_rule}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule datadog_csm_threats_agent_rule}
 */
 export class CsmThreatsAgentRule extends cdktn.TerraformResource {
 
@@ -739,7 +1176,7 @@ export class CsmThreatsAgentRule extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CsmThreatsAgentRule resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CsmThreatsAgentRule to import
-  * @param importFromId The id of the existing CsmThreatsAgentRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CsmThreatsAgentRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CsmThreatsAgentRule to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -751,7 +1188,7 @@ export class CsmThreatsAgentRule extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.27.0/docs/resources/csm_threats_agent_rule datadog_csm_threats_agent_rule} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/csm_threats_agent_rule datadog_csm_threats_agent_rule} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -762,7 +1199,7 @@ export class CsmThreatsAgentRule extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_csm_threats_agent_rule',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.27.0',
+        providerVersion: '4.34.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
