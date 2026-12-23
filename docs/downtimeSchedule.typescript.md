@@ -4,7 +4,7 @@
 
 ### DowntimeSchedule <a name="DowntimeSchedule" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule datadog_downtime_schedule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule datadog_downtime_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.Initializer"></a>
 
@@ -79,6 +79,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.putMonitorIdentifier">putMonitorIdentifier</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.putOneTimeSchedule">putOneTimeSchedule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.putRecurringSchedule">putRecurringSchedule</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.putRunAs">putRunAs</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetDisplayTimezone">resetDisplayTimezone</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetMessage">resetMessage</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetMonitorIdentifier">resetMonitorIdentifier</a></code> | *No description.* |
@@ -87,6 +88,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetNotifyEndTypes">resetNotifyEndTypes</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetOneTimeSchedule">resetOneTimeSchedule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetRecurringSchedule">resetRecurringSchedule</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetRunAs">resetRunAs</a></code> | *No description.* |
 
 ---
 
@@ -468,6 +470,18 @@ public putRecurringSchedule(value: DowntimeScheduleRecurringSchedule): void
 
 ---
 
+##### `putRunAs` <a name="putRunAs" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.putRunAs"></a>
+
+```typescript
+public putRunAs(value: IResolvable | DowntimeScheduleRunAs[]): void
+```
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.putRunAs.parameter.value"></a>
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]
+
+---
+
 ##### `resetDisplayTimezone` <a name="resetDisplayTimezone" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetDisplayTimezone"></a>
 
 ```typescript
@@ -514,6 +528,12 @@ public resetOneTimeSchedule(): void
 
 ```typescript
 public resetRecurringSchedule(): void
+```
+
+##### `resetRunAs` <a name="resetRunAs" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.resetRunAs"></a>
+
+```typescript
+public resetRunAs(): void
 ```
 
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
@@ -619,7 +639,7 @@ The construct id used in the generated config for the DowntimeSchedule to import
 
 The id of the existing DowntimeSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -653,6 +673,7 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.monitorIdentifier">monitorIdentifier</a></code> | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleMonitorIdentifierOutputReference">DowntimeScheduleMonitorIdentifierOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.oneTimeSchedule">oneTimeSchedule</a></code> | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleOneTimeScheduleOutputReference">DowntimeScheduleOneTimeScheduleOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.recurringSchedule">recurringSchedule</a></code> | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRecurringScheduleOutputReference">DowntimeScheduleRecurringScheduleOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.runAs">runAs</a></code> | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList">DowntimeScheduleRunAsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.displayTimezoneInput">displayTimezoneInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.messageInput">messageInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.monitorIdentifierInput">monitorIdentifierInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleMonitorIdentifier">DowntimeScheduleMonitorIdentifier</a></code> | *No description.* |
@@ -661,6 +682,7 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.notifyEndTypesInput">notifyEndTypesInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.oneTimeScheduleInput">oneTimeScheduleInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleOneTimeSchedule">DowntimeScheduleOneTimeSchedule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.recurringScheduleInput">recurringScheduleInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRecurringSchedule">DowntimeScheduleRecurringSchedule</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.runAsInput">runAsInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.scopeInput">scopeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.displayTimezone">displayTimezone</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.message">message</a></code> | <code>string</code> | *No description.* |
@@ -853,6 +875,16 @@ public readonly recurringSchedule: DowntimeScheduleRecurringScheduleOutputRefere
 
 ---
 
+##### `runAs`<sup>Required</sup> <a name="runAs" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.runAs"></a>
+
+```typescript
+public readonly runAs: DowntimeScheduleRunAsList;
+```
+
+- *Type:* <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList">DowntimeScheduleRunAsList</a>
+
+---
+
 ##### `displayTimezoneInput`<sup>Optional</sup> <a name="displayTimezoneInput" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.displayTimezoneInput"></a>
 
 ```typescript
@@ -930,6 +962,16 @@ public readonly recurringScheduleInput: IResolvable | DowntimeScheduleRecurringS
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRecurringSchedule">DowntimeScheduleRecurringSchedule</a>
+
+---
+
+##### `runAsInput`<sup>Optional</sup> <a name="runAsInput" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeSchedule.property.runAsInput"></a>
+
+```typescript
+public readonly runAsInput: IResolvable | DowntimeScheduleRunAs[];
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]
 
 ---
 
@@ -1053,6 +1095,7 @@ const downtimeScheduleConfig: downtimeSchedule.DowntimeScheduleConfig = { ... }
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleConfig.property.notifyEndTypes">notifyEndTypes</a></code> | <code>string[]</code> | Actions that will trigger a monitor notification if the downtime is in the `notify_end_types` state. |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleConfig.property.oneTimeSchedule">oneTimeSchedule</a></code> | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleOneTimeSchedule">DowntimeScheduleOneTimeSchedule</a></code> | one_time_schedule block. |
 | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleConfig.property.recurringSchedule">recurringSchedule</a></code> | <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRecurringSchedule">DowntimeScheduleRecurringSchedule</a></code> | recurring_schedule block. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleConfig.property.runAs">runAs</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]</code> | The user the downtime runs as. |
 
 ---
 
@@ -1136,7 +1179,7 @@ public readonly scope: string;
 
 The scope to which the downtime applies. Must follow the [common search syntax](https://docs.datadoghq.com/logs/explorer/search_syntax/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#scope DowntimeSchedule#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#scope DowntimeSchedule#scope}
 
 ---
 
@@ -1152,7 +1195,7 @@ The timezone in which to display the downtime's start and end times in Datadog a
 
 This is not used as an offset for scheduling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#display_timezone DowntimeSchedule#display_timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#display_timezone DowntimeSchedule#display_timezone}
 
 ---
 
@@ -1168,7 +1211,7 @@ A message to include with notifications for this downtime.
 
 Email notifications can be sent to specific users by using the same `@username` notation as events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#message DowntimeSchedule#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#message DowntimeSchedule#message}
 
 ---
 
@@ -1182,7 +1225,7 @@ public readonly monitorIdentifier: DowntimeScheduleMonitorIdentifier;
 
 monitor_identifier block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#monitor_identifier DowntimeSchedule#monitor_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#monitor_identifier DowntimeSchedule#monitor_identifier}
 
 ---
 
@@ -1196,7 +1239,7 @@ public readonly muteFirstRecoveryNotification: boolean | IResolvable;
 
 If the first recovery notification during a downtime should be muted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#mute_first_recovery_notification DowntimeSchedule#mute_first_recovery_notification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#mute_first_recovery_notification DowntimeSchedule#mute_first_recovery_notification}
 
 ---
 
@@ -1210,7 +1253,7 @@ public readonly notifyEndStates: string[];
 
 States that will trigger a monitor notification when the `notify_end_types` action occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#notify_end_states DowntimeSchedule#notify_end_states}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#notify_end_states DowntimeSchedule#notify_end_states}
 
 ---
 
@@ -1224,7 +1267,7 @@ public readonly notifyEndTypes: string[];
 
 Actions that will trigger a monitor notification if the downtime is in the `notify_end_types` state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#notify_end_types DowntimeSchedule#notify_end_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#notify_end_types DowntimeSchedule#notify_end_types}
 
 ---
 
@@ -1238,7 +1281,7 @@ public readonly oneTimeSchedule: DowntimeScheduleOneTimeSchedule;
 
 one_time_schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#one_time_schedule DowntimeSchedule#one_time_schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#one_time_schedule DowntimeSchedule#one_time_schedule}
 
 ---
 
@@ -1252,7 +1295,23 @@ public readonly recurringSchedule: DowntimeScheduleRecurringSchedule;
 
 recurring_schedule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#recurring_schedule DowntimeSchedule#recurring_schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#recurring_schedule DowntimeSchedule#recurring_schedule}
+
+---
+
+##### `runAs`<sup>Optional</sup> <a name="runAs" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleConfig.property.runAs"></a>
+
+```typescript
+public readonly runAs: IResolvable | DowntimeScheduleRunAs[];
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]
+
+The user the downtime runs as.
+
+Defaults to the user who creates or last updates the downtime. Only available to organizations in the `downtimes-dac-preview` preview; other organizations get a 400 error. Only service accounts can set a user other than themselves.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#run_as DowntimeSchedule#run_as}
 
 ---
 
@@ -1285,7 +1344,7 @@ public readonly monitorId: number;
 
 ID of the monitor to prevent notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#monitor_id DowntimeSchedule#monitor_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#monitor_id DowntimeSchedule#monitor_id}
 
 ---
 
@@ -1301,7 +1360,7 @@ A list of monitor tags.
 
 For example, tags that are applied directly to monitors, not tags that are used in monitor queries (which are filtered by the scope parameter), to which the downtime applies. The resulting downtime applies to monitors that match **all** provided monitor tags. Setting `monitor_tags` to `[*]` configures the downtime to mute all monitors for the given scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#monitor_tags DowntimeSchedule#monitor_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#monitor_tags DowntimeSchedule#monitor_tags}
 
 ---
 
@@ -1336,7 +1395,7 @@ ISO-8601 Datetime to end the downtime.
 
 Must include a UTC offset of zero. If not provided, the downtime never ends.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#end DowntimeSchedule#end}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#end DowntimeSchedule#end}
 
 ---
 
@@ -1352,7 +1411,7 @@ ISO-8601 Datetime to start the downtime.
 
 Must include a UTC offset of zero. If not provided, the downtime starts the moment it is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
 
 ---
 
@@ -1385,7 +1444,7 @@ public readonly recurrence: IResolvable | DowntimeScheduleRecurringScheduleRecur
 
 recurrence block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#recurrence DowntimeSchedule#recurrence}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#recurrence DowntimeSchedule#recurrence}
 
 ---
 
@@ -1399,7 +1458,7 @@ public readonly timezone: string;
 
 The timezone in which to schedule the downtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#timezone DowntimeSchedule#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#timezone DowntimeSchedule#timezone}
 
 ---
 
@@ -1435,7 +1494,7 @@ The length of the downtime.
 
 Must begin with an integer and end with one of 'm', 'h', d', or 'w'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#duration DowntimeSchedule#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#duration DowntimeSchedule#duration}
 
 ---
 
@@ -1451,7 +1510,7 @@ The `RRULE` standard for defining recurring events.
 
 For example, to have a recurring event on the first day of each month, set the type to `rrule` and set the `FREQ` to `MONTHLY` and `BYMONTHDAY` to `1`. Most common `rrule` options from the [iCalendar Spec](https://tools.ietf.org/html/rfc5545) are supported.  **Note**: Attributes specifying the duration in `RRULE` are not supported (for example, `DTSTART`, `DTEND`, `DURATION`). More examples available in this [downtime guide](https://docs.datadoghq.com/monitors/guide/suppress-alert-with-downtimes/?tab=api).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#rrule DowntimeSchedule#rrule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#rrule DowntimeSchedule#rrule}
 
 ---
 
@@ -1467,7 +1526,39 @@ ISO-8601 Datetime to start the downtime.
 
 Must not include a UTC offset. If not provided, the downtime starts the moment it is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
+
+---
+
+### DowntimeScheduleRunAs <a name="DowntimeScheduleRunAs" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs.Initializer"></a>
+
+```typescript
+import { downtimeSchedule } from '@cdktn/provider-datadog'
+
+const downtimeScheduleRunAs: downtimeSchedule.DowntimeScheduleRunAs = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs.property.principals">principals</a></code> | <code>string[]</code> | Principals the downtime runs as, formatted as `user:<user_uuid>`. Currently supports a single user principal. |
+
+---
+
+##### `principals`<sup>Optional</sup> <a name="principals" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs.property.principals"></a>
+
+```typescript
+public readonly principals: string[];
+```
+
+- *Type:* string[]
+
+Principals the downtime runs as, formatted as `user:<user_uuid>`. Currently supports a single user principal.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#principals DowntimeSchedule#principals}
 
 ---
 
@@ -2903,6 +2994,462 @@ public readonly internalValue: IResolvable | DowntimeScheduleRecurringScheduleRe
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRecurringScheduleRecurrence">DowntimeScheduleRecurringScheduleRecurrence</a>
+
+---
+
+
+### DowntimeScheduleRunAsList <a name="DowntimeScheduleRunAsList" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer"></a>
+
+```typescript
+import { downtimeSchedule } from '@cdktn/provider-datadog'
+
+new downtimeSchedule.DowntimeScheduleRunAsList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.Initializer.parameter.wrapsSet"></a>
+
+- *Type:* boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.get">get</a></code> | *No description.* |
+
+---
+
+##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.allWithMapKey"></a>
+
+```typescript
+public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
+```
+
+Creating an iterator for this complex list.
+
+The list will be converted into a map with the mapKeyAttributeName as the key.
+
+###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.allWithMapKey.parameter.mapKeyAttributeName"></a>
+
+- *Type:* string
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `get` <a name="get" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.get"></a>
+
+```typescript
+public get(index: number): DowntimeScheduleRunAsOutputReference
+```
+
+###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.get.parameter.index"></a>
+
+- *Type:* number
+
+the index of the item to return.
+
+---
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]</code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsList.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | DowntimeScheduleRunAs[];
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>[]
+
+---
+
+
+### DowntimeScheduleRunAsOutputReference <a name="DowntimeScheduleRunAsOutputReference" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer"></a>
+
+```typescript
+import { downtimeSchedule } from '@cdktn/provider-datadog'
+
+new downtimeSchedule.DowntimeScheduleRunAsOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
+
+---
+
+##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.complexObjectIndex"></a>
+
+- *Type:* number
+
+the index of this item in the list.
+
+---
+
+##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
+
+- *Type:* boolean
+
+whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.resetPrincipals">resetPrincipals</a></code> | *No description.* |
+
+---
+
+##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.computeFqn"></a>
+
+```typescript
+public computeFqn(): string
+```
+
+##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getAnyMapAttribute"></a>
+
+```typescript
+public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getBooleanAttribute"></a>
+
+```typescript
+public getBooleanAttribute(terraformAttribute: string): IResolvable
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getBooleanMapAttribute"></a>
+
+```typescript
+public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getListAttribute"></a>
+
+```typescript
+public getListAttribute(terraformAttribute: string): string[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberAttribute"></a>
+
+```typescript
+public getNumberAttribute(terraformAttribute: string): number
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberListAttribute"></a>
+
+```typescript
+public getNumberListAttribute(terraformAttribute: string): number[]
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberMapAttribute"></a>
+
+```typescript
+public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getStringAttribute"></a>
+
+```typescript
+public getStringAttribute(terraformAttribute: string): string
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getStringMapAttribute"></a>
+
+```typescript
+public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
+```
+
+###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* string
+
+---
+
+##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.interpolationForAttribute"></a>
+
+```typescript
+public interpolationForAttribute(property: string): IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* string
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.resolve"></a>
+
+```typescript
+public resolve(_context: IResolveContext): any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `toString` <a name="toString" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.toString"></a>
+
+```typescript
+public toString(): string
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `resetPrincipals` <a name="resetPrincipals" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.resetPrincipals"></a>
+
+```typescript
+public resetPrincipals(): void
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.principalsInput">principalsInput</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.principals">principals</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a></code> | *No description.* |
+
+---
+
+##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.creationStack"></a>
+
+```typescript
+public readonly creationStack: string[];
+```
+
+- *Type:* string[]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.fqn"></a>
+
+```typescript
+public readonly fqn: string;
+```
+
+- *Type:* string
+
+---
+
+##### `principalsInput`<sup>Optional</sup> <a name="principalsInput" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.principalsInput"></a>
+
+```typescript
+public readonly principalsInput: string[];
+```
+
+- *Type:* string[]
+
+---
+
+##### `principals`<sup>Required</sup> <a name="principals" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.principals"></a>
+
+```typescript
+public readonly principals: string[];
+```
+
+- *Type:* string[]
+
+---
+
+##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAsOutputReference.property.internalValue"></a>
+
+```typescript
+public readonly internalValue: IResolvable | DowntimeScheduleRunAs;
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-datadog.downtimeSchedule.DowntimeScheduleRunAs">DowntimeScheduleRunAs</a>
 
 ---
 

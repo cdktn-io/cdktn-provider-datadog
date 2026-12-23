@@ -4,7 +4,7 @@
 
 ### DashboardJson <a name="DashboardJson" id="@cdktn/provider-datadog.dashboardJson.DashboardJson"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json datadog_dashboard_json}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json datadog_dashboard_json}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dashboardJson.DashboardJson.Initializer"></a>
 
@@ -545,7 +545,7 @@ The construct id used in the generated config for the DashboardJson to import.
 
 The id of the existing DashboardJson that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -874,7 +874,7 @@ new DashboardJsonConfig {
 | <code><a href="#@cdktn/provider-datadog.dashboardJson.DashboardJsonConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dashboardJson.DashboardJsonConfig.property.dashboard">Dashboard</a></code> | <code>string</code> | The JSON formatted definition of the Dashboard. |
 | <code><a href="#@cdktn/provider-datadog.dashboardJson.DashboardJsonConfig.property.dashboardLists">DashboardLists</a></code> | <code>double[]</code> | A list of dashboard lists this dashboard belongs to. |
-| <code><a href="#@cdktn/provider-datadog.dashboardJson.DashboardJsonConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json#id DashboardJson#id}. |
+| <code><a href="#@cdktn/provider-datadog.dashboardJson.DashboardJsonConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json#id DashboardJson#id}. |
 | <code><a href="#@cdktn/provider-datadog.dashboardJson.DashboardJsonConfig.property.url">Url</a></code> | <code>string</code> | The URL of the dashboard. |
 
 ---
@@ -959,7 +959,7 @@ public string Dashboard { get; set; }
 
 The JSON formatted definition of the Dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json#dashboard DashboardJson#dashboard}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json#dashboard DashboardJson#dashboard}
 
 ---
 
@@ -975,7 +975,7 @@ A list of dashboard lists this dashboard belongs to.
 
 This attribute should not be set if managing the corresponding dashboard lists using Terraform as it causes inconsistent behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json#dashboard_lists DashboardJson#dashboard_lists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json#dashboard_lists DashboardJson#dashboard_lists}
 
 ---
 
@@ -987,7 +987,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json#id DashboardJson#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json#id DashboardJson#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1004,7 +1004,7 @@ public string Url { get; set; }
 
 The URL of the dashboard.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/dashboard_json#url DashboardJson#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_json#url DashboardJson#url}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### DataDatadogOidcProvider <a name="DataDatadogOidcProvider" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider datadog_oidc_provider}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider datadog_oidc_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.Initializer"></a>
 
@@ -422,7 +422,7 @@ The construct id used in the generated config for the DataDatadogOidcProvider to
 
 The id of the existing DataDatadogOidcProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -451,6 +451,8 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.audiences">Audiences</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.createdAt">CreatedAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.createdBy">CreatedBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.discoveryType">DiscoveryType</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.identityClaimName">IdentityClaimName</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.issuerUrl">IssuerUrl</a></code> | <code>string</code> | *No description.* |
@@ -459,6 +461,8 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.orgUuidSource">OrgUuidSource</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.providerName">ProviderName</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.requiredClaims">RequiredClaims</a></code> | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProviderRequiredClaimsList">DataDatadogOidcProviderRequiredClaimsList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.updatedAt">UpdatedAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.updatedBy">UpdatedBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.idInput">IdInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.id">Id</a></code> | <code>string</code> | *No description.* |
 
@@ -596,6 +600,26 @@ public string[] Audiences { get; }
 
 ---
 
+##### `CreatedAt`<sup>Required</sup> <a name="CreatedAt" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.createdAt"></a>
+
+```csharp
+public string CreatedAt { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `CreatedBy`<sup>Required</sup> <a name="CreatedBy" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.createdBy"></a>
+
+```csharp
+public string CreatedBy { get; }
+```
+
+- *Type:* string
+
+---
+
 ##### `DiscoveryType`<sup>Required</sup> <a name="DiscoveryType" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.discoveryType"></a>
 
 ```csharp
@@ -673,6 +697,26 @@ public DataDatadogOidcProviderRequiredClaimsList RequiredClaims { get; }
 ```
 
 - *Type:* <a href="#@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProviderRequiredClaimsList">DataDatadogOidcProviderRequiredClaimsList</a>
+
+---
+
+##### `UpdatedAt`<sup>Required</sup> <a name="UpdatedAt" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.updatedAt"></a>
+
+```csharp
+public string UpdatedAt { get; }
+```
+
+- *Type:* string
+
+---
+
+##### `UpdatedBy`<sup>Required</sup> <a name="UpdatedBy" id="@cdktn/provider-datadog.dataDatadogOidcProvider.DataDatadogOidcProvider.property.updatedBy"></a>
+
+```csharp
+public string UpdatedBy { get; }
+```
+
+- *Type:* string
 
 ---
 
@@ -830,7 +874,7 @@ public string Id { get; set; }
 
 The ID of this oidc_provider data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider#id DataDatadogOidcProvider#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider#id DataDatadogOidcProvider#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

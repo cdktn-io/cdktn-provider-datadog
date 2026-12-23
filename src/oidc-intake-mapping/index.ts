@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,26 +15,26 @@ export interface OidcIntakeMappingConfig extends cdktn.TerraformMetaArguments {
   /**
   * Workload capabilities enabled on the intake mapping. Supported values are `par_enrollment` (Private Action Runner enrollment; adding or removing it requires the `on_prem_runner_write` permission in addition to the permission to edit the mapping) and `remote_config` (ordinary Agent Remote Configuration, distinct from Remote Configuration Secrets; adding or removing it requires the permission to edit the mapping only). Private Action Runner requires Remote Configuration, so include `remote_config` when enabling `par_enrollment`. Removing a capability stops new workload token issuance for that capability once observed, while already-issued workload tokens for that capability remain valid until expiry (up to 5 minutes). If you omit this field when you create a mapping, no capabilities are enabled. The API rejects unknown and duplicate values.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
   */
   readonly capabilities?: string[];
   /**
   * Claim conditions that a token must match. A mapping uses either `claim_matchers` or `identity_pattern`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
   */
   readonly claimMatchers?: OidcIntakeMappingClaimMatchers[] | cdktn.IResolvable;
   /**
   * Legacy glob pattern matched against the provider identity claim. A mapping uses either
   * `identity_pattern` or `claim_matchers`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
   */
   readonly identityPattern?: string;
   /**
   * UUID of the registered Custom OIDC provider.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
   */
   readonly providerId: string;
 }
@@ -42,19 +42,19 @@ export interface OidcIntakeMappingClaimMatchers {
   /**
   * Name of the token claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
   */
   readonly claim: string;
   /**
   * Case-sensitive matching mode. Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
   */
   readonly mode?: string;
   /**
   * Accepted values for this claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
   */
   readonly values: string[];
 }
@@ -222,7 +222,7 @@ export class OidcIntakeMappingClaimMatchersList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping}
 */
 export class OidcIntakeMapping extends cdktn.TerraformResource {
 
@@ -238,7 +238,7 @@ export class OidcIntakeMapping extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OidcIntakeMapping resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OidcIntakeMapping to import
-  * @param importFromId The id of the existing OidcIntakeMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OidcIntakeMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OidcIntakeMapping to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -250,7 +250,7 @@ export class OidcIntakeMapping extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -261,7 +261,7 @@ export class OidcIntakeMapping extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_oidc_intake_mapping',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -314,6 +314,16 @@ export class OidcIntakeMapping extends cdktn.TerraformResource {
     return this._claimMatchers.internalValue;
   }
 
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
+  }
+
   // id - computed: true, optional: false, required: false
   public get id() {
     return this.getStringAttribute('id');
@@ -346,6 +356,16 @@ export class OidcIntakeMapping extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get providerIdInput() {
     return this._providerId;
+  }
+
+  // updated_at - computed: true, optional: false, required: false
+  public get updatedAt() {
+    return this.getStringAttribute('updated_at');
+  }
+
+  // updated_by - computed: true, optional: false, required: false
+  public get updatedBy() {
+    return this.getStringAttribute('updated_by');
   }
 
   // =========

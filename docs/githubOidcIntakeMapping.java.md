@@ -4,7 +4,7 @@
 
 ### GithubOidcIntakeMapping <a name="GithubOidcIntakeMapping" id="@cdktn/provider-datadog.githubOidcIntakeMapping.GithubOidcIntakeMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping datadog_github_oidc_intake_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.githubOidcIntakeMapping.GithubOidcIntakeMapping.Initializer"></a>
 
@@ -104,7 +104,7 @@ Must be unique amongst siblings in the same scope
 
 claim_matchers block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#claim_matchers GithubOidcIntakeMapping#claim_matchers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#claim_matchers GithubOidcIntakeMapping#claim_matchers}
 
 ---
 
@@ -608,7 +608,7 @@ The construct id used in the generated config for the GithubOidcIntakeMapping to
 
 The id of the existing GithubOidcIntakeMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -902,7 +902,7 @@ Regular expression matched against the required `sub` claim of the GitHub Action
 
 It must start with the literal `repo:<OWNER>/` prefix; the owner cannot be a regex. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#sub GithubOidcIntakeMapping#sub}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#sub GithubOidcIntakeMapping#sub}
 
 ---
 
@@ -918,7 +918,7 @@ Regular expression matched against the `actor` claim of the GitHub Actions OIDC 
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#actor GithubOidcIntakeMapping#actor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#actor GithubOidcIntakeMapping#actor}
 
 ---
 
@@ -934,7 +934,7 @@ Regular expression matched against the `actor_id` claim of the GitHub Actions OI
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#actor_id GithubOidcIntakeMapping#actor_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#actor_id GithubOidcIntakeMapping#actor_id}
 
 ---
 
@@ -950,7 +950,7 @@ Regular expression matched against the `enterprise` claim of the GitHub Actions 
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#enterprise GithubOidcIntakeMapping#enterprise}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#enterprise GithubOidcIntakeMapping#enterprise}
 
 ---
 
@@ -966,7 +966,7 @@ Regular expression matched against the `enterprise_id` claim of the GitHub Actio
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#enterprise_id GithubOidcIntakeMapping#enterprise_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#enterprise_id GithubOidcIntakeMapping#enterprise_id}
 
 ---
 
@@ -982,7 +982,7 @@ Regular expression matched against the `environment` claim of the GitHub Actions
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#environment GithubOidcIntakeMapping#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#environment GithubOidcIntakeMapping#environment}
 
 ---
 
@@ -998,7 +998,7 @@ Regular expression matched against the `event_name` claim of the GitHub Actions 
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#event_name GithubOidcIntakeMapping#event_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#event_name GithubOidcIntakeMapping#event_name}
 
 ---
 
@@ -1014,7 +1014,7 @@ Regular expression matched against the `job_workflow_ref` claim of the GitHub Ac
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#job_workflow_ref GithubOidcIntakeMapping#job_workflow_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#job_workflow_ref GithubOidcIntakeMapping#job_workflow_ref}
 
 ---
 
@@ -1030,7 +1030,7 @@ Regular expression matched against the `ref` claim of the GitHub Actions OIDC to
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#ref GithubOidcIntakeMapping#ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#ref GithubOidcIntakeMapping#ref}
 
 ---
 
@@ -1046,7 +1046,7 @@ Regular expression matched against the `ref_type` claim of the GitHub Actions OI
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#ref_type GithubOidcIntakeMapping#ref_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#ref_type GithubOidcIntakeMapping#ref_type}
 
 ---
 
@@ -1062,7 +1062,7 @@ Regular expression matched against the `repository` claim of the GitHub Actions 
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#repository GithubOidcIntakeMapping#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#repository GithubOidcIntakeMapping#repository}
 
 ---
 
@@ -1078,7 +1078,7 @@ Regular expression matched against the `repository_id` claim of the GitHub Actio
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#repository_id GithubOidcIntakeMapping#repository_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#repository_id GithubOidcIntakeMapping#repository_id}
 
 ---
 
@@ -1094,7 +1094,7 @@ Regular expression matched against the `repository_owner` claim of the GitHub Ac
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#repository_owner GithubOidcIntakeMapping#repository_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#repository_owner GithubOidcIntakeMapping#repository_owner}
 
 ---
 
@@ -1110,7 +1110,7 @@ Regular expression matched against the `repository_owner_id` claim of the GitHub
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#repository_owner_id GithubOidcIntakeMapping#repository_owner_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#repository_owner_id GithubOidcIntakeMapping#repository_owner_id}
 
 ---
 
@@ -1126,7 +1126,7 @@ Regular expression matched against the `repository_visibility` claim of the GitH
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#repository_visibility GithubOidcIntakeMapping#repository_visibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#repository_visibility GithubOidcIntakeMapping#repository_visibility}
 
 ---
 
@@ -1142,7 +1142,7 @@ Regular expression matched against the `runner_environment` claim of the GitHub 
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#runner_environment GithubOidcIntakeMapping#runner_environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#runner_environment GithubOidcIntakeMapping#runner_environment}
 
 ---
 
@@ -1158,7 +1158,7 @@ Regular expression matched against the `workflow` claim of the GitHub Actions OI
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#workflow GithubOidcIntakeMapping#workflow}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#workflow GithubOidcIntakeMapping#workflow}
 
 ---
 
@@ -1174,7 +1174,7 @@ Regular expression matched against the `workflow_ref` claim of the GitHub Action
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#workflow_ref GithubOidcIntakeMapping#workflow_ref}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#workflow_ref GithubOidcIntakeMapping#workflow_ref}
 
 ---
 
@@ -1292,7 +1292,7 @@ public GithubOidcIntakeMappingClaimMatchers getClaimMatchers();
 
 claim_matchers block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_intake_mapping#claim_matchers GithubOidcIntakeMapping#claim_matchers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_intake_mapping#claim_matchers GithubOidcIntakeMapping#claim_matchers}
 
 ---
 

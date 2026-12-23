@@ -4,7 +4,7 @@
 
 ### IntegrationAzureOpenaiAccount <a name="IntegrationAzureOpenaiAccount" id="@cdktn/provider-datadog.integrationAzureOpenaiAccount.IntegrationAzureOpenaiAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationAzureOpenaiAccount.IntegrationAzureOpenaiAccount.Initializer"></a>
 
@@ -110,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 Authentication configured on the Azure OpenAI integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
 
 ---
 
@@ -120,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Human-readable name of the Azure OpenAI integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
 
 ---
 
@@ -130,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings configured on the Azure OpenAI integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
 
 ---
 
@@ -568,7 +568,7 @@ def put_authentication(
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#azure_open_ai_integration_account_bearer_token_auth IntegrationAzureOpenaiAccount#azure_open_ai_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#azure_open_ai_integration_account_bearer_token_auth IntegrationAzureOpenaiAccount#azure_open_ai_integration_account_bearer_token_auth}
 
 ---
 
@@ -588,7 +588,7 @@ def put_settings(
 
 Name of the Azure OpenAI model deployment that Datadog calls for evaluations. The deployed model must support structured output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#deployment_id IntegrationAzureOpenaiAccount#deployment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#deployment_id IntegrationAzureOpenaiAccount#deployment_id}
 
 ---
 
@@ -598,7 +598,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Azure OpenAI API version used, as in the `api-version` query parameter of the deployment's Target URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#model_version IntegrationAzureOpenaiAccount#model_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#model_version IntegrationAzureOpenaiAccount#model_version}
 
 ---
 
@@ -608,7 +608,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Name of the Azure OpenAI resource, as in `https://<resource-name>.openai.azure.com`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#resource_id IntegrationAzureOpenaiAccount#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#resource_id IntegrationAzureOpenaiAccount#resource_id}
 
 ---
 
@@ -726,7 +726,7 @@ The construct id used in the generated config for the IntegrationAzureOpenaiAcco
 
 The id of the existing IntegrationAzureOpenaiAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1028,7 +1028,7 @@ azure_open_ai_integration_account_bearer_token_auth: IntegrationAzureOpenaiAccou
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#azure_open_ai_integration_account_bearer_token_auth IntegrationAzureOpenaiAccount#azure_open_ai_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#azure_open_ai_integration_account_bearer_token_auth IntegrationAzureOpenaiAccount#azure_open_ai_integration_account_bearer_token_auth}
 
 ---
 
@@ -1068,7 +1068,7 @@ auth_type: str
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#auth_type IntegrationAzureOpenaiAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#auth_type IntegrationAzureOpenaiAccount#auth_type}
 
 ---
 
@@ -1084,7 +1084,7 @@ Key 1 or Key 2 of the Azure OpenAI resource, found in the Azure portal under **R
 
 Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token IntegrationAzureOpenaiAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token IntegrationAzureOpenaiAccount#token}
 
 ---
 
@@ -1100,7 +1100,7 @@ Key 1 or Key 2 of the Azure OpenAI resource, found in the Azure portal under **R
 
 This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token_wo IntegrationAzureOpenaiAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token_wo IntegrationAzureOpenaiAccount#token_wo}
 
 ---
 
@@ -1114,7 +1114,7 @@ token_wo_version: str
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token_wo_version IntegrationAzureOpenaiAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token_wo_version IntegrationAzureOpenaiAccount#token_wo_version}
 
 ---
 
@@ -1236,7 +1236,7 @@ authentication: IntegrationAzureOpenaiAccountAuthentication
 
 Authentication configured on the Azure OpenAI integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
 
 ---
 
@@ -1250,7 +1250,7 @@ name: str
 
 Human-readable name of the Azure OpenAI integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
 
 ---
 
@@ -1264,7 +1264,7 @@ settings: IntegrationAzureOpenaiAccountSettings
 
 Settings configured on the Azure OpenAI integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
 
 ---
 
@@ -1302,7 +1302,7 @@ deployment_id: str
 
 Name of the Azure OpenAI model deployment that Datadog calls for evaluations. The deployed model must support structured output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#deployment_id IntegrationAzureOpenaiAccount#deployment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#deployment_id IntegrationAzureOpenaiAccount#deployment_id}
 
 ---
 
@@ -1316,7 +1316,7 @@ model_version: str
 
 Azure OpenAI API version used, as in the `api-version` query parameter of the deployment's Target URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#model_version IntegrationAzureOpenaiAccount#model_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#model_version IntegrationAzureOpenaiAccount#model_version}
 
 ---
 
@@ -1330,7 +1330,7 @@ resource_id: str
 
 Name of the Azure OpenAI resource, as in `https://<resource-name>.openai.azure.com`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#resource_id IntegrationAzureOpenaiAccount#resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#resource_id IntegrationAzureOpenaiAccount#resource_id}
 
 ---
 
@@ -1975,7 +1975,7 @@ def put_azure_open_ai_integration_account_bearer_token_auth(
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#auth_type IntegrationAzureOpenaiAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#auth_type IntegrationAzureOpenaiAccount#auth_type}
 
 ---
 
@@ -1987,7 +1987,7 @@ Key 1 or Key 2 of the Azure OpenAI resource, found in the Azure portal under **R
 
 Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token IntegrationAzureOpenaiAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token IntegrationAzureOpenaiAccount#token}
 
 ---
 
@@ -1999,7 +1999,7 @@ Key 1 or Key 2 of the Azure OpenAI resource, found in the Azure portal under **R
 
 This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token_wo IntegrationAzureOpenaiAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token_wo IntegrationAzureOpenaiAccount#token_wo}
 
 ---
 
@@ -2009,7 +2009,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token_wo_version IntegrationAzureOpenaiAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token_wo_version IntegrationAzureOpenaiAccount#token_wo_version}
 
 ---
 

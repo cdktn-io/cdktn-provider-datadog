@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,13 +15,13 @@ export interface AwsWifIntakeMappingConfig extends cdktn.TerraformMetaArguments 
   /**
   * The AWS caller ARN pattern allowed to authenticate. Changing this value replaces the mapping. Currently, only the `aws` partition is supported. For role-based authentication, use the STS assumed-role ARN returned by `aws sts get-caller-identity`, not the IAM role ARN shown in the AWS console. A pattern may contain one wildcard only, as a trailing `/*` after a specific resource; for example, `arn:aws:sts::123456789012:assumed-role/DatadogAgentRole/*`. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping#arn_pattern AwsWifIntakeMapping#arn_pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping#arn_pattern AwsWifIntakeMapping#arn_pattern}
   */
   readonly arnPattern: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping}
 */
 export class AwsWifIntakeMapping extends cdktn.TerraformResource {
 
@@ -37,7 +37,7 @@ export class AwsWifIntakeMapping extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AwsWifIntakeMapping resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AwsWifIntakeMapping to import
-  * @param importFromId The id of the existing AwsWifIntakeMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AwsWifIntakeMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AwsWifIntakeMapping to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -49,7 +49,7 @@ export class AwsWifIntakeMapping extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -60,7 +60,7 @@ export class AwsWifIntakeMapping extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_aws_wif_intake_mapping',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

@@ -4,7 +4,7 @@
 
 ### AiGatewayProvider <a name="AiGatewayProvider" id="@cdktn/provider-datadog.aiGatewayProvider.AiGatewayProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider datadog_ai_gateway_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayProvider.AiGatewayProvider.Initializer"></a>
 
@@ -558,7 +558,7 @@ The construct id used in the generated config for the AiGatewayProvider to impor
 
 The id of the existing AiGatewayProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1008,7 +1008,7 @@ Provider implementation.
 
 Use `custom` for an OpenAI-compatible endpoint. Changing it forces a new provider. Valid values are `custom`, `anthropic`, `openai`, `azure_openai`, `bedrock`, `gemini`, `baseten`, `fireworks`, `together`, `typesafe`, `azure_foundry`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#known_provider AiGatewayProvider#known_provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#known_provider AiGatewayProvider#known_provider}
 
 ---
 
@@ -1022,7 +1022,7 @@ public readonly name: string;
 
 Human-readable name of the provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#name AiGatewayProvider#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#name AiGatewayProvider#name}
 
 ---
 
@@ -1036,7 +1036,7 @@ public readonly slug: string;
 
 Routing identifier of the provider. Changing it forces a new provider. Must contain only letters, digits, hyphens, and underscores.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#slug AiGatewayProvider#slug}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#slug AiGatewayProvider#slug}
 
 ---
 
@@ -1050,7 +1050,7 @@ public readonly costMultiplier: number;
 
 Multiplier applied to provider costs. Must be greater than 0 and at most 1000000. The API defaults to 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#cost_multiplier AiGatewayProvider#cost_multiplier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#cost_multiplier AiGatewayProvider#cost_multiplier}
 
 ---
 
@@ -1064,7 +1064,7 @@ public readonly integrationAccountId: string;
 
 ID of the integration account that holds the vendor credentials. Changing it forces a new provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#integration_account_id AiGatewayProvider#integration_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#integration_account_id AiGatewayProvider#integration_account_id}
 
 ---
 
@@ -1080,7 +1080,7 @@ Provider-specific integration settings.
 
 The API returns this block for every `custom` provider, so it is computed when unset. Changing any field forces a new provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#integration_config AiGatewayProvider#integration_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#integration_config AiGatewayProvider#integration_config}
 
 ---
 
@@ -1117,7 +1117,7 @@ public readonly bedrockRegion: string;
 
 AWS region, for `bedrock` providers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#bedrock_region AiGatewayProvider#bedrock_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#bedrock_region AiGatewayProvider#bedrock_region}
 
 ---
 
@@ -1131,7 +1131,7 @@ public readonly foundryProject: string;
 
 Azure AI Foundry project name, for `azure_foundry` providers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#foundry_project AiGatewayProvider#foundry_project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#foundry_project AiGatewayProvider#foundry_project}
 
 ---
 
@@ -1145,7 +1145,7 @@ public readonly foundryResourceId: string;
 
 ARM resource ID of the Azure AI Foundry resource, for `azure_foundry` providers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#foundry_resource_id AiGatewayProvider#foundry_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#foundry_resource_id AiGatewayProvider#foundry_resource_id}
 
 ---
 
@@ -1159,7 +1159,7 @@ public readonly location: string;
 
 GCP location, for `gemini` providers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#location AiGatewayProvider#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#location AiGatewayProvider#location}
 
 ---
 
@@ -1173,7 +1173,7 @@ public readonly projectId: string;
 
 GCP project ID, for `gemini` providers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#project_id AiGatewayProvider#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#project_id AiGatewayProvider#project_id}
 
 ---
 
@@ -1187,7 +1187,7 @@ public readonly supportedOperations: string[];
 
 Operations that a `custom` provider discovered and manually added models support. The API defaults to `OPENAI_CHAT_COMPLETIONS`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_provider#supported_operations AiGatewayProvider#supported_operations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_provider#supported_operations AiGatewayProvider#supported_operations}
 
 ---
 

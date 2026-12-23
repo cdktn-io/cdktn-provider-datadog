@@ -4,7 +4,7 @@
 
 ### AiGatewayRoutingRule <a name="AiGatewayRoutingRule" id="@cdktn/provider-datadog.aiGatewayRoutingRule.AiGatewayRoutingRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule datadog_ai_gateway_routing_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayRoutingRule.AiGatewayRoutingRule.Initializer"></a>
 
@@ -537,7 +537,7 @@ The construct id used in the generated config for the AiGatewayRoutingRule to im
 
 The id of the existing AiGatewayRoutingRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -904,7 +904,7 @@ public readonly slug: string;
 
 Organization-unique slug of the routing rule, in lowercase kebab case. Changing it replaces the routing rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#slug AiGatewayRoutingRule#slug}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#slug AiGatewayRoutingRule#slug}
 
 ---
 
@@ -918,7 +918,7 @@ public readonly tiers: IResolvable | AiGatewayRoutingRuleTiers[];
 
 Ordered fallback tiers. The gateway routes to a destination in the first tier and falls back to later tiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#tiers AiGatewayRoutingRule#tiers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#tiers AiGatewayRoutingRule#tiers}
 
 ---
 
@@ -954,7 +954,7 @@ Destinations in the tier, in order.
 
 A target is either a model, set with `provider` and `model`, or another routing rule, set with `routing_rule`. A routing rule target must be the only target in its tier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#targets AiGatewayRoutingRule#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#targets AiGatewayRoutingRule#targets}
 
 ---
 
@@ -968,7 +968,7 @@ public readonly classifier: AiGatewayRoutingRuleTiersClassifier;
 
 Decision model of a `classified` tier. Required on a `classified` tier and not allowed on others.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#classifier AiGatewayRoutingRule#classifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#classifier AiGatewayRoutingRule#classifier}
 
 ---
 
@@ -984,7 +984,7 @@ How the tier orders its targets.
 
 `configured` tries them in the order listed. `weighted_affinity` spreads requests by each target's `weight`. `classified`, which lets a decision model pick one target by its `rubric`, is allowed only on the first tier. Valid values are `configured`, `weighted_affinity`, `classified`. Defaults to `"configured"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#ordering AiGatewayRoutingRule#ordering}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#ordering AiGatewayRoutingRule#ordering}
 
 ---
 
@@ -1019,7 +1019,7 @@ public readonly model: string;
 
 Canonical name of the decision model on that provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#model AiGatewayRoutingRule#model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#model AiGatewayRoutingRule#model}
 
 ---
 
@@ -1033,7 +1033,7 @@ public readonly provider: string;
 
 Slug of the provider that serves the decision model. It must be an OpenAI, Baseten, or TypeSafe provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#provider AiGatewayRoutingRule#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#provider AiGatewayRoutingRule#provider}
 
 ---
 
@@ -1049,7 +1049,7 @@ Minimum confidence that the picked target must reach.
 
 If the confidence is lower, the request goes to the default target. Value must be between 0.000000 and 1.000000. Defaults to `0.5`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#confidence_threshold AiGatewayRoutingRule#confidence_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#confidence_threshold AiGatewayRoutingRule#confidence_threshold}
 
 ---
 
@@ -1063,7 +1063,7 @@ public readonly context: string;
 
 Prompt that tells the decision model about the rule's traffic, up to 2000 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#context AiGatewayRoutingRule#context}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#context AiGatewayRoutingRule#context}
 
 ---
 
@@ -1103,7 +1103,7 @@ Marks the default target of a `classified` tier, which receives requests that do
 
 Each `classified` tier must have exactly one default target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#default AiGatewayRoutingRule#default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#default AiGatewayRoutingRule#default}
 
 ---
 
@@ -1117,7 +1117,7 @@ public readonly model: string;
 
 Model to route to. Required for a model target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#model AiGatewayRoutingRule#model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#model AiGatewayRoutingRule#model}
 
 ---
 
@@ -1133,7 +1133,7 @@ Slug of the provider to route to, or `*` to route to any provider that serves th
 
 Required for a model target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#provider AiGatewayRoutingRule#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#provider AiGatewayRoutingRule#provider}
 
 ---
 
@@ -1149,7 +1149,7 @@ Reasoning effort override for a model target.
 
 When unset, the caller's and provider's defaults apply. Valid values are `none`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#reasoning_level AiGatewayRoutingRule#reasoning_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#reasoning_level AiGatewayRoutingRule#reasoning_level}
 
 ---
 
@@ -1163,7 +1163,7 @@ public readonly routingRule: string;
 
 Slug of another routing rule to route to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#routing_rule AiGatewayRoutingRule#routing_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#routing_rule AiGatewayRoutingRule#routing_rule}
 
 ---
 
@@ -1179,7 +1179,7 @@ Description of when the decision model should pick this target, up to 300 charac
 
 Required on every target of a `classified` tier except the default one, and not allowed in other tiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#rubric AiGatewayRoutingRule#rubric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#rubric AiGatewayRoutingRule#rubric}
 
 ---
 
@@ -1195,7 +1195,7 @@ Relative weight of the target in a `weighted_affinity` tier.
 
 The API uses 1 when it's unset. Not allowed in other tiers. Value must be between 1 and 10000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_routing_rule#weight AiGatewayRoutingRule#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_routing_rule#weight AiGatewayRoutingRule#weight}
 
 ---
 

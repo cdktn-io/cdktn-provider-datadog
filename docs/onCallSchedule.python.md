@@ -4,7 +4,7 @@
 
 ### OnCallSchedule <a name="OnCallSchedule" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule datadog_on_call_schedule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule datadog_on_call_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer"></a>
 
@@ -24,6 +24,7 @@ onCallSchedule.OnCallSchedule(
   name: str,
   time_zone: str,
   layer: IResolvable | typing.List[OnCallScheduleLayer] = None,
+  max_responders: typing.Union[int, float] = None,
   teams: typing.List[str] = None
 )
 ```
@@ -42,6 +43,7 @@ onCallSchedule.OnCallSchedule(
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.name">name</a></code> | <code>str</code> | A human-readable name for the new schedule. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.timeZone">time_zone</a></code> | <code>str</code> | The time zone in which the schedule is defined. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.layer">layer</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayer">OnCallScheduleLayer</a>]</code> | layer block. |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.maxResponders">max_responders</a></code> | <code>typing.Union[int, float]</code> | The maximum number of users who can be on call at the same time. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.teams">teams</a></code> | <code>typing.List[str]</code> | A list of team ids associated with the schedule. |
 
 ---
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 A human-readable name for the new schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The time zone in which the schedule is defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
 
 ---
 
@@ -132,7 +134,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 layer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+
+---
+
+##### `max_responders`<sup>Optional</sup> <a name="max_responders" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.maxResponders"></a>
+
+- *Type:* typing.Union[int, float]
+
+The maximum number of users who can be on call at the same time.
+
+Must be no greater than the number of layers. When omitted, the API default (`1`) applies. Value must be between 1 and 10.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#max_responders OnCallSchedule#max_responders}
 
 ---
 
@@ -142,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A list of team ids associated with the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
 
 ---
 
@@ -178,6 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.moveToId">move_to_id</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.putLayer">put_layer</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetLayer">reset_layer</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetMaxResponders">reset_max_responders</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetTeams">reset_teams</a></code> | *No description.* |
 
 ---
@@ -587,6 +602,12 @@ def put_layer(
 def reset_layer() -> None
 ```
 
+##### `reset_max_responders` <a name="reset_max_responders" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetMaxResponders"></a>
+
+```python
+def reset_max_responders() -> None
+```
+
 ##### `reset_teams` <a name="reset_teams" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetTeams"></a>
 
 ```python
@@ -707,7 +728,7 @@ The construct id used in the generated config for the OnCallSchedule to import.
 
 The id of the existing OnCallSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -740,9 +761,11 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.layer">layer</a></code> | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayerList">OnCallScheduleLayerList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.layerInput">layer_input</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayer">OnCallScheduleLayer</a>]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxRespondersInput">max_responders_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.nameInput">name_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.teamsInput">teams_input</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.timeZoneInput">time_zone_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxResponders">max_responders</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.name">name</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.teams">teams</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.timeZone">time_zone</a></code> | <code>str</code> | *No description.* |
@@ -921,6 +944,16 @@ layer_input: IResolvable | typing.List[OnCallScheduleLayer]
 
 ---
 
+##### `max_responders_input`<sup>Optional</sup> <a name="max_responders_input" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxRespondersInput"></a>
+
+```python
+max_responders_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
 ##### `name_input`<sup>Optional</sup> <a name="name_input" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.nameInput"></a>
 
 ```python
@@ -948,6 +981,16 @@ time_zone_input: str
 ```
 
 - *Type:* str
+
+---
+
+##### `max_responders`<sup>Required</sup> <a name="max_responders" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxResponders"></a>
+
+```python
+max_responders: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
 
 ---
 
@@ -1019,6 +1062,7 @@ onCallSchedule.OnCallScheduleConfig(
   name: str,
   time_zone: str,
   layer: IResolvable | typing.List[OnCallScheduleLayer] = None,
+  max_responders: typing.Union[int, float] = None,
   teams: typing.List[str] = None
 )
 ```
@@ -1037,6 +1081,7 @@ onCallSchedule.OnCallScheduleConfig(
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.name">name</a></code> | <code>str</code> | A human-readable name for the new schedule. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.timeZone">time_zone</a></code> | <code>str</code> | The time zone in which the schedule is defined. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.layer">layer</a></code> | <code>cdktn.IResolvable \| typing.List[<a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayer">OnCallScheduleLayer</a>]</code> | layer block. |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.maxResponders">max_responders</a></code> | <code>typing.Union[int, float]</code> | The maximum number of users who can be on call at the same time. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.teams">teams</a></code> | <code>typing.List[str]</code> | A list of team ids associated with the schedule. |
 
 ---
@@ -1121,7 +1166,7 @@ name: str
 
 A human-readable name for the new schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
 
 ---
 
@@ -1135,7 +1180,7 @@ time_zone: str
 
 The time zone in which the schedule is defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
 
 ---
 
@@ -1149,7 +1194,23 @@ layer: IResolvable | typing.List[OnCallScheduleLayer]
 
 layer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+
+---
+
+##### `max_responders`<sup>Optional</sup> <a name="max_responders" id="@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.maxResponders"></a>
+
+```python
+max_responders: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The maximum number of users who can be on call at the same time.
+
+Must be no greater than the number of layers. When omitted, the API default (`1`) applies. Value must be between 1 and 10.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#max_responders OnCallSchedule#max_responders}
 
 ---
 
@@ -1163,7 +1224,7 @@ teams: typing.List[str]
 
 A list of team ids associated with the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
 
 ---
 
@@ -1211,7 +1272,7 @@ effective_date: str
 
 The date/time when this layer should become active (in ISO 8601).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#effective_date OnCallSchedule#effective_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#effective_date OnCallSchedule#effective_date}
 
 ---
 
@@ -1225,7 +1286,7 @@ name: str
 
 The name of this layer. Should be unique within the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
 
 ---
 
@@ -1239,7 +1300,7 @@ rotation_start: str
 
 The date/time when the rotation for this layer starts (in ISO 8601).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#rotation_start OnCallSchedule#rotation_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#rotation_start OnCallSchedule#rotation_start}
 
 ---
 
@@ -1253,7 +1314,7 @@ users: typing.List[str]
 
 List of user IDs for the layer. Can either be a valid user id or `null` to represent No-one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#users OnCallSchedule#users}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#users OnCallSchedule#users}
 
 ---
 
@@ -1267,7 +1328,7 @@ end_date: str
 
 The date/time after which this layer no longer applies (in ISO 8601).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#end_date OnCallSchedule#end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#end_date OnCallSchedule#end_date}
 
 ---
 
@@ -1281,7 +1342,7 @@ interval: OnCallScheduleLayerInterval
 
 interval block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#interval OnCallSchedule#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#interval OnCallSchedule#interval}
 
 ---
 
@@ -1295,7 +1356,7 @@ restriction: IResolvable | typing.List[OnCallScheduleLayerRestriction]
 
 restriction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#restriction OnCallSchedule#restriction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#restriction OnCallSchedule#restriction}
 
 ---
 
@@ -1309,7 +1370,7 @@ time_zone: str
 
 The time zone for this layer. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
 
 ---
 
@@ -1345,7 +1406,7 @@ days: typing.Union[int, float]
 
 The number of full days in each rotation period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#days OnCallSchedule#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#days OnCallSchedule#days}
 
 ---
 
@@ -1359,7 +1420,7 @@ seconds: typing.Union[int, float]
 
 For intervals that are not expressible in whole days, this will be added to `days`. Defaults to `0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#seconds OnCallSchedule#seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#seconds OnCallSchedule#seconds}
 
 ---
 
@@ -1399,7 +1460,7 @@ end_day: str
 
 The weekday when the restriction period ends. Valid values are `monday`, `tuesday`, `wednesday`, `thursday`, `friday`, `saturday`, `sunday`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#end_day OnCallSchedule#end_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#end_day OnCallSchedule#end_day}
 
 ---
 
@@ -1413,7 +1474,7 @@ end_time: str
 
 The time of day when the restriction ends (hh:mm:ss).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#end_time OnCallSchedule#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#end_time OnCallSchedule#end_time}
 
 ---
 
@@ -1427,7 +1488,7 @@ start_day: str
 
 The weekday when the restriction period starts. Valid values are `monday`, `tuesday`, `wednesday`, `thursday`, `friday`, `saturday`, `sunday`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#start_day OnCallSchedule#start_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#start_day OnCallSchedule#start_day}
 
 ---
 
@@ -1441,7 +1502,7 @@ start_time: str
 
 The time of day when the restriction begins (hh:mm:ss).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#start_time OnCallSchedule#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#start_time OnCallSchedule#start_time}
 
 ---
 
@@ -2218,7 +2279,7 @@ def put_interval(
 
 The number of full days in each rotation period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#days OnCallSchedule#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#days OnCallSchedule#days}
 
 ---
 
@@ -2228,7 +2289,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 For intervals that are not expressible in whole days, this will be added to `days`. Defaults to `0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#seconds OnCallSchedule#seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#seconds OnCallSchedule#seconds}
 
 ---
 

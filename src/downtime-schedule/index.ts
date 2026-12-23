@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,69 +15,193 @@ export interface DowntimeScheduleConfig extends cdktn.TerraformMetaArguments {
   /**
   * The timezone in which to display the downtime's start and end times in Datadog applications. This is not used as an offset for scheduling.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#display_timezone DowntimeSchedule#display_timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#display_timezone DowntimeSchedule#display_timezone}
   */
   readonly displayTimezone?: string;
   /**
   * A message to include with notifications for this downtime. Email notifications can be sent to specific users by using the same `@username` notation as events.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#message DowntimeSchedule#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#message DowntimeSchedule#message}
   */
   readonly message?: string;
   /**
   * If the first recovery notification during a downtime should be muted.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#mute_first_recovery_notification DowntimeSchedule#mute_first_recovery_notification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#mute_first_recovery_notification DowntimeSchedule#mute_first_recovery_notification}
   */
   readonly muteFirstRecoveryNotification?: boolean | cdktn.IResolvable;
   /**
   * States that will trigger a monitor notification when the `notify_end_types` action occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#notify_end_states DowntimeSchedule#notify_end_states}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#notify_end_states DowntimeSchedule#notify_end_states}
   */
   readonly notifyEndStates?: string[];
   /**
   * Actions that will trigger a monitor notification if the downtime is in the `notify_end_types` state.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#notify_end_types DowntimeSchedule#notify_end_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#notify_end_types DowntimeSchedule#notify_end_types}
   */
   readonly notifyEndTypes?: string[];
   /**
+  * The user the downtime runs as. Defaults to the user who creates or last updates the downtime. Only available to organizations in the `downtimes-dac-preview` preview; other organizations get a 400 error. Only service accounts can set a user other than themselves.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#run_as DowntimeSchedule#run_as}
+  */
+  readonly runAs?: DowntimeScheduleRunAs[] | cdktn.IResolvable;
+  /**
   * The scope to which the downtime applies. Must follow the [common search syntax](https://docs.datadoghq.com/logs/explorer/search_syntax/).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#scope DowntimeSchedule#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#scope DowntimeSchedule#scope}
   */
   readonly scope: string;
   /**
   * monitor_identifier block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#monitor_identifier DowntimeSchedule#monitor_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#monitor_identifier DowntimeSchedule#monitor_identifier}
   */
   readonly monitorIdentifier?: DowntimeScheduleMonitorIdentifier;
   /**
   * one_time_schedule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#one_time_schedule DowntimeSchedule#one_time_schedule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#one_time_schedule DowntimeSchedule#one_time_schedule}
   */
   readonly oneTimeSchedule?: DowntimeScheduleOneTimeSchedule;
   /**
   * recurring_schedule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#recurring_schedule DowntimeSchedule#recurring_schedule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#recurring_schedule DowntimeSchedule#recurring_schedule}
   */
   readonly recurringSchedule?: DowntimeScheduleRecurringSchedule;
+}
+export interface DowntimeScheduleRunAs {
+  /**
+  * Principals the downtime runs as, formatted as `user:<user_uuid>`. Currently supports a single user principal.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#principals DowntimeSchedule#principals}
+  */
+  readonly principals?: string[];
+}
+
+export function downtimeScheduleRunAsToTerraform(struct?: DowntimeScheduleRunAs | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    principals: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.principals),
+  }
+}
+
+
+export function downtimeScheduleRunAsToHclTerraform(struct?: DowntimeScheduleRunAs | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    principals: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.principals),
+      isBlock: false,
+      type: "list",
+      storageClassType: "stringList",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class DowntimeScheduleRunAsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DowntimeScheduleRunAs | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._principals !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.principals = this._principals;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DowntimeScheduleRunAs | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._principals = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._principals = value.principals;
+    }
+  }
+
+  // principals - computed: true, optional: true, required: false
+  private _principals?: string[]; 
+  public get principals() {
+    return this.getListAttribute('principals');
+  }
+  public set principals(value: string[]) {
+    this._principals = value;
+  }
+  public resetPrincipals() {
+    this._principals = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get principalsInput() {
+    return this._principals;
+  }
+}
+
+export class DowntimeScheduleRunAsList extends cdktn.ComplexList {
+  public internalValue? : DowntimeScheduleRunAs[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DowntimeScheduleRunAsOutputReference {
+    return new DowntimeScheduleRunAsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
 }
 export interface DowntimeScheduleMonitorIdentifier {
   /**
   * ID of the monitor to prevent notifications.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#monitor_id DowntimeSchedule#monitor_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#monitor_id DowntimeSchedule#monitor_id}
   */
   readonly monitorId?: number;
   /**
   * A list of monitor tags. For example, tags that are applied directly to monitors, not tags that are used in monitor queries (which are filtered by the scope parameter), to which the downtime applies. The resulting downtime applies to monitors that match **all** provided monitor tags. Setting `monitor_tags` to `[*]` configures the downtime to mute all monitors for the given scope.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#monitor_tags DowntimeSchedule#monitor_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#monitor_tags DowntimeSchedule#monitor_tags}
   */
   readonly monitorTags?: string[];
 }
@@ -202,13 +326,13 @@ export interface DowntimeScheduleOneTimeSchedule {
   /**
   * ISO-8601 Datetime to end the downtime. Must include a UTC offset of zero. If not provided, the downtime never ends.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#end DowntimeSchedule#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#end DowntimeSchedule#end}
   */
   readonly end?: string;
   /**
   * ISO-8601 Datetime to start the downtime. Must include a UTC offset of zero. If not provided, the downtime starts the moment it is created.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
   */
   readonly start?: string;
 }
@@ -333,19 +457,19 @@ export interface DowntimeScheduleRecurringScheduleRecurrence {
   /**
   * The length of the downtime. Must begin with an integer and end with one of 'm', 'h', d', or 'w'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#duration DowntimeSchedule#duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#duration DowntimeSchedule#duration}
   */
   readonly duration: string;
   /**
   * The `RRULE` standard for defining recurring events. For example, to have a recurring event on the first day of each month, set the type to `rrule` and set the `FREQ` to `MONTHLY` and `BYMONTHDAY` to `1`. Most common `rrule` options from the [iCalendar Spec](https://tools.ietf.org/html/rfc5545) are supported.  **Note**: Attributes specifying the duration in `RRULE` are not supported (for example, `DTSTART`, `DTEND`, `DURATION`). More examples available in this [downtime guide](https://docs.datadoghq.com/monitors/guide/suppress-alert-with-downtimes/?tab=api).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#rrule DowntimeSchedule#rrule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#rrule DowntimeSchedule#rrule}
   */
   readonly rrule: string;
   /**
   * ISO-8601 Datetime to start the downtime. Must not include a UTC offset. If not provided, the downtime starts the moment it is created.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#start DowntimeSchedule#start}
   */
   readonly start?: string;
 }
@@ -515,13 +639,13 @@ export interface DowntimeScheduleRecurringSchedule {
   /**
   * The timezone in which to schedule the downtime.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#timezone DowntimeSchedule#timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#timezone DowntimeSchedule#timezone}
   */
   readonly timezone?: string;
   /**
   * recurrence block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#recurrence DowntimeSchedule#recurrence}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#recurrence DowntimeSchedule#recurrence}
   */
   readonly recurrence?: DowntimeScheduleRecurringScheduleRecurrence[] | cdktn.IResolvable;
 }
@@ -644,7 +768,7 @@ export class DowntimeScheduleRecurringScheduleOutputReference extends cdktn.Comp
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule datadog_downtime_schedule}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule datadog_downtime_schedule}
 */
 export class DowntimeSchedule extends cdktn.TerraformResource {
 
@@ -660,7 +784,7 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DowntimeSchedule resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DowntimeSchedule to import
-  * @param importFromId The id of the existing DowntimeSchedule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DowntimeSchedule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DowntimeSchedule to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -672,7 +796,7 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/downtime_schedule datadog_downtime_schedule} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/downtime_schedule datadog_downtime_schedule} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -683,7 +807,7 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_downtime_schedule',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -699,6 +823,7 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
     this._muteFirstRecoveryNotification = config.muteFirstRecoveryNotification;
     this._notifyEndStates = config.notifyEndStates;
     this._notifyEndTypes = config.notifyEndTypes;
+    this._runAs.internalValue = config.runAs;
     this._scope = config.scope;
     this._monitorIdentifier.internalValue = config.monitorIdentifier;
     this._oneTimeSchedule.internalValue = config.oneTimeSchedule;
@@ -794,6 +919,22 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
     return this._notifyEndTypes;
   }
 
+  // run_as - computed: true, optional: true, required: false
+  private _runAs = new DowntimeScheduleRunAsList(this, "run_as", false);
+  public get runAs() {
+    return this._runAs;
+  }
+  public putRunAs(value: DowntimeScheduleRunAs[] | cdktn.IResolvable) {
+    this._runAs.internalValue = value;
+  }
+  public resetRunAs() {
+    this._runAs.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get runAsInput() {
+    return this._runAs.internalValue;
+  }
+
   // scope - computed: false, optional: false, required: true
   private _scope?: string; 
   public get scope() {
@@ -866,6 +1007,7 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
       mute_first_recovery_notification: cdktn.booleanToTerraform(this._muteFirstRecoveryNotification),
       notify_end_states: cdktn.listMapper(cdktn.stringToTerraform, false)(this._notifyEndStates),
       notify_end_types: cdktn.listMapper(cdktn.stringToTerraform, false)(this._notifyEndTypes),
+      run_as: cdktn.listMapper(downtimeScheduleRunAsToTerraform, false)(this._runAs.internalValue),
       scope: cdktn.stringToTerraform(this._scope),
       monitor_identifier: downtimeScheduleMonitorIdentifierToTerraform(this._monitorIdentifier.internalValue),
       one_time_schedule: downtimeScheduleOneTimeScheduleToTerraform(this._oneTimeSchedule.internalValue),
@@ -904,6 +1046,12 @@ export class DowntimeSchedule extends cdktn.TerraformResource {
         isBlock: false,
         type: "set",
         storageClassType: "stringList",
+      },
+      run_as: {
+        value: cdktn.listMapperHcl(downtimeScheduleRunAsToHclTerraform, false)(this._runAs.internalValue),
+        isBlock: true,
+        type: "list",
+        storageClassType: "DowntimeScheduleRunAsList",
       },
       scope: {
         value: cdktn.stringToHclTerraform(this._scope),

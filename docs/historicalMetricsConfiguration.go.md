@@ -4,7 +4,7 @@
 
 ### HistoricalMetricsConfiguration <a name="HistoricalMetricsConfiguration" id="@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.Initializer"></a>
 
@@ -524,7 +524,7 @@ The construct id used in the generated config for the HistoricalMetricsConfigura
 
 The id of the existing HistoricalMetricsConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -554,6 +554,7 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.createdAt">CreatedAt</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.id">Id</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.nameInput">NameInput</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.name">Name</a></code> | <code>*string</code> | *No description.* |
@@ -699,6 +700,16 @@ func Provisioners() *[]interface{}
 ```
 
 - *Type:* *[]interface{}
+
+---
+
+##### `CreatedAt`<sup>Required</sup> <a name="CreatedAt" id="@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.createdAt"></a>
+
+```go
+func CreatedAt() *string
+```
+
+- *Type:* *string
 
 ---
 
@@ -868,7 +879,7 @@ Caller-assigned name sent as the create ID.
 
 Changing this value replaces the resource. After import, configure the canonical API ID as the name to avoid replacement. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
 
 ---
 

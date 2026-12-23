@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,25 +15,25 @@ export interface AiGatewayPolicyConfig extends cdktn.TerraformMetaArguments {
   /**
   * Inbound request pattern the policy applies to, such as `coding-agent` or `gpt-5*`. It must not contain whitespace, and `*` is allowed only as a trailing wildcard. Changing it replaces the policy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#inbound AiGatewayPolicy#inbound}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#inbound AiGatewayPolicy#inbound}
   */
   readonly inbound: string;
   /**
   * Routing priority of the policy. Defaults to `0`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#priority AiGatewayPolicy#priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#priority AiGatewayPolicy#priority}
   */
   readonly priority?: number;
   /**
   * Ordered fallback tiers. The gateway routes to a target in the first tier and falls back to later tiers.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#tiers AiGatewayPolicy#tiers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#tiers AiGatewayPolicy#tiers}
   */
   readonly tiers: AiGatewayPolicyTiers[] | cdktn.IResolvable;
   /**
   * UUID of a Datadog user. When set, the policy applies only to that user's requests; otherwise it applies to the whole organization. Changing it replaces the policy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#user_id AiGatewayPolicy#user_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#user_id AiGatewayPolicy#user_id}
   */
   readonly userId?: string;
 }
@@ -41,13 +41,13 @@ export interface AiGatewayPolicyTiersTargets {
   /**
   * Model name, or a pattern with a trailing `*`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#model AiGatewayPolicy#model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#model AiGatewayPolicy#model}
   */
   readonly model: string;
   /**
   * Slug of the provider to route to, or `*` to fan out to every provider. When unset, the gateway resolves the provider from the model.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#provider AiGatewayPolicy#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#provider AiGatewayPolicy#provider}
   */
   readonly provider?: string;
 }
@@ -191,7 +191,7 @@ export interface AiGatewayPolicyTiers {
   /**
   * Targets in the tier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#targets AiGatewayPolicy#targets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#targets AiGatewayPolicy#targets}
   */
   readonly targets: AiGatewayPolicyTiersTargets[] | cdktn.IResolvable;
 }
@@ -304,7 +304,7 @@ export class AiGatewayPolicyTiersList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy}
 */
 export class AiGatewayPolicy extends cdktn.TerraformResource {
 
@@ -320,7 +320,7 @@ export class AiGatewayPolicy extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AiGatewayPolicy resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AiGatewayPolicy to import
-  * @param importFromId The id of the existing AiGatewayPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AiGatewayPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AiGatewayPolicy to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -332,7 +332,7 @@ export class AiGatewayPolicy extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -343,7 +343,7 @@ export class AiGatewayPolicy extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_ai_gateway_policy',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

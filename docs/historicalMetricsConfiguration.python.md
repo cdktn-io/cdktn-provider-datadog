@@ -4,7 +4,7 @@
 
 ### HistoricalMetricsConfiguration <a name="HistoricalMetricsConfiguration" id="@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration datadog_historical_metrics_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.Initializer"></a>
 
@@ -108,7 +108,7 @@ Caller-assigned name sent as the create ID.
 
 Changing this value replaces the resource. After import, configure the canonical API ID as the name to avoid replacement. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
 
 ---
 
@@ -644,7 +644,7 @@ The construct id used in the generated config for the HistoricalMetricsConfigura
 
 The id of the existing HistoricalMetricsConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -674,6 +674,7 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.createdAt">created_at</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.nameInput">name_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.name">name</a></code> | <code>str</code> | *No description.* |
@@ -819,6 +820,16 @@ provisioners: typing.List[FileProvisioner | LocalExecProvisioner | RemoteExecPro
 ```
 
 - *Type:* typing.List[cdktn.FileProvisioner | cdktn.LocalExecProvisioner | cdktn.RemoteExecProvisioner]
+
+---
+
+##### `created_at`<sup>Required</sup> <a name="created_at" id="@cdktn/provider-datadog.historicalMetricsConfiguration.HistoricalMetricsConfiguration.property.createdAt"></a>
+
+```python
+created_at: str
+```
+
+- *Type:* str
 
 ---
 
@@ -988,7 +999,7 @@ Caller-assigned name sent as the create ID.
 
 Changing this value replaces the resource. After import, configure the canonical API ID as the name to avoid replacement. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/historical_metrics_configuration#name HistoricalMetricsConfiguration#name}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### AiGatewayPolicy <a name="AiGatewayPolicy" id="@cdktn/provider-datadog.aiGatewayPolicy.AiGatewayPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy datadog_ai_gateway_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayPolicy.AiGatewayPolicy.Initializer"></a>
 
@@ -551,7 +551,7 @@ The construct id used in the generated config for the AiGatewayPolicy to import.
 
 The id of the existing AiGatewayPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -967,7 +967,7 @@ Inbound request pattern the policy applies to, such as `coding-agent` or `gpt-5*
 
 It must not contain whitespace, and `*` is allowed only as a trailing wildcard. Changing it replaces the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#inbound AiGatewayPolicy#inbound}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#inbound AiGatewayPolicy#inbound}
 
 ---
 
@@ -981,7 +981,7 @@ public IResolvable|AiGatewayPolicyTiers[] Tiers { get; set; }
 
 Ordered fallback tiers. The gateway routes to a target in the first tier and falls back to later tiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#tiers AiGatewayPolicy#tiers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#tiers AiGatewayPolicy#tiers}
 
 ---
 
@@ -995,7 +995,7 @@ public double Priority { get; set; }
 
 Routing priority of the policy. Defaults to `0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#priority AiGatewayPolicy#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#priority AiGatewayPolicy#priority}
 
 ---
 
@@ -1011,7 +1011,7 @@ UUID of a Datadog user.
 
 When set, the policy applies only to that user's requests; otherwise it applies to the whole organization. Changing it replaces the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#user_id AiGatewayPolicy#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#user_id AiGatewayPolicy#user_id}
 
 ---
 
@@ -1045,7 +1045,7 @@ public IResolvable|AiGatewayPolicyTiersTargets[] Targets { get; set; }
 
 Targets in the tier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#targets AiGatewayPolicy#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#targets AiGatewayPolicy#targets}
 
 ---
 
@@ -1081,7 +1081,7 @@ public string Model { get; set; }
 
 Model name, or a pattern with a trailing `*`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#model AiGatewayPolicy#model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#model AiGatewayPolicy#model}
 
 ---
 
@@ -1097,7 +1097,7 @@ Slug of the provider to route to, or `*` to fan out to every provider.
 
 When unset, the gateway resolves the provider from the model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_policy#provider AiGatewayPolicy#provider}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_policy#provider AiGatewayPolicy#provider}
 
 ---
 

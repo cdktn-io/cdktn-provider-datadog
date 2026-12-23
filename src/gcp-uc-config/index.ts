@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,43 +15,43 @@ export interface GcpUcConfigConfig extends cdktn.TerraformMetaArguments {
   /**
   * The Google Cloud account ID.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#billing_account_id GcpUcConfig#billing_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#billing_account_id GcpUcConfig#billing_account_id}
   */
   readonly billingAccountId: string;
   /**
   * The Google Cloud bucket name used to store the Usage Cost export.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#bucket_name GcpUcConfig#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#bucket_name GcpUcConfig#bucket_name}
   */
   readonly bucketName: string;
   /**
   * The BigQuery table Datadog reads the Google Cloud committed use discount (CUD) metadata export from. Adding, changing, or removing it updates the account in place. Removing it turns the CUD metadata export off. A CUD metadata config set outside Terraform (for example in the Datadog UI) is ignored until it is declared here or the resource is imported. When the account is replaced, a CUD metadata config set outside Terraform is dropped unless it is declared here. Not available on the Government sites (US1-FED and US2-FED).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#cud_metadata_config GcpUcConfig#cud_metadata_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#cud_metadata_config GcpUcConfig#cud_metadata_config}
   */
   readonly cudMetadataConfig?: GcpUcConfigCudMetadataConfig;
   /**
   * The export dataset name used for the Google Cloud Usage Cost report.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#export_dataset_name GcpUcConfig#export_dataset_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#export_dataset_name GcpUcConfig#export_dataset_name}
   */
   readonly exportDatasetName: string;
   /**
   * The export prefix used for the Google Cloud Usage Cost report.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#export_prefix GcpUcConfig#export_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#export_prefix GcpUcConfig#export_prefix}
   */
   readonly exportPrefix?: string;
   /**
   * The name of the Google Cloud Usage Cost report.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#export_project_name GcpUcConfig#export_project_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#export_project_name GcpUcConfig#export_project_name}
   */
   readonly exportProjectName: string;
   /**
   * The unique Google Cloud service account email.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#service_account GcpUcConfig#service_account}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#service_account GcpUcConfig#service_account}
   */
   readonly serviceAccount: string;
 }
@@ -59,19 +59,19 @@ export interface GcpUcConfigCudMetadataConfig {
   /**
   * The BigQuery dataset ID of the CUD metadata export.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#dataset_id GcpUcConfig#dataset_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#dataset_id GcpUcConfig#dataset_id}
   */
   readonly datasetId: string;
   /**
   * The Google Cloud project ID of the CUD metadata export.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#project_id GcpUcConfig#project_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#project_id GcpUcConfig#project_id}
   */
   readonly projectId: string;
   /**
   * The BigQuery table ID of the CUD metadata export. Google Cloud names it `cud_subscriptions_export`. Valid values are `cud_subscriptions_export`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#table_id GcpUcConfig#table_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#table_id GcpUcConfig#table_id}
   */
   readonly tableId: string;
 }
@@ -214,7 +214,7 @@ export class GcpUcConfigCudMetadataConfigOutputReference extends cdktn.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config datadog_gcp_uc_config}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config datadog_gcp_uc_config}
 */
 export class GcpUcConfig extends cdktn.TerraformResource {
 
@@ -230,7 +230,7 @@ export class GcpUcConfig extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a GcpUcConfig resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GcpUcConfig to import
-  * @param importFromId The id of the existing GcpUcConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GcpUcConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GcpUcConfig to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -242,7 +242,7 @@ export class GcpUcConfig extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/gcp_uc_config datadog_gcp_uc_config} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/gcp_uc_config datadog_gcp_uc_config} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -253,7 +253,7 @@ export class GcpUcConfig extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_gcp_uc_config',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

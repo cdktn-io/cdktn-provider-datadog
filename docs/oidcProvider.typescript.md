@@ -4,7 +4,7 @@
 
 ### OidcProvider <a name="OidcProvider" id="@cdktn/provider-datadog.oidcProvider.OidcProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider datadog_oidc_provider}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider datadog_oidc_provider}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.oidcProvider.OidcProvider.Initializer"></a>
 
@@ -572,7 +572,7 @@ The construct id used in the generated config for the OidcProvider to import.
 
 The id of the existing OidcProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -602,8 +602,12 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.createdAt">createdAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.createdBy">createdBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.id">id</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.requiredClaims">requiredClaims</a></code> | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProviderRequiredClaimsList">OidcProviderRequiredClaimsList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.updatedAt">updatedAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.updatedBy">updatedBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.audiencesInput">audiencesInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.discoveryTypeInput">discoveryTypeInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcProvider.OidcProvider.property.identityClaimNameInput">identityClaimNameInput</a></code> | <code>string</code> | *No description.* |
@@ -766,6 +770,26 @@ public readonly provisioners: (FileProvisioner | LocalExecProvisioner | RemoteEx
 
 ---
 
+##### `createdAt`<sup>Required</sup> <a name="createdAt" id="@cdktn/provider-datadog.oidcProvider.OidcProvider.property.createdAt"></a>
+
+```typescript
+public readonly createdAt: string;
+```
+
+- *Type:* string
+
+---
+
+##### `createdBy`<sup>Required</sup> <a name="createdBy" id="@cdktn/provider-datadog.oidcProvider.OidcProvider.property.createdBy"></a>
+
+```typescript
+public readonly createdBy: string;
+```
+
+- *Type:* string
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.oidcProvider.OidcProvider.property.id"></a>
 
 ```typescript
@@ -783,6 +807,26 @@ public readonly requiredClaims: OidcProviderRequiredClaimsList;
 ```
 
 - *Type:* <a href="#@cdktn/provider-datadog.oidcProvider.OidcProviderRequiredClaimsList">OidcProviderRequiredClaimsList</a>
+
+---
+
+##### `updatedAt`<sup>Required</sup> <a name="updatedAt" id="@cdktn/provider-datadog.oidcProvider.OidcProvider.property.updatedAt"></a>
+
+```typescript
+public readonly updatedAt: string;
+```
+
+- *Type:* string
+
+---
+
+##### `updatedBy`<sup>Required</sup> <a name="updatedBy" id="@cdktn/provider-datadog.oidcProvider.OidcProvider.property.updatedBy"></a>
+
+```typescript
+public readonly updatedBy: string;
+```
+
+- *Type:* string
 
 ---
 
@@ -1091,7 +1135,7 @@ Expected token audiences.
 
 At least one audience is required. When `org_uuid_source` is `aud`, include datadog/{org_uuid} for the organization creating the provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#audiences OidcProvider#audiences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#audiences OidcProvider#audiences}
 
 ---
 
@@ -1105,7 +1149,7 @@ public readonly discoveryType: string;
 
 How the signing keys are discovered. Valid values are `direct_jwks`, `oidc_discovery`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#discovery_type OidcProvider#discovery_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#discovery_type OidcProvider#discovery_type}
 
 ---
 
@@ -1121,7 +1165,7 @@ HTTPS issuer URL that must match the token issuer.
 
 For oidc_discovery, signing keys are located through the issuer discovery document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#issuer_url OidcProvider#issuer_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#issuer_url OidcProvider#issuer_url}
 
 ---
 
@@ -1135,7 +1179,7 @@ public readonly providerName: string;
 
 Name identifying the provider within the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#provider_name OidcProvider#provider_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#provider_name OidcProvider#provider_name}
 
 ---
 
@@ -1149,7 +1193,7 @@ public readonly identityClaimName: string;
 
 Claim used by legacy identity_pattern mappings and in identity logs. Defaults to `"sub"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#identity_claim_name OidcProvider#identity_claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#identity_claim_name OidcProvider#identity_claim_name}
 
 ---
 
@@ -1163,7 +1207,7 @@ public readonly jwksUrl: string;
 
 HTTPS JSON Web Key Set URL. Required when `discovery_type` is `direct_jwks`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#jwks_url OidcProvider#jwks_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#jwks_url OidcProvider#jwks_url}
 
 ---
 
@@ -1177,7 +1221,7 @@ public readonly orgUuidClaimName: string;
 
 Optional name of the token claim containing the Datadog organization UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#org_uuid_claim_name OidcProvider#org_uuid_claim_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#org_uuid_claim_name OidcProvider#org_uuid_claim_name}
 
 ---
 
@@ -1193,7 +1237,7 @@ Source of the organization UUID in the signed token.
 
 The `aud` source accepts a datadog/{org_uuid} audience. Valid values are `aud`, `dd_org_uuid`. Defaults to `"dd_org_uuid"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#org_uuid_source OidcProvider#org_uuid_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#org_uuid_source OidcProvider#org_uuid_source}
 
 ---
 
@@ -1209,7 +1253,7 @@ Claim matchers required for every token from this provider, in addition to the p
 
 Shared issuers can require an exact tenant claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#required_claims OidcProvider#required_claims}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#required_claims OidcProvider#required_claims}
 
 ---
 
@@ -1243,7 +1287,7 @@ public readonly claim: string;
 
 Name of the token claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#claim OidcProvider#claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#claim OidcProvider#claim}
 
 ---
 
@@ -1257,7 +1301,7 @@ public readonly values: string[];
 
 Accepted values for this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#values OidcProvider#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#values OidcProvider#values}
 
 ---
 
@@ -1273,7 +1317,7 @@ Case-sensitive matching mode.
 
 Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#mode OidcProvider#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#mode OidcProvider#mode}
 
 ---
 

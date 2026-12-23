@@ -4,7 +4,7 @@
 
 ### IntegrationGithubCostsAccount <a name="IntegrationGithubCostsAccount" id="@cdktn/provider-datadog.integrationGithubCostsAccount.IntegrationGithubCostsAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationGithubCostsAccount.IntegrationGithubCostsAccount.Initializer"></a>
 
@@ -550,7 +550,7 @@ The construct id used in the generated config for the IntegrationGithubCostsAcco
 
 The id of the existing IntegrationGithubCostsAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -863,7 +863,7 @@ GitHubCostsIntegrationAccountBearerTokenAuth IntegrationGithubCostsAccountAuthen
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#git_hub_costs_integration_account_bearer_token_auth IntegrationGithubCostsAccount#git_hub_costs_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#git_hub_costs_integration_account_bearer_token_auth IntegrationGithubCostsAccount#git_hub_costs_integration_account_bearer_token_auth}
 
 ---
 
@@ -903,7 +903,7 @@ AuthType *string
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#auth_type IntegrationGithubCostsAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#auth_type IntegrationGithubCostsAccount#auth_type}
 
 ---
 
@@ -919,7 +919,7 @@ For an enterprise, a personal access token (classic) from an Enterprise Admin us
 
 For an organization, a fine-grained personal access token owned by that organization and created by an organization owner, with the `Administration` organization permission set to read-only. Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#token IntegrationGithubCostsAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#token IntegrationGithubCostsAccount#token}
 
 ---
 
@@ -935,7 +935,7 @@ For an enterprise, a personal access token (classic) from an Enterprise Admin us
 
 For an organization, a fine-grained personal access token owned by that organization and created by an organization owner, with the `Administration` organization permission set to read-only. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#token_wo IntegrationGithubCostsAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#token_wo IntegrationGithubCostsAccount#token_wo}
 
 ---
 
@@ -949,7 +949,7 @@ TokenWoVersion *string
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#token_wo_version IntegrationGithubCostsAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#token_wo_version IntegrationGithubCostsAccount#token_wo_version}
 
 ---
 
@@ -1071,7 +1071,7 @@ Authentication IntegrationGithubCostsAccountAuthentication
 
 Authentication configured on the GitHub Costs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#authentication IntegrationGithubCostsAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#authentication IntegrationGithubCostsAccount#authentication}
 
 ---
 
@@ -1085,7 +1085,7 @@ Name *string
 
 Human-readable name of the GitHub Costs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#name IntegrationGithubCostsAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#name IntegrationGithubCostsAccount#name}
 
 ---
 
@@ -1099,7 +1099,7 @@ Settings IntegrationGithubCostsAccountSettings
 
 Settings configured on the GitHub Costs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#settings IntegrationGithubCostsAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#settings IntegrationGithubCostsAccount#settings}
 
 ---
 
@@ -1174,7 +1174,7 @@ EnterpriseName *string
 
 Slug of the GitHub enterprise, as in `https://github.com/enterprises/<enterprise-name>`, or login of a GitHub organization, as in `https://github.com/<organization-name>`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#enterprise_name IntegrationGithubCostsAccount#enterprise_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#enterprise_name IntegrationGithubCostsAccount#enterprise_name}
 
 ---
 
@@ -1188,7 +1188,7 @@ Tags *string
 
 Comma-separated list of custom tags for this GitHub Costs account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#tags IntegrationGithubCostsAccount#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#tags IntegrationGithubCostsAccount#tags}
 
 ---
 

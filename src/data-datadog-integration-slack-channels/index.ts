@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogIntegrationSlackChannelsConfig extends cdktn.Terrafo
   /**
   * Slack account name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels#account_name DataDatadogIntegrationSlackChannels#account_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#account_name DataDatadogIntegrationSlackChannels#account_name}
   */
   readonly accountName: string;
 }
@@ -176,7 +176,7 @@ export class DataDatadogIntegrationSlackChannelsChannelsList extends cdktn.Compl
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels}
 */
 export class DataDatadogIntegrationSlackChannels extends cdktn.TerraformDataSource {
 
@@ -192,7 +192,7 @@ export class DataDatadogIntegrationSlackChannels extends cdktn.TerraformDataSour
   * Generates CDKTN code for importing a DataDatadogIntegrationSlackChannels resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogIntegrationSlackChannels to import
-  * @param importFromId The id of the existing DataDatadogIntegrationSlackChannels that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogIntegrationSlackChannels that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogIntegrationSlackChannels to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -204,7 +204,7 @@ export class DataDatadogIntegrationSlackChannels extends cdktn.TerraformDataSour
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -215,7 +215,7 @@ export class DataDatadogIntegrationSlackChannels extends cdktn.TerraformDataSour
       terraformResourceType: 'datadog_integration_slack_channels',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

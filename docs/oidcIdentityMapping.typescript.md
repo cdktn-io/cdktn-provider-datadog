@@ -4,7 +4,7 @@
 
 ### OidcIdentityMapping <a name="OidcIdentityMapping" id="@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.Initializer"></a>
 
@@ -551,7 +551,7 @@ The construct id used in the generated config for the OidcIdentityMapping to imp
 
 The id of the existing OidcIdentityMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -583,6 +583,8 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.accountIdentifier">accountIdentifier</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.claimMatchers">claimMatchers</a></code> | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMappingClaimMatchersList">OidcIdentityMappingClaimMatchersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.createdAt">createdAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.createdBy">createdBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.id">id</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.accountUuidInput">accountUuidInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.claimMatchersInput">claimMatchersInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMappingClaimMatchers">OidcIdentityMappingClaimMatchers</a>[]</code> | *No description.* |
@@ -756,6 +758,26 @@ public readonly claimMatchers: OidcIdentityMappingClaimMatchersList;
 
 ---
 
+##### `createdAt`<sup>Required</sup> <a name="createdAt" id="@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.createdAt"></a>
+
+```typescript
+public readonly createdAt: string;
+```
+
+- *Type:* string
+
+---
+
+##### `createdBy`<sup>Required</sup> <a name="createdBy" id="@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.createdBy"></a>
+
+```typescript
+public readonly createdBy: string;
+```
+
+- *Type:* string
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.oidcIdentityMapping.OidcIdentityMapping.property.id"></a>
 
 ```typescript
@@ -886,7 +908,7 @@ public readonly claim: string;
 
 Name of the token claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#claim OidcIdentityMapping#claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#claim OidcIdentityMapping#claim}
 
 ---
 
@@ -900,7 +922,7 @@ public readonly values: string[];
 
 Accepted values for this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#values OidcIdentityMapping#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#values OidcIdentityMapping#values}
 
 ---
 
@@ -916,7 +938,7 @@ Case-sensitive matching mode.
 
 Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#mode OidcIdentityMapping#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#mode OidcIdentityMapping#mode}
 
 ---
 
@@ -1028,7 +1050,7 @@ public readonly accountUuid: string;
 
 UUID of the Datadog user or service account to authenticate as.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#account_uuid OidcIdentityMapping#account_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#account_uuid OidcIdentityMapping#account_uuid}
 
 ---
 
@@ -1042,7 +1064,7 @@ public readonly providerId: string;
 
 UUID of the registered Custom OIDC provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#provider_id OidcIdentityMapping#provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#provider_id OidcIdentityMapping#provider_id}
 
 ---
 
@@ -1056,7 +1078,7 @@ public readonly claimMatchers: IResolvable | OidcIdentityMappingClaimMatchers[];
 
 Every claim condition must match. Supply claim_matchers or identity_pattern, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#claim_matchers OidcIdentityMapping#claim_matchers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#claim_matchers OidcIdentityMapping#claim_matchers}
 
 ---
 
@@ -1072,7 +1094,7 @@ Legacy glob pattern matched against the provider identity claim.
 
 Supply this or claim_matchers, but not both. Prefer claim_matchers with exact mode for a single Kubernetes service account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#identity_pattern OidcIdentityMapping#identity_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#identity_pattern OidcIdentityMapping#identity_pattern}
 
 ---
 
