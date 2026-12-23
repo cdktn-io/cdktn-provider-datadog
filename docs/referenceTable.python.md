@@ -4,7 +4,7 @@
 
 ### ReferenceTable <a name="ReferenceTable" id="@cdktn/provider-datadog.referenceTable.ReferenceTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table datadog_reference_table}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table datadog_reference_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.referenceTable.ReferenceTable.Initializer"></a>
 
@@ -118,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The source type for the reference table. Valid values are `S3`, `GCS`, `AZURE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#source ReferenceTable#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#source ReferenceTable#source}
 
 ---
 
@@ -128,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the reference table. This must be unique within your organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
 
 ---
 
@@ -140,7 +140,7 @@ Additional string attributes to send when creating the reference table.
 
 Entries cannot override modeled request attributes or be added, changed, or removed after creation. The API does not return these values, so Terraform retains the configured map in state and leaves it unset when importing a table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#additional_properties ReferenceTable#additional_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#additional_properties ReferenceTable#additional_properties}
 
 ---
 
@@ -150,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The description of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#description ReferenceTable#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#description ReferenceTable#description}
 
 ---
 
@@ -160,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 file_metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
 
 ---
 
@@ -170,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 schema block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#schema ReferenceTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#schema ReferenceTable#schema}
 
 ---
 
@@ -180,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A list of tags to associate with the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#tags ReferenceTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#tags ReferenceTable#tags}
 
 ---
 
@@ -624,7 +624,7 @@ def put_file_metadata(
 
 Whether this table should automatically sync with the cloud storage source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#sync_enabled ReferenceTable#sync_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#sync_enabled ReferenceTable#sync_enabled}
 
 ---
 
@@ -634,7 +634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 access_details block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#access_details ReferenceTable#access_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#access_details ReferenceTable#access_details}
 
 ---
 
@@ -653,7 +653,7 @@ def put_schema(
 
 List of field names that serve as primary keys for the table. Currently only one primary key is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#primary_keys ReferenceTable#primary_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#primary_keys ReferenceTable#primary_keys}
 
 ---
 
@@ -663,7 +663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#fields ReferenceTable#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#fields ReferenceTable#fields}
 
 ---
 
@@ -811,7 +811,7 @@ The construct id used in the generated config for the ReferenceTable to import.
 
 The id of the existing ReferenceTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1352,7 +1352,7 @@ source: str
 
 The source type for the reference table. Valid values are `S3`, `GCS`, `AZURE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#source ReferenceTable#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#source ReferenceTable#source}
 
 ---
 
@@ -1366,7 +1366,7 @@ table_name: str
 
 The name of the reference table. This must be unique within your organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#table_name ReferenceTable#table_name}
 
 ---
 
@@ -1382,7 +1382,7 @@ Additional string attributes to send when creating the reference table.
 
 Entries cannot override modeled request attributes or be added, changed, or removed after creation. The API does not return these values, so Terraform retains the configured map in state and leaves it unset when importing a table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#additional_properties ReferenceTable#additional_properties}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#additional_properties ReferenceTable#additional_properties}
 
 ---
 
@@ -1396,7 +1396,7 @@ description: str
 
 The description of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#description ReferenceTable#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#description ReferenceTable#description}
 
 ---
 
@@ -1410,7 +1410,7 @@ file_metadata: ReferenceTableFileMetadata
 
 file_metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_metadata ReferenceTable#file_metadata}
 
 ---
 
@@ -1424,7 +1424,7 @@ schema: ReferenceTableSchema
 
 schema block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#schema ReferenceTable#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#schema ReferenceTable#schema}
 
 ---
 
@@ -1438,7 +1438,7 @@ tags: typing.List[str]
 
 A list of tags to associate with the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#tags ReferenceTable#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#tags ReferenceTable#tags}
 
 ---
 
@@ -1474,7 +1474,7 @@ sync_enabled: bool | IResolvable
 
 Whether this table should automatically sync with the cloud storage source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#sync_enabled ReferenceTable#sync_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#sync_enabled ReferenceTable#sync_enabled}
 
 ---
 
@@ -1488,7 +1488,7 @@ access_details: ReferenceTableFileMetadataAccessDetails
 
 access_details block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#access_details ReferenceTable#access_details}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#access_details ReferenceTable#access_details}
 
 ---
 
@@ -1526,7 +1526,7 @@ aws_detail: ReferenceTableFileMetadataAccessDetailsAwsDetail
 
 aws_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_detail ReferenceTable#aws_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#aws_detail ReferenceTable#aws_detail}
 
 ---
 
@@ -1540,7 +1540,7 @@ azure_detail: ReferenceTableFileMetadataAccessDetailsAzureDetail
 
 azure_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_detail ReferenceTable#azure_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_detail ReferenceTable#azure_detail}
 
 ---
 
@@ -1554,7 +1554,7 @@ gcp_detail: ReferenceTableFileMetadataAccessDetailsGcpDetail
 
 gcp_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_detail ReferenceTable#gcp_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_detail ReferenceTable#gcp_detail}
 
 ---
 
@@ -1592,7 +1592,7 @@ aws_account_id: str
 
 The ID of the AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_account_id ReferenceTable#aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#aws_account_id ReferenceTable#aws_account_id}
 
 ---
 
@@ -1606,7 +1606,7 @@ aws_bucket_name: str
 
 The name of the AWS S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_bucket_name ReferenceTable#aws_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#aws_bucket_name ReferenceTable#aws_bucket_name}
 
 ---
 
@@ -1620,7 +1620,7 @@ file_path: str
 
 The relative file path from the AWS S3 bucket root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -1662,7 +1662,7 @@ azure_client_id: str
 
 The Azure client ID (application ID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_client_id ReferenceTable#azure_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_client_id ReferenceTable#azure_client_id}
 
 ---
 
@@ -1676,7 +1676,7 @@ azure_container_name: str
 
 The name of the Azure container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_container_name ReferenceTable#azure_container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_container_name ReferenceTable#azure_container_name}
 
 ---
 
@@ -1690,7 +1690,7 @@ azure_storage_account_name: str
 
 The name of the Azure storage account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_storage_account_name ReferenceTable#azure_storage_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_storage_account_name ReferenceTable#azure_storage_account_name}
 
 ---
 
@@ -1704,7 +1704,7 @@ azure_tenant_id: str
 
 The ID of the Azure tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_tenant_id ReferenceTable#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_tenant_id ReferenceTable#azure_tenant_id}
 
 ---
 
@@ -1718,7 +1718,7 @@ file_path: str
 
 The relative file path from the Azure container root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -1758,7 +1758,7 @@ file_path: str
 
 The relative file path from the GCS bucket root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -1772,7 +1772,7 @@ gcp_bucket_name: str
 
 The name of the GCP bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_bucket_name ReferenceTable#gcp_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_bucket_name ReferenceTable#gcp_bucket_name}
 
 ---
 
@@ -1786,7 +1786,7 @@ gcp_project_id: str
 
 The ID of the GCP project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_project_id ReferenceTable#gcp_project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_project_id ReferenceTable#gcp_project_id}
 
 ---
 
@@ -1800,7 +1800,7 @@ gcp_service_account_email: str
 
 The email of the GCP service account used to access the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_service_account_email ReferenceTable#gcp_service_account_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_service_account_email ReferenceTable#gcp_service_account_email}
 
 ---
 
@@ -1836,7 +1836,7 @@ primary_keys: typing.List[str]
 
 List of field names that serve as primary keys for the table. Currently only one primary key is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#primary_keys ReferenceTable#primary_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#primary_keys ReferenceTable#primary_keys}
 
 ---
 
@@ -1850,7 +1850,7 @@ fields: IResolvable | typing.List[ReferenceTableSchemaFields]
 
 fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#fields ReferenceTable#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#fields ReferenceTable#fields}
 
 ---
 
@@ -1886,7 +1886,7 @@ name: str
 
 The name of the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#name ReferenceTable#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#name ReferenceTable#name}
 
 ---
 
@@ -1900,7 +1900,7 @@ type: str
 
 The data type of the field. Must be one of: STRING, INT32. Valid values are `STRING`, `INT32`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#type ReferenceTable#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#type ReferenceTable#type}
 
 ---
 
@@ -3326,7 +3326,7 @@ def put_aws_detail(
 
 The ID of the AWS account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_account_id ReferenceTable#aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#aws_account_id ReferenceTable#aws_account_id}
 
 ---
 
@@ -3336,7 +3336,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the AWS S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_bucket_name ReferenceTable#aws_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#aws_bucket_name ReferenceTable#aws_bucket_name}
 
 ---
 
@@ -3346,7 +3346,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The relative file path from the AWS S3 bucket root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -3368,7 +3368,7 @@ def put_azure_detail(
 
 The Azure client ID (application ID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_client_id ReferenceTable#azure_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_client_id ReferenceTable#azure_client_id}
 
 ---
 
@@ -3378,7 +3378,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the Azure container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_container_name ReferenceTable#azure_container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_container_name ReferenceTable#azure_container_name}
 
 ---
 
@@ -3388,7 +3388,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the Azure storage account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_storage_account_name ReferenceTable#azure_storage_account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_storage_account_name ReferenceTable#azure_storage_account_name}
 
 ---
 
@@ -3398,7 +3398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The ID of the Azure tenant.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_tenant_id ReferenceTable#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_tenant_id ReferenceTable#azure_tenant_id}
 
 ---
 
@@ -3408,7 +3408,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The relative file path from the Azure container root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -3429,7 +3429,7 @@ def put_gcp_detail(
 
 The relative file path from the GCS bucket root to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#file_path ReferenceTable#file_path}
 
 ---
 
@@ -3439,7 +3439,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the GCP bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_bucket_name ReferenceTable#gcp_bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_bucket_name ReferenceTable#gcp_bucket_name}
 
 ---
 
@@ -3449,7 +3449,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The ID of the GCP project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_project_id ReferenceTable#gcp_project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_project_id ReferenceTable#gcp_project_id}
 
 ---
 
@@ -3459,7 +3459,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The email of the GCP service account used to access the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_service_account_email ReferenceTable#gcp_service_account_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_service_account_email ReferenceTable#gcp_service_account_email}
 
 ---
 
@@ -3839,7 +3839,7 @@ def put_access_details(
 
 aws_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#aws_detail ReferenceTable#aws_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#aws_detail ReferenceTable#aws_detail}
 
 ---
 
@@ -3849,7 +3849,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 azure_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#azure_detail ReferenceTable#azure_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#azure_detail ReferenceTable#azure_detail}
 
 ---
 
@@ -3859,7 +3859,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 gcp_detail block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/reference_table#gcp_detail ReferenceTable#gcp_detail}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/reference_table#gcp_detail ReferenceTable#gcp_detail}
 
 ---
 

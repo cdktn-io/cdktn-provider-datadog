@@ -4,7 +4,7 @@
 
 ### AiGatewayModelGroup <a name="AiGatewayModelGroup" id="@cdktn/provider-datadog.aiGatewayModelGroup.AiGatewayModelGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayModelGroup.AiGatewayModelGroup.Initializer"></a>
 
@@ -566,7 +566,7 @@ The construct id used in the generated config for the AiGatewayModelGroup to imp
 
 The id of the existing AiGatewayModelGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1063,7 +1063,7 @@ Name *string
 
 Name of the model group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#name AiGatewayModelGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#name AiGatewayModelGroup#name}
 
 ---
 
@@ -1077,7 +1077,7 @@ AllowFastMode interface{}
 
 Whether fast mode is allowed for the models and routing rules in the group. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#allow_fast_mode AiGatewayModelGroup#allow_fast_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#allow_fast_mode AiGatewayModelGroup#allow_fast_mode}
 
 ---
 
@@ -1093,7 +1093,7 @@ RFC 3339 time when the model group stops granting access, such as `2027-01-31T17
 
 The API stores it in UTC at whole-second precision. It must be in the future when the model group is created; setting a past time on an existing model group expires it immediately. Remove the attribute to make the model group permanent again. Not supported on the default model group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#expires_at AiGatewayModelGroup#expires_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#expires_at AiGatewayModelGroup#expires_at}
 
 ---
 
@@ -1109,7 +1109,7 @@ Maximum reasoning level permitted for requests that use the group.
 
 No group-specific limit applies when unset. Valid values are `none`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#max_reasoning_level AiGatewayModelGroup#max_reasoning_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#max_reasoning_level AiGatewayModelGroup#max_reasoning_level}
 
 ---
 
@@ -1123,7 +1123,7 @@ ModelIds *[]*f64
 
 IDs of individually selected model catalog entries. Individual selections do not include models added to a provider later.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#model_ids AiGatewayModelGroup#model_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#model_ids AiGatewayModelGroup#model_ids}
 
 ---
 
@@ -1137,7 +1137,7 @@ ProviderIds *[]*f64
 
 IDs of selected providers. A provider selection covers the provider's current and future models.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#provider_ids AiGatewayModelGroup#provider_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#provider_ids AiGatewayModelGroup#provider_ids}
 
 ---
 
@@ -1151,7 +1151,7 @@ RoutingRuleSlugs *[]*string
 
 Slugs of selected routing rules, such as `coding-route`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#routing_rule_slugs AiGatewayModelGroup#routing_rule_slugs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#routing_rule_slugs AiGatewayModelGroup#routing_rule_slugs}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### DataDatadogOidcIntakeMapping <a name="DataDatadogOidcIntakeMapping" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mapping datadog_oidc_intake_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.Initializer"></a>
 
@@ -422,7 +422,7 @@ The construct id used in the generated config for the DataDatadogOidcIntakeMappi
 
 The id of the existing DataDatadogOidcIntakeMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -452,8 +452,12 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.capabilities">capabilities</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.claimMatchers">claimMatchers</a></code> | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMappingClaimMatchersList">DataDatadogOidcIntakeMappingClaimMatchersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.createdAt">createdAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.createdBy">createdBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.identityPattern">identityPattern</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.providerId">providerId</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.updatedAt">updatedAt</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.updatedBy">updatedBy</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.idInput">idInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.id">id</a></code> | <code>string</code> | *No description.* |
 
@@ -601,6 +605,26 @@ public readonly claimMatchers: DataDatadogOidcIntakeMappingClaimMatchersList;
 
 ---
 
+##### `createdAt`<sup>Required</sup> <a name="createdAt" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.createdAt"></a>
+
+```typescript
+public readonly createdAt: string;
+```
+
+- *Type:* string
+
+---
+
+##### `createdBy`<sup>Required</sup> <a name="createdBy" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.createdBy"></a>
+
+```typescript
+public readonly createdBy: string;
+```
+
+- *Type:* string
+
+---
+
 ##### `identityPattern`<sup>Required</sup> <a name="identityPattern" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.identityPattern"></a>
 
 ```typescript
@@ -615,6 +639,26 @@ public readonly identityPattern: string;
 
 ```typescript
 public readonly providerId: string;
+```
+
+- *Type:* string
+
+---
+
+##### `updatedAt`<sup>Required</sup> <a name="updatedAt" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.updatedAt"></a>
+
+```typescript
+public readonly updatedAt: string;
+```
+
+- *Type:* string
+
+---
+
+##### `updatedBy`<sup>Required</sup> <a name="updatedBy" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMapping.DataDatadogOidcIntakeMapping.property.updatedBy"></a>
+
+```typescript
+public readonly updatedBy: string;
 ```
 
 - *Type:* string
@@ -777,7 +821,7 @@ public readonly id: string;
 
 The ID of this oidc_intake_mapping data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mapping#id DataDatadogOidcIntakeMapping#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mapping#id DataDatadogOidcIntakeMapping#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

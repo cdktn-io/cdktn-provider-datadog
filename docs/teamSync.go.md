@@ -4,7 +4,7 @@
 
 ### TeamSync <a name="TeamSync" id="@cdktn/provider-datadog.teamSync.TeamSync"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync datadog_team_sync}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync datadog_team_sync}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.teamSync.TeamSync.Initializer"></a>
 
@@ -558,7 +558,7 @@ The construct id used in the generated config for the TeamSync to import.
 
 The id of the existing TeamSync that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -996,7 +996,7 @@ Source *string
 
 The external source platform for team synchronization. Valid values are `github`, `servicenow`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#source TeamSync#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#source TeamSync#source}
 
 ---
 
@@ -1012,7 +1012,7 @@ The type of synchronization operation.
 
 `link` connects teams by matching names. `provision` creates new teams when no match is found. Valid values are `link`, `provision`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#type TeamSync#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#type TeamSync#type}
 
 ---
 
@@ -1026,7 +1026,7 @@ Frequency *string
 
 How often the sync process should run. Valid values are `once`, `continuously`, `paused`. Defaults to `"once"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#frequency TeamSync#frequency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#frequency TeamSync#frequency}
 
 ---
 
@@ -1040,7 +1040,7 @@ SelectionState interface{}
 
 selection_state block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#selection_state TeamSync#selection_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#selection_state TeamSync#selection_state}
 
 ---
 
@@ -1054,7 +1054,7 @@ SyncMembership interface{}
 
 Whether to sync members from the external team to the Datadog team. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#sync_membership TeamSync#sync_membership}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#sync_membership TeamSync#sync_membership}
 
 ---
 
@@ -1092,7 +1092,7 @@ ExternalId TeamSyncSelectionStateExternalId
 
 external_id block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#external_id TeamSync#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#external_id TeamSync#external_id}
 
 ---
 
@@ -1106,7 +1106,7 @@ Operation *string
 
 The operation to perform on the selected hierarchy. Valid values are `include`. Defaults to `"include"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#operation TeamSync#operation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#operation TeamSync#operation}
 
 ---
 
@@ -1120,7 +1120,7 @@ Scope *string
 
 The scope of the selection. Valid values are `subtree`. Defaults to `"subtree"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#scope TeamSync#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#scope TeamSync#scope}
 
 ---
 
@@ -1158,7 +1158,7 @@ The type of external identifier.
 
 For GitHub, `team` refers to a GitHub team and `organization` refers to a GitHub organization. For ServiceNow, `team` refers to a ServiceNow group and `organization` refers to a ServiceNow instance. Valid values are `team`, `organization`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#type TeamSync#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#type TeamSync#type}
 
 ---
 
@@ -1174,7 +1174,7 @@ The external identifier value from the source platform.
 
 For GitHub, this is the string representation of a GitHub organization ID or team ID. For ServiceNow, this is the instance name for `organization`, or `<instance_name>/<sys_id>` of the group for `team`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/team_sync#value TeamSync#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/team_sync#value TeamSync#value}
 
 ---
 

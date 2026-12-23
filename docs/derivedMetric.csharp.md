@@ -4,7 +4,7 @@
 
 ### DerivedMetric <a name="DerivedMetric" id="@cdktn/provider-datadog.derivedMetric.DerivedMetric"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric datadog_derived_metric}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric datadog_derived_metric}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.derivedMetric.DerivedMetric.Initializer"></a>
 
@@ -537,7 +537,7 @@ The construct id used in the generated config for the DerivedMetric to import.
 
 The id of the existing DerivedMetric that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -903,7 +903,7 @@ public DerivedMetricDefinition Definition { get; set; }
 
 The definition of a derived metric as a formula over one or more queries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#definition DerivedMetric#definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#definition DerivedMetric#definition}
 
 ---
 
@@ -919,7 +919,7 @@ Caller-assigned name sent as the create ID.
 
 After import, the first apply adopts the configured name through an update using the canonical API ID, without replacing the resource. Once the name is stored in state, changing it replaces the resource. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#name DerivedMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#name DerivedMetric#name}
 
 ---
 
@@ -955,7 +955,7 @@ public string Formula { get; set; }
 
 The formula that combines the queries into the value of the derived metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#formula DerivedMetric#formula}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#formula DerivedMetric#formula}
 
 ---
 
@@ -969,7 +969,7 @@ public IResolvable|DerivedMetricDefinitionQueries[] Queries { get; set; }
 
 The list of queries referenced by the formula.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#queries DerivedMetric#queries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#queries DerivedMetric#queries}
 
 ---
 
@@ -1007,7 +1007,7 @@ public string DataSource { get; set; }
 
 The data source that the query is run against.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#data_source DerivedMetric#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#data_source DerivedMetric#data_source}
 
 ---
 
@@ -1021,7 +1021,7 @@ public string Name { get; set; }
 
 The name used to reference this query from the formula.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#name DerivedMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#name DerivedMetric#name}
 
 ---
 
@@ -1035,7 +1035,7 @@ public string Query { get; set; }
 
 The query string executed against the data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/derived_metric#query DerivedMetric#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/derived_metric#query DerivedMetric#query}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### IntegrationOpenaiAuditLogsAccount <a name="IntegrationOpenaiAuditLogsAccount" id="@cdktn/provider-datadog.integrationOpenaiAuditLogsAccount.IntegrationOpenaiAuditLogsAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account datadog_integration_openai_audit_logs_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationOpenaiAuditLogsAccount.IntegrationOpenaiAuditLogsAccount.Initializer"></a>
 
@@ -108,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Authentication configured on the OpenAI Audit Logs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#authentication IntegrationOpenaiAuditLogsAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#authentication IntegrationOpenaiAuditLogsAccount#authentication}
 
 ---
 
@@ -118,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Data Datadog collects from OpenAI Audit Logs, keyed by dataflow ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#dataflows IntegrationOpenaiAuditLogsAccount#dataflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#dataflows IntegrationOpenaiAuditLogsAccount#dataflows}
 
 ---
 
@@ -128,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Human-readable name of the OpenAI Audit Logs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#name IntegrationOpenaiAuditLogsAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#name IntegrationOpenaiAuditLogsAccount#name}
 
 ---
 
@@ -638,7 +638,7 @@ The construct id used in the generated config for the IntegrationOpenaiAuditLogs
 
 The id of the existing IntegrationOpenaiAuditLogsAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -940,7 +940,7 @@ public IntegrationOpenaiAuditLogsAccountAuthenticationOpenAiAuditLogsIntegration
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#open_ai_audit_logs_integration_account_bearer_token_auth IntegrationOpenaiAuditLogsAccount#open_ai_audit_logs_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#open_ai_audit_logs_integration_account_bearer_token_auth IntegrationOpenaiAuditLogsAccount#open_ai_audit_logs_integration_account_bearer_token_auth}
 
 ---
 
@@ -980,7 +980,7 @@ public java.lang.String getAuthType();
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#auth_type IntegrationOpenaiAuditLogsAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#auth_type IntegrationOpenaiAuditLogsAccount#auth_type}
 
 ---
 
@@ -996,7 +996,7 @@ OpenAI Admin API key (prefix `sk-admin-`) created by an organization owner in th
 
 An invalid, revoked, or project API key, or a key without organization owner access, is rejected with a `422` response. Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#token IntegrationOpenaiAuditLogsAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#token IntegrationOpenaiAuditLogsAccount#token}
 
 ---
 
@@ -1012,7 +1012,7 @@ OpenAI Admin API key (prefix `sk-admin-`) created by an organization owner in th
 
 An invalid, revoked, or project API key, or a key without organization owner access, is rejected with a `422` response. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#token_wo IntegrationOpenaiAuditLogsAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#token_wo IntegrationOpenaiAuditLogsAccount#token_wo}
 
 ---
 
@@ -1026,7 +1026,7 @@ public java.lang.String getTokenWoVersion();
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#token_wo_version IntegrationOpenaiAuditLogsAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#token_wo_version IntegrationOpenaiAuditLogsAccount#token_wo_version}
 
 ---
 
@@ -1148,7 +1148,7 @@ public IntegrationOpenaiAuditLogsAccountAuthentication getAuthentication();
 
 Authentication configured on the OpenAI Audit Logs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#authentication IntegrationOpenaiAuditLogsAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#authentication IntegrationOpenaiAuditLogsAccount#authentication}
 
 ---
 
@@ -1162,7 +1162,7 @@ public IntegrationOpenaiAuditLogsAccountDataflows getDataflows();
 
 Data Datadog collects from OpenAI Audit Logs, keyed by dataflow ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#dataflows IntegrationOpenaiAuditLogsAccount#dataflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#dataflows IntegrationOpenaiAuditLogsAccount#dataflows}
 
 ---
 
@@ -1176,7 +1176,7 @@ public java.lang.String getName();
 
 Human-readable name of the OpenAI Audit Logs integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#name IntegrationOpenaiAuditLogsAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#name IntegrationOpenaiAuditLogsAccount#name}
 
 ---
 
@@ -1212,7 +1212,7 @@ Audit logs from the OpenAI API Platform, covering API key, project, service acco
 
 Use them to investigate administrative activity in [Log Management](https://docs.datadoghq.com/logs/) and build detections in [Cloud SIEM](https://docs.datadoghq.com/security/cloud_siem/). Requires audit logging to be enabled in the OpenAI organization. Without it, this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#openai_audit_logs IntegrationOpenaiAuditLogsAccount#openai_audit_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#openai_audit_logs IntegrationOpenaiAuditLogsAccount#openai_audit_logs}
 
 ---
 
@@ -1246,7 +1246,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_openai_audit_logs_account#enabled IntegrationOpenaiAuditLogsAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_openai_audit_logs_account#enabled IntegrationOpenaiAuditLogsAccount#enabled}
 
 ---
 
