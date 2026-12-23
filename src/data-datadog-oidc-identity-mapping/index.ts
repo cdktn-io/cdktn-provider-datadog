@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogOidcIdentityMappingConfig extends cdktn.TerraformMet
   /**
   * The ID of this oidc_identity_mapping data source.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping#id DataDatadogOidcIdentityMapping#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping#id DataDatadogOidcIdentityMapping#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -109,7 +109,7 @@ export class DataDatadogOidcIdentityMappingClaimMatchersList extends cdktn.Compl
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping datadog_oidc_identity_mapping}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping datadog_oidc_identity_mapping}
 */
 export class DataDatadogOidcIdentityMapping extends cdktn.TerraformDataSource {
 
@@ -125,7 +125,7 @@ export class DataDatadogOidcIdentityMapping extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogOidcIdentityMapping resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogOidcIdentityMapping to import
-  * @param importFromId The id of the existing DataDatadogOidcIdentityMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogOidcIdentityMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogOidcIdentityMapping to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -137,7 +137,7 @@ export class DataDatadogOidcIdentityMapping extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping datadog_oidc_identity_mapping} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping datadog_oidc_identity_mapping} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -148,7 +148,7 @@ export class DataDatadogOidcIdentityMapping extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_oidc_identity_mapping',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -180,6 +180,16 @@ export class DataDatadogOidcIdentityMapping extends cdktn.TerraformDataSource {
   private _claimMatchers = new DataDatadogOidcIdentityMappingClaimMatchersList(this, "claim_matchers", false);
   public get claimMatchers() {
     return this._claimMatchers;
+  }
+
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
   }
 
   // id - computed: false, optional: false, required: true

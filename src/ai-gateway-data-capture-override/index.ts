@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,49 +15,49 @@ export interface AiGatewayDataCaptureOverrideConfig extends cdktn.TerraformMetaA
   /**
   * Set to `true` to confirm a change that can turn on full capture for more requests, such as creating a `full_capture` override or deleting a `metadata_only` one. The API rejects such a change without it. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#confirm_full_capture AiGatewayDataCaptureOverride#confirm_full_capture}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#confirm_full_capture AiGatewayDataCaptureOverride#confirm_full_capture}
   */
   readonly confirmFullCapture?: boolean | cdktn.IResolvable;
   /**
   * Items that Metadata-only capture adds to matching spans. Some items require others: `tool_output_size`, `tool_names`, and `conversation_shape` require `tool_usage`, and `input_size_by_role` requires `tool_output_size`. When unset, Terraform leaves the current items unchanged. To record no items, use an empty set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#metadata_capture AiGatewayDataCaptureOverride#metadata_capture}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#metadata_capture AiGatewayDataCaptureOverride#metadata_capture}
   */
   readonly metadataCapture?: string[];
   /**
   * Data capture mode for matching requests. `metadata_only` records request metadata without prompt or completion content; `full_capture` also records content. Valid values are `metadata_only`, `full_capture`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#mode AiGatewayDataCaptureOverride#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#mode AiGatewayDataCaptureOverride#mode}
   */
   readonly mode: string;
   /**
   * Display name of the override. Names need not be unique. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#name AiGatewayDataCaptureOverride#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#name AiGatewayDataCaptureOverride#name}
   */
   readonly name: string;
   /**
   * Request tags the override matches, such as `provider`, `model`, or `ml_app`. A request matches when it has all of these tags. Keys must be lowercase.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#tags AiGatewayDataCaptureOverride#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#tags AiGatewayDataCaptureOverride#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * UUID of a Datadog Team. When set, the override matches requests that select this team with the `x-ai-gateway-team` header. At least one of `team_id`, `user_id`, and `tags` is required.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#team_id AiGatewayDataCaptureOverride#team_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#team_id AiGatewayDataCaptureOverride#team_id}
   */
   readonly teamId?: string;
   /**
   * UUID of a Datadog user. When set, the override matches requests from this user.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#user_id AiGatewayDataCaptureOverride#user_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#user_id AiGatewayDataCaptureOverride#user_id}
   */
   readonly userId?: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override}
 */
 export class AiGatewayDataCaptureOverride extends cdktn.TerraformResource {
 
@@ -73,7 +73,7 @@ export class AiGatewayDataCaptureOverride extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AiGatewayDataCaptureOverride resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AiGatewayDataCaptureOverride to import
-  * @param importFromId The id of the existing AiGatewayDataCaptureOverride that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AiGatewayDataCaptureOverride that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AiGatewayDataCaptureOverride to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -85,7 +85,7 @@ export class AiGatewayDataCaptureOverride extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_data_capture_override datadog_ai_gateway_data_capture_override} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -96,7 +96,7 @@ export class AiGatewayDataCaptureOverride extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_ai_gateway_data_capture_override',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

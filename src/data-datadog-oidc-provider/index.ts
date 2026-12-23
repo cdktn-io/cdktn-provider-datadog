@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataDatadogOidcProviderConfig extends cdktn.TerraformMetaArgume
   /**
   * The ID of this oidc_provider data source.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider#id DataDatadogOidcProvider#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider#id DataDatadogOidcProvider#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -109,7 +109,7 @@ export class DataDatadogOidcProviderRequiredClaimsList extends cdktn.ComplexList
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider datadog_oidc_provider}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider datadog_oidc_provider}
 */
 export class DataDatadogOidcProvider extends cdktn.TerraformDataSource {
 
@@ -125,7 +125,7 @@ export class DataDatadogOidcProvider extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogOidcProvider resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogOidcProvider to import
-  * @param importFromId The id of the existing DataDatadogOidcProvider that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogOidcProvider that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogOidcProvider to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -137,7 +137,7 @@ export class DataDatadogOidcProvider extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_provider datadog_oidc_provider} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_provider datadog_oidc_provider} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -148,7 +148,7 @@ export class DataDatadogOidcProvider extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_oidc_provider',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -169,6 +169,16 @@ export class DataDatadogOidcProvider extends cdktn.TerraformDataSource {
   // audiences - computed: true, optional: false, required: false
   public get audiences() {
     return this.getListAttribute('audiences');
+  }
+
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
   }
 
   // discovery_type - computed: true, optional: false, required: false
@@ -223,6 +233,16 @@ export class DataDatadogOidcProvider extends cdktn.TerraformDataSource {
   private _requiredClaims = new DataDatadogOidcProviderRequiredClaimsList(this, "required_claims", false);
   public get requiredClaims() {
     return this._requiredClaims;
+  }
+
+  // updated_at - computed: true, optional: false, required: false
+  public get updatedAt() {
+    return this.getStringAttribute('updated_at');
+  }
+
+  // updated_by - computed: true, optional: false, required: false
+  public get updatedBy() {
+    return this.getStringAttribute('updated_by');
   }
 
   // =========

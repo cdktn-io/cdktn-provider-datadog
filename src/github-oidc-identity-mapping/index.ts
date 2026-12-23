@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,13 +15,13 @@ export interface GithubOidcIdentityMappingConfig extends cdktn.TerraformMetaArgu
   /**
   * The email or handle of the Datadog user or service account that the GitHub workload authenticates as. For a Terraform-managed service account, prefer the stable UUID exported by `datadog_service_account.id`; Datadog accepts it as the service account identifier. Datadog normalizes an email to the account's handle, so the handle form is the only value that survives `terraform import` unchanged — importing a mapping configured by email produces a diff on this attribute, which forces replacement. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#account_identifier GithubOidcIdentityMapping#account_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#account_identifier GithubOidcIdentityMapping#account_identifier}
   */
   readonly accountIdentifier: string;
   /**
   * claim_matchers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#claim_matchers GithubOidcIdentityMapping#claim_matchers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#claim_matchers GithubOidcIdentityMapping#claim_matchers}
   */
   readonly claimMatchers?: GithubOidcIdentityMappingClaimMatchers;
 }
@@ -29,109 +29,109 @@ export interface GithubOidcIdentityMappingClaimMatchers {
   /**
   * Regular expression matched against the `actor` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#actor GithubOidcIdentityMapping#actor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#actor GithubOidcIdentityMapping#actor}
   */
   readonly actor?: string;
   /**
   * Regular expression matched against the `actor_id` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#actor_id GithubOidcIdentityMapping#actor_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#actor_id GithubOidcIdentityMapping#actor_id}
   */
   readonly actorId?: string;
   /**
   * Regular expression matched against the `enterprise` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#enterprise GithubOidcIdentityMapping#enterprise}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#enterprise GithubOidcIdentityMapping#enterprise}
   */
   readonly enterprise?: string;
   /**
   * Regular expression matched against the `enterprise_id` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#enterprise_id GithubOidcIdentityMapping#enterprise_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#enterprise_id GithubOidcIdentityMapping#enterprise_id}
   */
   readonly enterpriseId?: string;
   /**
   * Regular expression matched against the `environment` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#environment GithubOidcIdentityMapping#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#environment GithubOidcIdentityMapping#environment}
   */
   readonly environment?: string;
   /**
   * Regular expression matched against the `event_name` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#event_name GithubOidcIdentityMapping#event_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#event_name GithubOidcIdentityMapping#event_name}
   */
   readonly eventName?: string;
   /**
   * Regular expression matched against the `job_workflow_ref` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#job_workflow_ref GithubOidcIdentityMapping#job_workflow_ref}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#job_workflow_ref GithubOidcIdentityMapping#job_workflow_ref}
   */
   readonly jobWorkflowRef?: string;
   /**
   * Regular expression matched against the `ref` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#ref GithubOidcIdentityMapping#ref}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#ref GithubOidcIdentityMapping#ref}
   */
   readonly ref?: string;
   /**
   * Regular expression matched against the `ref_type` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#ref_type GithubOidcIdentityMapping#ref_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#ref_type GithubOidcIdentityMapping#ref_type}
   */
   readonly refType?: string;
   /**
   * Regular expression matched against the `repository` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#repository GithubOidcIdentityMapping#repository}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#repository GithubOidcIdentityMapping#repository}
   */
   readonly repository?: string;
   /**
   * Regular expression matched against the `repository_id` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#repository_id GithubOidcIdentityMapping#repository_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#repository_id GithubOidcIdentityMapping#repository_id}
   */
   readonly repositoryId?: string;
   /**
   * Regular expression matched against the `repository_owner` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#repository_owner GithubOidcIdentityMapping#repository_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#repository_owner GithubOidcIdentityMapping#repository_owner}
   */
   readonly repositoryOwner?: string;
   /**
   * Regular expression matched against the `repository_owner_id` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#repository_owner_id GithubOidcIdentityMapping#repository_owner_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#repository_owner_id GithubOidcIdentityMapping#repository_owner_id}
   */
   readonly repositoryOwnerId?: string;
   /**
   * Regular expression matched against the `repository_visibility` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#repository_visibility GithubOidcIdentityMapping#repository_visibility}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#repository_visibility GithubOidcIdentityMapping#repository_visibility}
   */
   readonly repositoryVisibility?: string;
   /**
   * Regular expression matched against the `runner_environment` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#runner_environment GithubOidcIdentityMapping#runner_environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#runner_environment GithubOidcIdentityMapping#runner_environment}
   */
   readonly runnerEnvironment?: string;
   /**
   * Regular expression matched against the required `sub` claim of the GitHub Actions OIDC token. It must start with the literal `repo:<OWNER>/` prefix; the owner cannot be a regex. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#sub GithubOidcIdentityMapping#sub}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#sub GithubOidcIdentityMapping#sub}
   */
   readonly sub: string;
   /**
   * Regular expression matched against the `workflow` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#workflow GithubOidcIdentityMapping#workflow}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#workflow GithubOidcIdentityMapping#workflow}
   */
   readonly workflow?: string;
   /**
   * Regular expression matched against the `workflow_ref` claim of the GitHub Actions OIDC token. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#workflow_ref GithubOidcIdentityMapping#workflow_ref}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#workflow_ref GithubOidcIdentityMapping#workflow_ref}
   */
   readonly workflowRef?: string;
 }
@@ -715,7 +715,7 @@ export class GithubOidcIdentityMappingClaimMatchersOutputReference extends cdktn
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping}
 */
 export class GithubOidcIdentityMapping extends cdktn.TerraformResource {
 
@@ -731,7 +731,7 @@ export class GithubOidcIdentityMapping extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a GithubOidcIdentityMapping resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GithubOidcIdentityMapping to import
-  * @param importFromId The id of the existing GithubOidcIdentityMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GithubOidcIdentityMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GithubOidcIdentityMapping to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -743,7 +743,7 @@ export class GithubOidcIdentityMapping extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/github_oidc_identity_mapping datadog_github_oidc_identity_mapping} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -754,7 +754,7 @@ export class GithubOidcIdentityMapping extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_github_oidc_identity_mapping',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

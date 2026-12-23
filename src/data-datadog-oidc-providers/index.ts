@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -154,6 +154,16 @@ export class DataDatadogOidcProvidersOidcProvidersOutputReference extends cdktn.
     return this.getListAttribute('audiences');
   }
 
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
+  }
+
   // discovery_type - computed: true, optional: false, required: false
   public get discoveryType() {
     return this.getStringAttribute('discovery_type');
@@ -199,6 +209,16 @@ export class DataDatadogOidcProvidersOidcProvidersOutputReference extends cdktn.
   public get requiredClaims() {
     return this._requiredClaims;
   }
+
+  // updated_at - computed: true, optional: false, required: false
+  public get updatedAt() {
+    return this.getStringAttribute('updated_at');
+  }
+
+  // updated_by - computed: true, optional: false, required: false
+  public get updatedBy() {
+    return this.getStringAttribute('updated_by');
+  }
 }
 
 export class DataDatadogOidcProvidersOidcProvidersList extends cdktn.ComplexList {
@@ -221,7 +241,7 @@ export class DataDatadogOidcProvidersOidcProvidersList extends cdktn.ComplexList
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers datadog_oidc_providers}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers datadog_oidc_providers}
 */
 export class DataDatadogOidcProviders extends cdktn.TerraformDataSource {
 
@@ -237,7 +257,7 @@ export class DataDatadogOidcProviders extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogOidcProviders resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogOidcProviders to import
-  * @param importFromId The id of the existing DataDatadogOidcProviders that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogOidcProviders that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogOidcProviders to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -249,7 +269,7 @@ export class DataDatadogOidcProviders extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_providers datadog_oidc_providers} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_providers datadog_oidc_providers} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -260,7 +280,7 @@ export class DataDatadogOidcProviders extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_oidc_providers',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,43 +15,43 @@ export interface RumRetentionFilterConfig extends cdktn.TerraformMetaArguments {
   /**
   * RUM application ID.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#application_id RumRetentionFilter#application_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#application_id RumRetentionFilter#application_id}
   */
   readonly applicationId: string;
   /**
   * Cross-product sampling settings for the retention filter. Omitting the block, or leaving one of its fields unset, keeps the live value. A new retention filter starts with `trace_enabled = false` and `trace_sample_rate = 100`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#cross_product_sampling RumRetentionFilter#cross_product_sampling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#cross_product_sampling RumRetentionFilter#cross_product_sampling}
   */
   readonly crossProductSampling?: RumRetentionFilterCrossProductSampling;
   /**
   * Whether the retention filter is to be enabled. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#enabled RumRetentionFilter#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#enabled RumRetentionFilter#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The type of RUM events to filter on.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#event_type RumRetentionFilter#event_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#event_type RumRetentionFilter#event_type}
   */
   readonly eventType: string;
   /**
   * The name of a RUM retention filter.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#name RumRetentionFilter#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#name RumRetentionFilter#name}
   */
   readonly name: string;
   /**
   * The Query string for a RUM retention filter. Defaults to `""`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#query RumRetentionFilter#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#query RumRetentionFilter#query}
   */
   readonly query?: string;
   /**
   * The sample rate for a RUM retention filter, between 0.1 and 100. Supports one decimal place (for example, 50.5).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#sample_rate RumRetentionFilter#sample_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#sample_rate RumRetentionFilter#sample_rate}
   */
   readonly sampleRate: number;
 }
@@ -59,13 +59,13 @@ export interface RumRetentionFilterCrossProductSampling {
   /**
   * Whether the cross-product retention filter for APM traces is enabled.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#trace_enabled RumRetentionFilter#trace_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#trace_enabled RumRetentionFilter#trace_enabled}
   */
   readonly traceEnabled?: boolean | cdktn.IResolvable;
   /**
   * The percentage of retained sessions with ingested traces whose traces are indexed. Supports up to two decimal places. Value must be between 0.000000 and 100.000000.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#trace_sample_rate RumRetentionFilter#trace_sample_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#trace_sample_rate RumRetentionFilter#trace_sample_rate}
   */
   readonly traceSampleRate?: number;
 }
@@ -198,7 +198,7 @@ export class RumRetentionFilterCrossProductSamplingOutputReference extends cdktn
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter datadog_rum_retention_filter}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter datadog_rum_retention_filter}
 */
 export class RumRetentionFilter extends cdktn.TerraformResource {
 
@@ -214,7 +214,7 @@ export class RumRetentionFilter extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a RumRetentionFilter resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the RumRetentionFilter to import
-  * @param importFromId The id of the existing RumRetentionFilter that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing RumRetentionFilter that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the RumRetentionFilter to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -226,7 +226,7 @@ export class RumRetentionFilter extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/rum_retention_filter datadog_rum_retention_filter} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_retention_filter datadog_rum_retention_filter} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -237,7 +237,7 @@ export class RumRetentionFilter extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_rum_retention_filter',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

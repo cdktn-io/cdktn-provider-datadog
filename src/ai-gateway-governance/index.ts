@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,25 +15,25 @@ export interface AiGatewayGovernanceConfig extends cdktn.TerraformMetaArguments 
   /**
   * Default data capture mode, used for requests that don't match a data capture override. `metadata_only` records request metadata without prompt or completion content. `full_capture` also records prompt and completion content. Valid values are `metadata_only`, `full_capture`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#data_capture_mode AiGatewayGovernance#data_capture_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#data_capture_mode AiGatewayGovernance#data_capture_mode}
   */
   readonly dataCaptureMode: string;
   /**
   * Items that Metadata-only capture adds to spans. Some items require others: `tool_output_size`, `tool_names`, and `conversation_shape` require `tool_usage`, and `input_size_by_role` requires `tool_output_size`. When unset, Terraform leaves the current items unchanged. To record no items, set this attribute to an empty set (`[]`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#metadata_capture AiGatewayGovernance#metadata_capture}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#metadata_capture AiGatewayGovernance#metadata_capture}
   */
   readonly metadataCapture?: string[];
   /**
   * Whether every request must reach a provider covered by a zero data retention agreement (`required`) or not (`off`). When unset, Terraform leaves the current requirement unchanged. Valid values are `off`, `required`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#zdr_mode AiGatewayGovernance#zdr_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#zdr_mode AiGatewayGovernance#zdr_mode}
   */
   readonly zdrMode?: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance}
 */
 export class AiGatewayGovernance extends cdktn.TerraformResource {
 
@@ -49,7 +49,7 @@ export class AiGatewayGovernance extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AiGatewayGovernance resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AiGatewayGovernance to import
-  * @param importFromId The id of the existing AiGatewayGovernance that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AiGatewayGovernance that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AiGatewayGovernance to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -61,7 +61,7 @@ export class AiGatewayGovernance extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -72,7 +72,7 @@ export class AiGatewayGovernance extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_ai_gateway_governance',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

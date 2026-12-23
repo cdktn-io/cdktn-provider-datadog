@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,49 +15,49 @@ export interface AiGatewayModelGroupConfig extends cdktn.TerraformMetaArguments 
   /**
   * Whether fast mode is allowed for the models and routing rules in the group. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#allow_fast_mode AiGatewayModelGroup#allow_fast_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#allow_fast_mode AiGatewayModelGroup#allow_fast_mode}
   */
   readonly allowFastMode?: boolean | cdktn.IResolvable;
   /**
   * RFC 3339 time when the model group stops granting access, such as `2027-01-31T17:00:00Z`, for a time-limited trial. The API stores it in UTC at whole-second precision. It must be in the future when the model group is created; setting a past time on an existing model group expires it immediately. Remove the attribute to make the model group permanent again. Not supported on the default model group.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#expires_at AiGatewayModelGroup#expires_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#expires_at AiGatewayModelGroup#expires_at}
   */
   readonly expiresAt?: string;
   /**
   * Maximum reasoning level permitted for requests that use the group. No group-specific limit applies when unset. Valid values are `none`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#max_reasoning_level AiGatewayModelGroup#max_reasoning_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#max_reasoning_level AiGatewayModelGroup#max_reasoning_level}
   */
   readonly maxReasoningLevel?: string;
   /**
   * IDs of individually selected model catalog entries. Individual selections do not include models added to a provider later.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#model_ids AiGatewayModelGroup#model_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#model_ids AiGatewayModelGroup#model_ids}
   */
   readonly modelIds?: number[];
   /**
   * Name of the model group.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#name AiGatewayModelGroup#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#name AiGatewayModelGroup#name}
   */
   readonly name: string;
   /**
   * IDs of selected providers. A provider selection covers the provider's current and future models.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#provider_ids AiGatewayModelGroup#provider_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#provider_ids AiGatewayModelGroup#provider_ids}
   */
   readonly providerIds?: number[];
   /**
   * Slugs of selected routing rules, such as `coding-route`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#routing_rule_slugs AiGatewayModelGroup#routing_rule_slugs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#routing_rule_slugs AiGatewayModelGroup#routing_rule_slugs}
   */
   readonly routingRuleSlugs?: string[];
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group}
 */
 export class AiGatewayModelGroup extends cdktn.TerraformResource {
 
@@ -73,7 +73,7 @@ export class AiGatewayModelGroup extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AiGatewayModelGroup resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AiGatewayModelGroup to import
-  * @param importFromId The id of the existing AiGatewayModelGroup that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AiGatewayModelGroup that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AiGatewayModelGroup to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -85,7 +85,7 @@ export class AiGatewayModelGroup extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_model_group datadog_ai_gateway_model_group} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -96,7 +96,7 @@ export class AiGatewayModelGroup extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_ai_gateway_model_group',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
