@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,55 +15,55 @@ export interface OidcProviderConfig extends cdktn.TerraformMetaArguments {
   /**
   * Expected token audiences. At least one audience is required. When `org_uuid_source` is `aud`, include datadog/{org_uuid} for the organization creating the provider.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#audiences OidcProvider#audiences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#audiences OidcProvider#audiences}
   */
   readonly audiences: string[];
   /**
   * How the signing keys are discovered. Valid values are `direct_jwks`, `oidc_discovery`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#discovery_type OidcProvider#discovery_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#discovery_type OidcProvider#discovery_type}
   */
   readonly discoveryType: string;
   /**
   * Claim used by legacy identity_pattern mappings and in identity logs. Defaults to `"sub"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#identity_claim_name OidcProvider#identity_claim_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#identity_claim_name OidcProvider#identity_claim_name}
   */
   readonly identityClaimName?: string;
   /**
   * HTTPS issuer URL that must match the token issuer. For oidc_discovery, signing keys are located through the issuer discovery document.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#issuer_url OidcProvider#issuer_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#issuer_url OidcProvider#issuer_url}
   */
   readonly issuerUrl: string;
   /**
   * HTTPS JSON Web Key Set URL. Required when `discovery_type` is `direct_jwks`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#jwks_url OidcProvider#jwks_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#jwks_url OidcProvider#jwks_url}
   */
   readonly jwksUrl?: string;
   /**
   * Optional name of the token claim containing the Datadog organization UUID.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#org_uuid_claim_name OidcProvider#org_uuid_claim_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#org_uuid_claim_name OidcProvider#org_uuid_claim_name}
   */
   readonly orgUuidClaimName?: string;
   /**
   * Source of the organization UUID in the signed token. The `aud` source accepts a datadog/{org_uuid} audience. Valid values are `aud`, `dd_org_uuid`. Defaults to `"dd_org_uuid"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#org_uuid_source OidcProvider#org_uuid_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#org_uuid_source OidcProvider#org_uuid_source}
   */
   readonly orgUuidSource?: string;
   /**
   * Name identifying the provider within the organization.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#provider_name OidcProvider#provider_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#provider_name OidcProvider#provider_name}
   */
   readonly providerName: string;
   /**
   * Claim matchers required for every token from this provider, in addition to the persona mapping matchers. Shared issuers can require an exact tenant claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#required_claims OidcProvider#required_claims}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#required_claims OidcProvider#required_claims}
   */
   readonly requiredClaims?: OidcProviderRequiredClaims[] | cdktn.IResolvable;
 }
@@ -71,19 +71,19 @@ export interface OidcProviderRequiredClaims {
   /**
   * Name of the token claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#claim OidcProvider#claim}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#claim OidcProvider#claim}
   */
   readonly claim: string;
   /**
   * Case-sensitive matching mode. Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#mode OidcProvider#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#mode OidcProvider#mode}
   */
   readonly mode?: string;
   /**
   * Accepted values for this claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#values OidcProvider#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#values OidcProvider#values}
   */
   readonly values: string[];
 }
@@ -251,7 +251,7 @@ export class OidcProviderRequiredClaimsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider datadog_oidc_provider}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider datadog_oidc_provider}
 */
 export class OidcProvider extends cdktn.TerraformResource {
 
@@ -267,7 +267,7 @@ export class OidcProvider extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OidcProvider resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OidcProvider to import
-  * @param importFromId The id of the existing OidcProvider that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OidcProvider that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OidcProvider to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -279,7 +279,7 @@ export class OidcProvider extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_provider datadog_oidc_provider} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_provider datadog_oidc_provider} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -290,7 +290,7 @@ export class OidcProvider extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_oidc_provider',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -327,6 +327,16 @@ export class OidcProvider extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get audiencesInput() {
     return this._audiences;
+  }
+
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
   }
 
   // discovery_type - computed: false, optional: false, required: true
@@ -451,6 +461,16 @@ export class OidcProvider extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get requiredClaimsInput() {
     return this._requiredClaims.internalValue;
+  }
+
+  // updated_at - computed: true, optional: false, required: false
+  public get updatedAt() {
+    return this.getStringAttribute('updated_at');
+  }
+
+  // updated_by - computed: true, optional: false, required: false
+  public get updatedBy() {
+    return this.getStringAttribute('updated_by');
   }
 
   // =========

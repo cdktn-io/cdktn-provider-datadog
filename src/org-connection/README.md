@@ -1,3 +1,3 @@
 # `datadog_org_connection`
 
-Refer to the Terraform Registry for docs: [`datadog_org_connection`](https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/org_connection).
+Refer to the Terraform Registry for docs: [`datadog_org_connection`](https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_connection).

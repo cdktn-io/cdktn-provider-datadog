@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface IntegrationGithubCostsAccountConfig extends cdktn.TerraformMeta
   /**
   * Authentication configured on the GitHub Costs integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#authentication IntegrationGithubCostsAccount#authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#authentication IntegrationGithubCostsAccount#authentication}
   */
   readonly authentication: IntegrationGithubCostsAccountAuthentication;
   /**
   * Human-readable name of the GitHub Costs integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#name IntegrationGithubCostsAccount#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#name IntegrationGithubCostsAccount#name}
   */
   readonly name: string;
   /**
   * Settings configured on the GitHub Costs integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#settings IntegrationGithubCostsAccount#settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#settings IntegrationGithubCostsAccount#settings}
   */
   readonly settings: IntegrationGithubCostsAccountSettings;
 }
@@ -35,25 +35,25 @@ export interface IntegrationGithubCostsAccountAuthenticationGitHubCostsIntegrati
   /**
   * The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#auth_type IntegrationGithubCostsAccount#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#auth_type IntegrationGithubCostsAccount#auth_type}
   */
   readonly authType?: string;
   /**
   * For an enterprise, a personal access token (classic) from an Enterprise Admin user with the `manage_billing:enterprise` and `read:org` scopes. For an organization, a fine-grained personal access token owned by that organization and created by an organization owner, with the `Administration` organization permission set to read-only. Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#token IntegrationGithubCostsAccount#token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#token IntegrationGithubCostsAccount#token}
   */
   readonly token?: string;
   /**
   * For an enterprise, a personal access token (classic) from an Enterprise Admin user with the `manage_billing:enterprise` and `read:org` scopes. For an organization, a fine-grained personal access token owned by that organization and created by an organization owner, with the `Administration` organization permission set to read-only. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#token_wo IntegrationGithubCostsAccount#token_wo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#token_wo IntegrationGithubCostsAccount#token_wo}
   */
   readonly tokenWo?: string;
   /**
   * Version trigger for token_wo rotation. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#token_wo_version IntegrationGithubCostsAccount#token_wo_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#token_wo_version IntegrationGithubCostsAccount#token_wo_version}
   */
   readonly tokenWoVersion?: string;
 }
@@ -239,7 +239,7 @@ export interface IntegrationGithubCostsAccountAuthentication {
   /**
   * The bearer token authentication method configured on the account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#git_hub_costs_integration_account_bearer_token_auth IntegrationGithubCostsAccount#git_hub_costs_integration_account_bearer_token_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#git_hub_costs_integration_account_bearer_token_auth IntegrationGithubCostsAccount#git_hub_costs_integration_account_bearer_token_auth}
   */
   readonly gitHubCostsIntegrationAccountBearerTokenAuth?: IntegrationGithubCostsAccountAuthenticationGitHubCostsIntegrationAccountBearerTokenAuth;
 }
@@ -514,13 +514,13 @@ export interface IntegrationGithubCostsAccountSettings {
   /**
   * Slug of the GitHub enterprise, as in `https://github.com/enterprises/<enterprise-name>`, or login of a GitHub organization, as in `https://github.com/<organization-name>`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#enterprise_name IntegrationGithubCostsAccount#enterprise_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#enterprise_name IntegrationGithubCostsAccount#enterprise_name}
   */
   readonly enterpriseName: string;
   /**
   * Comma-separated list of custom tags for this GitHub Costs account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#tags IntegrationGithubCostsAccount#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#tags IntegrationGithubCostsAccount#tags}
   */
   readonly tags?: string;
 }
@@ -640,7 +640,7 @@ export class IntegrationGithubCostsAccountSettingsOutputReference extends cdktn.
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account}
 */
 export class IntegrationGithubCostsAccount extends cdktn.TerraformResource {
 
@@ -656,7 +656,7 @@ export class IntegrationGithubCostsAccount extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a IntegrationGithubCostsAccount resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the IntegrationGithubCostsAccount to import
-  * @param importFromId The id of the existing IntegrationGithubCostsAccount that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing IntegrationGithubCostsAccount that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the IntegrationGithubCostsAccount to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -668,7 +668,7 @@ export class IntegrationGithubCostsAccount extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_github_costs_account datadog_integration_github_costs_account} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -679,7 +679,7 @@ export class IntegrationGithubCostsAccount extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_integration_github_costs_account',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

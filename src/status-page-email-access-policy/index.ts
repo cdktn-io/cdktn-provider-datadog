@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,25 +15,25 @@ export interface StatusPageEmailAccessPolicyConfig extends cdktn.TerraformMetaAr
   /**
   * The effect applied when an email address matches the policy. Deny policies take precedence over allow policies. Valid values are `allow`, `deny`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
   */
   readonly effect: string;
   /**
   * The ID of the private status page this email access policy belongs to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
   */
   readonly pageId: string;
   /**
   * The email address pattern matched by the policy. Supports an exact address (`user@example.com`), all addresses in a domain (`@example.com`), or all addresses in subdomains (`@*.example.com`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
   */
   readonly pattern: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy}
 */
 export class StatusPageEmailAccessPolicy extends cdktn.TerraformResource {
 
@@ -49,7 +49,7 @@ export class StatusPageEmailAccessPolicy extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a StatusPageEmailAccessPolicy resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the StatusPageEmailAccessPolicy to import
-  * @param importFromId The id of the existing StatusPageEmailAccessPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing StatusPageEmailAccessPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the StatusPageEmailAccessPolicy to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -61,7 +61,7 @@ export class StatusPageEmailAccessPolicy extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -72,7 +72,7 @@ export class StatusPageEmailAccessPolicy extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_status_page_email_access_policy',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

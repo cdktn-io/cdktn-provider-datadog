@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -160,6 +160,16 @@ export class DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference exte
     return this._claimMatchers;
   }
 
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
+  }
+
   // id - computed: true, optional: false, required: false
   public get id() {
     return this.getStringAttribute('id');
@@ -173,6 +183,16 @@ export class DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference exte
   // provider_id - computed: true, optional: false, required: false
   public get providerId() {
     return this.getStringAttribute('provider_id');
+  }
+
+  // updated_at - computed: true, optional: false, required: false
+  public get updatedAt() {
+    return this.getStringAttribute('updated_at');
+  }
+
+  // updated_by - computed: true, optional: false, required: false
+  public get updatedBy() {
+    return this.getStringAttribute('updated_by');
   }
 }
 
@@ -196,7 +216,7 @@ export class DataDatadogOidcIntakeMappingsOidcIntakeMappingsList extends cdktn.C
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}
 */
 export class DataDatadogOidcIntakeMappings extends cdktn.TerraformDataSource {
 
@@ -212,7 +232,7 @@ export class DataDatadogOidcIntakeMappings extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataDatadogOidcIntakeMappings resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataDatadogOidcIntakeMappings to import
-  * @param importFromId The id of the existing DataDatadogOidcIntakeMappings that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataDatadogOidcIntakeMappings that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataDatadogOidcIntakeMappings to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -224,7 +244,7 @@ export class DataDatadogOidcIntakeMappings extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -235,7 +255,7 @@ export class DataDatadogOidcIntakeMappings extends cdktn.TerraformDataSource {
       terraformResourceType: 'datadog_oidc_intake_mappings',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

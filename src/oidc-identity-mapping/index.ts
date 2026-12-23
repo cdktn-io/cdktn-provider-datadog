@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,25 +15,25 @@ export interface OidcIdentityMappingConfig extends cdktn.TerraformMetaArguments 
   /**
   * UUID of the Datadog user or service account to authenticate as.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#account_uuid OidcIdentityMapping#account_uuid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#account_uuid OidcIdentityMapping#account_uuid}
   */
   readonly accountUuid: string;
   /**
   * Every claim condition must match. Supply claim_matchers or identity_pattern, but not both.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#claim_matchers OidcIdentityMapping#claim_matchers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#claim_matchers OidcIdentityMapping#claim_matchers}
   */
   readonly claimMatchers?: OidcIdentityMappingClaimMatchers[] | cdktn.IResolvable;
   /**
   * Legacy glob pattern matched against the provider identity claim. Supply this or claim_matchers, but not both. Prefer claim_matchers with exact mode for a single Kubernetes service account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#identity_pattern OidcIdentityMapping#identity_pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#identity_pattern OidcIdentityMapping#identity_pattern}
   */
   readonly identityPattern?: string;
   /**
   * UUID of the registered Custom OIDC provider.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#provider_id OidcIdentityMapping#provider_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#provider_id OidcIdentityMapping#provider_id}
   */
   readonly providerId: string;
 }
@@ -41,19 +41,19 @@ export interface OidcIdentityMappingClaimMatchers {
   /**
   * Name of the token claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#claim OidcIdentityMapping#claim}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#claim OidcIdentityMapping#claim}
   */
   readonly claim: string;
   /**
   * Case-sensitive matching mode. Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#mode OidcIdentityMapping#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#mode OidcIdentityMapping#mode}
   */
   readonly mode?: string;
   /**
   * Accepted values for this claim.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#values OidcIdentityMapping#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#values OidcIdentityMapping#values}
   */
   readonly values: string[];
 }
@@ -221,7 +221,7 @@ export class OidcIdentityMappingClaimMatchersList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping}
 */
 export class OidcIdentityMapping extends cdktn.TerraformResource {
 
@@ -237,7 +237,7 @@ export class OidcIdentityMapping extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OidcIdentityMapping resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OidcIdentityMapping to import
-  * @param importFromId The id of the existing OidcIdentityMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OidcIdentityMapping that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OidcIdentityMapping to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -249,7 +249,7 @@ export class OidcIdentityMapping extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_identity_mapping datadog_oidc_identity_mapping} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -260,7 +260,7 @@ export class OidcIdentityMapping extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_oidc_identity_mapping',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -313,6 +313,16 @@ export class OidcIdentityMapping extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get claimMatchersInput() {
     return this._claimMatchers.internalValue;
+  }
+
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // created_by - computed: true, optional: false, required: false
+  public get createdBy() {
+    return this.getStringAttribute('created_by');
   }
 
   // id - computed: true, optional: false, required: false

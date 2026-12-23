@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,47 +13,213 @@ import * as cdktn from 'cdktn';
 
 export interface MonitorNotificationRuleConfig extends cdktn.TerraformMetaArguments {
   /**
+  * Use dynamic recipients to route notifications to the owners of the team or service tagged on the monitor alert, instead of a fixed list of recipients. Cannot be used with `recipients` or `conditional_recipients`, or with an enabled `bundle_config`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#dynamic_recipients MonitorNotificationRule#dynamic_recipients}
+  */
+  readonly dynamicRecipients?: MonitorNotificationRuleDynamicRecipients;
+  /**
   * The name of the monitor notification rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#name MonitorNotificationRule#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#name MonitorNotificationRule#name}
   */
   readonly name: string;
   /**
-  * List of recipients to notify. Cannot be used with `conditional_recipients`.
+  * List of recipients to notify. Cannot be used with `conditional_recipients` or `dynamic_recipients`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
   */
   readonly recipients?: string[];
   /**
   * Additional options for the monitor notification rule. If omitted, the value stored in Datadog is kept.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#rule_options MonitorNotificationRule#rule_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#rule_options MonitorNotificationRule#rule_options}
   */
   readonly ruleOptions?: MonitorNotificationRuleRuleOptions;
   /**
   * bundle_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#bundle_config MonitorNotificationRule#bundle_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#bundle_config MonitorNotificationRule#bundle_config}
   */
   readonly bundleConfig?: MonitorNotificationRuleBundleConfig;
   /**
   * conditional_recipients block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#conditional_recipients MonitorNotificationRule#conditional_recipients}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#conditional_recipients MonitorNotificationRule#conditional_recipients}
   */
   readonly conditionalRecipients?: MonitorNotificationRuleConditionalRecipients;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#filter MonitorNotificationRule#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#filter MonitorNotificationRule#filter}
   */
   readonly filter?: MonitorNotificationRuleFilter;
+}
+export interface MonitorNotificationRuleDynamicRecipients {
+  /**
+  * The notification channel types to route to. Each channel type must already be set up for the organization. When omitted, notifications are routed to all channel types, including channel types set up later.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#channel_types MonitorNotificationRule#channel_types}
+  */
+  readonly channelTypes?: string[];
+  /**
+  * Recipients to notify when no owner can be resolved from the alert. Uses the same format as the monitor `message` field. Must not start with an '@'.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#fallback_recipients MonitorNotificationRule#fallback_recipients}
+  */
+  readonly fallbackRecipients: string[];
+  /**
+  * How owners are resolved: `team` routes to the teams in the alert's `team` tag, and `service` routes to the owners of the service in the alert's `service` tag. Valid values are `team`, `service`.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#type MonitorNotificationRule#type}
+  */
+  readonly type: string;
+}
+
+export function monitorNotificationRuleDynamicRecipientsToTerraform(struct?: MonitorNotificationRuleDynamicRecipients | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    channel_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.channelTypes),
+    fallback_recipients: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fallbackRecipients),
+    type: cdktn.stringToTerraform(struct!.type),
+  }
+}
+
+
+export function monitorNotificationRuleDynamicRecipientsToHclTerraform(struct?: MonitorNotificationRuleDynamicRecipients | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    channel_types: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.channelTypes),
+      isBlock: false,
+      type: "set",
+      storageClassType: "stringList",
+    },
+    fallback_recipients: {
+      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fallbackRecipients),
+      isBlock: false,
+      type: "set",
+      storageClassType: "stringList",
+    },
+    type: {
+      value: cdktn.stringToHclTerraform(struct!.type),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class MonitorNotificationRuleDynamicRecipientsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): MonitorNotificationRuleDynamicRecipients | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._channelTypes !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.channelTypes = this._channelTypes;
+    }
+    if (this._fallbackRecipients !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.fallbackRecipients = this._fallbackRecipients;
+    }
+    if (this._type !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.type = this._type;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: MonitorNotificationRuleDynamicRecipients | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._channelTypes = undefined;
+      this._fallbackRecipients = undefined;
+      this._type = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._channelTypes = value.channelTypes;
+      this._fallbackRecipients = value.fallbackRecipients;
+      this._type = value.type;
+    }
+  }
+
+  // channel_types - computed: false, optional: true, required: false
+  private _channelTypes?: string[]; 
+  public get channelTypes() {
+    return cdktn.Fn.tolist(this.getListAttribute('channel_types'));
+  }
+  public set channelTypes(value: string[]) {
+    this._channelTypes = value;
+  }
+  public resetChannelTypes() {
+    this._channelTypes = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get channelTypesInput() {
+    return this._channelTypes;
+  }
+
+  // fallback_recipients - computed: false, optional: false, required: true
+  private _fallbackRecipients?: string[]; 
+  public get fallbackRecipients() {
+    return cdktn.Fn.tolist(this.getListAttribute('fallback_recipients'));
+  }
+  public set fallbackRecipients(value: string[]) {
+    this._fallbackRecipients = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get fallbackRecipientsInput() {
+    return this._fallbackRecipients;
+  }
+
+  // type - computed: false, optional: false, required: true
+  private _type?: string; 
+  public get type() {
+    return this.getStringAttribute('type');
+  }
+  public set type(value: string) {
+    this._type = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get typeInput() {
+    return this._type;
+  }
 }
 export interface MonitorNotificationRuleRuleOptions {
   /**
   * Whether notifications from this rule are threaded. When `true`, follow-up notifications for the same monitor alert are posted in Slack as replies to the first notification. Cannot be `true` when `bundle_config` is set.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#is_threaded MonitorNotificationRule#is_threaded}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#is_threaded MonitorNotificationRule#is_threaded}
   */
   readonly isThreaded: boolean | cdktn.IResolvable;
 }
@@ -146,13 +312,13 @@ export interface MonitorNotificationRuleBundleConfig {
   /**
   * Duration of the bundling period
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#duration MonitorNotificationRule#duration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#duration MonitorNotificationRule#duration}
   */
   readonly duration?: number;
   /**
   * Whether alert bundling is enabled for this rule. **Note**: This field is in preview and is subject to change. If you have any feedback, contact [Datadog support](https://docs.datadoghq.com/help/).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#enabled MonitorNotificationRule#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#enabled MonitorNotificationRule#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
@@ -277,13 +443,13 @@ export interface MonitorNotificationRuleConditionalRecipientsConditions {
   /**
   * A list of recipients to notify. Uses the same format as the monitor message field. Must not start with an '@'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
   */
   readonly recipients: string[];
   /**
   * Defines the condition under which the recipients are notified. Supported formats: Monitor status condition using `transition_type:<status>` (for example `transition_type:is_alert`) or a single tag `key:value pair` (for example `env:prod`).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#scope MonitorNotificationRule#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#scope MonitorNotificationRule#scope}
   */
   readonly scope: string;
 }
@@ -424,13 +590,13 @@ export interface MonitorNotificationRuleConditionalRecipients {
   /**
   * If none of the `conditions` applied, `fallback_recipients` will get notified.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#fallback_recipients MonitorNotificationRule#fallback_recipients}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#fallback_recipients MonitorNotificationRule#fallback_recipients}
   */
   readonly fallbackRecipients?: string[];
   /**
   * conditions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#conditions MonitorNotificationRule#conditions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#conditions MonitorNotificationRule#conditions}
   */
   readonly conditions?: MonitorNotificationRuleConditionalRecipientsConditions[] | cdktn.IResolvable;
 }
@@ -555,13 +721,13 @@ export interface MonitorNotificationRuleFilter {
   /**
   * A scope expression composed of `key:value` pairs (such as `env:prod`) with boolean operators (AND, OR, NOT) and parentheses for grouping.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#scope MonitorNotificationRule#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#scope MonitorNotificationRule#scope}
   */
   readonly scope?: string;
   /**
   * A list of tag key:value pairs (e.g. team:product). All tags must match (AND semantics).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#tags MonitorNotificationRule#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#tags MonitorNotificationRule#tags}
   */
   readonly tags?: string[];
 }
@@ -684,7 +850,7 @@ export class MonitorNotificationRuleFilterOutputReference extends cdktn.ComplexO
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}
 */
 export class MonitorNotificationRule extends cdktn.TerraformResource {
 
@@ -700,7 +866,7 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a MonitorNotificationRule resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the MonitorNotificationRule to import
-  * @param importFromId The id of the existing MonitorNotificationRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing MonitorNotificationRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the MonitorNotificationRule to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -712,7 +878,7 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -723,7 +889,7 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_monitor_notification_rule',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
@@ -734,6 +900,7 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
       connection: config.connection,
       forEach: config.forEach
     });
+    this._dynamicRecipients.internalValue = config.dynamicRecipients;
     this._name = config.name;
     this._recipients = config.recipients;
     this._ruleOptions.internalValue = config.ruleOptions;
@@ -745,6 +912,22 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
   // ==========
   // ATTRIBUTES
   // ==========
+
+  // dynamic_recipients - computed: false, optional: true, required: false
+  private _dynamicRecipients = new MonitorNotificationRuleDynamicRecipientsOutputReference(this, "dynamic_recipients");
+  public get dynamicRecipients() {
+    return this._dynamicRecipients;
+  }
+  public putDynamicRecipients(value: MonitorNotificationRuleDynamicRecipients) {
+    this._dynamicRecipients.internalValue = value;
+  }
+  public resetDynamicRecipients() {
+    this._dynamicRecipients.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dynamicRecipientsInput() {
+    return this._dynamicRecipients.internalValue;
+  }
 
   // id - computed: true, optional: false, required: false
   public get id() {
@@ -850,6 +1033,7 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
+      dynamic_recipients: monitorNotificationRuleDynamicRecipientsToTerraform(this._dynamicRecipients.internalValue),
       name: cdktn.stringToTerraform(this._name),
       recipients: cdktn.listMapper(cdktn.stringToTerraform, false)(this._recipients),
       rule_options: monitorNotificationRuleRuleOptionsToTerraform(this._ruleOptions.internalValue),
@@ -861,6 +1045,12 @@ export class MonitorNotificationRule extends cdktn.TerraformResource {
 
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
+      dynamic_recipients: {
+        value: monitorNotificationRuleDynamicRecipientsToHclTerraform(this._dynamicRecipients.internalValue),
+        isBlock: true,
+        type: "struct",
+        storageClassType: "MonitorNotificationRuleDynamicRecipients",
+      },
       name: {
         value: cdktn.stringToHclTerraform(this._name),
         isBlock: false,

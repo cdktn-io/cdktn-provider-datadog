@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,67 +15,67 @@ export interface AiGatewayBudgetConfig extends cdktn.TerraformMetaArguments {
   /**
   * Whether a change to `capacity_microcents` also applies to the current period. When `false`, the current period keeps its capacity. Not supported for budgets with a `selector`. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#apply_to_current_period AiGatewayBudget#apply_to_current_period}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#apply_to_current_period AiGatewayBudget#apply_to_current_period}
   */
   readonly applyToCurrentPeriod?: boolean | cdktn.IResolvable;
   /**
   * Spend allowed per period, in microcents: one US dollar is 100,000,000 microcents. A change applies from the next period unless `apply_to_current_period` is `true`. Value must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#capacity_microcents AiGatewayBudget#capacity_microcents}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#capacity_microcents AiGatewayBudget#capacity_microcents}
   */
   readonly capacityMicrocents: number;
   /**
   * Whether the budget is active. Defaults to `true`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#enabled AiGatewayBudget#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#enabled AiGatewayBudget#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * Whether the budget rejects requests over its capacity (`BLOCK`) or only notifies (`NOTIFY`). Valid values are `BLOCK`, `NOTIFY`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#enforcement AiGatewayBudget#enforcement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#enforcement AiGatewayBudget#enforcement}
   */
   readonly enforcement: string;
   /**
   * Name of the budget. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#name AiGatewayBudget#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#name AiGatewayBudget#name}
   */
   readonly name: string;
   /**
   * Dimension rules that make this budget a template budget. Each combination of values for the dimensions with `per_value = true` gets its own budget instance, and each request counts toward the instance that matches its values. Changing it replaces the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#selector AiGatewayBudget#selector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#selector AiGatewayBudget#selector}
   */
   readonly selector?: AiGatewayBudgetSelector[] | cdktn.IResolvable;
   /**
   * Scope tags, such as `provider`, `model`, or `ml_app`. A request counts toward the budget when it has all of these tags. Keys must be lowercase. Changing them replaces the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#tags AiGatewayBudget#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#tags AiGatewayBudget#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * UUID of a Datadog Team. When set, only requests attributed to this team count toward the budget. Changing it replaces the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#team_id AiGatewayBudget#team_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#team_id AiGatewayBudget#team_id}
   */
   readonly teamId?: string;
   /**
   * UUID of a Datadog user. When set, only this user's requests count toward the budget. Changing it replaces the budget.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#user_id AiGatewayBudget#user_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#user_id AiGatewayBudget#user_id}
   */
   readonly userId?: string;
   /**
   * Fraction of capacity that triggers a warning from the budget's monitor. Must be greater than 0 and at most 1. Defaults to `0.9`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#warning_threshold AiGatewayBudget#warning_threshold}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#warning_threshold AiGatewayBudget#warning_threshold}
   */
   readonly warningThreshold?: number;
   /**
   * UTC accounting period of the budget. Changing it replaces the budget. Valid values are `DAILY`, `WEEKLY`, `MONTHLY`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#window_policy AiGatewayBudget#window_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#window_policy AiGatewayBudget#window_policy}
   */
   readonly windowPolicy: string;
 }
@@ -83,19 +83,19 @@ export interface AiGatewayBudgetSelector {
   /**
   * Dimension to match: `user_id`, `team_id`, `model`, `provider`, or `tag:<key>` with a lowercase key.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#dim AiGatewayBudget#dim}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#dim AiGatewayBudget#dim}
   */
   readonly dim: string;
   /**
   * Whether each matched value gets its own budget instance. When `false`, spend is pooled across all matched values. Defaults to `false`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#per_value AiGatewayBudget#per_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#per_value AiGatewayBudget#per_value}
   */
   readonly perValue?: boolean | cdktn.IResolvable;
   /**
   * Values the dimension must have. Omit to match any value, including requests that don't have the dimension.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#values AiGatewayBudget#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#values AiGatewayBudget#values}
   */
   readonly values?: string[];
 }
@@ -266,7 +266,7 @@ export class AiGatewayBudgetSelectorList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget}
 */
 export class AiGatewayBudget extends cdktn.TerraformResource {
 
@@ -282,7 +282,7 @@ export class AiGatewayBudget extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AiGatewayBudget resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AiGatewayBudget to import
-  * @param importFromId The id of the existing AiGatewayBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AiGatewayBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AiGatewayBudget to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -294,7 +294,7 @@ export class AiGatewayBudget extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_budget datadog_ai_gateway_budget} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -305,7 +305,7 @@ export class AiGatewayBudget extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_ai_gateway_budget',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account
+// https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface IntegrationAzureOpenaiAccountConfig extends cdktn.TerraformMeta
   /**
   * Authentication configured on the Azure OpenAI integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#authentication IntegrationAzureOpenaiAccount#authentication}
   */
   readonly authentication: IntegrationAzureOpenaiAccountAuthentication;
   /**
   * Human-readable name of the Azure OpenAI integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#name IntegrationAzureOpenaiAccount#name}
   */
   readonly name: string;
   /**
   * Settings configured on the Azure OpenAI integration account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#settings IntegrationAzureOpenaiAccount#settings}
   */
   readonly settings: IntegrationAzureOpenaiAccountSettings;
 }
@@ -35,25 +35,25 @@ export interface IntegrationAzureOpenaiAccountAuthenticationAzureOpenAiIntegrati
   /**
   * The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#auth_type IntegrationAzureOpenaiAccount#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#auth_type IntegrationAzureOpenaiAccount#auth_type}
   */
   readonly authType?: string;
   /**
   * Key 1 or Key 2 of the Azure OpenAI resource, found in the Azure portal under **Resource Management > Keys and Endpoint**. Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token IntegrationAzureOpenaiAccount#token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token IntegrationAzureOpenaiAccount#token}
   */
   readonly token?: string;
   /**
   * Key 1 or Key 2 of the Azure OpenAI resource, found in the Azure portal under **Resource Management > Keys and Endpoint**. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token_wo IntegrationAzureOpenaiAccount#token_wo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token_wo IntegrationAzureOpenaiAccount#token_wo}
   */
   readonly tokenWo?: string;
   /**
   * Version trigger for token_wo rotation. String length must be at least 1.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#token_wo_version IntegrationAzureOpenaiAccount#token_wo_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#token_wo_version IntegrationAzureOpenaiAccount#token_wo_version}
   */
   readonly tokenWoVersion?: string;
 }
@@ -239,7 +239,7 @@ export interface IntegrationAzureOpenaiAccountAuthentication {
   /**
   * The bearer token authentication method configured on the account.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#azure_open_ai_integration_account_bearer_token_auth IntegrationAzureOpenaiAccount#azure_open_ai_integration_account_bearer_token_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#azure_open_ai_integration_account_bearer_token_auth IntegrationAzureOpenaiAccount#azure_open_ai_integration_account_bearer_token_auth}
   */
   readonly azureOpenAiIntegrationAccountBearerTokenAuth?: IntegrationAzureOpenaiAccountAuthenticationAzureOpenAiIntegrationAccountBearerTokenAuth;
 }
@@ -335,19 +335,19 @@ export interface IntegrationAzureOpenaiAccountSettings {
   /**
   * Name of the Azure OpenAI model deployment that Datadog calls for evaluations. The deployed model must support structured output.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#deployment_id IntegrationAzureOpenaiAccount#deployment_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#deployment_id IntegrationAzureOpenaiAccount#deployment_id}
   */
   readonly deploymentId: string;
   /**
   * Azure OpenAI API version used, as in the `api-version` query parameter of the deployment's Target URI.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#model_version IntegrationAzureOpenaiAccount#model_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#model_version IntegrationAzureOpenaiAccount#model_version}
   */
   readonly modelVersion: string;
   /**
   * Name of the Azure OpenAI resource, as in `https://<resource-name>.openai.azure.com`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#resource_id IntegrationAzureOpenaiAccount#resource_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#resource_id IntegrationAzureOpenaiAccount#resource_id}
   */
   readonly resourceId: string;
 }
@@ -490,7 +490,7 @@ export class IntegrationAzureOpenaiAccountSettingsOutputReference extends cdktn.
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account}
+* Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account}
 */
 export class IntegrationAzureOpenaiAccount extends cdktn.TerraformResource {
 
@@ -506,7 +506,7 @@ export class IntegrationAzureOpenaiAccount extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a IntegrationAzureOpenaiAccount resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the IntegrationAzureOpenaiAccount to import
-  * @param importFromId The id of the existing IntegrationAzureOpenaiAccount that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing IntegrationAzureOpenaiAccount that should be imported. Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the IntegrationAzureOpenaiAccount to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -518,7 +518,7 @@ export class IntegrationAzureOpenaiAccount extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account} Resource
+  * Create a new {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_azure_openai_account datadog_integration_azure_openai_account} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -529,7 +529,7 @@ export class IntegrationAzureOpenaiAccount extends cdktn.TerraformResource {
       terraformResourceType: 'datadog_integration_azure_openai_account',
       terraformGeneratorMetadata: {
         providerName: 'datadog',
-        providerVersion: '4.34.0',
+        providerVersion: '4.35.0',
         providerVersionConstraint: '~> 4.0'
       },
       provider: config.provider,
