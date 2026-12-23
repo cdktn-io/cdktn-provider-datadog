@@ -4,7 +4,7 @@
 
 ### DataDatadogOidcIdentityMapping <a name="DataDatadogOidcIdentityMapping" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping datadog_oidc_identity_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping datadog_oidc_identity_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.Initializer"></a>
 
@@ -106,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of this oidc_identity_mapping data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping#id DataDatadogOidcIdentityMapping#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping#id DataDatadogOidcIdentityMapping#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -531,7 +531,7 @@ The construct id used in the generated config for the DataDatadogOidcIdentityMap
 
 The id of the existing DataDatadogOidcIdentityMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -562,6 +562,8 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.accountIdentifier">account_identifier</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.accountUuid">account_uuid</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.claimMatchers">claim_matchers</a></code> | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMappingClaimMatchersList">DataDatadogOidcIdentityMappingClaimMatchersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.createdAt">created_at</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.createdBy">created_by</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.identityPattern">identity_pattern</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.providerId">provider_id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.idInput">id_input</a></code> | <code>str</code> | *No description.* |
@@ -718,6 +720,26 @@ claim_matchers: DataDatadogOidcIdentityMappingClaimMatchersList
 ```
 
 - *Type:* <a href="#@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMappingClaimMatchersList">DataDatadogOidcIdentityMappingClaimMatchersList</a>
+
+---
+
+##### `created_at`<sup>Required</sup> <a name="created_at" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.createdAt"></a>
+
+```python
+created_at: str
+```
+
+- *Type:* str
+
+---
+
+##### `created_by`<sup>Required</sup> <a name="created_by" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMapping.DataDatadogOidcIdentityMapping.property.createdBy"></a>
+
+```python
+created_by: str
+```
+
+- *Type:* str
 
 ---
 
@@ -906,7 +928,7 @@ id: str
 
 The ID of this oidc_identity_mapping data source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_identity_mapping#id DataDatadogOidcIdentityMapping#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mapping#id DataDatadogOidcIdentityMapping#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

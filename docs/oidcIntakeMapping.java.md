@@ -4,7 +4,7 @@
 
 ### OidcIntakeMapping <a name="OidcIntakeMapping" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.Initializer"></a>
 
@@ -110,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 UUID of the registered Custom OIDC provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
 
 ---
 
@@ -122,7 +122,7 @@ Workload capabilities enabled on the intake mapping.
 
 Supported values are `par_enrollment` (Private Action Runner enrollment; adding or removing it requires the `on_prem_runner_write` permission in addition to the permission to edit the mapping) and `remote_config` (ordinary Agent Remote Configuration, distinct from Remote Configuration Secrets; adding or removing it requires the permission to edit the mapping only). Private Action Runner requires Remote Configuration, so include `remote_config` when enabling `par_enrollment`. Removing a capability stops new workload token issuance for that capability once observed, while already-issued workload tokens for that capability remain valid until expiry (up to 5 minutes). If you omit this field when you create a mapping, no capabilities are enabled. The API rejects unknown and duplicate values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
 
 ---
 
@@ -132,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Claim conditions that a token must match. A mapping uses either `claim_matchers` or `identity_pattern`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
 
 ---
 
@@ -142,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Legacy glob pattern matched against the provider identity claim. A mapping uses either `identity_pattern` or `claim_matchers`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
 
 ---
 
@@ -660,7 +660,7 @@ The construct id used in the generated config for the OidcIntakeMapping to impor
 
 The id of the existing OidcIntakeMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -691,7 +691,11 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.claimMatchers">claimMatchers</a></code> | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMappingClaimMatchersList">OidcIntakeMappingClaimMatchersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.createdAt">createdAt</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.createdBy">createdBy</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.id">id</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.updatedAt">updatedAt</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.updatedBy">updatedBy</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.capabilitiesInput">capabilitiesInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.claimMatchersInput">claimMatchersInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMappingClaimMatchers">OidcIntakeMappingClaimMatchers</a>></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.identityPatternInput">identityPatternInput</a></code> | <code>java.lang.String</code> | *No description.* |
@@ -854,10 +858,50 @@ public OidcIntakeMappingClaimMatchersList getClaimMatchers();
 
 ---
 
+##### `createdAt`<sup>Required</sup> <a name="createdAt" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.createdAt"></a>
+
+```java
+public java.lang.String getCreatedAt();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `createdBy`<sup>Required</sup> <a name="createdBy" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.createdBy"></a>
+
+```java
+public java.lang.String getCreatedBy();
+```
+
+- *Type:* java.lang.String
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.id"></a>
 
 ```java
 public java.lang.String getId();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `updatedAt`<sup>Required</sup> <a name="updatedAt" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.updatedAt"></a>
+
+```java
+public java.lang.String getUpdatedAt();
+```
+
+- *Type:* java.lang.String
+
+---
+
+##### `updatedBy`<sup>Required</sup> <a name="updatedBy" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.property.updatedBy"></a>
+
+```java
+public java.lang.String getUpdatedBy();
 ```
 
 - *Type:* java.lang.String
@@ -988,7 +1032,7 @@ public java.lang.String getClaim();
 
 Name of the token claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
 
 ---
 
@@ -1002,7 +1046,7 @@ public java.util.List<java.lang.String> getValues();
 
 Accepted values for this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
 
 ---
 
@@ -1018,7 +1062,7 @@ Case-sensitive matching mode.
 
 Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
 
 ---
 
@@ -1142,7 +1186,7 @@ public java.lang.String getProviderId();
 
 UUID of the registered Custom OIDC provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
 
 ---
 
@@ -1158,7 +1202,7 @@ Workload capabilities enabled on the intake mapping.
 
 Supported values are `par_enrollment` (Private Action Runner enrollment; adding or removing it requires the `on_prem_runner_write` permission in addition to the permission to edit the mapping) and `remote_config` (ordinary Agent Remote Configuration, distinct from Remote Configuration Secrets; adding or removing it requires the permission to edit the mapping only). Private Action Runner requires Remote Configuration, so include `remote_config` when enabling `par_enrollment`. Removing a capability stops new workload token issuance for that capability once observed, while already-issued workload tokens for that capability remain valid until expiry (up to 5 minutes). If you omit this field when you create a mapping, no capabilities are enabled. The API rejects unknown and duplicate values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
 
 ---
 
@@ -1172,7 +1216,7 @@ public IResolvable|java.util.List<OidcIntakeMappingClaimMatchers> getClaimMatche
 
 Claim conditions that a token must match. A mapping uses either `claim_matchers` or `identity_pattern`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
 
 ---
 
@@ -1186,7 +1230,7 @@ public java.lang.String getIdentityPattern();
 
 Legacy glob pattern matched against the provider identity claim. A mapping uses either `identity_pattern` or `claim_matchers`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
 
 ---
 

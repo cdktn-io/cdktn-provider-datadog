@@ -4,7 +4,7 @@
 
 ### IntegrationTemporalCloudOpenmetricsAccount <a name="IntegrationTemporalCloudOpenmetricsAccount" id="@cdktn/provider-datadog.integrationTemporalCloudOpenmetricsAccount.IntegrationTemporalCloudOpenmetricsAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account datadog_integration_temporal_cloud_openmetrics_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationTemporalCloudOpenmetricsAccount.IntegrationTemporalCloudOpenmetricsAccount.Initializer"></a>
 
@@ -110,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 Authentication configured on the Temporal Cloud OpenMetrics integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#authentication IntegrationTemporalCloudOpenmetricsAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#authentication IntegrationTemporalCloudOpenmetricsAccount#authentication}
 
 ---
 
@@ -120,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Human-readable name of the Temporal Cloud OpenMetrics integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#name IntegrationTemporalCloudOpenmetricsAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#name IntegrationTemporalCloudOpenmetricsAccount#name}
 
 ---
 
@@ -130,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings configured on the Temporal Cloud OpenMetrics integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#settings IntegrationTemporalCloudOpenmetricsAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#settings IntegrationTemporalCloudOpenmetricsAccount#settings}
 
 ---
 
@@ -568,7 +568,7 @@ def put_authentication(
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#temporal_cloud_open_metrics_integration_account_bearer_token_auth IntegrationTemporalCloudOpenmetricsAccount#temporal_cloud_open_metrics_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#temporal_cloud_open_metrics_integration_account_bearer_token_auth IntegrationTemporalCloudOpenmetricsAccount#temporal_cloud_open_metrics_integration_account_bearer_token_auth}
 
 ---
 
@@ -587,7 +587,7 @@ def put_settings(
 
 When enabled, Datadog collects Temporal Cloud's [opt-in labels](https://docs.temporal.io/cloud/metrics/openmetrics/metrics-reference#opt-in-labels) (activity type, worker deployment name, and worker build ID) for more granularity on your existing metrics. Enabling them may increase metric collection latency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#include_opt_in_labels IntegrationTemporalCloudOpenmetricsAccount#include_opt_in_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#include_opt_in_labels IntegrationTemporalCloudOpenmetricsAccount#include_opt_in_labels}
 
 ---
 
@@ -599,7 +599,7 @@ Comma-separated list of Temporal Cloud namespaces to collect metrics for.
 
 An entry can use `*` as a wildcard. For example, `prod-*` matches every namespace starting with `prod-`. Empty or absent when metrics are collected for all namespaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#namespaces_to_include IntegrationTemporalCloudOpenmetricsAccount#namespaces_to_include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#namespaces_to_include IntegrationTemporalCloudOpenmetricsAccount#namespaces_to_include}
 
 ---
 
@@ -717,7 +717,7 @@ The construct id used in the generated config for the IntegrationTemporalCloudOp
 
 The id of the existing IntegrationTemporalCloudOpenmetricsAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1030,7 +1030,7 @@ temporal_cloud_open_metrics_integration_account_bearer_token_auth: IntegrationTe
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#temporal_cloud_open_metrics_integration_account_bearer_token_auth IntegrationTemporalCloudOpenmetricsAccount#temporal_cloud_open_metrics_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#temporal_cloud_open_metrics_integration_account_bearer_token_auth IntegrationTemporalCloudOpenmetricsAccount#temporal_cloud_open_metrics_integration_account_bearer_token_auth}
 
 ---
 
@@ -1070,7 +1070,7 @@ auth_type: str
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#auth_type IntegrationTemporalCloudOpenmetricsAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#auth_type IntegrationTemporalCloudOpenmetricsAccount#auth_type}
 
 ---
 
@@ -1086,7 +1086,7 @@ Secret token used to authenticate with Temporal Cloud.
 
 Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#token IntegrationTemporalCloudOpenmetricsAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#token IntegrationTemporalCloudOpenmetricsAccount#token}
 
 ---
 
@@ -1102,7 +1102,7 @@ Secret token used to authenticate with Temporal Cloud.
 
 This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo IntegrationTemporalCloudOpenmetricsAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo IntegrationTemporalCloudOpenmetricsAccount#token_wo}
 
 ---
 
@@ -1116,7 +1116,7 @@ token_wo_version: str
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo_version IntegrationTemporalCloudOpenmetricsAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo_version IntegrationTemporalCloudOpenmetricsAccount#token_wo_version}
 
 ---
 
@@ -1238,7 +1238,7 @@ authentication: IntegrationTemporalCloudOpenmetricsAccountAuthentication
 
 Authentication configured on the Temporal Cloud OpenMetrics integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#authentication IntegrationTemporalCloudOpenmetricsAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#authentication IntegrationTemporalCloudOpenmetricsAccount#authentication}
 
 ---
 
@@ -1252,7 +1252,7 @@ name: str
 
 Human-readable name of the Temporal Cloud OpenMetrics integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#name IntegrationTemporalCloudOpenmetricsAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#name IntegrationTemporalCloudOpenmetricsAccount#name}
 
 ---
 
@@ -1266,7 +1266,7 @@ settings: IntegrationTemporalCloudOpenmetricsAccountSettings
 
 Settings configured on the Temporal Cloud OpenMetrics integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#settings IntegrationTemporalCloudOpenmetricsAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#settings IntegrationTemporalCloudOpenmetricsAccount#settings}
 
 ---
 
@@ -1335,7 +1335,7 @@ include_opt_in_labels: bool | IResolvable
 
 When enabled, Datadog collects Temporal Cloud's [opt-in labels](https://docs.temporal.io/cloud/metrics/openmetrics/metrics-reference#opt-in-labels) (activity type, worker deployment name, and worker build ID) for more granularity on your existing metrics. Enabling them may increase metric collection latency.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#include_opt_in_labels IntegrationTemporalCloudOpenmetricsAccount#include_opt_in_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#include_opt_in_labels IntegrationTemporalCloudOpenmetricsAccount#include_opt_in_labels}
 
 ---
 
@@ -1351,7 +1351,7 @@ Comma-separated list of Temporal Cloud namespaces to collect metrics for.
 
 An entry can use `*` as a wildcard. For example, `prod-*` matches every namespace starting with `prod-`. Empty or absent when metrics are collected for all namespaces.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#namespaces_to_include IntegrationTemporalCloudOpenmetricsAccount#namespaces_to_include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#namespaces_to_include IntegrationTemporalCloudOpenmetricsAccount#namespaces_to_include}
 
 ---
 
@@ -1604,7 +1604,7 @@ def put_temporal_cloud_open_metrics_integration_account_bearer_token_auth(
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#auth_type IntegrationTemporalCloudOpenmetricsAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#auth_type IntegrationTemporalCloudOpenmetricsAccount#auth_type}
 
 ---
 
@@ -1616,7 +1616,7 @@ Secret token used to authenticate with Temporal Cloud.
 
 Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#token IntegrationTemporalCloudOpenmetricsAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#token IntegrationTemporalCloudOpenmetricsAccount#token}
 
 ---
 
@@ -1628,7 +1628,7 @@ Secret token used to authenticate with Temporal Cloud.
 
 This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo IntegrationTemporalCloudOpenmetricsAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo IntegrationTemporalCloudOpenmetricsAccount#token_wo}
 
 ---
 
@@ -1638,7 +1638,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo_version IntegrationTemporalCloudOpenmetricsAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_temporal_cloud_openmetrics_account#token_wo_version IntegrationTemporalCloudOpenmetricsAccount#token_wo_version}
 
 ---
 

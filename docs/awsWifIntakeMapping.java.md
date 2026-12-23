@@ -4,7 +4,7 @@
 
 ### AwsWifIntakeMapping <a name="AwsWifIntakeMapping" id="@cdktn/provider-datadog.awsWifIntakeMapping.AwsWifIntakeMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping datadog_aws_wif_intake_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.awsWifIntakeMapping.AwsWifIntakeMapping.Initializer"></a>
 
@@ -106,7 +106,7 @@ The AWS caller ARN pattern allowed to authenticate.
 
 Changing this value replaces the mapping. Currently, only the `aws` partition is supported. For role-based authentication, use the STS assumed-role ARN returned by `aws sts get-caller-identity`, not the IAM role ARN shown in the AWS console. A pattern may contain one wildcard only, as a trailing `/*` after a specific resource; for example, `arn:aws:sts::123456789012:assumed-role/DatadogAgentRole/*`. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping#arn_pattern AwsWifIntakeMapping#arn_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping#arn_pattern AwsWifIntakeMapping#arn_pattern}
 
 ---
 
@@ -590,7 +590,7 @@ The construct id used in the generated config for the AwsWifIntakeMapping to imp
 
 The id of the existing AwsWifIntakeMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -945,7 +945,7 @@ The AWS caller ARN pattern allowed to authenticate.
 
 Changing this value replaces the mapping. Currently, only the `aws` partition is supported. For role-based authentication, use the STS assumed-role ARN returned by `aws sts get-caller-identity`, not the IAM role ARN shown in the AWS console. A pattern may contain one wildcard only, as a trailing `/*` after a specific resource; for example, `arn:aws:sts::123456789012:assumed-role/DatadogAgentRole/*`. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/aws_wif_intake_mapping#arn_pattern AwsWifIntakeMapping#arn_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/aws_wif_intake_mapping#arn_pattern AwsWifIntakeMapping#arn_pattern}
 
 ---
 

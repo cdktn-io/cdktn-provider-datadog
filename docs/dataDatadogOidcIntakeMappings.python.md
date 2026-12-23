@@ -4,7 +4,7 @@
 
 ### DataDatadogOidcIntakeMappings <a name="DataDatadogOidcIntakeMappings" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappings.Initializer"></a>
 
@@ -516,7 +516,7 @@ The construct id used in the generated config for the DataDatadogOidcIntakeMappi
 
 The id of the existing DataDatadogOidcIntakeMappings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/data-sources/oidc_intake_mappings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1739,9 +1739,13 @@ Returns a reversible string representation.
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.capabilities">capabilities</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.claimMatchers">claim_matchers</a></code> | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList">DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.createdAt">created_at</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.createdBy">created_by</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.id">id</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.identityPattern">identity_pattern</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.providerId">provider_id</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.updatedAt">updated_at</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.updatedBy">updated_by</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.internalValue">internal_value</a></code> | <code><a href="#@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappings">DataDatadogOidcIntakeMappingsOidcIntakeMappings</a></code> | *No description.* |
 
 ---
@@ -1790,6 +1794,26 @@ claim_matchers: DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList
 
 ---
 
+##### `created_at`<sup>Required</sup> <a name="created_at" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.createdAt"></a>
+
+```python
+created_at: str
+```
+
+- *Type:* str
+
+---
+
+##### `created_by`<sup>Required</sup> <a name="created_by" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.createdBy"></a>
+
+```python
+created_by: str
+```
+
+- *Type:* str
+
+---
+
 ##### `id`<sup>Required</sup> <a name="id" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.id"></a>
 
 ```python
@@ -1814,6 +1838,26 @@ identity_pattern: str
 
 ```python
 provider_id: str
+```
+
+- *Type:* str
+
+---
+
+##### `updated_at`<sup>Required</sup> <a name="updated_at" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.updatedAt"></a>
+
+```python
+updated_at: str
+```
+
+- *Type:* str
+
+---
+
+##### `updated_by`<sup>Required</sup> <a name="updated_by" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.property.updatedBy"></a>
+
+```python
+updated_by: str
 ```
 
 - *Type:* str

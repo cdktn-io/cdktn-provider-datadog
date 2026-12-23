@@ -4,7 +4,7 @@
 
 ### AiGatewayRateLimit <a name="AiGatewayRateLimit" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit datadog_ai_gateway_rate_limit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayRateLimit.AiGatewayRateLimit.Initializer"></a>
 
@@ -580,7 +580,7 @@ The construct id used in the generated config for the AiGatewayRateLimit to impo
 
 The id of the existing AiGatewayRateLimit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1114,7 +1114,7 @@ Name *string
 
 Name of the rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#name AiGatewayRateLimit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#name AiGatewayRateLimit#name}
 
 ---
 
@@ -1128,7 +1128,7 @@ Enabled interface{}
 
 Whether the rate limit is active. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#enabled AiGatewayRateLimit#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#enabled AiGatewayRateLimit#enabled}
 
 ---
 
@@ -1142,7 +1142,7 @@ InputTokensPerMinute *f64
 
 Maximum input tokens per rolling minute. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#input_tokens_per_minute AiGatewayRateLimit#input_tokens_per_minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#input_tokens_per_minute AiGatewayRateLimit#input_tokens_per_minute}
 
 ---
 
@@ -1158,7 +1158,7 @@ Whether the rate limit rejects requests over the limit (`ENFORCE`) or only alert
 
 Defaults to the server's default when unset. Valid values are `ALERT`, `ENFORCE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#mode AiGatewayRateLimit#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#mode AiGatewayRateLimit#mode}
 
 ---
 
@@ -1172,7 +1172,7 @@ OutputTokensPerMinute *f64
 
 Maximum output tokens per rolling minute. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#output_tokens_per_minute AiGatewayRateLimit#output_tokens_per_minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#output_tokens_per_minute AiGatewayRateLimit#output_tokens_per_minute}
 
 ---
 
@@ -1188,7 +1188,7 @@ Maximum requests per rolling minute.
 
 At least one of `requests_per_minute`, `input_tokens_per_minute`, and `output_tokens_per_minute` is required. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#requests_per_minute AiGatewayRateLimit#requests_per_minute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#requests_per_minute AiGatewayRateLimit#requests_per_minute}
 
 ---
 
@@ -1204,7 +1204,7 @@ Scope tags, such as `provider`, `model`, or `ml_app`.
 
 A request counts toward the limit when it has all of these tags. Keys must be lowercase.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#tags AiGatewayRateLimit#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#tags AiGatewayRateLimit#tags}
 
 ---
 
@@ -1218,7 +1218,7 @@ TeamId *string
 
 UUID of a Datadog Team. When set, only requests attributed to this team count toward the limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#team_id AiGatewayRateLimit#team_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#team_id AiGatewayRateLimit#team_id}
 
 ---
 
@@ -1232,7 +1232,7 @@ UserId *string
 
 UUID of a Datadog user. When set, only requests attributed to this user count toward the limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_rate_limit#user_id AiGatewayRateLimit#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_rate_limit#user_id AiGatewayRateLimit#user_id}
 
 ---
 

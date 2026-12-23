@@ -4,7 +4,7 @@
 
 ### AiGatewayGovernance <a name="AiGatewayGovernance" id="@cdktn/provider-datadog.aiGatewayGovernance.AiGatewayGovernance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance datadog_ai_gateway_governance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.aiGatewayGovernance.AiGatewayGovernance.Initializer"></a>
 
@@ -538,7 +538,7 @@ The construct id used in the generated config for the AiGatewayGovernance to imp
 
 The id of the existing AiGatewayGovernance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -919,7 +919,7 @@ Default data capture mode, used for requests that don't match a data capture ove
 
 `metadata_only` records request metadata without prompt or completion content. `full_capture` also records prompt and completion content. Valid values are `metadata_only`, `full_capture`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#data_capture_mode AiGatewayGovernance#data_capture_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#data_capture_mode AiGatewayGovernance#data_capture_mode}
 
 ---
 
@@ -935,7 +935,7 @@ Items that Metadata-only capture adds to spans.
 
 Some items require others: `tool_output_size`, `tool_names`, and `conversation_shape` require `tool_usage`, and `input_size_by_role` requires `tool_output_size`. When unset, Terraform leaves the current items unchanged. To record no items, set this attribute to an empty set (`[]`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#metadata_capture AiGatewayGovernance#metadata_capture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#metadata_capture AiGatewayGovernance#metadata_capture}
 
 ---
 
@@ -951,7 +951,7 @@ Whether every request must reach a provider covered by a zero data retention agr
 
 When unset, Terraform leaves the current requirement unchanged. Valid values are `off`, `required`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/ai_gateway_governance#zdr_mode AiGatewayGovernance#zdr_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ai_gateway_governance#zdr_mode AiGatewayGovernance#zdr_mode}
 
 ---
 

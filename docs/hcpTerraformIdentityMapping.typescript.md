@@ -4,7 +4,7 @@
 
 ### HcpTerraformIdentityMapping <a name="HcpTerraformIdentityMapping" id="@cdktn/provider-datadog.hcpTerraformIdentityMapping.HcpTerraformIdentityMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping datadog_hcp_terraform_identity_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.hcpTerraformIdentityMapping.HcpTerraformIdentityMapping.Initializer"></a>
 
@@ -524,7 +524,7 @@ The construct id used in the generated config for the HcpTerraformIdentityMappin
 
 The id of the existing HcpTerraformIdentityMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -927,7 +927,7 @@ The email or handle of the Datadog user or service account that the HCP Terrafor
 
 For a Terraform-managed service account, prefer the stable UUID exported by `datadog_service_account.id`; Datadog accepts it as the service account identifier. Datadog normalizes an email to the account's handle, so the handle form is the only value that survives `terraform import` unchanged — importing a mapping configured by email produces a diff on this attribute, which forces replacement. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping#account_identifier HcpTerraformIdentityMapping#account_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping#account_identifier HcpTerraformIdentityMapping#account_identifier}
 
 ---
 
@@ -943,7 +943,7 @@ The HCP Terraform workload identity token issuer URL.
 
 Must be `https://app.terraform.io` for HCP Terraform US or `https://app.eu.terraform.io` for HCP Terraform EU. Valid values are `https://app.terraform.io`, `https://app.eu.terraform.io`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping#issuer_url HcpTerraformIdentityMapping#issuer_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping#issuer_url HcpTerraformIdentityMapping#issuer_url}
 
 ---
 
@@ -959,7 +959,7 @@ The pattern matched against the `sub` claim of HCP Terraform workload identity t
 
 Use `organization:<org>:project:<project>:workspace:<workspace>:run_phase:<plan|apply>` for workspace runs, or `organization:<org>:module:<module>:operation:test_run` for module test runs. Segments are HCP Terraform names, not IDs; any segment except the organization may be `*`. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/hcp_terraform_identity_mapping#sub_pattern HcpTerraformIdentityMapping#sub_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/hcp_terraform_identity_mapping#sub_pattern HcpTerraformIdentityMapping#sub_pattern}
 
 ---
 

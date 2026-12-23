@@ -4,7 +4,7 @@
 
 ### OnCallSchedule <a name="OnCallSchedule" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule datadog_on_call_schedule}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule datadog_on_call_schedule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer"></a>
 
@@ -22,6 +22,7 @@ OnCallSchedule.Builder.create(Construct scope, java.lang.String id)
     .name(java.lang.String)
     .timeZone(java.lang.String)
 //  .layer(IResolvable|java.util.List<OnCallScheduleLayer>)
+//  .maxResponders(java.lang.Number)
 //  .teams(java.util.List<java.lang.String>)
     .build();
 ```
@@ -40,6 +41,7 @@ OnCallSchedule.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | A human-readable name for the new schedule. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.timeZone">timeZone</a></code> | <code>java.lang.String</code> | The time zone in which the schedule is defined. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.layer">layer</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayer">OnCallScheduleLayer</a>></code> | layer block. |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.maxResponders">maxResponders</a></code> | <code>java.lang.Number</code> | The maximum number of users who can be on call at the same time. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.teams">teams</a></code> | <code>java.util.List<java.lang.String></code> | A list of team ids associated with the schedule. |
 
 ---
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 A human-readable name for the new schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The time zone in which the schedule is defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
 
 ---
 
@@ -130,7 +132,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 layer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+
+---
+
+##### `maxResponders`<sup>Optional</sup> <a name="maxResponders" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.Initializer.parameter.maxResponders"></a>
+
+- *Type:* java.lang.Number
+
+The maximum number of users who can be on call at the same time.
+
+Must be no greater than the number of layers. When omitted, the API default (`1`) applies. Value must be between 1 and 10.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#max_responders OnCallSchedule#max_responders}
 
 ---
 
@@ -140,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 A list of team ids associated with the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
 
 ---
 
@@ -176,6 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.moveToId">moveToId</a></code> | Moves this resource to the resource corresponding to "id". |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.putLayer">putLayer</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetLayer">resetLayer</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetMaxResponders">resetMaxResponders</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetTeams">resetTeams</a></code> | *No description.* |
 
 ---
@@ -542,6 +557,12 @@ public void putLayer(IResolvable|java.util.List<OnCallScheduleLayer> value)
 public void resetLayer()
 ```
 
+##### `resetMaxResponders` <a name="resetMaxResponders" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetMaxResponders"></a>
+
+```java
+public void resetMaxResponders()
+```
+
 ##### `resetTeams` <a name="resetTeams" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.resetTeams"></a>
 
 ```java
@@ -651,7 +672,7 @@ The construct id used in the generated config for the OnCallSchedule to import.
 
 The id of the existing OnCallSchedule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -684,9 +705,11 @@ Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.id">id</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.layer">layer</a></code> | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayerList">OnCallScheduleLayerList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.layerInput">layerInput</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayer">OnCallScheduleLayer</a>></code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxRespondersInput">maxRespondersInput</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.nameInput">nameInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.teamsInput">teamsInput</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.timeZoneInput">timeZoneInput</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxResponders">maxResponders</a></code> | <code>java.lang.Number</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.name">name</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.teams">teams</a></code> | <code>java.util.List<java.lang.String></code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.timeZone">timeZone</a></code> | <code>java.lang.String</code> | *No description.* |
@@ -865,6 +888,16 @@ public IResolvable|java.util.List<OnCallScheduleLayer> getLayerInput();
 
 ---
 
+##### `maxRespondersInput`<sup>Optional</sup> <a name="maxRespondersInput" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxRespondersInput"></a>
+
+```java
+public java.lang.Number getMaxRespondersInput();
+```
+
+- *Type:* java.lang.Number
+
+---
+
 ##### `nameInput`<sup>Optional</sup> <a name="nameInput" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.nameInput"></a>
 
 ```java
@@ -892,6 +925,16 @@ public java.lang.String getTimeZoneInput();
 ```
 
 - *Type:* java.lang.String
+
+---
+
+##### `maxResponders`<sup>Required</sup> <a name="maxResponders" id="@cdktn/provider-datadog.onCallSchedule.OnCallSchedule.property.maxResponders"></a>
+
+```java
+public java.lang.Number getMaxResponders();
+```
+
+- *Type:* java.lang.Number
 
 ---
 
@@ -963,6 +1006,7 @@ OnCallScheduleConfig.builder()
     .name(java.lang.String)
     .timeZone(java.lang.String)
 //  .layer(IResolvable|java.util.List<OnCallScheduleLayer>)
+//  .maxResponders(java.lang.Number)
 //  .teams(java.util.List<java.lang.String>)
     .build();
 ```
@@ -981,6 +1025,7 @@ OnCallScheduleConfig.builder()
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.name">name</a></code> | <code>java.lang.String</code> | A human-readable name for the new schedule. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.timeZone">timeZone</a></code> | <code>java.lang.String</code> | The time zone in which the schedule is defined. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.layer">layer</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleLayer">OnCallScheduleLayer</a>></code> | layer block. |
+| <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.maxResponders">maxResponders</a></code> | <code>java.lang.Number</code> | The maximum number of users who can be on call at the same time. |
 | <code><a href="#@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.teams">teams</a></code> | <code>java.util.List<java.lang.String></code> | A list of team ids associated with the schedule. |
 
 ---
@@ -1065,7 +1110,7 @@ public java.lang.String getName();
 
 A human-readable name for the new schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
 
 ---
 
@@ -1079,7 +1124,7 @@ public java.lang.String getTimeZone();
 
 The time zone in which the schedule is defined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
 
 ---
 
@@ -1093,7 +1138,23 @@ public IResolvable|java.util.List<OnCallScheduleLayer> getLayer();
 
 layer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#layer OnCallSchedule#layer}
+
+---
+
+##### `maxResponders`<sup>Optional</sup> <a name="maxResponders" id="@cdktn/provider-datadog.onCallSchedule.OnCallScheduleConfig.property.maxResponders"></a>
+
+```java
+public java.lang.Number getMaxResponders();
+```
+
+- *Type:* java.lang.Number
+
+The maximum number of users who can be on call at the same time.
+
+Must be no greater than the number of layers. When omitted, the API default (`1`) applies. Value must be between 1 and 10.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#max_responders OnCallSchedule#max_responders}
 
 ---
 
@@ -1107,7 +1168,7 @@ public java.util.List<java.lang.String> getTeams();
 
 A list of team ids associated with the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#teams OnCallSchedule#teams}
 
 ---
 
@@ -1155,7 +1216,7 @@ public java.lang.String getEffectiveDate();
 
 The date/time when this layer should become active (in ISO 8601).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#effective_date OnCallSchedule#effective_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#effective_date OnCallSchedule#effective_date}
 
 ---
 
@@ -1169,7 +1230,7 @@ public java.lang.String getName();
 
 The name of this layer. Should be unique within the schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#name OnCallSchedule#name}
 
 ---
 
@@ -1183,7 +1244,7 @@ public java.lang.String getRotationStart();
 
 The date/time when the rotation for this layer starts (in ISO 8601).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#rotation_start OnCallSchedule#rotation_start}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#rotation_start OnCallSchedule#rotation_start}
 
 ---
 
@@ -1197,7 +1258,7 @@ public java.util.List<java.lang.String> getUsers();
 
 List of user IDs for the layer. Can either be a valid user id or `null` to represent No-one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#users OnCallSchedule#users}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#users OnCallSchedule#users}
 
 ---
 
@@ -1211,7 +1272,7 @@ public java.lang.String getEndDate();
 
 The date/time after which this layer no longer applies (in ISO 8601).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#end_date OnCallSchedule#end_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#end_date OnCallSchedule#end_date}
 
 ---
 
@@ -1225,7 +1286,7 @@ public OnCallScheduleLayerInterval getInterval();
 
 interval block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#interval OnCallSchedule#interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#interval OnCallSchedule#interval}
 
 ---
 
@@ -1239,7 +1300,7 @@ public IResolvable|java.util.List<OnCallScheduleLayerRestriction> getRestriction
 
 restriction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#restriction OnCallSchedule#restriction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#restriction OnCallSchedule#restriction}
 
 ---
 
@@ -1253,7 +1314,7 @@ public java.lang.String getTimeZone();
 
 The time zone for this layer. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#time_zone OnCallSchedule#time_zone}
 
 ---
 
@@ -1289,7 +1350,7 @@ public java.lang.Number getDays();
 
 The number of full days in each rotation period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#days OnCallSchedule#days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#days OnCallSchedule#days}
 
 ---
 
@@ -1303,7 +1364,7 @@ public java.lang.Number getSeconds();
 
 For intervals that are not expressible in whole days, this will be added to `days`. Defaults to `0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#seconds OnCallSchedule#seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#seconds OnCallSchedule#seconds}
 
 ---
 
@@ -1343,7 +1404,7 @@ public java.lang.String getEndDay();
 
 The weekday when the restriction period ends. Valid values are `monday`, `tuesday`, `wednesday`, `thursday`, `friday`, `saturday`, `sunday`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#end_day OnCallSchedule#end_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#end_day OnCallSchedule#end_day}
 
 ---
 
@@ -1357,7 +1418,7 @@ public java.lang.String getEndTime();
 
 The time of day when the restriction ends (hh:mm:ss).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#end_time OnCallSchedule#end_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#end_time OnCallSchedule#end_time}
 
 ---
 
@@ -1371,7 +1432,7 @@ public java.lang.String getStartDay();
 
 The weekday when the restriction period starts. Valid values are `monday`, `tuesday`, `wednesday`, `thursday`, `friday`, `saturday`, `sunday`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#start_day OnCallSchedule#start_day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#start_day OnCallSchedule#start_day}
 
 ---
 
@@ -1385,7 +1446,7 @@ public java.lang.String getStartTime();
 
 The time of day when the restriction begins (hh:mm:ss).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/on_call_schedule#start_time OnCallSchedule#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_schedule#start_time OnCallSchedule#start_time}
 
 ---
 

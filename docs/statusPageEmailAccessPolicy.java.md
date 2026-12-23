@@ -4,7 +4,7 @@
 
 ### StatusPageEmailAccessPolicy <a name="StatusPageEmailAccessPolicy" id="@cdktn/provider-datadog.statusPageEmailAccessPolicy.StatusPageEmailAccessPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy}.
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy datadog_status_page_email_access_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPageEmailAccessPolicy.StatusPageEmailAccessPolicy.Initializer"></a>
 
@@ -110,7 +110,7 @@ The effect applied when an email address matches the policy.
 
 Deny policies take precedence over allow policies. Valid values are `allow`, `deny`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
 
 ---
 
@@ -120,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The ID of the private status page this email access policy belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
 
 ---
 
@@ -132,7 +132,7 @@ The email address pattern matched by the policy.
 
 Supports an exact address (`user@example.com`), all addresses in a domain (`@example.com`), or all addresses in subdomains (`@*.example.com`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
 
 ---
 
@@ -616,7 +616,7 @@ The construct id used in the generated config for the StatusPageEmailAccessPolic
 
 The id of the existing StatusPageEmailAccessPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1019,7 +1019,7 @@ The effect applied when an email address matches the policy.
 
 Deny policies take precedence over allow policies. Valid values are `allow`, `deny`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#effect StatusPageEmailAccessPolicy#effect}
 
 ---
 
@@ -1033,7 +1033,7 @@ public java.lang.String getPageId();
 
 The ID of the private status page this email access policy belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#page_id StatusPageEmailAccessPolicy#page_id}
 
 ---
 
@@ -1049,7 +1049,7 @@ The email address pattern matched by the policy.
 
 Supports an exact address (`user@example.com`), all addresses in a domain (`@example.com`), or all addresses in subdomains (`@*.example.com`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.34.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_email_access_policy#pattern StatusPageEmailAccessPolicy#pattern}
 
 ---
 
