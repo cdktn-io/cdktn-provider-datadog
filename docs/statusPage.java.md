@@ -4,7 +4,9 @@
 
 ### StatusPage <a name="StatusPage" id="@cdktn/provider-datadog.statusPage.StatusPage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page datadog_status_page}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page | datadog_status_page}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPage.StatusPage.Initializer"></a>
 
@@ -130,7 +132,7 @@ Must be unique amongst siblings in the same scope
 
 The subdomain prefix used to build the status page's URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#domain_prefix StatusPage#domain_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#domain_prefix | StatusPage#domain_prefix}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#name StatusPage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#name | StatusPage#name}
 
 ---
 
@@ -152,7 +154,7 @@ The type of the status page.
 
 Valid values are: public, internal, private. Private pages are only accessible to users allowed by the page's email access policies, managed with `datadog_status_page_email_access_policy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#type StatusPage#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#type | StatusPage#type}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 How component statuses are visualized on the page. Valid values are: bars_and_uptime_percentage, bars_only, component_name_only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_type StatusPage#visualization_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_type | StatusPage#visualization_type}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The company logo displayed on the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#company_logo StatusPage#company_logo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#company_logo | StatusPage#company_logo}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The header image included in subscriber emails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_header_image StatusPage#email_header_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_header_image | StatusPage#email_header_image}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether email notifications are enabled for the status page. Must be enabled when `subscriptions_enabled` is `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_notifications_enabled StatusPage#email_notifications_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_notifications_enabled | StatusPage#email_notifications_enabled}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The favicon displayed for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#favicon StatusPage#favicon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#favicon | StatusPage#favicon}
 
 ---
 
@@ -212,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether Microsoft Teams subscriber notifications are enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#ms_teams_subscriptions_enabled StatusPage#ms_teams_subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#ms_teams_subscriptions_enabled | StatusPage#ms_teams_subscriptions_enabled}
 
 ---
 
@@ -222,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether the RSS feed is enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#rss_feed_enabled StatusPage#rss_feed_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#rss_feed_enabled | StatusPage#rss_feed_enabled}
 
 ---
 
@@ -232,7 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The icon used for the status page's Slack app integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_app_icon StatusPage#slack_app_icon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_app_icon | StatusPage#slack_app_icon}
 
 ---
 
@@ -242,7 +244,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether Slack subscriber notifications are enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_subscriptions_enabled StatusPage#slack_subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_subscriptions_enabled | StatusPage#slack_subscriptions_enabled}
 
 ---
 
@@ -252,7 +254,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether the email subscription option is shown on the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#subscriptions_enabled StatusPage#subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#subscriptions_enabled | StatusPage#subscriptions_enabled}
 
 ---
 
@@ -264,7 +266,7 @@ The layout of components on the status page.
 
 Defaults to `list`. `grid` requires `visualization_type` to be `component_name_only`; changing `visualization_type` to any other value resets the layout to `list`. Valid values are `list`, `grid`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_layout StatusPage#visualization_layout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_layout | StatusPage#visualization_layout}
 
 ---
 
@@ -818,7 +820,7 @@ The construct id used in the generated config for the StatusPage to import.
 
 The id of the existing StatusPage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1538,7 +1540,7 @@ public java.lang.String getDomainPrefix();
 
 The subdomain prefix used to build the status page's URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#domain_prefix StatusPage#domain_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#domain_prefix | StatusPage#domain_prefix}
 
 ---
 
@@ -1552,7 +1554,7 @@ public java.lang.String getName();
 
 The name of the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#name StatusPage#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#name | StatusPage#name}
 
 ---
 
@@ -1568,7 +1570,7 @@ The type of the status page.
 
 Valid values are: public, internal, private. Private pages are only accessible to users allowed by the page's email access policies, managed with `datadog_status_page_email_access_policy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#type StatusPage#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#type | StatusPage#type}
 
 ---
 
@@ -1582,7 +1584,7 @@ public java.lang.String getVisualizationType();
 
 How component statuses are visualized on the page. Valid values are: bars_and_uptime_percentage, bars_only, component_name_only.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_type StatusPage#visualization_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_type | StatusPage#visualization_type}
 
 ---
 
@@ -1596,7 +1598,7 @@ public java.lang.String getCompanyLogo();
 
 The company logo displayed on the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#company_logo StatusPage#company_logo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#company_logo | StatusPage#company_logo}
 
 ---
 
@@ -1610,7 +1612,7 @@ public java.lang.String getEmailHeaderImage();
 
 The header image included in subscriber emails.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_header_image StatusPage#email_header_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_header_image | StatusPage#email_header_image}
 
 ---
 
@@ -1624,7 +1626,7 @@ public java.lang.Boolean|IResolvable getEmailNotificationsEnabled();
 
 Whether email notifications are enabled for the status page. Must be enabled when `subscriptions_enabled` is `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_notifications_enabled StatusPage#email_notifications_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#email_notifications_enabled | StatusPage#email_notifications_enabled}
 
 ---
 
@@ -1638,7 +1640,7 @@ public java.lang.String getFavicon();
 
 The favicon displayed for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#favicon StatusPage#favicon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#favicon | StatusPage#favicon}
 
 ---
 
@@ -1652,7 +1654,7 @@ public java.lang.Boolean|IResolvable getMsTeamsSubscriptionsEnabled();
 
 Whether Microsoft Teams subscriber notifications are enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#ms_teams_subscriptions_enabled StatusPage#ms_teams_subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#ms_teams_subscriptions_enabled | StatusPage#ms_teams_subscriptions_enabled}
 
 ---
 
@@ -1666,7 +1668,7 @@ public java.lang.Boolean|IResolvable getRssFeedEnabled();
 
 Whether the RSS feed is enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#rss_feed_enabled StatusPage#rss_feed_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#rss_feed_enabled | StatusPage#rss_feed_enabled}
 
 ---
 
@@ -1680,7 +1682,7 @@ public java.lang.String getSlackAppIcon();
 
 The icon used for the status page's Slack app integration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_app_icon StatusPage#slack_app_icon}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_app_icon | StatusPage#slack_app_icon}
 
 ---
 
@@ -1694,7 +1696,7 @@ public java.lang.Boolean|IResolvable getSlackSubscriptionsEnabled();
 
 Whether Slack subscriber notifications are enabled for the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_subscriptions_enabled StatusPage#slack_subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#slack_subscriptions_enabled | StatusPage#slack_subscriptions_enabled}
 
 ---
 
@@ -1708,7 +1710,7 @@ public java.lang.Boolean|IResolvable getSubscriptionsEnabled();
 
 Whether the email subscription option is shown on the status page.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#subscriptions_enabled StatusPage#subscriptions_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#subscriptions_enabled | StatusPage#subscriptions_enabled}
 
 ---
 
@@ -1724,7 +1726,7 @@ The layout of components on the status page.
 
 Defaults to `list`. `grid` requires `visualization_type` to be `component_name_only`; changing `visualization_type` to any other value resets the layout to `list`. Valid values are `list`, `grid`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_layout StatusPage#visualization_layout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page#visualization_layout | StatusPage#visualization_layout}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### SpansMetric <a name="SpansMetric" id="@cdktn/provider-datadog.spansMetric.SpansMetric"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric datadog_spans_metric}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric | datadog_spans_metric}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.spansMetric.SpansMetric.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the span-based metric. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#name SpansMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#name | SpansMetric#name}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#compute SpansMetric#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#compute | SpansMetric#compute}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#filter SpansMetric#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#filter | SpansMetric#filter}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#group_by SpansMetric#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#group_by | SpansMetric#group_by}
 
 ---
 
@@ -684,7 +686,7 @@ The construct id used in the generated config for the SpansMetric to import.
 
 The id of the existing SpansMetric that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1012,7 +1014,7 @@ public java.lang.String getAggregationType();
 
 The type of aggregation to use. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#aggregation_type SpansMetric#aggregation_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#aggregation_type | SpansMetric#aggregation_type}
 
 ---
 
@@ -1026,7 +1028,7 @@ public java.lang.Boolean|IResolvable getIncludePercentiles();
 
 Toggle to include or exclude percentile aggregations for distribution metrics. Only present when the `aggregation_type` is `distribution`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#include_percentiles SpansMetric#include_percentiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#include_percentiles | SpansMetric#include_percentiles}
 
 ---
 
@@ -1042,7 +1044,7 @@ The path to the value the span-based metric will aggregate on (only used if the 
 
 This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#path SpansMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#path | SpansMetric#path}
 
 ---
 
@@ -1166,7 +1168,7 @@ public java.lang.String getName();
 
 The name of the span-based metric. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#name SpansMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#name | SpansMetric#name}
 
 ---
 
@@ -1180,7 +1182,7 @@ public SpansMetricCompute getCompute();
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#compute SpansMetric#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#compute | SpansMetric#compute}
 
 ---
 
@@ -1194,7 +1196,7 @@ public SpansMetricFilter getFilter();
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#filter SpansMetric#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#filter | SpansMetric#filter}
 
 ---
 
@@ -1208,7 +1210,7 @@ public IResolvable|java.util.List<SpansMetricGroupBy> getGroupBy();
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#group_by SpansMetric#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#group_by | SpansMetric#group_by}
 
 ---
 
@@ -1242,7 +1244,7 @@ public java.lang.String getQuery();
 
 The search query - following the span search syntax. Defaults to `"*"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#query SpansMetric#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#query | SpansMetric#query}
 
 ---
 
@@ -1278,7 +1280,7 @@ public java.lang.String getPath();
 
 The path to the value the span-based metric will be aggregated over.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#path SpansMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#path | SpansMetric#path}
 
 ---
 
@@ -1292,13 +1294,15 @@ public java.lang.String getTagName();
 
 Eventual name of the tag that gets created. By default, the path attribute is used as the tag name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#tag_name SpansMetric#tag_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/spans_metric#tag_name | SpansMetric#tag_name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SpansMetricComputeOutputReference <a name="SpansMetricComputeOutputReference" id="@cdktn/provider-datadog.spansMetric.SpansMetricComputeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.spansMetric.SpansMetricComputeOutputReference.Initializer"></a>
 
@@ -1629,6 +1633,8 @@ public IResolvable|SpansMetricCompute getInternalValue();
 
 ### SpansMetricFilterOutputReference <a name="SpansMetricFilterOutputReference" id="@cdktn/provider-datadog.spansMetric.SpansMetricFilterOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.spansMetric.SpansMetricFilterOutputReference.Initializer"></a>
 
 ```java
@@ -1907,6 +1913,8 @@ public IResolvable|SpansMetricFilter getInternalValue();
 
 ### SpansMetricGroupByList <a name="SpansMetricGroupByList" id="@cdktn/provider-datadog.spansMetric.SpansMetricGroupByList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.spansMetric.SpansMetricGroupByList.Initializer"></a>
 
 ```java
@@ -2066,6 +2074,8 @@ public IResolvable|java.util.List<SpansMetricGroupBy> getInternalValue();
 
 
 ### SpansMetricGroupByOutputReference <a name="SpansMetricGroupByOutputReference" id="@cdktn/provider-datadog.spansMetric.SpansMetricGroupByOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.spansMetric.SpansMetricGroupByOutputReference.Initializer"></a>
 

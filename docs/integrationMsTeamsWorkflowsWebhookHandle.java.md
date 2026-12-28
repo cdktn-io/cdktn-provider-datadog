@@ -4,7 +4,9 @@
 
 ### IntegrationMsTeamsWorkflowsWebhookHandle <a name="IntegrationMsTeamsWorkflowsWebhookHandle" id="@cdktn/provider-datadog.integrationMsTeamsWorkflowsWebhookHandle.IntegrationMsTeamsWorkflowsWebhookHandle"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle datadog_integration_ms_teams_workflows_webhook_handle}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle | datadog_integration_ms_teams_workflows_webhook_handle}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationMsTeamsWorkflowsWebhookHandle.IntegrationMsTeamsWorkflowsWebhookHandle.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Your Microsoft Workflows webhook handle name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#name IntegrationMsTeamsWorkflowsWebhookHandle#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#name | IntegrationMsTeamsWorkflowsWebhookHandle#name}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Your Microsoft Workflows webhook URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#url IntegrationMsTeamsWorkflowsWebhookHandle#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#url | IntegrationMsTeamsWorkflowsWebhookHandle#url}
 
 ---
 
@@ -600,7 +602,7 @@ The construct id used in the generated config for the IntegrationMsTeamsWorkflow
 
 The id of the existing IntegrationMsTeamsWorkflowsWebhookHandle that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -966,7 +968,7 @@ public java.lang.String getName();
 
 Your Microsoft Workflows webhook handle name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#name IntegrationMsTeamsWorkflowsWebhookHandle#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#name | IntegrationMsTeamsWorkflowsWebhookHandle#name}
 
 ---
 
@@ -980,7 +982,7 @@ public java.lang.String getUrl();
 
 Your Microsoft Workflows webhook URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#url IntegrationMsTeamsWorkflowsWebhookHandle#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_ms_teams_workflows_webhook_handle#url | IntegrationMsTeamsWorkflowsWebhookHandle#url}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### DataDatadogIntegrationSlackChannels <a name="DataDatadogIntegrationSlackChannels" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannels"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels datadog_integration_slack_channels}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels | datadog_integration_slack_channels}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannels.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Slack account name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#account_name DataDatadogIntegrationSlackChannels#account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#account_name | DataDatadogIntegrationSlackChannels#account_name}
 
 ---
 
@@ -484,7 +486,7 @@ The construct id used in the generated config for the DataDatadogIntegrationSlac
 
 The id of the existing DataDatadogIntegrationSlackChannels that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -839,13 +841,15 @@ public java.lang.String getAccountName();
 
 Slack account name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#account_name DataDatadogIntegrationSlackChannels#account_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_slack_channels#account_name | DataDatadogIntegrationSlackChannels#account_name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogIntegrationSlackChannelsChannelsDisplayOutputReference <a name="DataDatadogIntegrationSlackChannelsChannelsDisplayOutputReference" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannelsChannelsDisplayOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannelsChannelsDisplayOutputReference.Initializer"></a>
 
@@ -1151,6 +1155,8 @@ public DataDatadogIntegrationSlackChannelsChannelsDisplay getInternalValue();
 
 ### DataDatadogIntegrationSlackChannelsChannelsList <a name="DataDatadogIntegrationSlackChannelsChannelsList" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannelsChannelsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannelsChannelsList.Initializer"></a>
 
 ```java
@@ -1299,6 +1305,8 @@ public java.lang.String getFqn();
 
 
 ### DataDatadogIntegrationSlackChannelsChannelsOutputReference <a name="DataDatadogIntegrationSlackChannelsChannelsOutputReference" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannelsChannelsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogIntegrationSlackChannels.DataDatadogIntegrationSlackChannelsChannelsOutputReference.Initializer"></a>
 

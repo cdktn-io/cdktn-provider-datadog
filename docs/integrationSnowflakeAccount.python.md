@@ -4,7 +4,9 @@
 
 ### IntegrationSnowflakeAccount <a name="IntegrationSnowflakeAccount" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account datadog_integration_snowflake_account}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account | datadog_integration_snowflake_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccount.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Authentication configured on the Snowflake integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#authentication IntegrationSnowflakeAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#authentication | IntegrationSnowflakeAccount#authentication}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Human-readable name of the Snowflake integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#name IntegrationSnowflakeAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#name | IntegrationSnowflakeAccount#name}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings configured on the Snowflake integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Data Datadog collects from Snowflake, keyed by dataflow id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#dataflows IntegrationSnowflakeAccount#dataflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#dataflows | IntegrationSnowflakeAccount#dataflows}
 
 ---
 
@@ -582,7 +584,7 @@ def put_authentication(
 
 The RSA key pair authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_integration_account_private_key_auth IntegrationSnowflakeAccount#snowflake_integration_account_private_key_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_integration_account_private_key_auth | IntegrationSnowflakeAccount#snowflake_integration_account_private_key_auth}
 
 ---
 
@@ -607,7 +609,7 @@ def put_dataflows(
 
 Account-level usage metrics read from the Snowflake `ACCOUNT_USAGE` schema, covering storage usage, credit consumption, and query activity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_usage_metrics IntegrationSnowflakeAccount#snowflake_account_usage_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_usage_metrics | IntegrationSnowflakeAccount#snowflake_account_usage_metrics}
 
 ---
 
@@ -619,7 +621,7 @@ Cost data aggregated from the Snowflake `ORGANIZATION_USAGE` schema.
 
 Requires [Cloud Cost Management](https://docs.datadoghq.com/cloud_cost_management/) to be set up for your organization, and the ORGANIZATION_BILLING_VIEWER database role on the Snowflake role; without both this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_cloud_cost_metrics IntegrationSnowflakeAccount#snowflake_cloud_cost_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_cloud_cost_metrics | IntegrationSnowflakeAccount#snowflake_cloud_cost_metrics}
 
 ---
 
@@ -629,7 +631,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Data Observability, which collects lineage and data quality information from your Snowflake databases so you can explore how data flows and detect and resolve quality issues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_data_observability_quality_monitoring IntegrationSnowflakeAccount#snowflake_data_observability_quality_monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_data_observability_quality_monitoring | IntegrationSnowflakeAccount#snowflake_data_observability_quality_monitoring}
 
 ---
 
@@ -641,7 +643,7 @@ Records from your Snowflake event tables, used to monitor application behavior a
 
 `enabled` turns the dataflow on and off as a whole, and the per-record-type toggles in `settings` select which kinds of record it collects while it is on. The Snowflake role needs usage granted on the database, the schema, and the event table itself; without those grants this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_event_table_logs IntegrationSnowflakeAccount#snowflake_event_table_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_event_table_logs | IntegrationSnowflakeAccount#snowflake_event_table_logs}
 
 ---
 
@@ -653,7 +655,7 @@ Organization-level usage metrics read from the Snowflake `ORGANIZATION_USAGE` sc
 
 Reading that schema requires the ORGADMIN role; without it this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_organization_usage_metrics IntegrationSnowflakeAccount#snowflake_organization_usage_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_organization_usage_metrics | IntegrationSnowflakeAccount#snowflake_organization_usage_metrics}
 
 ---
 
@@ -663,7 +665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Per-query logs that let you identify long-running, poorly performing, and expensive queries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_query_history_logs IntegrationSnowflakeAccount#snowflake_query_history_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_query_history_logs | IntegrationSnowflakeAccount#snowflake_query_history_logs}
 
 ---
 
@@ -673,7 +675,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Security logs from the Snowflake `ACCOUNT_USAGE` schema, for analyzing the security of your Snowflake account and running threat detection with [Cloud SIEM](https://docs.datadoghq.com/security/cloud_siem/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_security_logs IntegrationSnowflakeAccount#snowflake_security_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_security_logs | IntegrationSnowflakeAccount#snowflake_security_logs}
 
 ---
 
@@ -683,7 +685,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Execution logs for your scheduled Snowflake tasks, covering start time, end time, status, and any error message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_task_history_logs IntegrationSnowflakeAccount#snowflake_task_history_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_task_history_logs | IntegrationSnowflakeAccount#snowflake_task_history_logs}
 
 ---
 
@@ -702,7 +704,7 @@ def put_settings(
 
 Identifier of the Snowflake account being monitored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_identifier IntegrationSnowflakeAccount#snowflake_account_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_identifier | IntegrationSnowflakeAccount#snowflake_account_identifier}
 
 ---
 
@@ -712,7 +714,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Snowflake user Datadog authenticates as.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#username IntegrationSnowflakeAccount#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#username | IntegrationSnowflakeAccount#username}
 
 ---
 
@@ -836,7 +838,7 @@ The construct id used in the generated config for the IntegrationSnowflakeAccoun
 
 The id of the existing IntegrationSnowflakeAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1160,7 +1162,7 @@ snowflake_integration_account_private_key_auth: IntegrationSnowflakeAccountAuthe
 
 The RSA key pair authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_integration_account_private_key_auth IntegrationSnowflakeAccount#snowflake_integration_account_private_key_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_integration_account_private_key_auth | IntegrationSnowflakeAccount#snowflake_integration_account_private_key_auth}
 
 ---
 
@@ -1208,7 +1210,7 @@ private_key_name: str
 
 Name that distinguishes this private key from other keys in Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_name IntegrationSnowflakeAccount#private_key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_name | IntegrationSnowflakeAccount#private_key_name}
 
 ---
 
@@ -1222,7 +1224,7 @@ auth_type: str
 
 The authentication method type. Valid values are `snowflake_private_key`. Defaults to `"snowflake_private_key"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#auth_type IntegrationSnowflakeAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#auth_type | IntegrationSnowflakeAccount#auth_type}
 
 ---
 
@@ -1238,7 +1240,7 @@ The private key, in PEM format.
 
 Exactly one of `private_key` or `private_key_wo` must be set. Prefer `private_key_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key IntegrationSnowflakeAccount#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key | IntegrationSnowflakeAccount#private_key}
 
 ---
 
@@ -1254,7 +1256,7 @@ Passphrase that decrypts the private key.
 
 Provide it only when the key is encrypted. Conflicts with `private_key_passphrase_wo`. Prefer `private_key_passphrase_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase IntegrationSnowflakeAccount#private_key_passphrase}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase | IntegrationSnowflakeAccount#private_key_passphrase}
 
 ---
 
@@ -1270,7 +1272,7 @@ Passphrase that decrypts the private key.
 
 Provide it only when the key is encrypted. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo IntegrationSnowflakeAccount#private_key_passphrase_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo | IntegrationSnowflakeAccount#private_key_passphrase_wo}
 
 ---
 
@@ -1284,7 +1286,7 @@ private_key_passphrase_wo_version: str
 
 Version trigger for private_key_passphrase_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo_version IntegrationSnowflakeAccount#private_key_passphrase_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo_version | IntegrationSnowflakeAccount#private_key_passphrase_wo_version}
 
 ---
 
@@ -1298,7 +1300,7 @@ private_key_wo: str
 
 The private key, in PEM format. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo IntegrationSnowflakeAccount#private_key_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo | IntegrationSnowflakeAccount#private_key_wo}
 
 ---
 
@@ -1312,7 +1314,7 @@ private_key_wo_version: str
 
 Version trigger for private_key_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo_version IntegrationSnowflakeAccount#private_key_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo_version | IntegrationSnowflakeAccount#private_key_wo_version}
 
 ---
 
@@ -1436,7 +1438,7 @@ authentication: IntegrationSnowflakeAccountAuthentication
 
 Authentication configured on the Snowflake integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#authentication IntegrationSnowflakeAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#authentication | IntegrationSnowflakeAccount#authentication}
 
 ---
 
@@ -1450,7 +1452,7 @@ name: str
 
 Human-readable name of the Snowflake integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#name IntegrationSnowflakeAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#name | IntegrationSnowflakeAccount#name}
 
 ---
 
@@ -1464,7 +1466,7 @@ settings: IntegrationSnowflakeAccountSettings
 
 Settings configured on the Snowflake integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -1478,7 +1480,7 @@ dataflows: IntegrationSnowflakeAccountDataflows
 
 Data Datadog collects from Snowflake, keyed by dataflow id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#dataflows IntegrationSnowflakeAccount#dataflows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#dataflows | IntegrationSnowflakeAccount#dataflows}
 
 ---
 
@@ -1526,7 +1528,7 @@ snowflake_account_usage_metrics: IntegrationSnowflakeAccountDataflowsSnowflakeAc
 
 Account-level usage metrics read from the Snowflake `ACCOUNT_USAGE` schema, covering storage usage, credit consumption, and query activity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_usage_metrics IntegrationSnowflakeAccount#snowflake_account_usage_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_usage_metrics | IntegrationSnowflakeAccount#snowflake_account_usage_metrics}
 
 ---
 
@@ -1542,7 +1544,7 @@ Cost data aggregated from the Snowflake `ORGANIZATION_USAGE` schema.
 
 Requires [Cloud Cost Management](https://docs.datadoghq.com/cloud_cost_management/) to be set up for your organization, and the ORGANIZATION_BILLING_VIEWER database role on the Snowflake role; without both this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_cloud_cost_metrics IntegrationSnowflakeAccount#snowflake_cloud_cost_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_cloud_cost_metrics | IntegrationSnowflakeAccount#snowflake_cloud_cost_metrics}
 
 ---
 
@@ -1556,7 +1558,7 @@ snowflake_data_observability_quality_monitoring: IntegrationSnowflakeAccountData
 
 Data Observability, which collects lineage and data quality information from your Snowflake databases so you can explore how data flows and detect and resolve quality issues.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_data_observability_quality_monitoring IntegrationSnowflakeAccount#snowflake_data_observability_quality_monitoring}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_data_observability_quality_monitoring | IntegrationSnowflakeAccount#snowflake_data_observability_quality_monitoring}
 
 ---
 
@@ -1572,7 +1574,7 @@ Records from your Snowflake event tables, used to monitor application behavior a
 
 `enabled` turns the dataflow on and off as a whole, and the per-record-type toggles in `settings` select which kinds of record it collects while it is on. The Snowflake role needs usage granted on the database, the schema, and the event table itself; without those grants this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_event_table_logs IntegrationSnowflakeAccount#snowflake_event_table_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_event_table_logs | IntegrationSnowflakeAccount#snowflake_event_table_logs}
 
 ---
 
@@ -1588,7 +1590,7 @@ Organization-level usage metrics read from the Snowflake `ORGANIZATION_USAGE` sc
 
 Reading that schema requires the ORGADMIN role; without it this dataflow collects no data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_organization_usage_metrics IntegrationSnowflakeAccount#snowflake_organization_usage_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_organization_usage_metrics | IntegrationSnowflakeAccount#snowflake_organization_usage_metrics}
 
 ---
 
@@ -1602,7 +1604,7 @@ snowflake_query_history_logs: IntegrationSnowflakeAccountDataflowsSnowflakeQuery
 
 Per-query logs that let you identify long-running, poorly performing, and expensive queries.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_query_history_logs IntegrationSnowflakeAccount#snowflake_query_history_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_query_history_logs | IntegrationSnowflakeAccount#snowflake_query_history_logs}
 
 ---
 
@@ -1616,7 +1618,7 @@ snowflake_security_logs: IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLo
 
 Security logs from the Snowflake `ACCOUNT_USAGE` schema, for analyzing the security of your Snowflake account and running threat detection with [Cloud SIEM](https://docs.datadoghq.com/security/cloud_siem/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_security_logs IntegrationSnowflakeAccount#snowflake_security_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_security_logs | IntegrationSnowflakeAccount#snowflake_security_logs}
 
 ---
 
@@ -1630,7 +1632,7 @@ snowflake_task_history_logs: IntegrationSnowflakeAccountDataflowsSnowflakeTaskHi
 
 Execution logs for your scheduled Snowflake tasks, covering start time, end time, status, and any error message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_task_history_logs IntegrationSnowflakeAccount#snowflake_task_history_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_task_history_logs | IntegrationSnowflakeAccount#snowflake_task_history_logs}
 
 ---
 
@@ -1666,7 +1668,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -1680,7 +1682,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsSettin
 
 Settings of the account usage metrics dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -1716,7 +1718,7 @@ The period each metric aggregates over.
 
 When `true`, metrics aggregate the past 24 hours on a rolling basis; when `false`, they aggregate the current day so far.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#account_usage_metrics_aggregate_last_24h IntegrationSnowflakeAccount#account_usage_metrics_aggregate_last_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#account_usage_metrics_aggregate_last_24h | IntegrationSnowflakeAccount#account_usage_metrics_aggregate_last_24h}
 
 ---
 
@@ -1752,7 +1754,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -1766,7 +1768,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsSettings
 
 Settings of the Cloud Cost Management dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -1802,7 +1804,7 @@ Snowflake query tags ingested as a comma-separated list of tag names, so that co
 
 Value must match regular expression '^([a-zA-Z0-9_.-]+(,[a-zA-Z0-9_.-]+)*)?$'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_tags IntegrationSnowflakeAccount#query_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_tags | IntegrationSnowflakeAccount#query_tags}
 
 ---
 
@@ -1838,7 +1840,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -1852,7 +1854,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityM
 
 Settings of the Data Observability dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -1888,7 +1890,7 @@ do_table_crawler_cron: str
 
 Cron expression setting how often Datadog crawls your Snowflake table metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#do_table_crawler_cron IntegrationSnowflakeAccount#do_table_crawler_cron}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#do_table_crawler_cron | IntegrationSnowflakeAccount#do_table_crawler_cron}
 
 ---
 
@@ -1902,7 +1904,7 @@ sync_snowflake_system_database: bool | IResolvable
 
 Whether metadata from the Snowflake `SNOWFLAKE` system database is included in Data Observability alongside your own databases.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#sync_snowflake_system_database IntegrationSnowflakeAccount#sync_snowflake_system_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#sync_snowflake_system_database | IntegrationSnowflakeAccount#sync_snowflake_system_database}
 
 ---
 
@@ -1938,7 +1940,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -1954,7 +1956,7 @@ Settings of the event table dataflow.
 
 Each record type is collected independently so that you can control ingestion costs, and every record type is ingested into Datadog as logs tagged with its `record_type`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -1996,7 +1998,7 @@ event_table_events_enabled: bool | IResolvable
 
 Whether records with a `record_type` of `event` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_events_enabled IntegrationSnowflakeAccount#event_table_events_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_events_enabled | IntegrationSnowflakeAccount#event_table_events_enabled}
 
 ---
 
@@ -2010,7 +2012,7 @@ event_table_logs_enabled: bool | IResolvable
 
 Whether records with a `record_type` of `log` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_enabled IntegrationSnowflakeAccount#event_table_logs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_enabled | IntegrationSnowflakeAccount#event_table_logs_enabled}
 
 ---
 
@@ -2024,7 +2026,7 @@ event_table_logs_interval_min: typing.Union[int, float]
 
 How often event table records are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_interval_min IntegrationSnowflakeAccount#event_table_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_interval_min | IntegrationSnowflakeAccount#event_table_logs_interval_min}
 
 ---
 
@@ -2038,7 +2040,7 @@ event_table_span_events_enabled: bool | IResolvable
 
 Whether records with a `record_type` of `span_event` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_span_events_enabled IntegrationSnowflakeAccount#event_table_span_events_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_span_events_enabled | IntegrationSnowflakeAccount#event_table_span_events_enabled}
 
 ---
 
@@ -2052,7 +2054,7 @@ event_table_spans_enabled: bool | IResolvable
 
 Whether records with a `record_type` of `span` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_spans_enabled IntegrationSnowflakeAccount#event_table_spans_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_spans_enabled | IntegrationSnowflakeAccount#event_table_spans_enabled}
 
 ---
 
@@ -2088,7 +2090,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -2102,7 +2104,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsS
 
 Settings of the organization usage metrics dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -2138,7 +2140,7 @@ The period each metric aggregates over.
 
 When `true`, metrics aggregate the past 24 hours on a rolling basis; when `false`, they aggregate the current day so far.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#organization_usage_metrics_aggregate_last_24h IntegrationSnowflakeAccount#organization_usage_metrics_aggregate_last_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#organization_usage_metrics_aggregate_last_24h | IntegrationSnowflakeAccount#organization_usage_metrics_aggregate_last_24h}
 
 ---
 
@@ -2174,7 +2176,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -2188,7 +2190,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsSettings
 
 Settings of the query history logs dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -2224,7 +2226,7 @@ join_query_history_with_access_history_enabled: bool | IResolvable
 
 Whether query logs are joined with Snowflake access history, which adds the objects each query read and wrote so you can follow how data is used and where it came from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#join_query_history_with_access_history_enabled IntegrationSnowflakeAccount#join_query_history_with_access_history_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#join_query_history_with_access_history_enabled | IntegrationSnowflakeAccount#join_query_history_with_access_history_enabled}
 
 ---
 
@@ -2238,7 +2240,7 @@ query_history_logs_interval_min: typing.Union[int, float]
 
 How often query history logs are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_history_logs_interval_min IntegrationSnowflakeAccount#query_history_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_history_logs_interval_min | IntegrationSnowflakeAccount#query_history_logs_interval_min}
 
 ---
 
@@ -2274,7 +2276,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -2288,7 +2290,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsSettings
 
 Settings of the security logs dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -2322,7 +2324,7 @@ security_logs_interval_min: typing.Union[int, float]
 
 How often security logs are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#security_logs_interval_min IntegrationSnowflakeAccount#security_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#security_logs_interval_min | IntegrationSnowflakeAccount#security_logs_interval_min}
 
 ---
 
@@ -2358,7 +2360,7 @@ enabled: bool | IResolvable
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -2372,7 +2374,7 @@ settings: IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsSettings
 
 Settings of the task history logs dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -2406,7 +2408,7 @@ task_history_logs_interval_min: typing.Union[int, float]
 
 How often task history logs are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#task_history_logs_interval_min IntegrationSnowflakeAccount#task_history_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#task_history_logs_interval_min | IntegrationSnowflakeAccount#task_history_logs_interval_min}
 
 ---
 
@@ -2442,7 +2444,7 @@ snowflake_account_identifier: str
 
 Identifier of the Snowflake account being monitored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_identifier IntegrationSnowflakeAccount#snowflake_account_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#snowflake_account_identifier | IntegrationSnowflakeAccount#snowflake_account_identifier}
 
 ---
 
@@ -2456,13 +2458,15 @@ username: str
 
 Snowflake user Datadog authenticates as.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#username IntegrationSnowflakeAccount#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#username | IntegrationSnowflakeAccount#username}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IntegrationSnowflakeAccountAuthenticationOutputReference <a name="IntegrationSnowflakeAccountAuthenticationOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountAuthenticationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountAuthenticationOutputReference.Initializer"></a>
 
@@ -2713,7 +2717,7 @@ def put_snowflake_integration_account_private_key_auth(
 
 Name that distinguishes this private key from other keys in Datadog.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_name IntegrationSnowflakeAccount#private_key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_name | IntegrationSnowflakeAccount#private_key_name}
 
 ---
 
@@ -2723,7 +2727,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The authentication method type. Valid values are `snowflake_private_key`. Defaults to `"snowflake_private_key"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#auth_type IntegrationSnowflakeAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#auth_type | IntegrationSnowflakeAccount#auth_type}
 
 ---
 
@@ -2735,7 +2739,7 @@ The private key, in PEM format.
 
 Exactly one of `private_key` or `private_key_wo` must be set. Prefer `private_key_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key IntegrationSnowflakeAccount#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key | IntegrationSnowflakeAccount#private_key}
 
 ---
 
@@ -2747,7 +2751,7 @@ Passphrase that decrypts the private key.
 
 Provide it only when the key is encrypted. Conflicts with `private_key_passphrase_wo`. Prefer `private_key_passphrase_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase IntegrationSnowflakeAccount#private_key_passphrase}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase | IntegrationSnowflakeAccount#private_key_passphrase}
 
 ---
 
@@ -2759,7 +2763,7 @@ Passphrase that decrypts the private key.
 
 Provide it only when the key is encrypted. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo IntegrationSnowflakeAccount#private_key_passphrase_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo | IntegrationSnowflakeAccount#private_key_passphrase_wo}
 
 ---
 
@@ -2769,7 +2773,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Version trigger for private_key_passphrase_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo_version IntegrationSnowflakeAccount#private_key_passphrase_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_passphrase_wo_version | IntegrationSnowflakeAccount#private_key_passphrase_wo_version}
 
 ---
 
@@ -2779,7 +2783,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The private key, in PEM format. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo IntegrationSnowflakeAccount#private_key_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo | IntegrationSnowflakeAccount#private_key_wo}
 
 ---
 
@@ -2789,7 +2793,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Version trigger for private_key_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo_version IntegrationSnowflakeAccount#private_key_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#private_key_wo_version | IntegrationSnowflakeAccount#private_key_wo_version}
 
 ---
 
@@ -2868,6 +2872,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountAuthentication
 
 
 ### IntegrationSnowflakeAccountAuthenticationSnowflakeIntegrationAccountPrivateKeyAuthOutputReference <a name="IntegrationSnowflakeAccountAuthenticationSnowflakeIntegrationAccountPrivateKeyAuthOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountAuthenticationSnowflakeIntegrationAccountPrivateKeyAuthOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountAuthenticationSnowflakeIntegrationAccountPrivateKeyAuthOutputReference.Initializer"></a>
 
@@ -3372,6 +3378,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountAuthenticationSnowflake
 
 ### IntegrationSnowflakeAccountDataflowsOutputReference <a name="IntegrationSnowflakeAccountDataflowsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsOutputReference.Initializer"></a>
 
 ```python
@@ -3629,7 +3637,7 @@ def put_snowflake_account_usage_metrics(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3639,7 +3647,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the account usage metrics dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3658,7 +3666,7 @@ def put_snowflake_cloud_cost_metrics(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3668,7 +3676,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the Cloud Cost Management dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3687,7 +3695,7 @@ def put_snowflake_data_observability_quality_monitoring(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3697,7 +3705,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the Data Observability dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3716,7 +3724,7 @@ def put_snowflake_event_table_logs(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3728,7 +3736,7 @@ Settings of the event table dataflow.
 
 Each record type is collected independently so that you can control ingestion costs, and every record type is ingested into Datadog as logs tagged with its `record_type`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3747,7 +3755,7 @@ def put_snowflake_organization_usage_metrics(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3757,7 +3765,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the organization usage metrics dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3776,7 +3784,7 @@ def put_snowflake_query_history_logs(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3786,7 +3794,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the query history logs dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3805,7 +3813,7 @@ def put_snowflake_security_logs(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3815,7 +3823,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the security logs dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -3834,7 +3842,7 @@ def put_snowflake_task_history_logs(
 
 Whether Datadog collects this data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled IntegrationSnowflakeAccount#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#enabled | IntegrationSnowflakeAccount#enabled}
 
 ---
 
@@ -3844,7 +3852,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Settings of the task history logs dataflow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings IntegrationSnowflakeAccount#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#settings | IntegrationSnowflakeAccount#settings}
 
 ---
 
@@ -4120,6 +4128,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflows
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsOutputReference.Initializer"></a>
 
 ```python
@@ -4365,7 +4375,7 @@ The period each metric aggregates over.
 
 When `true`, metrics aggregate the past 24 hours on a rolling basis; when `false`, they aggregate the current day so far.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#account_usage_metrics_aggregate_last_24h IntegrationSnowflakeAccount#account_usage_metrics_aggregate_last_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#account_usage_metrics_aggregate_last_24h | IntegrationSnowflakeAccount#account_usage_metrics_aggregate_last_24h}
 
 ---
 
@@ -4472,6 +4482,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeAccou
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeAccountUsageMetricsSettingsOutputReference.Initializer"></a>
 
@@ -4776,6 +4788,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeAccou
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsOutputReference.Initializer"></a>
 
 ```python
@@ -5021,7 +5035,7 @@ Snowflake query tags ingested as a comma-separated list of tag names, so that co
 
 Value must match regular expression '^([a-zA-Z0-9_.-]+(,[a-zA-Z0-9_.-]+)*)?$'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_tags IntegrationSnowflakeAccount#query_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_tags | IntegrationSnowflakeAccount#query_tags}
 
 ---
 
@@ -5128,6 +5142,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeCloud
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeCloudCostMetricsSettingsOutputReference.Initializer"></a>
 
@@ -5432,6 +5448,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeCloud
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringOutputReference.Initializer"></a>
 
 ```python
@@ -5676,7 +5694,7 @@ def put_settings(
 
 Cron expression setting how often Datadog crawls your Snowflake table metadata.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#do_table_crawler_cron IntegrationSnowflakeAccount#do_table_crawler_cron}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#do_table_crawler_cron | IntegrationSnowflakeAccount#do_table_crawler_cron}
 
 ---
 
@@ -5686,7 +5704,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether metadata from the Snowflake `SNOWFLAKE` system database is included in Data Observability alongside your own databases.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#sync_snowflake_system_database IntegrationSnowflakeAccount#sync_snowflake_system_database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#sync_snowflake_system_database | IntegrationSnowflakeAccount#sync_snowflake_system_database}
 
 ---
 
@@ -5793,6 +5811,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeDataO
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeDataObservabilityQualityMonitoringSettingsOutputReference.Initializer"></a>
 
@@ -6126,6 +6146,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeDataO
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsOutputReference.Initializer"></a>
 
 ```python
@@ -6373,7 +6395,7 @@ def put_settings(
 
 Whether records with a `record_type` of `event` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_events_enabled IntegrationSnowflakeAccount#event_table_events_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_events_enabled | IntegrationSnowflakeAccount#event_table_events_enabled}
 
 ---
 
@@ -6383,7 +6405,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether records with a `record_type` of `log` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_enabled IntegrationSnowflakeAccount#event_table_logs_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_enabled | IntegrationSnowflakeAccount#event_table_logs_enabled}
 
 ---
 
@@ -6393,7 +6415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 How often event table records are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_interval_min IntegrationSnowflakeAccount#event_table_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_logs_interval_min | IntegrationSnowflakeAccount#event_table_logs_interval_min}
 
 ---
 
@@ -6403,7 +6425,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether records with a `record_type` of `span_event` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_span_events_enabled IntegrationSnowflakeAccount#event_table_span_events_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_span_events_enabled | IntegrationSnowflakeAccount#event_table_span_events_enabled}
 
 ---
 
@@ -6413,7 +6435,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether records with a `record_type` of `span` are collected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_spans_enabled IntegrationSnowflakeAccount#event_table_spans_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#event_table_spans_enabled | IntegrationSnowflakeAccount#event_table_spans_enabled}
 
 ---
 
@@ -6520,6 +6542,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeEvent
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeEventTableLogsSettingsOutputReference.Initializer"></a>
 
@@ -6940,6 +6964,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeEvent
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsOutputReference.Initializer"></a>
 
 ```python
@@ -7185,7 +7211,7 @@ The period each metric aggregates over.
 
 When `true`, metrics aggregate the past 24 hours on a rolling basis; when `false`, they aggregate the current day so far.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#organization_usage_metrics_aggregate_last_24h IntegrationSnowflakeAccount#organization_usage_metrics_aggregate_last_24h}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#organization_usage_metrics_aggregate_last_24h | IntegrationSnowflakeAccount#organization_usage_metrics_aggregate_last_24h}
 
 ---
 
@@ -7292,6 +7318,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeOrgan
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeOrganizationUsageMetricsSettingsOutputReference.Initializer"></a>
 
@@ -7596,6 +7624,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeOrgan
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsOutputReference.Initializer"></a>
 
 ```python
@@ -7840,7 +7870,7 @@ def put_settings(
 
 Whether query logs are joined with Snowflake access history, which adds the objects each query read and wrote so you can follow how data is used and where it came from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#join_query_history_with_access_history_enabled IntegrationSnowflakeAccount#join_query_history_with_access_history_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#join_query_history_with_access_history_enabled | IntegrationSnowflakeAccount#join_query_history_with_access_history_enabled}
 
 ---
 
@@ -7850,7 +7880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 How often query history logs are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_history_logs_interval_min IntegrationSnowflakeAccount#query_history_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#query_history_logs_interval_min | IntegrationSnowflakeAccount#query_history_logs_interval_min}
 
 ---
 
@@ -7957,6 +7987,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeQuery
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeQueryHistoryLogsSettingsOutputReference.Initializer"></a>
 
@@ -8290,6 +8322,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeQuery
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsOutputReference.Initializer"></a>
 
 ```python
@@ -8533,7 +8567,7 @@ def put_settings(
 
 How often security logs are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#security_logs_interval_min IntegrationSnowflakeAccount#security_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#security_logs_interval_min | IntegrationSnowflakeAccount#security_logs_interval_min}
 
 ---
 
@@ -8640,6 +8674,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeSecur
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeSecurityLogsSettingsOutputReference.Initializer"></a>
 
@@ -8944,6 +8980,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeSecur
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsOutputReference.Initializer"></a>
 
 ```python
@@ -9187,7 +9225,7 @@ def put_settings(
 
 How often task history logs are collected, in minutes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#task_history_logs_interval_min IntegrationSnowflakeAccount#task_history_logs_interval_min}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_snowflake_account#task_history_logs_interval_min | IntegrationSnowflakeAccount#task_history_logs_interval_min}
 
 ---
 
@@ -9294,6 +9332,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeTaskH
 
 
 ### IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsSettingsOutputReference <a name="IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountDataflowsSnowflakeTaskHistoryLogsSettingsOutputReference.Initializer"></a>
 
@@ -9597,6 +9637,8 @@ internal_value: IResolvable | IntegrationSnowflakeAccountDataflowsSnowflakeTaskH
 
 
 ### IntegrationSnowflakeAccountSettingsOutputReference <a name="IntegrationSnowflakeAccountSettingsOutputReference" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountSettingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationSnowflakeAccount.IntegrationSnowflakeAccountSettingsOutputReference.Initializer"></a>
 

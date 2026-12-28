@@ -4,7 +4,9 @@
 
 ### StatusPageComponent <a name="StatusPageComponent" id="@cdktn/provider-datadog.statusPageComponent.StatusPageComponent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component datadog_status_page_component}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component | datadog_status_page_component}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPageComponent.StatusPageComponent.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#name StatusPageComponent#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#name | StatusPageComponent#name}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The ID of the status page this component belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#page_id StatusPageComponent#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#page_id | StatusPageComponent#page_id}
 
 ---
 
@@ -136,7 +138,7 @@ The position of the component on the status page.
 
 Must be between `0` and the current number of existing components on the page, inclusive (that is, it can append one past the current highest position, but cannot skip ahead further or be negative). A `position` value that depends on a sibling component being created first requires an explicit `depends_on` on that sibling to guarantee creation order.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#position StatusPageComponent#position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#position | StatusPageComponent#position}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The type of the component. Valid values are: component, group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#type StatusPageComponent#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#type | StatusPageComponent#type}
 
 ---
 
@@ -156,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The sub-components of a component of type `group`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#components StatusPageComponent#components}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#components | StatusPageComponent#components}
 
 ---
 
@@ -714,7 +716,7 @@ The construct id used in the generated config for the StatusPageComponent to imp
 
 The id of the existing StatusPageComponent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1097,7 +1099,7 @@ name: str
 
 The name of the sub-component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#name StatusPageComponent#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#name | StatusPageComponent#name}
 
 ---
 
@@ -1111,7 +1113,7 @@ type: str
 
 The type of the sub-component. Valid value is: component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#type StatusPageComponent#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#type | StatusPageComponent#type}
 
 ---
 
@@ -1127,7 +1129,7 @@ The position of the sub-component within the group.
 
 Either every sub-component in the group must set this, or none of them should - if all are omitted, position is inferred from declaration order for a new group, or defaults to `0` (i.e. the front of the group, shifting existing siblings back) when adding a single new child to an existing group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#position StatusPageComponent#position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#position | StatusPageComponent#position}
 
 ---
 
@@ -1253,7 +1255,7 @@ name: str
 
 The name of the component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#name StatusPageComponent#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#name | StatusPageComponent#name}
 
 ---
 
@@ -1267,7 +1269,7 @@ page_id: str
 
 The ID of the status page this component belongs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#page_id StatusPageComponent#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#page_id | StatusPageComponent#page_id}
 
 ---
 
@@ -1283,7 +1285,7 @@ The position of the component on the status page.
 
 Must be between `0` and the current number of existing components on the page, inclusive (that is, it can append one past the current highest position, but cannot skip ahead further or be negative). A `position` value that depends on a sibling component being created first requires an explicit `depends_on` on that sibling to guarantee creation order.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#position StatusPageComponent#position}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#position | StatusPageComponent#position}
 
 ---
 
@@ -1297,7 +1299,7 @@ type: str
 
 The type of the component. Valid values are: component, group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#type StatusPageComponent#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#type | StatusPageComponent#type}
 
 ---
 
@@ -1311,13 +1313,15 @@ components: IResolvable | typing.List[StatusPageComponentComponents]
 
 The sub-components of a component of type `group`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#components StatusPageComponent#components}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/status_page_component#components | StatusPageComponent#components}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### StatusPageComponentComponentsList <a name="StatusPageComponentComponentsList" id="@cdktn/provider-datadog.statusPageComponent.StatusPageComponentComponentsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPageComponent.StatusPageComponentComponentsList.Initializer"></a>
 
@@ -1488,6 +1492,8 @@ internal_value: IResolvable | typing.List[StatusPageComponentComponents]
 
 
 ### StatusPageComponentComponentsOutputReference <a name="StatusPageComponentComponentsOutputReference" id="@cdktn/provider-datadog.statusPageComponent.StatusPageComponentComponentsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.statusPageComponent.StatusPageComponentComponentsOutputReference.Initializer"></a>
 

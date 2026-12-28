@@ -4,7 +4,9 @@
 
 ### DataDatadogIntegrationAwsIamPermissions <a name="DataDatadogIntegrationAwsIamPermissions" id="@cdktn/provider-datadog.dataDatadogIntegrationAwsIamPermissions.DataDatadogIntegrationAwsIamPermissions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_iam_permissions datadog_integration_aws_iam_permissions}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_iam_permissions | datadog_integration_aws_iam_permissions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogIntegrationAwsIamPermissions.DataDatadogIntegrationAwsIamPermissions.Initializer"></a>
 
@@ -472,7 +474,7 @@ The construct id used in the generated config for the DataDatadogIntegrationAwsI
 
 The id of the existing DataDatadogIntegrationAwsIamPermissions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_iam_permissions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/integration_aws_iam_permissions#import | import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### TelemetryQuota <a name="TelemetryQuota" id="@cdktn/provider-datadog.telemetryQuota.TelemetryQuota"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota datadog_telemetry_quota}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota | datadog_telemetry_quota}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.telemetryQuota.TelemetryQuota.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the TelemetryQuota to import.
 
 The id of the existing TelemetryQuota that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1133,7 +1135,7 @@ public readonly granularity: string;
 
 The length of the quota window. Changing this value replaces the quota. Valid values are `daily`, `monthly`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#granularity TelemetryQuota#granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#granularity | TelemetryQuota#granularity}
 
 ---
 
@@ -1147,7 +1149,7 @@ public readonly limit: number;
 
 The maximum number of events allowed in each quota window. Value must be between 1 and 1000000000000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#limit TelemetryQuota#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#limit | TelemetryQuota#limit}
 
 ---
 
@@ -1161,7 +1163,7 @@ public readonly name: string;
 
 The name of the quota. At most 200 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#name TelemetryQuota#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#name | TelemetryQuota#name}
 
 ---
 
@@ -1175,7 +1177,7 @@ public readonly origin: string;
 
 The telemetry source the quota applies to. Changing this value replaces the quota. Valid values are `logs`, `spans`, `metrics`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#origin TelemetryQuota#origin}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#origin | TelemetryQuota#origin}
 
 ---
 
@@ -1191,7 +1193,7 @@ The percentage of the limit above which all events are dropped.
 
 Must be greater than `sampling_threshold` when both are set. Removing it turns dropping off. Value must be between 1 and 150.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#dropping_threshold TelemetryQuota#dropping_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#dropping_threshold | TelemetryQuota#dropping_threshold}
 
 ---
 
@@ -1205,7 +1207,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the quota is enforced. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#enabled TelemetryQuota#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#enabled | TelemetryQuota#enabled}
 
 ---
 
@@ -1221,7 +1223,7 @@ The usage percentages at which notifications are sent, and the targets that rece
 
 Updating this list replaces all of the quota's notification thresholds. At most 10 thresholds, each unique.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#notification_thresholds TelemetryQuota#notification_thresholds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#notification_thresholds | TelemetryQuota#notification_thresholds}
 
 ---
 
@@ -1237,7 +1239,7 @@ The percentage of events to keep while the quota is sampling.
 
 Must be set together with `sampling_threshold`. Not supported when `origin` is `metrics`. Removing it turns sampling off. Value must be between 1 and 99.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#sampling_rate TelemetryQuota#sampling_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#sampling_rate | TelemetryQuota#sampling_rate}
 
 ---
 
@@ -1253,7 +1255,7 @@ The percentage of the limit above which events are sampled.
 
 Must be set together with `sampling_rate`. Not supported when `origin` is `metrics`. Removing it turns sampling off. Value must be between 1 and 149.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#sampling_threshold TelemetryQuota#sampling_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#sampling_threshold | TelemetryQuota#sampling_threshold}
 
 ---
 
@@ -1286,7 +1288,7 @@ public readonly targets: string[];
 
 The notification targets, such as `@user@example.com` or `@slack-channel`. Between 1 and 10 targets, each at most 200 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#targets TelemetryQuota#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#targets | TelemetryQuota#targets}
 
 ---
 
@@ -1300,13 +1302,15 @@ public readonly threshold: number;
 
 The percentage of the quota limit at which notifications are sent. Value must be between 0 and 150.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#threshold TelemetryQuota#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/telemetry_quota#threshold | TelemetryQuota#threshold}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TelemetryQuotaNotificationThresholdsList <a name="TelemetryQuotaNotificationThresholdsList" id="@cdktn/provider-datadog.telemetryQuota.TelemetryQuotaNotificationThresholdsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.telemetryQuota.TelemetryQuotaNotificationThresholdsList.Initializer"></a>
 
@@ -1467,6 +1471,8 @@ public readonly internalValue: IResolvable | TelemetryQuotaNotificationThreshold
 
 
 ### TelemetryQuotaNotificationThresholdsOutputReference <a name="TelemetryQuotaNotificationThresholdsOutputReference" id="@cdktn/provider-datadog.telemetryQuota.TelemetryQuotaNotificationThresholdsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.telemetryQuota.TelemetryQuotaNotificationThresholdsOutputReference.Initializer"></a>
 

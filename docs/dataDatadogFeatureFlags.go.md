@@ -4,7 +4,9 @@
 
 ### DataDatadogFeatureFlags <a name="DataDatadogFeatureFlags" id="@cdktn/provider-datadog.dataDatadogFeatureFlags.DataDatadogFeatureFlags"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/feature_flags datadog_feature_flags}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/feature_flags | datadog_feature_flags}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFeatureFlags.DataDatadogFeatureFlags.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataDatadogFeatureFlags to
 
 The id of the existing DataDatadogFeatureFlags that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/feature_flags#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/feature_flags#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -749,7 +751,7 @@ Key *string
 
 Optional exact, case-sensitive flag key filter. Omit to list all non-archived flags. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/feature_flags#key DataDatadogFeatureFlags#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/feature_flags#key | DataDatadogFeatureFlags#key}
 
 ---
 
@@ -769,6 +771,8 @@ import "github.com/cdktn-io/cdktn-provider-datadog-go/datadog/v18/datadatadogfea
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogFeatureFlagsFlagsList <a name="DataDatadogFeatureFlagsFlagsList" id="@cdktn/provider-datadog.dataDatadogFeatureFlags.DataDatadogFeatureFlagsFlagsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFeatureFlags.DataDatadogFeatureFlagsFlagsList.Initializer"></a>
 
@@ -918,6 +922,8 @@ func Fqn() *string
 
 
 ### DataDatadogFeatureFlagsFlagsOutputReference <a name="DataDatadogFeatureFlagsFlagsOutputReference" id="@cdktn/provider-datadog.dataDatadogFeatureFlags.DataDatadogFeatureFlagsFlagsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFeatureFlags.DataDatadogFeatureFlagsFlagsOutputReference.Initializer"></a>
 

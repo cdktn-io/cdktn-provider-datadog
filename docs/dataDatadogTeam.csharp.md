@@ -4,7 +4,9 @@
 
 ### DataDatadogTeam <a name="DataDatadogTeam" id="@cdktn/provider-datadog.dataDatadogTeam.DataDatadogTeam"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team datadog_team}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team | datadog_team}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogTeam.DataDatadogTeam.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataDatadogTeam to import.
 
 The id of the existing DataDatadogTeam that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -846,7 +848,7 @@ public string FilterKeyword { get; set; }
 
 Search query. Can be team name, team handle, or email of team member.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team#filter_keyword DataDatadogTeam#filter_keyword}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team#filter_keyword | DataDatadogTeam#filter_keyword}
 
 ---
 
@@ -860,7 +862,7 @@ public string TeamId { get; set; }
 
 The team's identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team#team_id DataDatadogTeam#team_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/team#team_id | DataDatadogTeam#team_id}
 
 ---
 

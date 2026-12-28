@@ -4,7 +4,9 @@
 
 ### AppsecWafCustomRule <a name="AppsecWafCustomRule" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule datadog_appsec_waf_custom_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule | datadog_appsec_waf_custom_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRule.Initializer"></a>
 
@@ -591,7 +593,7 @@ The construct id used in the generated config for the AppsecWafCustomRule to imp
 
 The id of the existing AppsecWafCustomRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1005,7 +1007,7 @@ public string Action { get; set; }
 
 Override the default action to take when the WAF custom rule would block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#action AppsecWafCustomRule#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#action | AppsecWafCustomRule#action}
 
 ---
 
@@ -1019,7 +1021,7 @@ public AppsecWafCustomRuleActionParameters Parameters { get; set; }
 
 parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#parameters AppsecWafCustomRule#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#parameters | AppsecWafCustomRule#parameters}
 
 ---
 
@@ -1055,7 +1057,7 @@ public string Location { get; set; }
 
 The location to redirect to when the WAF custom rule triggers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#location AppsecWafCustomRule#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#location | AppsecWafCustomRule#location}
 
 ---
 
@@ -1069,7 +1071,7 @@ public double StatusCode { get; set; }
 
 The status code to return when the WAF custom rule triggers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#status_code AppsecWafCustomRule#status_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#status_code | AppsecWafCustomRule#status_code}
 
 ---
 
@@ -1105,7 +1107,7 @@ public string Operator { get; set; }
 
 Operator to use for the WAF Condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#operator AppsecWafCustomRule#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#operator | AppsecWafCustomRule#operator}
 
 ---
 
@@ -1119,7 +1121,7 @@ public AppsecWafCustomRuleConditionParameters Parameters { get; set; }
 
 parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#parameters AppsecWafCustomRule#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#parameters | AppsecWafCustomRule#parameters}
 
 ---
 
@@ -1163,7 +1165,7 @@ public string Data { get; set; }
 
 Identifier of a list of data from the denylist. Can only be used as substitution from the list parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#data AppsecWafCustomRule#data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#data | AppsecWafCustomRule#data}
 
 ---
 
@@ -1177,7 +1179,7 @@ public IResolvable|AppsecWafCustomRuleConditionParametersInput[] Input { get; se
 
 input block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#input AppsecWafCustomRule#input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#input | AppsecWafCustomRule#input}
 
 ---
 
@@ -1191,7 +1193,7 @@ public string[] List { get; set; }
 
 List of value to use with the condition. Only used with the phrase_match, !phrase_match, exact_match and !exact_match operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#list AppsecWafCustomRule#list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#list | AppsecWafCustomRule#list}
 
 ---
 
@@ -1205,7 +1207,7 @@ public AppsecWafCustomRuleConditionParametersOptions Options { get; set; }
 
 options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#options AppsecWafCustomRule#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#options | AppsecWafCustomRule#options}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string Regex { get; set; }
 
 Regex to use with the condition. Only used with match_regex and !match_regex operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#regex AppsecWafCustomRule#regex}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#regex | AppsecWafCustomRule#regex}
 
 ---
 
@@ -1233,7 +1235,7 @@ public string Value { get; set; }
 
 Store the captured value in the specified tag name. Only used with the capture_data operator.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#value AppsecWafCustomRule#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#value | AppsecWafCustomRule#value}
 
 ---
 
@@ -1269,7 +1271,7 @@ public string Address { get; set; }
 
 Input from the request on which the condition should apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#address AppsecWafCustomRule#address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#address | AppsecWafCustomRule#address}
 
 ---
 
@@ -1283,7 +1285,7 @@ public string[] KeyPath { get; set; }
 
 Specific path for the input.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#key_path AppsecWafCustomRule#key_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#key_path | AppsecWafCustomRule#key_path}
 
 ---
 
@@ -1319,7 +1321,7 @@ public bool|IResolvable CaseSensitive { get; set; }
 
 Evaluate the value as case sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#case_sensitive AppsecWafCustomRule#case_sensitive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#case_sensitive | AppsecWafCustomRule#case_sensitive}
 
 ---
 
@@ -1333,7 +1335,7 @@ public double MinLength { get; set; }
 
 Only evaluate this condition if the value has a minimum amount of characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#min_length AppsecWafCustomRule#min_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#min_length | AppsecWafCustomRule#min_length}
 
 ---
 
@@ -1465,7 +1467,7 @@ public bool|IResolvable Blocking { get; set; }
 
 Indicates whether the WAF custom rule will block the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#blocking AppsecWafCustomRule#blocking}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#blocking | AppsecWafCustomRule#blocking}
 
 ---
 
@@ -1479,7 +1481,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Indicates whether the WAF custom rule is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#enabled AppsecWafCustomRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#enabled | AppsecWafCustomRule#enabled}
 
 ---
 
@@ -1493,7 +1495,7 @@ public string Name { get; set; }
 
 The Name of the WAF custom rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#name AppsecWafCustomRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#name | AppsecWafCustomRule#name}
 
 ---
 
@@ -1509,7 +1511,7 @@ Tags associated with the WAF custom rule.
 
 `category` and `type` tags are required. Supported categories include `business_logic`, `attack_attempt` and `security_response`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#tags AppsecWafCustomRule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#tags | AppsecWafCustomRule#tags}
 
 ---
 
@@ -1523,7 +1525,7 @@ public AppsecWafCustomRuleAction Action { get; set; }
 
 action block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#action AppsecWafCustomRule#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#action | AppsecWafCustomRule#action}
 
 ---
 
@@ -1537,7 +1539,7 @@ public IResolvable|AppsecWafCustomRuleCondition[] Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#condition AppsecWafCustomRule#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#condition | AppsecWafCustomRule#condition}
 
 ---
 
@@ -1551,7 +1553,7 @@ public string PathGlob { get; set; }
 
 The path glob for the WAF custom rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#path_glob AppsecWafCustomRule#path_glob}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#path_glob | AppsecWafCustomRule#path_glob}
 
 ---
 
@@ -1565,7 +1567,7 @@ public IResolvable|AppsecWafCustomRuleScope[] Scope { get; set; }
 
 scope block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#scope AppsecWafCustomRule#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#scope | AppsecWafCustomRule#scope}
 
 ---
 
@@ -1601,7 +1603,7 @@ public string Env { get; set; }
 
 The environment scope for the WAF custom rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#env AppsecWafCustomRule#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#env | AppsecWafCustomRule#env}
 
 ---
 
@@ -1615,13 +1617,15 @@ public string Service { get; set; }
 
 The service scope for the WAF custom rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#service AppsecWafCustomRule#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_custom_rule#service | AppsecWafCustomRule#service}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppsecWafCustomRuleActionOutputReference <a name="AppsecWafCustomRuleActionOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleActionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleActionOutputReference.Initializer"></a>
 
@@ -1943,6 +1947,8 @@ public IResolvable|AppsecWafCustomRuleAction InternalValue { get; }
 
 ### AppsecWafCustomRuleActionParametersOutputReference <a name="AppsecWafCustomRuleActionParametersOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleActionParametersOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleActionParametersOutputReference.Initializer"></a>
 
 ```csharp
@@ -2250,6 +2256,8 @@ public IResolvable|AppsecWafCustomRuleActionParameters InternalValue { get; }
 
 ### AppsecWafCustomRuleConditionList <a name="AppsecWafCustomRuleConditionList" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionList.Initializer"></a>
 
 ```csharp
@@ -2409,6 +2417,8 @@ public IResolvable|AppsecWafCustomRuleCondition[] InternalValue { get; }
 
 
 ### AppsecWafCustomRuleConditionOutputReference <a name="AppsecWafCustomRuleConditionOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionOutputReference.Initializer"></a>
 
@@ -2748,6 +2758,8 @@ public IResolvable|AppsecWafCustomRuleCondition InternalValue { get; }
 
 ### AppsecWafCustomRuleConditionParametersInputList <a name="AppsecWafCustomRuleConditionParametersInputList" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersInputList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersInputList.Initializer"></a>
 
 ```csharp
@@ -2907,6 +2919,8 @@ public IResolvable|AppsecWafCustomRuleConditionParametersInput[] InternalValue {
 
 
 ### AppsecWafCustomRuleConditionParametersInputOutputReference <a name="AppsecWafCustomRuleConditionParametersInputOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersInputOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersInputOutputReference.Initializer"></a>
 
@@ -3233,6 +3247,8 @@ public IResolvable|AppsecWafCustomRuleConditionParametersInput InternalValue { g
 
 ### AppsecWafCustomRuleConditionParametersOptionsOutputReference <a name="AppsecWafCustomRuleConditionParametersOptionsOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersOptionsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersOptionsOutputReference.Initializer"></a>
 
 ```csharp
@@ -3539,6 +3555,8 @@ public IResolvable|AppsecWafCustomRuleConditionParametersOptions InternalValue {
 
 
 ### AppsecWafCustomRuleConditionParametersOutputReference <a name="AppsecWafCustomRuleConditionParametersOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleConditionParametersOutputReference.Initializer"></a>
 
@@ -3989,6 +4007,8 @@ public IResolvable|AppsecWafCustomRuleConditionParameters InternalValue { get; }
 
 ### AppsecWafCustomRuleScopeList <a name="AppsecWafCustomRuleScopeList" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleScopeList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleScopeList.Initializer"></a>
 
 ```csharp
@@ -4148,6 +4168,8 @@ public IResolvable|AppsecWafCustomRuleScope[] InternalValue { get; }
 
 
 ### AppsecWafCustomRuleScopeOutputReference <a name="AppsecWafCustomRuleScopeOutputReference" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleScopeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafCustomRule.AppsecWafCustomRuleScopeOutputReference.Initializer"></a>
 

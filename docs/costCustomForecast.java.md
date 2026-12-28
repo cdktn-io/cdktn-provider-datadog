@@ -4,7 +4,9 @@
 
 ### CostCustomForecast <a name="CostCustomForecast" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecast"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast datadog_cost_custom_forecast}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast | datadog_cost_custom_forecast}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecast.Initializer"></a>
 
@@ -108,7 +110,7 @@ The UUID of the budget that this custom forecast belongs to.
 
 Changing this value forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#budget_uid CostCustomForecast#budget_uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#budget_uid | CostCustomForecast#budget_uid}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 entries block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#entries CostCustomForecast#entries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#entries | CostCustomForecast#entries}
 
 ---
 
@@ -622,7 +624,7 @@ The construct id used in the generated config for the CostCustomForecast to impo
 
 The id of the existing CostCustomForecast that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1034,7 +1036,7 @@ The UUID of the budget that this custom forecast belongs to.
 
 Changing this value forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#budget_uid CostCustomForecast#budget_uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#budget_uid | CostCustomForecast#budget_uid}
 
 ---
 
@@ -1048,7 +1050,7 @@ public IResolvable|java.util.List<CostCustomForecastEntries> getEntries();
 
 entries block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#entries CostCustomForecast#entries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#entries | CostCustomForecast#entries}
 
 ---
 
@@ -1086,7 +1088,7 @@ public java.lang.Number getAmount();
 
 The forecast override amount for the month. Value must be at least 0.000000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#amount CostCustomForecast#amount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#amount | CostCustomForecast#amount}
 
 ---
 
@@ -1100,7 +1102,7 @@ public java.lang.Number getMonth();
 
 The month the entry applies to, in `YYYYMM` format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#month CostCustomForecast#month}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#month | CostCustomForecast#month}
 
 ---
 
@@ -1114,7 +1116,7 @@ public IResolvable|java.util.List<CostCustomForecastEntriesTagFilters> getTagFil
 
 tag_filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_filters CostCustomForecast#tag_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_filters | CostCustomForecast#tag_filters}
 
 ---
 
@@ -1135,8 +1137,8 @@ CostCustomForecastEntriesTagFilters.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFilters.property.tagKey">tagKey</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_key CostCustomForecast#tag_key}. |
-| <code><a href="#@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFilters.property.tagValue">tagValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_value CostCustomForecast#tag_value}. |
+| <code><a href="#@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFilters.property.tagKey">tagKey</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_key \| CostCustomForecast#tag_key}. |
+| <code><a href="#@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFilters.property.tagValue">tagValue</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_value \| CostCustomForecast#tag_value}. |
 
 ---
 
@@ -1148,7 +1150,7 @@ public java.lang.String getTagKey();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_key CostCustomForecast#tag_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_key | CostCustomForecast#tag_key}.
 
 ---
 
@@ -1160,13 +1162,15 @@ public java.lang.String getTagValue();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_value CostCustomForecast#tag_value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/cost_custom_forecast#tag_value | CostCustomForecast#tag_value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CostCustomForecastEntriesList <a name="CostCustomForecastEntriesList" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesList.Initializer"></a>
 
@@ -1327,6 +1331,8 @@ public IResolvable|java.util.List<CostCustomForecastEntries> getInternalValue();
 
 
 ### CostCustomForecastEntriesOutputReference <a name="CostCustomForecastEntriesOutputReference" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesOutputReference.Initializer"></a>
 
@@ -1681,6 +1687,8 @@ public IResolvable|CostCustomForecastEntries getInternalValue();
 
 ### CostCustomForecastEntriesTagFiltersList <a name="CostCustomForecastEntriesTagFiltersList" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFiltersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFiltersList.Initializer"></a>
 
 ```java
@@ -1840,6 +1848,8 @@ public IResolvable|java.util.List<CostCustomForecastEntriesTagFilters> getIntern
 
 
 ### CostCustomForecastEntriesTagFiltersOutputReference <a name="CostCustomForecastEntriesTagFiltersOutputReference" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFiltersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.costCustomForecast.CostCustomForecastEntriesTagFiltersOutputReference.Initializer"></a>
 

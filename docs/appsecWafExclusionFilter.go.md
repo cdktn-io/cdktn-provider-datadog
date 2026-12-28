@@ -4,7 +4,9 @@
 
 ### AppsecWafExclusionFilter <a name="AppsecWafExclusionFilter" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilter"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter datadog_appsec_waf_exclusion_filter}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter | datadog_appsec_waf_exclusion_filter}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilter.Initializer"></a>
 
@@ -599,7 +601,7 @@ The construct id used in the generated config for the AppsecWafExclusionFilter t
 
 The id of the existing AppsecWafExclusionFilter that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1133,7 +1135,7 @@ Description *string
 
 A description for the exclusion filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#description AppsecWafExclusionFilter#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#description | AppsecWafExclusionFilter#description}
 
 ---
 
@@ -1147,7 +1149,7 @@ Enabled interface{}
 
 Indicates whether the exclusion filter is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#enabled AppsecWafExclusionFilter#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#enabled | AppsecWafExclusionFilter#enabled}
 
 ---
 
@@ -1161,7 +1163,7 @@ EventQuery *string
 
 The event query matched by the legacy exclusion filter. Cannot be created nor updated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#event_query AppsecWafExclusionFilter#event_query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#event_query | AppsecWafExclusionFilter#event_query}
 
 ---
 
@@ -1175,7 +1177,7 @@ IpList *[]*string
 
 The client IP addresses matched by the exclusion filter (CIDR notation is supported).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#ip_list AppsecWafExclusionFilter#ip_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#ip_list | AppsecWafExclusionFilter#ip_list}
 
 ---
 
@@ -1191,7 +1193,7 @@ The action taken when the exclusion filter matches.
 
 When set to `monitor`, security traces are emitted but the requests are not blocked. By default, security traces are not emitted and the requests are not blocked.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#on_match AppsecWafExclusionFilter#on_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#on_match | AppsecWafExclusionFilter#on_match}
 
 ---
 
@@ -1207,7 +1209,7 @@ A list of parameters matched by the exclusion filter in the HTTP query string an
 
 Nested parameters can be matched by joining fields with a dot character.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#parameters AppsecWafExclusionFilter#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#parameters | AppsecWafExclusionFilter#parameters}
 
 ---
 
@@ -1221,7 +1223,7 @@ PathGlob *string
 
 The HTTP path glob expression matched by the exclusion filter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#path_glob AppsecWafExclusionFilter#path_glob}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#path_glob | AppsecWafExclusionFilter#path_glob}
 
 ---
 
@@ -1235,7 +1237,7 @@ RulesTarget interface{}
 
 rules_target block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#rules_target AppsecWafExclusionFilter#rules_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#rules_target | AppsecWafExclusionFilter#rules_target}
 
 ---
 
@@ -1249,7 +1251,7 @@ Scope interface{}
 
 scope block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#scope AppsecWafExclusionFilter#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#scope | AppsecWafExclusionFilter#scope}
 
 ---
 
@@ -1285,7 +1287,7 @@ RuleId *string
 
 Target a single WAF rule based on its identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#rule_id AppsecWafExclusionFilter#rule_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#rule_id | AppsecWafExclusionFilter#rule_id}
 
 ---
 
@@ -1299,7 +1301,7 @@ Tags AppsecWafExclusionFilterRulesTargetTags
 
 tags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#tags AppsecWafExclusionFilter#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#tags | AppsecWafExclusionFilter#tags}
 
 ---
 
@@ -1335,7 +1337,7 @@ Category *string
 
 The category of the targeted WAF rules.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#category AppsecWafExclusionFilter#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#category | AppsecWafExclusionFilter#category}
 
 ---
 
@@ -1349,7 +1351,7 @@ Type *string
 
 The type of the targeted WAF rules.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#type AppsecWafExclusionFilter#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#type | AppsecWafExclusionFilter#type}
 
 ---
 
@@ -1385,7 +1387,7 @@ Env *string
 
 Deploy on this environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#env AppsecWafExclusionFilter#env}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#env | AppsecWafExclusionFilter#env}
 
 ---
 
@@ -1399,13 +1401,15 @@ Service *string
 
 Deploy on this service.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#service AppsecWafExclusionFilter#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/appsec_waf_exclusion_filter#service | AppsecWafExclusionFilter#service}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AppsecWafExclusionFilterRulesTargetList <a name="AppsecWafExclusionFilterRulesTargetList" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterRulesTargetList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterRulesTargetList.Initializer"></a>
 
@@ -1566,6 +1570,8 @@ func InternalValue() interface{}
 
 
 ### AppsecWafExclusionFilterRulesTargetOutputReference <a name="AppsecWafExclusionFilterRulesTargetOutputReference" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterRulesTargetOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterRulesTargetOutputReference.Initializer"></a>
 
@@ -1905,6 +1911,8 @@ func InternalValue() interface{}
 
 ### AppsecWafExclusionFilterRulesTargetTagsOutputReference <a name="AppsecWafExclusionFilterRulesTargetTagsOutputReference" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterRulesTargetTagsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterRulesTargetTagsOutputReference.Initializer"></a>
 
 ```go
@@ -2212,6 +2220,8 @@ func InternalValue() interface{}
 
 ### AppsecWafExclusionFilterScopeList <a name="AppsecWafExclusionFilterScopeList" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterScopeList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterScopeList.Initializer"></a>
 
 ```go
@@ -2371,6 +2381,8 @@ func InternalValue() interface{}
 
 
 ### AppsecWafExclusionFilterScopeOutputReference <a name="AppsecWafExclusionFilterScopeOutputReference" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterScopeOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.appsecWafExclusionFilter.AppsecWafExclusionFilterScopeOutputReference.Initializer"></a>
 

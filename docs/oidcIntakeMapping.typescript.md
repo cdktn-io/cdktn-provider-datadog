@@ -4,7 +4,9 @@
 
 ### OidcIntakeMapping <a name="OidcIntakeMapping" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping datadog_oidc_intake_mapping}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping | datadog_oidc_intake_mapping}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMapping.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the OidcIntakeMapping to impor
 
 The id of the existing OidcIntakeMapping that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -926,7 +928,7 @@ public readonly claim: string;
 
 Name of the token claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim OidcIntakeMapping#claim}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim | OidcIntakeMapping#claim}
 
 ---
 
@@ -940,7 +942,7 @@ public readonly values: string[];
 
 Accepted values for this claim.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#values OidcIntakeMapping#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#values | OidcIntakeMapping#values}
 
 ---
 
@@ -956,7 +958,7 @@ Case-sensitive matching mode.
 
 Exact compares strings. Glob matches the entire value: * matches any number of characters, including /, and ? matches one character. Other characters are literal; escaping is not supported. Valid values are `exact`, `glob`. Defaults to `"exact"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#mode OidcIntakeMapping#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#mode | OidcIntakeMapping#mode}
 
 ---
 
@@ -1068,7 +1070,7 @@ public readonly providerId: string;
 
 UUID of the registered Custom OIDC provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#provider_id OidcIntakeMapping#provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#provider_id | OidcIntakeMapping#provider_id}
 
 ---
 
@@ -1084,7 +1086,7 @@ Workload capabilities enabled on the intake mapping.
 
 Supported values are `par_enrollment` (Private Action Runner enrollment; adding or removing it requires the `on_prem_runner_write` permission in addition to the permission to edit the mapping) and `remote_config` (ordinary Agent Remote Configuration, distinct from Remote Configuration Secrets; adding or removing it requires the permission to edit the mapping only). Private Action Runner requires Remote Configuration, so include `remote_config` when enabling `par_enrollment`. Removing a capability stops new workload token issuance for that capability once observed, while already-issued workload tokens for that capability remain valid until expiry (up to 5 minutes). If you omit this field when you create a mapping, no capabilities are enabled. The API rejects unknown and duplicate values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#capabilities OidcIntakeMapping#capabilities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#capabilities | OidcIntakeMapping#capabilities}
 
 ---
 
@@ -1098,7 +1100,7 @@ public readonly claimMatchers: IResolvable | OidcIntakeMappingClaimMatchers[];
 
 Claim conditions that a token must match. A mapping uses either `claim_matchers` or `identity_pattern`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim_matchers OidcIntakeMapping#claim_matchers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#claim_matchers | OidcIntakeMapping#claim_matchers}
 
 ---
 
@@ -1112,13 +1114,15 @@ public readonly identityPattern: string;
 
 Legacy glob pattern matched against the provider identity claim. A mapping uses either `identity_pattern` or `claim_matchers`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#identity_pattern OidcIntakeMapping#identity_pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/oidc_intake_mapping#identity_pattern | OidcIntakeMapping#identity_pattern}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OidcIntakeMappingClaimMatchersList <a name="OidcIntakeMappingClaimMatchersList" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMappingClaimMatchersList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMappingClaimMatchersList.Initializer"></a>
 
@@ -1279,6 +1283,8 @@ public readonly internalValue: IResolvable | OidcIntakeMappingClaimMatchers[];
 
 
 ### OidcIntakeMappingClaimMatchersOutputReference <a name="OidcIntakeMappingClaimMatchersOutputReference" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMappingClaimMatchersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.oidcIntakeMapping.OidcIntakeMappingClaimMatchersOutputReference.Initializer"></a>
 

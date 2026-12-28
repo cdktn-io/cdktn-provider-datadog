@@ -4,7 +4,9 @@
 
 ### Dataset <a name="Dataset" id="@cdktn/provider-datadog.dataset.Dataset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset datadog_dataset}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset | datadog_dataset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataset.Dataset.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the Dataset to import.
 
 The id of the existing Dataset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -956,7 +958,7 @@ Name *string
 
 The name of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#name Dataset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#name | Dataset#name}
 
 ---
 
@@ -972,7 +974,7 @@ An array of principals.
 
 A principal is a subject or group of subjects. Each principal is formatted as `type:id`. Supported types: `role`, `team`, and `user`. `user` principals are supported only for Agents and Automated Processes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#principals Dataset#principals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#principals | Dataset#principals}
 
 ---
 
@@ -986,7 +988,7 @@ ProductFilters interface{}
 
 product_filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#product_filters Dataset#product_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#product_filters | Dataset#product_filters}
 
 ---
 
@@ -1022,7 +1024,7 @@ Filters *[]*string
 
 A list of tag-based filters used to restrict access to the product type. Each filter is formatted as `@tag.key:value`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#filters Dataset#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#filters | Dataset#filters}
 
 ---
 
@@ -1036,13 +1038,15 @@ Product *string
 
 The product type of the dataset. Supported types: `apm`, `rum`, `metrics` (Custom Metrics), `logs`, `sd_repoinfo`, `error_tracking`, `cloud_cost`, and `ml_obs`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#product Dataset#product}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dataset#product | Dataset#product}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatasetProductFiltersList <a name="DatasetProductFiltersList" id="@cdktn/provider-datadog.dataset.DatasetProductFiltersList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataset.DatasetProductFiltersList.Initializer"></a>
 
@@ -1203,6 +1207,8 @@ func InternalValue() interface{}
 
 
 ### DatasetProductFiltersOutputReference <a name="DatasetProductFiltersOutputReference" id="@cdktn/provider-datadog.dataset.DatasetProductFiltersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataset.DatasetProductFiltersOutputReference.Initializer"></a>
 

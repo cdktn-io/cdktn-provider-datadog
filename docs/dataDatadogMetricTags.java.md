@@ -4,7 +4,9 @@
 
 ### DataDatadogMetricTags <a name="DataDatadogMetricTags" id="@cdktn/provider-datadog.dataDatadogMetricTags.DataDatadogMetricTags"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags datadog_metric_tags}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags | datadog_metric_tags}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogMetricTags.DataDatadogMetricTags.Initializer"></a>
 
@@ -104,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 The metric for which to fetch tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags#metric DataDatadogMetricTags#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags#metric | DataDatadogMetricTags#metric}
 
 ---
 
@@ -484,7 +486,7 @@ The construct id used in the generated config for the DataDatadogMetricTags to i
 
 The id of the existing DataDatadogMetricTags that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -815,7 +817,7 @@ public java.lang.String getMetric();
 
 The metric for which to fetch tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags#metric DataDatadogMetricTags#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metric_tags#metric | DataDatadogMetricTags#metric}
 
 ---
 

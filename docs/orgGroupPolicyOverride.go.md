@@ -4,7 +4,9 @@
 
 ### OrgGroupPolicyOverride <a name="OrgGroupPolicyOverride" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override datadog_org_group_policy_override}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override | datadog_org_group_policy_override}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.orgGroupPolicyOverride.OrgGroupPolicyOverride.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the OrgGroupPolicyOverride to 
 
 The id of the existing OrgGroupPolicyOverride that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -949,7 +951,7 @@ OrgGroupId *string
 
 The UUID of the org group that owns the policy. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#org_group_id OrgGroupPolicyOverride#org_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#org_group_id | OrgGroupPolicyOverride#org_group_id}
 
 ---
 
@@ -963,7 +965,7 @@ OrgSite *string
 
 The short site name of the organization (e.g., `us1`, `eu1`, `us1-fed`). Part of the override's server-side identity; changing it replaces the resource. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#org_site OrgGroupPolicyOverride#org_site}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#org_site | OrgGroupPolicyOverride#org_site}
 
 ---
 
@@ -977,7 +979,7 @@ OrgUuid *string
 
 The UUID of the organization being exempted from the policy. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#org_uuid OrgGroupPolicyOverride#org_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#org_uuid | OrgGroupPolicyOverride#org_uuid}
 
 ---
 
@@ -991,7 +993,7 @@ PolicyId *string
 
 The UUID of the org group policy the override applies to. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#policy_id OrgGroupPolicyOverride#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy_override#policy_id | OrgGroupPolicyOverride#policy_id}
 
 ---
 

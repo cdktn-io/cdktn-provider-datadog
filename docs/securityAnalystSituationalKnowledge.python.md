@@ -4,7 +4,9 @@
 
 ### SecurityAnalystSituationalKnowledge <a name="SecurityAnalystSituationalKnowledge" id="@cdktn/provider-datadog.securityAnalystSituationalKnowledge.SecurityAnalystSituationalKnowledge"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge datadog_security_analyst_situational_knowledge}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge | datadog_security_analyst_situational_knowledge}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityAnalystSituationalKnowledge.SecurityAnalystSituationalKnowledge.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 The note Bits Security Analyst reads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#content SecurityAnalystSituationalKnowledge#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#content | SecurityAnalystSituationalKnowledge#content}
 
 ---
 
@@ -130,7 +132,7 @@ Bits Security Analyst reads `enabled` entries only. These operations only ever
 return `enabled` or `disabled`: entries awaiting review in Datadog never appear in them. An entry past its
 `expiration_time` keeps its status, and Bits Security Analyst no longer reads it. Valid values are `disabled`, `enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#status SecurityAnalystSituationalKnowledge#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#status | SecurityAnalystSituationalKnowledge#status}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The data source the entry is about. `null` when none is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#applicable_datasource SecurityAnalystSituationalKnowledge#applicable_datasource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#applicable_datasource | SecurityAnalystSituationalKnowledge#applicable_datasource}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When the entry expires. `null` when it never expires. Must have at most millisecond precision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#expiration_time SecurityAnalystSituationalKnowledge#expiration_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#expiration_time | SecurityAnalystSituationalKnowledge#expiration_time}
 
 ---
 
@@ -160,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The tags of the entry. Empty when the entry has none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#tags SecurityAnalystSituationalKnowledge#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#tags | SecurityAnalystSituationalKnowledge#tags}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The title of the entry. `null` when the entry has none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#title SecurityAnalystSituationalKnowledge#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#title | SecurityAnalystSituationalKnowledge#title}
 
 ---
 
@@ -734,7 +736,7 @@ The construct id used in the generated config for the SecurityAnalystSituational
 
 The id of the existing SecurityAnalystSituationalKnowledge that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1218,7 +1220,7 @@ content: str
 
 The note Bits Security Analyst reads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#content SecurityAnalystSituationalKnowledge#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#content | SecurityAnalystSituationalKnowledge#content}
 
 ---
 
@@ -1236,7 +1238,7 @@ Bits Security Analyst reads `enabled` entries only. These operations only ever
 return `enabled` or `disabled`: entries awaiting review in Datadog never appear in them. An entry past its
 `expiration_time` keeps its status, and Bits Security Analyst no longer reads it. Valid values are `disabled`, `enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#status SecurityAnalystSituationalKnowledge#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#status | SecurityAnalystSituationalKnowledge#status}
 
 ---
 
@@ -1250,7 +1252,7 @@ applicable_datasource: str
 
 The data source the entry is about. `null` when none is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#applicable_datasource SecurityAnalystSituationalKnowledge#applicable_datasource}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#applicable_datasource | SecurityAnalystSituationalKnowledge#applicable_datasource}
 
 ---
 
@@ -1264,7 +1266,7 @@ expiration_time: str
 
 When the entry expires. `null` when it never expires. Must have at most millisecond precision.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#expiration_time SecurityAnalystSituationalKnowledge#expiration_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#expiration_time | SecurityAnalystSituationalKnowledge#expiration_time}
 
 ---
 
@@ -1278,7 +1280,7 @@ tags: typing.List[str]
 
 The tags of the entry. Empty when the entry has none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#tags SecurityAnalystSituationalKnowledge#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#tags | SecurityAnalystSituationalKnowledge#tags}
 
 ---
 
@@ -1292,7 +1294,7 @@ title: str
 
 The title of the entry. `null` when the entry has none.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#title SecurityAnalystSituationalKnowledge#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_situational_knowledge#title | SecurityAnalystSituationalKnowledge#title}
 
 ---
 

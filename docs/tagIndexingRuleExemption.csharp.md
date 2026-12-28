@@ -4,7 +4,9 @@
 
 ### TagIndexingRuleExemption <a name="TagIndexingRuleExemption" id="@cdktn/provider-datadog.tagIndexingRuleExemption.TagIndexingRuleExemption"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption datadog_tag_indexing_rule_exemption}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption | datadog_tag_indexing_rule_exemption}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagIndexingRuleExemption.TagIndexingRuleExemption.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the TagIndexingRuleExemption t
 
 The id of the existing TagIndexingRuleExemption that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -923,7 +925,7 @@ public string MetricName { get; set; }
 
 The metric name to exempt. Changing this value forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption#metric_name TagIndexingRuleExemption#metric_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption#metric_name | TagIndexingRuleExemption#metric_name}
 
 ---
 
@@ -939,7 +941,7 @@ The reason the metric is exempt from tag indexing rules.
 
 Changing this value forces a new resource to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption#reason TagIndexingRuleExemption#reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_indexing_rule_exemption#reason | TagIndexingRuleExemption#reason}
 
 ---
 

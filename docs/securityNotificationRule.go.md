@@ -4,7 +4,9 @@
 
 ### SecurityNotificationRule <a name="SecurityNotificationRule" id="@cdktn/provider-datadog.securityNotificationRule.SecurityNotificationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule datadog_security_notification_rule}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule | datadog_security_notification_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityNotificationRule.SecurityNotificationRule.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the SecurityNotificationRule t
 
 The id of the existing SecurityNotificationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1073,7 +1075,7 @@ Name *string
 
 The name of the rule (must be unique).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#name SecurityNotificationRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#name | SecurityNotificationRule#name}
 
 ---
 
@@ -1087,7 +1089,9 @@ Targets *[]*string
 
 The list of handle targets for the notifications.
 
-A target must be prefixed with an
+A target must be prefixed with an @. It can be an email address (@bob@email.com), or any installed integration. For example, a Slack recipient (@slack-ops), or a Teams recipient (@teams-ops).
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#targets | SecurityNotificationRule#targets}
 
 ---
 
@@ -1101,7 +1105,7 @@ Enabled interface{}
 
 Indicates whether the rule is enabled. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#enabled SecurityNotificationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#enabled | SecurityNotificationRule#enabled}
 
 ---
 
@@ -1115,7 +1119,7 @@ Selectors SecurityNotificationRuleSelectors
 
 selectors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#selectors SecurityNotificationRule#selectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#selectors | SecurityNotificationRule#selectors}
 
 ---
 
@@ -1129,7 +1133,7 @@ TimeAggregation *f64
 
 Specifies the time period, in seconds, used to aggregate the notification. Defaults to `0`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#time_aggregation SecurityNotificationRule#time_aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#time_aggregation | SecurityNotificationRule#time_aggregation}
 
 ---
 
@@ -1169,7 +1173,7 @@ RuleTypes *[]*string
 
 Specifies security rule types for filtering signals and vulnerabilities that generate notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#rule_types SecurityNotificationRule#rule_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#rule_types | SecurityNotificationRule#rule_types}
 
 ---
 
@@ -1185,7 +1189,7 @@ The type of security issues the rule applies to.
 
 Use `security_signals` for rules based on security signals and `security_findings` for those based on vulnerabilities.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#trigger_source SecurityNotificationRule#trigger_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#trigger_source | SecurityNotificationRule#trigger_source}
 
 ---
 
@@ -1199,7 +1203,7 @@ Query *string
 
 Comprises one or several key:value pairs for filtering security issues based on tags and attributes. Defaults to `""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#query SecurityNotificationRule#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#query | SecurityNotificationRule#query}
 
 ---
 
@@ -1213,13 +1217,15 @@ Severities *[]*string
 
 The security rules severities to consider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#severities SecurityNotificationRule#severities}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_notification_rule#severities | SecurityNotificationRule#severities}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecurityNotificationRuleSelectorsOutputReference <a name="SecurityNotificationRuleSelectorsOutputReference" id="@cdktn/provider-datadog.securityNotificationRule.SecurityNotificationRuleSelectorsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityNotificationRule.SecurityNotificationRuleSelectorsOutputReference.Initializer"></a>
 

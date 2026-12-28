@@ -4,7 +4,9 @@
 
 ### DataDatadogOidcIntakeMappings <a name="DataDatadogOidcIntakeMappings" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings datadog_oidc_intake_mappings}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings | datadog_oidc_intake_mappings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappings.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataDatadogOidcIntakeMappi
 
 The id of the existing DataDatadogOidcIntakeMappings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_intake_mappings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -749,6 +751,8 @@ new DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchers {
 
 ### DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList <a name="DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersList.Initializer"></a>
 
 ```csharp
@@ -897,6 +901,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersOutputReference <a name="DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersOutputReference" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchersOutputReference.Initializer"></a>
 
@@ -1198,6 +1204,8 @@ public DataDatadogOidcIntakeMappingsOidcIntakeMappingsClaimMatchers InternalValu
 
 ### DataDatadogOidcIntakeMappingsOidcIntakeMappingsList <a name="DataDatadogOidcIntakeMappingsOidcIntakeMappingsList" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsList.Initializer"></a>
 
 ```csharp
@@ -1346,6 +1354,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference <a name="DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIntakeMappings.DataDatadogOidcIntakeMappingsOidcIntakeMappingsOutputReference.Initializer"></a>
 

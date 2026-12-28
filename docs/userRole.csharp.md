@@ -4,7 +4,9 @@
 
 ### UserRole <a name="UserRole" id="@cdktn/provider-datadog.userRole.UserRole"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role datadog_user_role}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role | datadog_user_role}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.userRole.UserRole.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the UserRole to import.
 
 The id of the existing UserRole that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ public string RoleId { get; set; }
 
 ID of the role that the user is assigned to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role#role_id UserRole#role_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role#role_id | UserRole#role_id}
 
 ---
 
@@ -904,7 +906,7 @@ public string UserId { get; set; }
 
 The ID of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role#user_id UserRole#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/user_role#user_id | UserRole#user_id}
 
 ---
 

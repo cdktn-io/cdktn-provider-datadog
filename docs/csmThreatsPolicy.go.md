@@ -4,7 +4,9 @@
 
 ### CsmThreatsPolicy <a name="CsmThreatsPolicy" id="@cdktn/provider-datadog.csmThreatsPolicy.CsmThreatsPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy datadog_csm_threats_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy | datadog_csm_threats_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.csmThreatsPolicy.CsmThreatsPolicy.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the CsmThreatsPolicy to import
 
 The id of the existing CsmThreatsPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -990,7 +992,7 @@ Name *string
 
 The name of the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#name CsmThreatsPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#name | CsmThreatsPolicy#name}
 
 ---
 
@@ -1004,7 +1006,7 @@ Description *string
 
 A description for the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#description CsmThreatsPolicy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#description | CsmThreatsPolicy#description}
 
 ---
 
@@ -1018,7 +1020,7 @@ Enabled interface{}
 
 Indicates whether the policy is enabled. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#enabled CsmThreatsPolicy#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#enabled | CsmThreatsPolicy#enabled}
 
 ---
 
@@ -1032,7 +1034,7 @@ HostTagsLists interface{}
 
 Host tags that define where the policy is deployed. Inner values are ANDed, outer arrays are ORed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#host_tags_lists CsmThreatsPolicy#host_tags_lists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#host_tags_lists | CsmThreatsPolicy#host_tags_lists}
 
 ---
 
@@ -1046,7 +1048,7 @@ Tags *[]*string
 
 Host tags that define where the policy is deployed. Deprecated, use host_tags_lists instead.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#tags CsmThreatsPolicy#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/csm_threats_policy#tags | CsmThreatsPolicy#tags}
 
 ---
 

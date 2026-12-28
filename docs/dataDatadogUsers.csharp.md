@@ -4,7 +4,9 @@
 
 ### DataDatadogUsers <a name="DataDatadogUsers" id="@cdktn/provider-datadog.dataDatadogUsers.DataDatadogUsers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users datadog_users}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users | datadog_users}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogUsers.DataDatadogUsers.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataDatadogUsers to import
 
 The id of the existing DataDatadogUsers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -791,7 +793,7 @@ public string Filter { get; set; }
 
 Filter all users by the given string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users#filter DataDatadogUsers#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users#filter | DataDatadogUsers#filter}
 
 ---
 
@@ -805,7 +807,7 @@ public string FilterStatus { get; set; }
 
 Filter on status attribute. Comma-separated list with possible values of Active, Pending, and Disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users#filter_status DataDatadogUsers#filter_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/users#filter_status | DataDatadogUsers#filter_status}
 
 ---
 
@@ -825,6 +827,8 @@ new DataDatadogUsersUsers {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogUsersUsersList <a name="DataDatadogUsersUsersList" id="@cdktn/provider-datadog.dataDatadogUsers.DataDatadogUsersUsersList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogUsers.DataDatadogUsersUsersList.Initializer"></a>
 
@@ -974,6 +978,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogUsersUsersOutputReference <a name="DataDatadogUsersUsersOutputReference" id="@cdktn/provider-datadog.dataDatadogUsers.DataDatadogUsersUsersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogUsers.DataDatadogUsersUsersOutputReference.Initializer"></a>
 

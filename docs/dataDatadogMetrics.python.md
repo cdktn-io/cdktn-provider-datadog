@@ -4,7 +4,9 @@
 
 ### DataDatadogMetrics <a name="DataDatadogMetrics" id="@cdktn/provider-datadog.dataDatadogMetrics.DataDatadogMetrics"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics datadog_metrics}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics | datadog_metrics}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogMetrics.DataDatadogMetrics.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The search query to use when listing metrics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics#query DataDatadogMetrics#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics#query | DataDatadogMetrics#query}
 
 ---
 
@@ -528,7 +530,7 @@ The construct id used in the generated config for the DataDatadogMetrics to impo
 
 The id of the existing DataDatadogMetrics that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -859,7 +861,7 @@ query: str
 
 The search query to use when listing metrics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics#query DataDatadogMetrics#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/metrics#query | DataDatadogMetrics#query}
 
 ---
 

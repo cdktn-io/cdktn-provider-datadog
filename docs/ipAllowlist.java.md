@@ -4,7 +4,9 @@
 
 ### IpAllowlist <a name="IpAllowlist" id="@cdktn/provider-datadog.ipAllowlist.IpAllowlist"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist datadog_ip_allowlist}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist | datadog_ip_allowlist}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.ipAllowlist.IpAllowlist.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Whether the IP Allowlist is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#enabled IpAllowlist#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#enabled | IpAllowlist#enabled}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 entry block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#entry IpAllowlist#entry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#entry | IpAllowlist#entry}
 
 ---
 
@@ -620,7 +622,7 @@ The construct id used in the generated config for the IpAllowlist to import.
 
 The id of the existing IpAllowlist that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -986,7 +988,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether the IP Allowlist is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#enabled IpAllowlist#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#enabled | IpAllowlist#enabled}
 
 ---
 
@@ -1000,7 +1002,7 @@ public IResolvable|java.util.List<IpAllowlistEntry> getEntry();
 
 entry block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#entry IpAllowlist#entry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#entry | IpAllowlist#entry}
 
 ---
 
@@ -1036,7 +1038,7 @@ public java.lang.String getCidrBlock();
 
 IP address or range of addresses. String must be a valid CIDR block or IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#cidr_block IpAllowlist#cidr_block}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#cidr_block | IpAllowlist#cidr_block}
 
 ---
 
@@ -1050,13 +1052,15 @@ public java.lang.String getNote();
 
 Note accompanying IP address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#note IpAllowlist#note}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/ip_allowlist#note | IpAllowlist#note}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IpAllowlistEntryList <a name="IpAllowlistEntryList" id="@cdktn/provider-datadog.ipAllowlist.IpAllowlistEntryList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.ipAllowlist.IpAllowlistEntryList.Initializer"></a>
 
@@ -1217,6 +1221,8 @@ public IResolvable|java.util.List<IpAllowlistEntry> getInternalValue();
 
 
 ### IpAllowlistEntryOutputReference <a name="IpAllowlistEntryOutputReference" id="@cdktn/provider-datadog.ipAllowlist.IpAllowlistEntryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.ipAllowlist.IpAllowlistEntryOutputReference.Initializer"></a>
 

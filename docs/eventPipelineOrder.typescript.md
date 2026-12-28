@@ -4,7 +4,9 @@
 
 ### EventPipelineOrder <a name="EventPipelineOrder" id="@cdktn/provider-datadog.eventPipelineOrder.EventPipelineOrder"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order datadog_event_pipeline_order}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order | datadog_event_pipeline_order}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.eventPipelineOrder.EventPipelineOrder.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the EventPipelineOrder to impo
 
 The id of the existing EventPipelineOrder that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -880,7 +882,7 @@ public readonly name: string;
 
 The name of the pipeline order. It is only used to identify the resource in Terraform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order#name EventPipelineOrder#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order#name | EventPipelineOrder#name}
 
 ---
 
@@ -894,7 +896,7 @@ public readonly pipelines: string[];
 
 The IDs of every event pipeline in the organization, in processing order.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order#pipelines EventPipelineOrder#pipelines}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/event_pipeline_order#pipelines | EventPipelineOrder#pipelines}
 
 ---
 

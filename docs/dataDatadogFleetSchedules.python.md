@@ -4,7 +4,9 @@
 
 ### DataDatadogFleetSchedules <a name="DataDatadogFleetSchedules" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedules"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedules datadog_fleet_schedules}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedules | datadog_fleet_schedules}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedules.Initializer"></a>
 
@@ -516,7 +518,7 @@ The construct id used in the generated config for the DataDatadogFleetSchedules 
 
 The id of the existing DataDatadogFleetSchedules that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedules#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_schedules#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -850,6 +852,8 @@ dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesRule()
 
 ### DataDatadogFleetSchedulesSchedulesList <a name="DataDatadogFleetSchedulesSchedulesList" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesList.Initializer"></a>
 
 ```python
@@ -1008,6 +1012,8 @@ fqn: str
 
 
 ### DataDatadogFleetSchedulesSchedulesNotificationRuleOutputReference <a name="DataDatadogFleetSchedulesSchedulesNotificationRuleOutputReference" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesNotificationRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesNotificationRuleOutputReference.Initializer"></a>
 
@@ -1304,6 +1310,8 @@ internal_value: DataDatadogFleetSchedulesSchedulesNotificationRule
 
 
 ### DataDatadogFleetSchedulesSchedulesOutputReference <a name="DataDatadogFleetSchedulesSchedulesOutputReference" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesOutputReference.Initializer"></a>
 
@@ -1741,6 +1749,8 @@ internal_value: DataDatadogFleetSchedulesSchedules
 
 
 ### DataDatadogFleetSchedulesSchedulesRuleOutputReference <a name="DataDatadogFleetSchedulesSchedulesRuleOutputReference" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesRuleOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetSchedules.DataDatadogFleetSchedulesSchedulesRuleOutputReference.Initializer"></a>
 

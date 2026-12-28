@@ -4,7 +4,9 @@
 
 ### SecurityAnalystSkill <a name="SecurityAnalystSkill" id="@cdktn/provider-datadog.securityAnalystSkill.SecurityAnalystSkill"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill datadog_security_analyst_skill}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill | datadog_security_analyst_skill}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityAnalystSkill.SecurityAnalystSkill.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The steps Bits Security Analyst follows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#content SecurityAnalystSkill#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#content | SecurityAnalystSkill#content}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the skill, unique in the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#name SecurityAnalystSkill#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#name | SecurityAnalystSkill#name}
 
 ---
 
@@ -135,7 +137,7 @@ The status of a skill.
 Bits Security Analyst follows `enabled` skills only. These operations only
 ever return `enabled` or `disabled`: entries awaiting review in Datadog never appear in them. Valid values are `disabled`, `enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#status SecurityAnalystSkill#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#status | SecurityAnalystSkill#status}
 
 ---
 
@@ -148,7 +150,7 @@ The signal tags the skill applies to, as `key:value` or `key:*`, in lowercase.
 Empty when the skill
 applies to every investigation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#tags SecurityAnalystSkill#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#tags | SecurityAnalystSkill#tags}
 
 ---
 
@@ -691,7 +693,7 @@ The construct id used in the generated config for the SecurityAnalystSkill to im
 
 The id of the existing SecurityAnalystSkill that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1138,7 +1140,7 @@ content: str
 
 The steps Bits Security Analyst follows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#content SecurityAnalystSkill#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#content | SecurityAnalystSkill#content}
 
 ---
 
@@ -1152,7 +1154,7 @@ name: str
 
 The name of the skill, unique in the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#name SecurityAnalystSkill#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#name | SecurityAnalystSkill#name}
 
 ---
 
@@ -1169,7 +1171,7 @@ The status of a skill.
 Bits Security Analyst follows `enabled` skills only. These operations only
 ever return `enabled` or `disabled`: entries awaiting review in Datadog never appear in them. Valid values are `disabled`, `enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#status SecurityAnalystSkill#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#status | SecurityAnalystSkill#status}
 
 ---
 
@@ -1186,7 +1188,7 @@ The signal tags the skill applies to, as `key:value` or `key:*`, in lowercase.
 Empty when the skill
 applies to every investigation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#tags SecurityAnalystSkill#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_skill#tags | SecurityAnalystSkill#tags}
 
 ---
 

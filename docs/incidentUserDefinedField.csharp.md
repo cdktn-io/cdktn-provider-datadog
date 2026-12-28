@@ -4,7 +4,9 @@
 
 ### IncidentUserDefinedField <a name="IncidentUserDefinedField" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field datadog_incident_user_defined_field}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field | datadog_incident_user_defined_field}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedField.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the IncidentUserDefinedField t
 
 The id of the existing IncidentUserDefinedField that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1199,7 +1201,7 @@ public string IncidentType { get; set; }
 
 The ID of the incident type this field is associated with. Changing the incident type forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#incident_type IncidentUserDefinedField#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#incident_type | IncidentUserDefinedField#incident_type}
 
 ---
 
@@ -1215,7 +1217,7 @@ The unique identifier of the field.
 
 Must start with a letter or digit and contain only letters, digits, underscores, or periods. Changing the name forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#name IncidentUserDefinedField#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#name | IncidentUserDefinedField#name}
 
 ---
 
@@ -1231,7 +1233,7 @@ The data type of the field.
 
 Changing the type forces a new resource. Valid values are `dropdown`, `multiselect`, `textbox`, `textarray`, `metrictag`, `autocomplete`, `number`, `datetime`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#type IncidentUserDefinedField#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#type | IncidentUserDefinedField#type}
 
 ---
 
@@ -1245,7 +1247,7 @@ public string Category { get; set; }
 
 The section in which the field appears: `what_happened` or `why_it_happened`. When unset, the field appears in the Attributes section.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#category IncidentUserDefinedField#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#category | IncidentUserDefinedField#category}
 
 ---
 
@@ -1259,7 +1261,7 @@ public string DefaultValue { get; set; }
 
 The default value for the field. Must be one of the valid values when `valid_values` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#default_value IncidentUserDefinedField#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#default_value | IncidentUserDefinedField#default_value}
 
 ---
 
@@ -1273,7 +1275,7 @@ public string DisplayName { get; set; }
 
 The human-readable name shown in the UI. Defaults to a formatted version of the name if not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#display_name | IncidentUserDefinedField#display_name}
 
 ---
 
@@ -1287,7 +1289,7 @@ public string Ordinal { get; set; }
 
 A decimal string representing the field's display order in the UI. Assigned by the server when not provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#ordinal IncidentUserDefinedField#ordinal}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#ordinal | IncidentUserDefinedField#ordinal}
 
 ---
 
@@ -1301,7 +1303,7 @@ public bool|IResolvable Required { get; set; }
 
 When true, users must fill out this field on incidents. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#required IncidentUserDefinedField#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#required | IncidentUserDefinedField#required}
 
 ---
 
@@ -1317,7 +1319,7 @@ For metric tag-type fields only, the metric tag key that powers the autocomplete
 
 Changing the tag key forces a new resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#tag_key IncidentUserDefinedField#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#tag_key | IncidentUserDefinedField#tag_key}
 
 ---
 
@@ -1331,7 +1333,7 @@ public IResolvable|IncidentUserDefinedFieldValidValue[] ValidValue { get; set; }
 
 valid_value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#valid_value IncidentUserDefinedField#valid_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#valid_value | IncidentUserDefinedField#valid_value}
 
 ---
 
@@ -1384,7 +1386,7 @@ public string DisplayName { get; set; }
 
 The human-readable display name for this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#display_name IncidentUserDefinedField#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#display_name | IncidentUserDefinedField#display_name}
 
 ---
 
@@ -1398,7 +1400,7 @@ public string Value { get; set; }
 
 The identifier that is stored when this option is selected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#value IncidentUserDefinedField#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#value | IncidentUserDefinedField#value}
 
 ---
 
@@ -1412,7 +1414,7 @@ public string Description { get; set; }
 
 A detailed description of the valid value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#description IncidentUserDefinedField#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#description | IncidentUserDefinedField#description}
 
 ---
 
@@ -1426,13 +1428,15 @@ public string ShortDescription { get; set; }
 
 A short description of the valid value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#short_description IncidentUserDefinedField#short_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_user_defined_field#short_description | IncidentUserDefinedField#short_description}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IncidentUserDefinedFieldMetadataOutputReference <a name="IncidentUserDefinedFieldMetadataOutputReference" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldMetadataOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldMetadataOutputReference.Initializer"></a>
 
@@ -1749,6 +1753,8 @@ public IncidentUserDefinedFieldMetadata InternalValue { get; }
 
 ### IncidentUserDefinedFieldValidValueList <a name="IncidentUserDefinedFieldValidValueList" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValueList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValueList.Initializer"></a>
 
 ```csharp
@@ -1908,6 +1914,8 @@ public IResolvable|IncidentUserDefinedFieldValidValue[] InternalValue { get; }
 
 
 ### IncidentUserDefinedFieldValidValueOutputReference <a name="IncidentUserDefinedFieldValidValueOutputReference" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValueOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentUserDefinedField.IncidentUserDefinedFieldValidValueOutputReference.Initializer"></a>
 

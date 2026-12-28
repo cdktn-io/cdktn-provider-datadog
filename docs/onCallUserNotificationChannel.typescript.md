@@ -4,7 +4,9 @@
 
 ### OnCallUserNotificationChannel <a name="OnCallUserNotificationChannel" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel datadog_on_call_user_notification_channel}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel | datadog_on_call_user_notification_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannel.Initializer"></a>
 
@@ -564,7 +566,7 @@ The construct id used in the generated config for the OnCallUserNotificationChan
 
 The id of the existing OnCallUserNotificationChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,7 +945,7 @@ public readonly userId: string;
 
 ID of the user to associate the notification channel with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#user_id OnCallUserNotificationChannel#user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#user_id | OnCallUserNotificationChannel#user_id}
 
 ---
 
@@ -957,7 +959,7 @@ public readonly email: OnCallUserNotificationChannelEmail;
 
 email block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#email OnCallUserNotificationChannel#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#email | OnCallUserNotificationChannel#email}
 
 ---
 
@@ -971,7 +973,7 @@ public readonly phone: OnCallUserNotificationChannelPhone;
 
 phone block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#phone OnCallUserNotificationChannel#phone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#phone | OnCallUserNotificationChannel#phone}
 
 ---
 
@@ -1004,7 +1006,7 @@ public readonly address: string;
 
 The e-mail address to be notified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#address OnCallUserNotificationChannel#address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#address | OnCallUserNotificationChannel#address}
 
 ---
 
@@ -1018,7 +1020,7 @@ public readonly formats: string[];
 
 Preferred content formats for notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#formats OnCallUserNotificationChannel#formats}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#formats | OnCallUserNotificationChannel#formats}
 
 ---
 
@@ -1050,13 +1052,15 @@ public readonly number: string;
 
 The E-164 formatted phone number (for example, +3371234567).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#number OnCallUserNotificationChannel#number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/on_call_user_notification_channel#number | OnCallUserNotificationChannel#number}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OnCallUserNotificationChannelEmailOutputReference <a name="OnCallUserNotificationChannelEmailOutputReference" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelEmailOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelEmailOutputReference.Initializer"></a>
 
@@ -1364,6 +1368,8 @@ public readonly internalValue: IResolvable | OnCallUserNotificationChannelEmail;
 
 
 ### OnCallUserNotificationChannelPhoneOutputReference <a name="OnCallUserNotificationChannelPhoneOutputReference" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelPhoneOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.onCallUserNotificationChannel.OnCallUserNotificationChannelPhoneOutputReference.Initializer"></a>
 

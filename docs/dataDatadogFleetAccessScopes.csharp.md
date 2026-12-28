@@ -4,7 +4,9 @@
 
 ### DataDatadogFleetAccessScopes <a name="DataDatadogFleetAccessScopes" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_access_scopes datadog_fleet_access_scopes}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_access_scopes | datadog_fleet_access_scopes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopes.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataDatadogFleetAccessScop
 
 The id of the existing DataDatadogFleetAccessScopes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_access_scopes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/fleet_access_scopes#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -749,6 +751,8 @@ new DataDatadogFleetAccessScopesScopesFeatures {
 
 ### DataDatadogFleetAccessScopesScopesFeaturesOutputReference <a name="DataDatadogFleetAccessScopesScopesFeaturesOutputReference" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopesScopesFeaturesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopesScopesFeaturesOutputReference.Initializer"></a>
 
 ```csharp
@@ -1020,6 +1024,8 @@ public DataDatadogFleetAccessScopesScopesFeatures InternalValue { get; }
 
 ### DataDatadogFleetAccessScopesScopesList <a name="DataDatadogFleetAccessScopesScopesList" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopesScopesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopesScopesList.Initializer"></a>
 
 ```csharp
@@ -1168,6 +1174,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogFleetAccessScopesScopesOutputReference <a name="DataDatadogFleetAccessScopesScopesOutputReference" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopesScopesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogFleetAccessScopes.DataDatadogFleetAccessScopesScopesOutputReference.Initializer"></a>
 

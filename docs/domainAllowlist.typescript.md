@@ -4,7 +4,9 @@
 
 ### DomainAllowlist <a name="DomainAllowlist" id="@cdktn/provider-datadog.domainAllowlist.DomainAllowlist"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist datadog_domain_allowlist}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist | datadog_domain_allowlist}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.domainAllowlist.DomainAllowlist.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the DomainAllowlist to import.
 
 The id of the existing DomainAllowlist that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -880,7 +882,7 @@ public readonly domains: string[];
 
 The domains within the domain allowlist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist#domains DomainAllowlist#domains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist#domains | DomainAllowlist#domains}
 
 ---
 
@@ -894,7 +896,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the Email Domain Allowlist is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist#enabled DomainAllowlist#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/domain_allowlist#enabled | DomainAllowlist#enabled}
 
 ---
 

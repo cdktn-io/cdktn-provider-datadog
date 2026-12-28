@@ -4,7 +4,9 @@
 
 ### ObservabilityPipeline <a name="ObservabilityPipeline" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipeline"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline datadog_observability_pipeline}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline | datadog_observability_pipeline}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipeline.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The pipeline name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#config ObservabilityPipeline#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#config | ObservabilityPipeline#config}
 
 ---
 
@@ -620,7 +622,7 @@ The construct id used in the generated config for the ObservabilityPipeline to i
 
 The id of the existing ObservabilityPipeline that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -986,7 +988,7 @@ public java.lang.String getName();
 
 The pipeline name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -1000,7 +1002,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigA> getConfig();
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#config ObservabilityPipeline#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#config | ObservabilityPipeline#config}
 
 ---
 
@@ -1046,7 +1048,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigAnomalyDetection> g
 
 anomaly_detection block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#anomaly_detection ObservabilityPipeline#anomaly_detection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#anomaly_detection | ObservabilityPipeline#anomaly_detection}
 
 ---
 
@@ -1060,7 +1062,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestination> getDes
 
 destination block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#destination ObservabilityPipeline#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#destination | ObservabilityPipeline#destination}
 
 ---
 
@@ -1074,7 +1076,7 @@ public java.lang.String getPipelineType();
 
 The type of data being ingested. Defaults to `logs` if not specified. Valid values are `logs`, `metrics`, `traces`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#pipeline_type ObservabilityPipeline#pipeline_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#pipeline_type | ObservabilityPipeline#pipeline_type}
 
 ---
 
@@ -1088,7 +1090,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroup> get
 
 processor_group block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#processor_group ObservabilityPipeline#processor_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#processor_group | ObservabilityPipeline#processor_group}
 
 ---
 
@@ -1102,7 +1104,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSource> getSource()
 
 source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -1118,7 +1120,7 @@ Optional base64-encoded metadata used for UI rendering.
 
 Treat this value as opaque and do not edit it manually. Metadata returned by the API is preserved in state and sent unchanged during subsequent updates when this attribute is not configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ui_metadata ObservabilityPipeline#ui_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ui_metadata | ObservabilityPipeline#ui_metadata}
 
 ---
 
@@ -1134,7 +1136,7 @@ Set to `true` to continue using the legacy search syntax while migrating filter 
 
 After migrating all queries to the new syntax, set to `false`. The legacy syntax is deprecated and will eventually be removed. Requires Observability Pipelines Worker 2.11 or later. Only applies to `logs` pipelines. This field is ignored for `metrics` pipelines. See https://docs.datadoghq.com/observability_pipelines/guide/upgrade_your_filter_queries_to_the_new_search_syntax/ for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#use_legacy_search_syntax ObservabilityPipeline#use_legacy_search_syntax}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#use_legacy_search_syntax | ObservabilityPipeline#use_legacy_search_syntax}
 
 ---
 
@@ -1168,7 +1170,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether anomaly detection is enabled for the pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -1266,7 +1268,7 @@ public java.lang.String getId();
 
 The unique identifier for this destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id ObservabilityPipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id | ObservabilityPipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1283,7 +1285,7 @@ public java.util.List<java.lang.String> getInputs();
 
 A list of component IDs whose output is used as the `input` for this component.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#inputs ObservabilityPipeline#inputs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#inputs | ObservabilityPipeline#inputs}
 
 ---
 
@@ -1297,7 +1299,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 amazon_opensearch block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_opensearch ObservabilityPipeline#amazon_opensearch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_opensearch | ObservabilityPipeline#amazon_opensearch}
 
 ---
 
@@ -1311,7 +1313,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 amazon_s3 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_s3 ObservabilityPipeline#amazon_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_s3 | ObservabilityPipeline#amazon_s3}
 
 ---
 
@@ -1325,7 +1327,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 amazon_s3_generic block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_s3_generic ObservabilityPipeline#amazon_s3_generic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_s3_generic | ObservabilityPipeline#amazon_s3_generic}
 
 ---
 
@@ -1339,7 +1341,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 amazon_security_lake block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_security_lake ObservabilityPipeline#amazon_security_lake}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_security_lake | ObservabilityPipeline#amazon_security_lake}
 
 ---
 
@@ -1353,7 +1355,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 azure_data_explorer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_data_explorer ObservabilityPipeline#azure_data_explorer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_data_explorer | ObservabilityPipeline#azure_data_explorer}
 
 ---
 
@@ -1367,7 +1369,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureSto
 
 azure_storage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_storage ObservabilityPipeline#azure_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_storage | ObservabilityPipeline#azure_storage}
 
 ---
 
@@ -1381,7 +1383,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 clickhouse block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#clickhouse ObservabilityPipeline#clickhouse}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#clickhouse | ObservabilityPipeline#clickhouse}
 
 ---
 
@@ -1395,7 +1397,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCloudPre
 
 cloud_prem block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#cloud_prem ObservabilityPipeline#cloud_prem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#cloud_prem | ObservabilityPipeline#cloud_prem}
 
 ---
 
@@ -1409,7 +1411,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 crowdstrike_next_gen_siem block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crowdstrike_next_gen_siem ObservabilityPipeline#crowdstrike_next_gen_siem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crowdstrike_next_gen_siem | ObservabilityPipeline#crowdstrike_next_gen_siem}
 
 ---
 
@@ -1423,7 +1425,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatabric
 
 databricks_zerobus block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#databricks_zerobus ObservabilityPipeline#databricks_zerobus}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#databricks_zerobus | ObservabilityPipeline#databricks_zerobus}
 
 ---
 
@@ -1437,7 +1439,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 datadog_logs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_logs ObservabilityPipeline#datadog_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_logs | ObservabilityPipeline#datadog_logs}
 
 ---
 
@@ -1451,7 +1453,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogM
 
 datadog_metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_metrics ObservabilityPipeline#datadog_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_metrics | ObservabilityPipeline#datadog_metrics}
 
 ---
 
@@ -1465,7 +1467,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogT
 
 datadog_traces block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_traces ObservabilityPipeline#datadog_traces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_traces | ObservabilityPipeline#datadog_traces}
 
 ---
 
@@ -1479,7 +1481,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 elasticsearch block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#elasticsearch ObservabilityPipeline#elasticsearch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#elasticsearch | ObservabilityPipeline#elasticsearch}
 
 ---
 
@@ -1493,7 +1495,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 google_cloud_storage block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_cloud_storage ObservabilityPipeline#google_cloud_storage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_cloud_storage | ObservabilityPipeline#google_cloud_storage}
 
 ---
 
@@ -1507,7 +1509,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 google_pubsub block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_pubsub ObservabilityPipeline#google_pubsub}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_pubsub | ObservabilityPipeline#google_pubsub}
 
 ---
 
@@ -1521,7 +1523,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleSe
 
 google_secops block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_secops ObservabilityPipeline#google_secops}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_secops | ObservabilityPipeline#google_secops}
 
 ---
 
@@ -1535,7 +1537,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 http_client block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_client ObservabilityPipeline#http_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_client | ObservabilityPipeline#http_client}
 
 ---
 
@@ -1549,7 +1551,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafka> g
 
 kafka block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#kafka ObservabilityPipeline#kafka}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#kafka | ObservabilityPipeline#kafka}
 
 ---
 
@@ -1563,7 +1565,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationMicrosof
 
 microsoft_sentinel block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#microsoft_sentinel ObservabilityPipeline#microsoft_sentinel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#microsoft_sentinel | ObservabilityPipeline#microsoft_sentinel}
 
 ---
 
@@ -1577,7 +1579,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationNewRelic
 
 new_relic block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#new_relic ObservabilityPipeline#new_relic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#new_relic | ObservabilityPipeline#new_relic}
 
 ---
 
@@ -1591,7 +1593,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 opensearch block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#opensearch ObservabilityPipeline#opensearch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#opensearch | ObservabilityPipeline#opensearch}
 
 ---
 
@@ -1605,7 +1607,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpentele
 
 opentelemetry block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#opentelemetry ObservabilityPipeline#opentelemetry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#opentelemetry | ObservabilityPipeline#opentelemetry}
 
 ---
 
@@ -1619,7 +1621,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationPromethe
 
 prometheus_remote_write block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#prometheus_remote_write ObservabilityPipeline#prometheus_remote_write}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#prometheus_remote_write | ObservabilityPipeline#prometheus_remote_write}
 
 ---
 
@@ -1633,7 +1635,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationRsyslog>
 
 rsyslog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rsyslog ObservabilityPipeline#rsyslog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rsyslog | ObservabilityPipeline#rsyslog}
 
 ---
 
@@ -1647,7 +1649,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSentinel
 
 sentinel_one block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sentinel_one ObservabilityPipeline#sentinel_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sentinel_one | ObservabilityPipeline#sentinel_one}
 
 ---
 
@@ -1661,7 +1663,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocket> 
 
 socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#socket ObservabilityPipeline#socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#socket | ObservabilityPipeline#socket}
 
 ---
 
@@ -1675,7 +1677,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 splunk_hec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_hec ObservabilityPipeline#splunk_hec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_hec | ObservabilityPipeline#splunk_hec}
 
 ---
 
@@ -1689,7 +1691,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 splunk_hec_metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_hec_metrics ObservabilityPipeline#splunk_hec_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_hec_metrics | ObservabilityPipeline#splunk_hec_metrics}
 
 ---
 
@@ -1703,7 +1705,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 sumo_logic block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sumo_logic ObservabilityPipeline#sumo_logic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sumo_logic | ObservabilityPipeline#sumo_logic}
 
 ---
 
@@ -1717,7 +1719,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSyslogNg
 
 syslog_ng block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#syslog_ng ObservabilityPipeline#syslog_ng}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#syslog_ng | ObservabilityPipeline#syslog_ng}
 
 ---
 
@@ -1759,7 +1761,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -1773,7 +1775,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -1787,7 +1789,7 @@ public java.lang.String getBulkIndex();
 
 The index or datastream to write logs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bulk_index ObservabilityPipeline#bulk_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bulk_index | ObservabilityPipeline#bulk_index}
 
 ---
 
@@ -1801,7 +1803,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 data_stream block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#data_stream ObservabilityPipeline#data_stream}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#data_stream | ObservabilityPipeline#data_stream}
 
 ---
 
@@ -1815,7 +1817,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Amazon OpenSearch endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -1861,7 +1863,7 @@ public java.lang.String getStrategy();
 
 The authentication strategy to use (e.g. aws or basic).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -1875,7 +1877,7 @@ public java.lang.String getAssumeRole();
 
 ARN of the role to assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role ObservabilityPipeline#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role | ObservabilityPipeline#assume_role}
 
 ---
 
@@ -1889,7 +1891,7 @@ public java.lang.String getAwsRegion();
 
 AWS region override (if applicable).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#aws_region ObservabilityPipeline#aws_region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#aws_region | ObservabilityPipeline#aws_region}
 
 ---
 
@@ -1903,7 +1905,7 @@ public java.lang.String getExternalId();
 
 External ID for assumed role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id ObservabilityPipeline#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id | ObservabilityPipeline#external_id}
 
 ---
 
@@ -1917,7 +1919,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the Amazon OpenSearch password (used when `strategy` is `basic`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -1931,7 +1933,7 @@ public java.lang.String getSessionName();
 
 Session name for assumed role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name ObservabilityPipeline#session_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name | ObservabilityPipeline#session_name}
 
 ---
 
@@ -1945,7 +1947,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the Amazon OpenSearch username (used when `strategy` is `basic`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -1981,7 +1983,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -1995,7 +1997,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -2031,7 +2033,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -2045,7 +2047,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -2083,7 +2085,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -2097,7 +2099,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -2111,7 +2113,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -2149,7 +2151,7 @@ public java.lang.String getDataset();
 
 The data stream dataset for your logs. This groups logs by their source or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dataset ObservabilityPipeline#dataset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dataset | ObservabilityPipeline#dataset}
 
 ---
 
@@ -2163,7 +2165,7 @@ public java.lang.String getDtype();
 
 The data stream type for your logs. This determines how logs are categorized within the data stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dtype ObservabilityPipeline#dtype}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dtype | ObservabilityPipeline#dtype}
 
 ---
 
@@ -2177,7 +2179,7 @@ public java.lang.String getNamespace();
 
 The data stream namespace for your logs. This separates logs into different environments or domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#namespace ObservabilityPipeline#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#namespace | ObservabilityPipeline#namespace}
 
 ---
 
@@ -2227,7 +2229,7 @@ public java.lang.String getBucket();
 
 S3 bucket name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket ObservabilityPipeline#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket | ObservabilityPipeline#bucket}
 
 ---
 
@@ -2241,7 +2243,7 @@ public java.lang.String getKeyPrefix();
 
 Prefix for object keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_prefix ObservabilityPipeline#key_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_prefix | ObservabilityPipeline#key_prefix}
 
 ---
 
@@ -2255,7 +2257,7 @@ public java.lang.String getRegion();
 
 AWS region of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -2269,7 +2271,7 @@ public java.lang.String getStorageClass();
 
 S3 storage class. Valid values are `STANDARD`, `REDUCED_REDUNDANCY`, `INTELLIGENT_TIERING`, `STANDARD_IA`, `EXPRESS_ONEZONE`, `ONEZONE_IA`, `GLACIER`, `GLACIER_IR`, `DEEP_ARCHIVE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#storage_class ObservabilityPipeline#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#storage_class | ObservabilityPipeline#storage_class}
 
 ---
 
@@ -2283,7 +2285,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -2297,7 +2299,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -2311,7 +2313,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -2325,7 +2327,7 @@ public java.lang.String getServerSideEncryption();
 
 The server-side encryption algorithm used when storing objects in S3. Valid values: `aws:kms`, `AES256`. Valid values are `aws:kms`, `AES256`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_side_encryption ObservabilityPipeline#server_side_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_side_encryption | ObservabilityPipeline#server_side_encryption}
 
 ---
 
@@ -2339,7 +2341,7 @@ public java.lang.String getSsekmsKeyId();
 
 ID of the AWS KMS key to use for SSE-KMS encryption. Only applies when `server_side_encryption` is `aws:kms`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ssekms_key_id ObservabilityPipeline#ssekms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ssekms_key_id | ObservabilityPipeline#ssekms_key_id}
 
 ---
 
@@ -2377,7 +2379,7 @@ public java.lang.String getAssumeRole();
 
 The Amazon Resource Name (ARN) of the role to assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role ObservabilityPipeline#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role | ObservabilityPipeline#assume_role}
 
 ---
 
@@ -2391,7 +2393,7 @@ public java.lang.String getExternalId();
 
 A unique identifier for cross-account role assumption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id ObservabilityPipeline#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id | ObservabilityPipeline#external_id}
 
 ---
 
@@ -2405,7 +2407,7 @@ public java.lang.String getSessionName();
 
 A session identifier used for logging and tracing the assumed role session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name ObservabilityPipeline#session_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name | ObservabilityPipeline#session_name}
 
 ---
 
@@ -2441,7 +2443,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -2455,7 +2457,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -2491,7 +2493,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -2505,7 +2507,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -2543,7 +2545,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -2557,7 +2559,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -2571,7 +2573,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -2607,7 +2609,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. One of `gzip` or `zstd`. Valid values are `gzip`, `zstd`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -2621,7 +2623,7 @@ public java.lang.Number getLevel();
 
 Compression level. Applies to `gzip` (1-9) and `zstd` (1-21).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -2675,7 +2677,7 @@ public java.lang.String getBucket();
 
 S3 bucket name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket ObservabilityPipeline#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket | ObservabilityPipeline#bucket}
 
 ---
 
@@ -2689,7 +2691,7 @@ public java.lang.String getRegion();
 
 AWS region of the S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -2703,7 +2705,7 @@ public java.lang.String getStorageClass();
 
 S3 storage class. Valid values are `STANDARD`, `REDUCED_REDUNDANCY`, `INTELLIGENT_TIERING`, `STANDARD_IA`, `EXPRESS_ONEZONE`, `ONEZONE_IA`, `GLACIER`, `GLACIER_IR`, `DEEP_ARCHIVE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#storage_class ObservabilityPipeline#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#storage_class | ObservabilityPipeline#storage_class}
 
 ---
 
@@ -2717,7 +2719,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -2731,7 +2733,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 batch_settings block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch_settings ObservabilityPipeline#batch_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch_settings | ObservabilityPipeline#batch_settings}
 
 ---
 
@@ -2745,7 +2747,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -2759,7 +2761,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -2773,7 +2775,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 encoding block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -2787,7 +2789,7 @@ public java.lang.String getKeyPrefix();
 
 Optional prefix for object keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_prefix ObservabilityPipeline#key_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_prefix | ObservabilityPipeline#key_prefix}
 
 ---
 
@@ -2801,7 +2803,7 @@ public java.lang.String getServerSideEncryption();
 
 The server-side encryption algorithm used when storing objects in S3. Valid values: `aws:kms`, `AES256`. Valid values are `aws:kms`, `AES256`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_side_encryption ObservabilityPipeline#server_side_encryption}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_side_encryption | ObservabilityPipeline#server_side_encryption}
 
 ---
 
@@ -2815,7 +2817,7 @@ public java.lang.String getSsekmsKeyId();
 
 ID of the AWS KMS key to use for SSE-KMS encryption. Only applies when `server_side_encryption` is `aws:kms`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ssekms_key_id ObservabilityPipeline#ssekms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ssekms_key_id | ObservabilityPipeline#ssekms_key_id}
 
 ---
 
@@ -2853,7 +2855,7 @@ public java.lang.String getAssumeRole();
 
 The Amazon Resource Name (ARN) of the role to assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role ObservabilityPipeline#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role | ObservabilityPipeline#assume_role}
 
 ---
 
@@ -2867,7 +2869,7 @@ public java.lang.String getExternalId();
 
 A unique identifier for cross-account role assumption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id ObservabilityPipeline#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id | ObservabilityPipeline#external_id}
 
 ---
 
@@ -2881,7 +2883,7 @@ public java.lang.String getSessionName();
 
 A session identifier used for logging and tracing the assumed role session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name ObservabilityPipeline#session_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name | ObservabilityPipeline#session_name}
 
 ---
 
@@ -2917,7 +2919,7 @@ public java.lang.Number getBatchSize();
 
 Maximum batch size in bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch_size ObservabilityPipeline#batch_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch_size | ObservabilityPipeline#batch_size}
 
 ---
 
@@ -2931,7 +2933,7 @@ public java.lang.Number getTimeoutSecs();
 
 Maximum number of seconds to wait before flushing the batch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#timeout_secs ObservabilityPipeline#timeout_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#timeout_secs | ObservabilityPipeline#timeout_secs}
 
 ---
 
@@ -2967,7 +2969,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -2981,7 +2983,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -3017,7 +3019,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -3031,7 +3033,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -3069,7 +3071,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -3083,7 +3085,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -3097,7 +3099,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -3133,7 +3135,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. Valid values are `gzip`, `zstd`, `snappy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -3147,7 +3149,7 @@ public java.lang.Number getLevel();
 
 Compression level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -3181,7 +3183,7 @@ public java.lang.String getType();
 
 The encoding type. Valid values are `json`, `parquet`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -3225,7 +3227,7 @@ public java.lang.String getBucket();
 
 Name of the Amazon S3 bucket in Security Lake (3-63 characters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket ObservabilityPipeline#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket | ObservabilityPipeline#bucket}
 
 ---
 
@@ -3239,7 +3241,7 @@ public java.lang.String getCustomSourceName();
 
 Custom source name for the logs in Security Lake.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_source_name ObservabilityPipeline#custom_source_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_source_name | ObservabilityPipeline#custom_source_name}
 
 ---
 
@@ -3253,7 +3255,7 @@ public java.lang.String getRegion();
 
 AWS region of the Security Lake bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -3267,7 +3269,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -3281,7 +3283,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -3295,7 +3297,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -3333,7 +3335,7 @@ public java.lang.String getAssumeRole();
 
 The Amazon Resource Name (ARN) of the role to assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role ObservabilityPipeline#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role | ObservabilityPipeline#assume_role}
 
 ---
 
@@ -3347,7 +3349,7 @@ public java.lang.String getExternalId();
 
 A unique identifier for cross-account role assumption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id ObservabilityPipeline#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id | ObservabilityPipeline#external_id}
 
 ---
 
@@ -3361,7 +3363,7 @@ public java.lang.String getSessionName();
 
 A session identifier used for logging and tracing the assumed role session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name ObservabilityPipeline#session_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name | ObservabilityPipeline#session_name}
 
 ---
 
@@ -3397,7 +3399,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -3411,7 +3413,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -3447,7 +3449,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -3461,7 +3463,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -3499,7 +3501,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -3513,7 +3515,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -3527,7 +3529,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -3567,7 +3569,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -3581,7 +3583,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -3595,7 +3597,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -3609,7 +3611,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -3659,7 +3661,7 @@ public java.lang.String getDatabase();
 
 The name of the Azure Data Explorer database to ingest into. Supports template syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#database ObservabilityPipeline#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#database | ObservabilityPipeline#database}
 
 ---
 
@@ -3673,7 +3675,7 @@ public java.lang.String getTable();
 
 The name of the Azure Data Explorer table to ingest into. Supports template syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table ObservabilityPipeline#table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table | ObservabilityPipeline#table}
 
 ---
 
@@ -3687,7 +3689,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -3701,7 +3703,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 batch block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch ObservabilityPipeline#batch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch | ObservabilityPipeline#batch}
 
 ---
 
@@ -3715,7 +3717,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -3729,7 +3731,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -3743,7 +3745,7 @@ public java.lang.String getIngestionEndpointKey();
 
 Name of the environment variable or secret that holds the Azure Data Explorer ingestion endpoint URL. Defaults to `DESTINATION_AZURE_DATA_EXPLORER_INGESTION_ENDPOINT`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ingestion_endpoint_key ObservabilityPipeline#ingestion_endpoint_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ingestion_endpoint_key | ObservabilityPipeline#ingestion_endpoint_key}
 
 ---
 
@@ -3759,7 +3761,7 @@ The name of a pre-created ingestion mapping on the table used to map incoming ev
 
 Supports template syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mapping_reference ObservabilityPipeline#mapping_reference}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mapping_reference | ObservabilityPipeline#mapping_reference}
 
 ---
 
@@ -3773,7 +3775,7 @@ public java.lang.String getTokenScope();
 
 The OAuth scope requested when acquiring an access token for Azure Data Explorer. Defaults to `https://kusto.kusto.windows.net/.default`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_scope ObservabilityPipeline#token_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_scope | ObservabilityPipeline#token_scope}
 
 ---
 
@@ -3817,7 +3819,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 azure_cli block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_cli ObservabilityPipeline#azure_cli}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_cli | ObservabilityPipeline#azure_cli}
 
 ---
 
@@ -3831,7 +3833,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 client_certificate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_certificate ObservabilityPipeline#client_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_certificate | ObservabilityPipeline#client_certificate}
 
 ---
 
@@ -3845,7 +3847,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 client_secret block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_secret ObservabilityPipeline#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_secret | ObservabilityPipeline#client_secret}
 
 ---
 
@@ -3859,7 +3861,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 managed_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#managed_identity ObservabilityPipeline#managed_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#managed_identity | ObservabilityPipeline#managed_identity}
 
 ---
 
@@ -3873,7 +3875,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 managed_identity_client_assertion block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#managed_identity_client_assertion ObservabilityPipeline#managed_identity_client_assertion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#managed_identity_client_assertion | ObservabilityPipeline#managed_identity_client_assertion}
 
 ---
 
@@ -3887,7 +3889,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 workload_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#workload_identity ObservabilityPipeline#workload_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#workload_identity | ObservabilityPipeline#workload_identity}
 
 ---
 
@@ -3939,7 +3941,7 @@ public java.lang.String getAzureClientId();
 
 The Microsoft Entra application (client) ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_client_id ObservabilityPipeline#azure_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_client_id | ObservabilityPipeline#azure_client_id}
 
 ---
 
@@ -3953,7 +3955,7 @@ public java.lang.String getAzureTenantId();
 
 The Microsoft Entra tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_tenant_id ObservabilityPipeline#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_tenant_id | ObservabilityPipeline#azure_tenant_id}
 
 ---
 
@@ -3967,7 +3969,7 @@ public java.lang.String getCertificatePath();
 
 Path to the `.pfx` client certificate file on the Worker.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#certificate_path ObservabilityPipeline#certificate_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#certificate_path | ObservabilityPipeline#certificate_path}
 
 ---
 
@@ -3981,7 +3983,7 @@ public java.lang.String getCertificatePasswordKey();
 
 Name of the environment variable or secret that holds the password for the client certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#certificate_password_key ObservabilityPipeline#certificate_password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#certificate_password_key | ObservabilityPipeline#certificate_password_key}
 
 ---
 
@@ -4019,7 +4021,7 @@ public java.lang.String getAzureClientId();
 
 The Microsoft Entra application (client) ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_client_id ObservabilityPipeline#azure_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_client_id | ObservabilityPipeline#azure_client_id}
 
 ---
 
@@ -4033,7 +4035,7 @@ public java.lang.String getAzureClientSecretKey();
 
 Name of the environment variable or secret that holds the Microsoft Entra application client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_client_secret_key ObservabilityPipeline#azure_client_secret_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_client_secret_key | ObservabilityPipeline#azure_client_secret_key}
 
 ---
 
@@ -4047,7 +4049,7 @@ public java.lang.String getAzureTenantId();
 
 The Microsoft Entra tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_tenant_id ObservabilityPipeline#azure_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#azure_tenant_id | ObservabilityPipeline#azure_tenant_id}
 
 ---
 
@@ -4083,7 +4085,7 @@ public java.lang.String getUserAssignedManagedIdentityId();
 
 The ID of the user-assigned managed identity. If omitted, the system-assigned managed identity is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id ObservabilityPipeline#user_assigned_managed_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id | ObservabilityPipeline#user_assigned_managed_identity_id}
 
 ---
 
@@ -4099,7 +4101,7 @@ The type of the user-assigned managed identity ID.
 
 Valid values are `client_id`, `object_id`, and `resource_id`. Valid values are `client_id`, `object_id`, `resource_id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id_type ObservabilityPipeline#user_assigned_managed_identity_id_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id_type | ObservabilityPipeline#user_assigned_managed_identity_id_type}
 
 ---
 
@@ -4139,7 +4141,7 @@ public java.lang.String getClientAssertionClientId();
 
 The client ID of the Microsoft Entra application that trusts the managed identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_assertion_client_id ObservabilityPipeline#client_assertion_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_assertion_client_id | ObservabilityPipeline#client_assertion_client_id}
 
 ---
 
@@ -4153,7 +4155,7 @@ public java.lang.String getClientAssertionTenantId();
 
 The tenant ID of the Microsoft Entra application that trusts the managed identity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_assertion_tenant_id ObservabilityPipeline#client_assertion_tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_assertion_tenant_id | ObservabilityPipeline#client_assertion_tenant_id}
 
 ---
 
@@ -4167,7 +4169,7 @@ public java.lang.String getUserAssignedManagedIdentityId();
 
 The ID of the user-assigned managed identity. If omitted, the system-assigned managed identity is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id ObservabilityPipeline#user_assigned_managed_identity_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id | ObservabilityPipeline#user_assigned_managed_identity_id}
 
 ---
 
@@ -4183,7 +4185,7 @@ The type of the user-assigned managed identity ID.
 
 Valid values are `client_id`, `object_id`, and `resource_id`. Valid values are `client_id`, `object_id`, `resource_id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id_type ObservabilityPipeline#user_assigned_managed_identity_id_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#user_assigned_managed_identity_id_type | ObservabilityPipeline#user_assigned_managed_identity_id_type}
 
 ---
 
@@ -4221,7 +4223,7 @@ public java.lang.String getClientId();
 
 The client ID of the Microsoft Entra application. If omitted, it is read from the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_id ObservabilityPipeline#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_id | ObservabilityPipeline#client_id}
 
 ---
 
@@ -4235,7 +4237,7 @@ public java.lang.String getTenantId();
 
 The Microsoft Entra tenant ID. If omitted, it is read from the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tenant_id ObservabilityPipeline#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tenant_id | ObservabilityPipeline#tenant_id}
 
 ---
 
@@ -4249,7 +4251,7 @@ public java.lang.String getTokenFilePath();
 
 Path to the federated token file. If omitted, it is read from the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_file_path ObservabilityPipeline#token_file_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_file_path | ObservabilityPipeline#token_file_path}
 
 ---
 
@@ -4287,7 +4289,7 @@ public java.lang.Number getMaxBytes();
 
 Maximum batch size in bytes. Value must be between 1 and 4000000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_bytes ObservabilityPipeline#max_bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_bytes | ObservabilityPipeline#max_bytes}
 
 ---
 
@@ -4301,7 +4303,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum number of events per batch before it is flushed. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -4315,7 +4317,7 @@ public java.lang.Number getTimeoutSecs();
 
 Maximum number of seconds to wait before flushing a partial batch. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#timeout_secs ObservabilityPipeline#timeout_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#timeout_secs | ObservabilityPipeline#timeout_secs}
 
 ---
 
@@ -4351,7 +4353,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -4365,7 +4367,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -4401,7 +4403,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -4415,7 +4417,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -4453,7 +4455,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -4467,7 +4469,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -4481,7 +4483,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -4517,7 +4519,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. Must be `gzip`. Valid values are `gzip`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -4531,7 +4533,7 @@ public java.lang.Number getLevel();
 
 Gzip compression level (1-9). Value must be between 1 and 9.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -4573,7 +4575,7 @@ public java.lang.String getContainerName();
 
 The name of the Azure Blob Storage container to store logs in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#container_name ObservabilityPipeline#container_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#container_name | ObservabilityPipeline#container_name}
 
 ---
 
@@ -4587,7 +4589,7 @@ public java.lang.String getBlobPrefix();
 
 Optional prefix for blobs written to the container.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#blob_prefix ObservabilityPipeline#blob_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#blob_prefix | ObservabilityPipeline#blob_prefix}
 
 ---
 
@@ -4601,7 +4603,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureSto
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -4615,7 +4617,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureSto
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -4629,7 +4631,7 @@ public java.lang.String getConnectionStringKey();
 
 Name of the environment variable or secret that holds the Azure Storage connection string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#connection_string_key ObservabilityPipeline#connection_string_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#connection_string_key | ObservabilityPipeline#connection_string_key}
 
 ---
 
@@ -4665,7 +4667,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureSto
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -4679,7 +4681,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureSto
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -4715,7 +4717,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -4729,7 +4731,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -4767,7 +4769,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -4781,7 +4783,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -4795,7 +4797,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -4831,7 +4833,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. One of `gzip` or `zstd`. Valid values are `gzip`, `zstd`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -4845,7 +4847,7 @@ public java.lang.Number getLevel();
 
 Compression level. Applies to `gzip` (1-9) and `zstd` (1-21).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -4901,7 +4903,7 @@ public java.lang.String getTable();
 
 Target ClickHouse table name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table ObservabilityPipeline#table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table | ObservabilityPipeline#table}
 
 ---
 
@@ -4915,7 +4917,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -4929,7 +4931,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 batch block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch ObservabilityPipeline#batch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch | ObservabilityPipeline#batch}
 
 ---
 
@@ -4943,7 +4945,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 batch_encoding block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch_encoding ObservabilityPipeline#batch_encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#batch_encoding | ObservabilityPipeline#batch_encoding}
 
 ---
 
@@ -4957,7 +4959,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -4971,7 +4973,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -4985,7 +4987,7 @@ public java.lang.String getDatabase();
 
 Optional name of the ClickHouse database to write to. When omitted, the user's default database is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#database ObservabilityPipeline#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#database | ObservabilityPipeline#database}
 
 ---
 
@@ -4999,7 +5001,7 @@ public java.lang.Boolean|IResolvable getDateTimeBestEffort();
 
 If `true`, enables flexible DateTime parsing on the server side.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#date_time_best_effort ObservabilityPipeline#date_time_best_effort}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#date_time_best_effort | ObservabilityPipeline#date_time_best_effort}
 
 ---
 
@@ -5013,7 +5015,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the ClickHouse HTTP endpoint URL. Defaults to `DESTINATION_CLICKHOUSE_ENDPOINT_URL`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -5029,7 +5031,7 @@ Insert format for events.
 
 `json_each_row` maps event fields to columns by name. `json_as_object` and `json_as_string` insert each event into a single JSON or String column. `arrow_stream` batches events with Apache Arrow IPC streaming and requires `batch_encoding`. Valid values are `json_each_row`, `json_as_object`, `json_as_string`, `arrow_stream`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#format ObservabilityPipeline#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#format | ObservabilityPipeline#format}
 
 ---
 
@@ -5045,7 +5047,7 @@ If `true`, fields not present in the target table schema are dropped instead of 
 
 When unset, the ClickHouse server's own `input_format_skip_unknown_fields` setting applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#skip_unknown_fields ObservabilityPipeline#skip_unknown_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#skip_unknown_fields | ObservabilityPipeline#skip_unknown_fields}
 
 ---
 
@@ -5059,7 +5061,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -5097,7 +5099,7 @@ public java.lang.String getStrategy();
 
 Authentication strategy. Must be `basic`. Valid values are `basic`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -5111,7 +5113,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the ClickHouse password. Defaults to `DESTINATION_CLICKHOUSE_PASSWORD`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -5125,7 +5127,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the ClickHouse username. Defaults to `DESTINATION_CLICKHOUSE_USERNAME`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -5161,7 +5163,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum number of events per batch. Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -5175,7 +5177,7 @@ public java.lang.Number getTimeoutSecs();
 
 Maximum time in seconds before a partial batch is flushed. Value must be between 1 and 65535.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#timeout_secs ObservabilityPipeline#timeout_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#timeout_secs | ObservabilityPipeline#timeout_secs}
 
 ---
 
@@ -5211,7 +5213,7 @@ public java.lang.String getCodec();
 
 Batch encoding codec. Must be `arrow_stream`. Valid values are `arrow_stream`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#codec ObservabilityPipeline#codec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#codec | ObservabilityPipeline#codec}
 
 ---
 
@@ -5225,7 +5227,7 @@ public java.lang.Boolean|IResolvable getAllowNullableFields();
 
 If `true`, allows null values for non-nullable fields in the ClickHouse schema. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allow_nullable_fields ObservabilityPipeline#allow_nullable_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allow_nullable_fields | ObservabilityPipeline#allow_nullable_fields}
 
 ---
 
@@ -5261,7 +5263,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -5275,7 +5277,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -5311,7 +5313,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -5325,7 +5327,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -5363,7 +5365,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -5377,7 +5379,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -5391,7 +5393,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -5427,7 +5429,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. Valid values are `gzip` and `none`. Valid values are `gzip`, `none`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -5441,7 +5443,7 @@ public java.lang.Number getLevel();
 
 Compression level (1–9). Only valid when `algorithm` is `gzip`. Value must be between 1 and 9.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -5481,7 +5483,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -5495,7 +5497,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -5509,7 +5511,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -5523,7 +5525,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -5561,7 +5563,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCloudPre
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -5575,7 +5577,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -5589,7 +5591,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCloudPre
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -5625,7 +5627,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCloudPre
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -5639,7 +5641,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCloudPre
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -5675,7 +5677,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -5689,7 +5691,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -5727,7 +5729,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -5741,7 +5743,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -5755,7 +5757,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -5797,7 +5799,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -5811,7 +5813,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -5825,7 +5827,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -5839,7 +5841,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -5855,7 +5857,7 @@ Server name to use for Server Name Indication (SNI) and to verify against the ce
 
 Use this when the address you connect to doesn't match the certificate's Common Name or Subject Alternative Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name ObservabilityPipeline#server_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name | ObservabilityPipeline#server_name}
 
 ---
 
@@ -5899,7 +5901,7 @@ public java.lang.String getEncoding();
 
 Encoding format for log events. Valid values are `json`, `raw_message`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -5913,7 +5915,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -5927,7 +5929,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -5941,7 +5943,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -5955,7 +5957,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -5969,7 +5971,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the authentication token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -6005,7 +6007,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -6019,7 +6021,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -6055,7 +6057,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -6069,7 +6071,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -6107,7 +6109,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -6121,7 +6123,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -6135,7 +6137,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -6171,7 +6173,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm for log events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -6185,7 +6187,7 @@ public java.lang.Number getLevel();
 
 Compression level.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -6225,7 +6227,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -6239,7 +6241,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -6253,7 +6255,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -6267,7 +6269,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -6307,7 +6309,7 @@ public java.lang.String getTableName();
 
 The name of the Databricks table to ingest logs into.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table_name ObservabilityPipeline#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table_name | ObservabilityPipeline#table_name}
 
 ---
 
@@ -6321,7 +6323,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatabric
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -6335,7 +6337,7 @@ public java.lang.String getIngestionEndpointKey();
 
 The name of the secret or environment variable holding the Databricks Zerobus ingestion endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ingestion_endpoint_key ObservabilityPipeline#ingestion_endpoint_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ingestion_endpoint_key | ObservabilityPipeline#ingestion_endpoint_key}
 
 ---
 
@@ -6349,7 +6351,7 @@ public java.lang.String getUnityCatalogEndpointKey();
 
 The name of the secret or environment variable holding the Databricks Unity Catalog endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#unity_catalog_endpoint_key ObservabilityPipeline#unity_catalog_endpoint_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#unity_catalog_endpoint_key | ObservabilityPipeline#unity_catalog_endpoint_key}
 
 ---
 
@@ -6385,7 +6387,7 @@ public java.lang.String getClientId();
 
 The OAuth client ID used to authenticate with Databricks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_id ObservabilityPipeline#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_id | ObservabilityPipeline#client_id}
 
 ---
 
@@ -6399,7 +6401,7 @@ public java.lang.String getClientSecretKey();
 
 The name of the secret or environment variable holding the OAuth client secret. Defaults to `DESTINATION_DATABRICKS_ZEROBUS_OAUTH_CLIENT_SECRET`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_secret_key ObservabilityPipeline#client_secret_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_secret_key | ObservabilityPipeline#client_secret_key}
 
 ---
 
@@ -6435,7 +6437,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -6449,7 +6451,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 routes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#routes ObservabilityPipeline#routes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#routes | ObservabilityPipeline#routes}
 
 ---
 
@@ -6485,7 +6487,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -6499,7 +6501,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -6535,7 +6537,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -6549,7 +6551,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -6587,7 +6589,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -6601,7 +6603,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -6615,7 +6617,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -6659,7 +6661,7 @@ public java.lang.String getApiKeyKey();
 
 Name of the environment variable or secret that stores the Datadog API key used by this route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#api_key_key ObservabilityPipeline#api_key_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#api_key_key | ObservabilityPipeline#api_key_key}
 
 ---
 
@@ -6673,7 +6675,7 @@ public java.lang.String getInclude();
 
 A Datadog search query that determines which logs are forwarded using this route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -6687,7 +6689,7 @@ public java.lang.String getRouteId();
 
 Unique identifier for this route within the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#route_id ObservabilityPipeline#route_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#route_id | ObservabilityPipeline#route_id}
 
 ---
 
@@ -6701,7 +6703,7 @@ public java.lang.String getSite();
 
 Datadog site where matching logs are sent (for example, `us1`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#site ObservabilityPipeline#site}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#site | ObservabilityPipeline#site}
 
 ---
 
@@ -6715,7 +6717,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -6729,7 +6731,7 @@ public java.lang.String getName();
 
 A human-readable name for this route.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -6765,7 +6767,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -6779,7 +6781,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -6815,7 +6817,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -6829,7 +6831,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -6867,7 +6869,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -6881,7 +6883,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -6895,7 +6897,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -6929,7 +6931,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogM
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -6965,7 +6967,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogM
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -6979,7 +6981,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogM
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -7015,7 +7017,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -7029,7 +7031,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -7067,7 +7069,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -7081,7 +7083,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -7095,7 +7097,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -7129,7 +7131,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogT
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -7165,7 +7167,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogT
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -7179,7 +7181,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogT
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -7215,7 +7217,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -7229,7 +7231,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -7267,7 +7269,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -7281,7 +7283,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -7295,7 +7297,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -7349,7 +7351,7 @@ public java.lang.String getApiVersion();
 
 The Elasticsearch API version to use. Set to `auto` to auto-detect. Valid values are `auto`, `v6`, `v7`, `v8`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#api_version ObservabilityPipeline#api_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#api_version | ObservabilityPipeline#api_version}
 
 ---
 
@@ -7363,7 +7365,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -7377,7 +7379,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -7391,7 +7393,7 @@ public java.lang.String getBulkIndex();
 
 The name of the index to write events to in Elasticsearch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bulk_index ObservabilityPipeline#bulk_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bulk_index | ObservabilityPipeline#bulk_index}
 
 ---
 
@@ -7405,7 +7407,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -7419,7 +7421,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 data_stream block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#data_stream ObservabilityPipeline#data_stream}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#data_stream | ObservabilityPipeline#data_stream}
 
 ---
 
@@ -7433,7 +7435,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Elasticsearch endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -7447,7 +7449,7 @@ public java.lang.String getIdKey();
 
 The name of the field used as the document ID in Elasticsearch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id_key ObservabilityPipeline#id_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id_key | ObservabilityPipeline#id_key}
 
 ---
 
@@ -7461,7 +7463,7 @@ public java.lang.String getPipeline();
 
 The name of an Elasticsearch ingest pipeline to apply to events before indexing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#pipeline ObservabilityPipeline#pipeline}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#pipeline | ObservabilityPipeline#pipeline}
 
 ---
 
@@ -7475,7 +7477,7 @@ public java.lang.Boolean|IResolvable getRequestRetryPartial();
 
 When `true`, retries failed partial bulk requests when some events in a batch fail while others succeed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#request_retry_partial ObservabilityPipeline#request_retry_partial}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#request_retry_partial | ObservabilityPipeline#request_retry_partial}
 
 ---
 
@@ -7489,7 +7491,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -7527,7 +7529,7 @@ public java.lang.String getStrategy();
 
 The authentication strategy to use. Valid values are `basic`, `aws`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -7541,7 +7543,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the Elasticsearch password (used when `strategy` is `basic`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -7555,7 +7557,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the Elasticsearch username (used when `strategy` is `basic`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -7591,7 +7593,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -7605,7 +7607,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -7641,7 +7643,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -7655,7 +7657,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -7693,7 +7695,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -7707,7 +7709,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -7721,7 +7723,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -7757,7 +7759,7 @@ public java.lang.String getAlgorithm();
 
 The compression algorithm applied when sending data to Elasticsearch. Valid values are `none`, `gzip`, `zlib`, `zstd`, `snappy`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -7771,7 +7773,7 @@ public java.lang.Number getLevel();
 
 The compression level. Only applicable for `gzip`, `zlib`, and `zstd` algorithms.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -7813,7 +7815,7 @@ public java.lang.Boolean|IResolvable getAutoRouting();
 
 When `true`, automatically routes events to the appropriate data stream based on the event content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auto_routing ObservabilityPipeline#auto_routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auto_routing | ObservabilityPipeline#auto_routing}
 
 ---
 
@@ -7827,7 +7829,7 @@ public java.lang.String getDataset();
 
 The data stream dataset. This groups events by their source or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dataset ObservabilityPipeline#dataset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dataset | ObservabilityPipeline#dataset}
 
 ---
 
@@ -7841,7 +7843,7 @@ public java.lang.String getDtype();
 
 The data stream type. This determines how events are categorized within the data stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dtype ObservabilityPipeline#dtype}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dtype | ObservabilityPipeline#dtype}
 
 ---
 
@@ -7855,7 +7857,7 @@ public java.lang.String getNamespace();
 
 The data stream namespace. This separates events into different environments or domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#namespace ObservabilityPipeline#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#namespace | ObservabilityPipeline#namespace}
 
 ---
 
@@ -7869,7 +7871,7 @@ public java.lang.Boolean|IResolvable getSyncFields();
 
 When `true`, synchronizes data stream fields with the Elasticsearch index mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sync_fields ObservabilityPipeline#sync_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sync_fields | ObservabilityPipeline#sync_fields}
 
 ---
 
@@ -7909,7 +7911,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -7923,7 +7925,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -7937,7 +7939,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -7951,7 +7953,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -7999,7 +8001,7 @@ public java.lang.String getBucket();
 
 Name of the GCS bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket ObservabilityPipeline#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bucket | ObservabilityPipeline#bucket}
 
 ---
 
@@ -8013,7 +8015,7 @@ public java.lang.String getStorageClass();
 
 Storage class used for objects stored in GCS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#storage_class ObservabilityPipeline#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#storage_class | ObservabilityPipeline#storage_class}
 
 ---
 
@@ -8027,7 +8029,7 @@ public java.lang.String getAcl();
 
 Access control list setting for objects written to the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#acl ObservabilityPipeline#acl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#acl | ObservabilityPipeline#acl}
 
 ---
 
@@ -8041,7 +8043,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -8055,7 +8057,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -8069,7 +8071,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -8083,7 +8085,7 @@ public java.lang.String getKeyPrefix();
 
 Optional prefix for object keys within the GCS bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_prefix ObservabilityPipeline#key_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_prefix | ObservabilityPipeline#key_prefix}
 
 ---
 
@@ -8097,7 +8099,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metadata ObservabilityPipeline#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metadata | ObservabilityPipeline#metadata}
 
 ---
 
@@ -8131,7 +8133,7 @@ public java.lang.String getCredentialsFile();
 
 Path to the Google Cloud service account key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file ObservabilityPipeline#credentials_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file | ObservabilityPipeline#credentials_file}
 
 ---
 
@@ -8167,7 +8169,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -8181,7 +8183,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -8217,7 +8219,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -8231,7 +8233,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -8269,7 +8271,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -8283,7 +8285,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -8297,7 +8299,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -8333,7 +8335,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. One of `gzip` or `zstd`. Valid values are `gzip`, `zstd`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -8347,7 +8349,7 @@ public java.lang.Number getLevel();
 
 Compression level. Applies to `gzip` (1-9) and `zstd` (1-21).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level ObservabilityPipeline#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#level | ObservabilityPipeline#level}
 
 ---
 
@@ -8383,7 +8385,7 @@ public java.lang.String getName();
 
 The metadata key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -8397,7 +8399,7 @@ public java.lang.String getValue();
 
 The metadata value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -8443,7 +8445,7 @@ public java.lang.String getEncoding();
 
 Encoding format for log events. Valid values: `json`, `raw_message`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -8457,7 +8459,7 @@ public java.lang.String getProject();
 
 The Google Cloud project ID that owns the Pub/Sub topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#project ObservabilityPipeline#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#project | ObservabilityPipeline#project}
 
 ---
 
@@ -8471,7 +8473,7 @@ public java.lang.String getTopic();
 
 The Pub/Sub topic name to publish logs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#topic ObservabilityPipeline#topic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#topic | ObservabilityPipeline#topic}
 
 ---
 
@@ -8485,7 +8487,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -8499,7 +8501,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -8513,7 +8515,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Google Cloud Pub/Sub endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -8527,7 +8529,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -8561,7 +8563,7 @@ public java.lang.String getCredentialsFile();
 
 Path to the Google Cloud service account key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file ObservabilityPipeline#credentials_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file | ObservabilityPipeline#credentials_file}
 
 ---
 
@@ -8597,7 +8599,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -8611,7 +8613,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -8647,7 +8649,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -8661,7 +8663,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -8699,7 +8701,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -8713,7 +8715,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -8727,7 +8729,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -8767,7 +8769,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -8781,7 +8783,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -8795,7 +8797,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -8809,7 +8811,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -8853,7 +8855,7 @@ public java.lang.String getCustomerId();
 
 The Google SecOps customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#customer_id ObservabilityPipeline#customer_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#customer_id | ObservabilityPipeline#customer_id}
 
 ---
 
@@ -8867,7 +8869,7 @@ public java.lang.String getEncoding();
 
 The encoding format for the logs sent to Google SecOps. Valid values are `json`, `raw_message`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -8881,7 +8883,7 @@ public java.lang.String getLogType();
 
 The log type metadata associated with the Google SecOps destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#log_type ObservabilityPipeline#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#log_type | ObservabilityPipeline#log_type}
 
 ---
 
@@ -8895,7 +8897,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleSe
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -8909,7 +8911,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleSe
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -8923,7 +8925,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Google Chronicle endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -8957,7 +8959,7 @@ public java.lang.String getCredentialsFile();
 
 Path to the Google Cloud service account key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file ObservabilityPipeline#credentials_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file | ObservabilityPipeline#credentials_file}
 
 ---
 
@@ -8993,7 +8995,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleSe
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -9007,7 +9009,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleSe
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -9043,7 +9045,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -9057,7 +9059,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -9095,7 +9097,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -9109,7 +9111,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -9123,7 +9125,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -9175,7 +9177,7 @@ public java.lang.String getEncoding();
 
 Encoding format for events. Valid values are `json`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -9189,7 +9191,7 @@ public java.lang.String getAuthStrategy();
 
 HTTP authentication strategy. Valid values are `none`, `basic`, `bearer`, `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy ObservabilityPipeline#auth_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy | ObservabilityPipeline#auth_strategy}
 
 ---
 
@@ -9203,7 +9205,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -9217,7 +9219,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 compression block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -9233,7 +9235,7 @@ Name of the environment variable or secret that holds the custom authentication 
 
 Used with the `custom` auth strategy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_key ObservabilityPipeline#custom_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_key | ObservabilityPipeline#custom_key}
 
 ---
 
@@ -9247,7 +9249,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -9261,7 +9263,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -9275,7 +9277,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the authentication token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -9289,7 +9291,7 @@ public java.lang.String getUriKey();
 
 Name of the environment variable or secret that holds the request URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_key ObservabilityPipeline#uri_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_key | ObservabilityPipeline#uri_key}
 
 ---
 
@@ -9303,7 +9305,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -9339,7 +9341,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -9353,7 +9355,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -9389,7 +9391,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -9403,7 +9405,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -9441,7 +9443,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -9455,7 +9457,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -9469,7 +9471,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -9503,7 +9505,7 @@ public java.lang.String getAlgorithm();
 
 Compression algorithm. Valid values are `gzip`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm ObservabilityPipeline#algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#algorithm | ObservabilityPipeline#algorithm}
 
 ---
 
@@ -9545,7 +9547,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -9559,7 +9561,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -9573,7 +9575,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -9587,7 +9589,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -9603,7 +9605,7 @@ Server name to use for Server Name Indication (SNI) and to verify against the ce
 
 Use this when the address you connect to doesn't match the certificate's Common Name or Subject Alternative Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name ObservabilityPipeline#server_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name | ObservabilityPipeline#server_name}
 
 ---
 
@@ -9663,7 +9665,7 @@ public java.lang.String getEncoding();
 
 Encoding format for log events. Valid values are `json`, `raw_message`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -9677,7 +9679,7 @@ public java.lang.String getTopic();
 
 The Kafka topic name to publish logs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#topic ObservabilityPipeline#topic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#topic | ObservabilityPipeline#topic}
 
 ---
 
@@ -9691,7 +9693,7 @@ public java.lang.String getBootstrapServersKey();
 
 Name of the environment variable or secret that holds the Kafka bootstrap servers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bootstrap_servers_key ObservabilityPipeline#bootstrap_servers_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bootstrap_servers_key | ObservabilityPipeline#bootstrap_servers_key}
 
 ---
 
@@ -9705,7 +9707,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaBuf
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -9719,7 +9721,7 @@ public java.lang.String getCompression();
 
 Compression codec for Kafka messages. Valid values are `none`, `gzip`, `snappy`, `lz4`, `zstd`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -9733,7 +9735,7 @@ public java.lang.String getHeadersKey();
 
 The field name to use for Kafka message headers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#headers_key ObservabilityPipeline#headers_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#headers_key | ObservabilityPipeline#headers_key}
 
 ---
 
@@ -9747,7 +9749,7 @@ public java.lang.String getKeyField();
 
 The field name to use as the Kafka message key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_field ObservabilityPipeline#key_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_field | ObservabilityPipeline#key_field}
 
 ---
 
@@ -9761,7 +9763,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaLib
 
 librdkafka_option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#librdkafka_option ObservabilityPipeline#librdkafka_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#librdkafka_option | ObservabilityPipeline#librdkafka_option}
 
 ---
 
@@ -9775,7 +9777,7 @@ public java.lang.Number getMessageTimeoutMs();
 
 Maximum time in milliseconds to wait for message delivery confirmation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#message_timeout_ms ObservabilityPipeline#message_timeout_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#message_timeout_ms | ObservabilityPipeline#message_timeout_ms}
 
 ---
 
@@ -9789,7 +9791,7 @@ public java.lang.Number getRateLimitDurationSecs();
 
 Duration in seconds for the rate limit window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rate_limit_duration_secs ObservabilityPipeline#rate_limit_duration_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rate_limit_duration_secs | ObservabilityPipeline#rate_limit_duration_secs}
 
 ---
 
@@ -9803,7 +9805,7 @@ public java.lang.Number getRateLimitNum();
 
 Maximum number of messages allowed per rate limit duration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rate_limit_num ObservabilityPipeline#rate_limit_num}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rate_limit_num | ObservabilityPipeline#rate_limit_num}
 
 ---
 
@@ -9817,7 +9819,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaSas
 
 sasl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sasl ObservabilityPipeline#sasl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sasl | ObservabilityPipeline#sasl}
 
 ---
 
@@ -9831,7 +9833,7 @@ public java.lang.Number getSocketTimeoutMs();
 
 Socket timeout in milliseconds for network requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#socket_timeout_ms ObservabilityPipeline#socket_timeout_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#socket_timeout_ms | ObservabilityPipeline#socket_timeout_ms}
 
 ---
 
@@ -9845,7 +9847,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaTls
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -9881,7 +9883,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaBuf
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -9895,7 +9897,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaBuf
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -9931,7 +9933,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -9945,7 +9947,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -9983,7 +9985,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -9997,7 +9999,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -10011,7 +10013,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -10047,7 +10049,7 @@ public java.lang.String getName();
 
 The name of the librdkafka configuration option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -10061,7 +10063,7 @@ public java.lang.String getValue();
 
 The value of the librdkafka configuration option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -10099,7 +10101,7 @@ public java.lang.String getMechanism();
 
 SASL authentication mechanism. Valid values are `PLAIN`, `SCRAM-SHA-256`, `SCRAM-SHA-512`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mechanism ObservabilityPipeline#mechanism}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mechanism | ObservabilityPipeline#mechanism}
 
 ---
 
@@ -10113,7 +10115,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the SASL password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -10127,7 +10129,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the SASL username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -10167,7 +10169,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -10181,7 +10183,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -10195,7 +10197,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -10209,7 +10211,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -10255,7 +10257,7 @@ public java.lang.String getClientId();
 
 Azure AD client ID used for authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_id ObservabilityPipeline#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_id | ObservabilityPipeline#client_id}
 
 ---
 
@@ -10269,7 +10271,7 @@ public java.lang.String getDcrImmutableId();
 
 The immutable ID of the Data Collection Rule (DCR).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dcr_immutable_id ObservabilityPipeline#dcr_immutable_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dcr_immutable_id | ObservabilityPipeline#dcr_immutable_id}
 
 ---
 
@@ -10283,7 +10285,7 @@ public java.lang.String getTable();
 
 The name of the Log Analytics table where logs will be sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table ObservabilityPipeline#table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table | ObservabilityPipeline#table}
 
 ---
 
@@ -10297,7 +10299,7 @@ public java.lang.String getTenantId();
 
 Azure AD tenant ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tenant_id ObservabilityPipeline#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tenant_id | ObservabilityPipeline#tenant_id}
 
 ---
 
@@ -10311,7 +10313,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationMicrosof
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -10325,7 +10327,7 @@ public java.lang.String getClientSecretKey();
 
 Name of the environment variable or secret that holds the Azure AD client secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_secret_key ObservabilityPipeline#client_secret_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_secret_key | ObservabilityPipeline#client_secret_key}
 
 ---
 
@@ -10339,7 +10341,7 @@ public java.lang.String getDceUriKey();
 
 Name of the environment variable or secret that holds the Data Collection Endpoint (DCE) URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dce_uri_key ObservabilityPipeline#dce_uri_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dce_uri_key | ObservabilityPipeline#dce_uri_key}
 
 ---
 
@@ -10375,7 +10377,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationMicrosof
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -10389,7 +10391,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationMicrosof
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -10425,7 +10427,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -10439,7 +10441,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -10477,7 +10479,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -10491,7 +10493,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -10505,7 +10507,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -10545,7 +10547,7 @@ public java.lang.String getRegion();
 
 The New Relic region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -10559,7 +10561,7 @@ public java.lang.String getAccountIdKey();
 
 Name of the environment variable or secret that holds the New Relic account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#account_id_key ObservabilityPipeline#account_id_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#account_id_key | ObservabilityPipeline#account_id_key}
 
 ---
 
@@ -10573,7 +10575,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationNewRelic
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -10587,7 +10589,7 @@ public java.lang.String getLicenseKeyKey();
 
 Name of the environment variable or secret that holds the New Relic license key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#license_key_key ObservabilityPipeline#license_key_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#license_key_key | ObservabilityPipeline#license_key_key}
 
 ---
 
@@ -10623,7 +10625,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationNewRelic
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -10637,7 +10639,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationNewRelic
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -10673,7 +10675,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -10687,7 +10689,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -10725,7 +10727,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -10739,7 +10741,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -10753,7 +10755,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -10795,7 +10797,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -10809,7 +10811,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -10823,7 +10825,7 @@ public java.lang.String getBulkIndex();
 
 The index or datastream to write logs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bulk_index ObservabilityPipeline#bulk_index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bulk_index | ObservabilityPipeline#bulk_index}
 
 ---
 
@@ -10837,7 +10839,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 data_stream block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#data_stream ObservabilityPipeline#data_stream}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#data_stream | ObservabilityPipeline#data_stream}
 
 ---
 
@@ -10851,7 +10853,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the OpenSearch endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -10889,7 +10891,7 @@ public java.lang.String getStrategy();
 
 The authentication strategy to use. Valid values are `basic`, `aws`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -10903,7 +10905,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the OpenSearch password (used when `strategy` is `basic`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -10917,7 +10919,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the OpenSearch username (used when `strategy` is `basic`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -10953,7 +10955,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -10967,7 +10969,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -11003,7 +11005,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -11017,7 +11019,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -11055,7 +11057,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -11069,7 +11071,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -11083,7 +11085,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -11121,7 +11123,7 @@ public java.lang.String getDataset();
 
 The data stream dataset for your logs. This groups logs by their source or application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dataset ObservabilityPipeline#dataset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dataset | ObservabilityPipeline#dataset}
 
 ---
 
@@ -11135,7 +11137,7 @@ public java.lang.String getDtype();
 
 The data stream type for your logs. This determines how logs are categorized within the data stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dtype ObservabilityPipeline#dtype}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dtype | ObservabilityPipeline#dtype}
 
 ---
 
@@ -11149,7 +11151,7 @@ public java.lang.String getNamespace();
 
 The data stream namespace for your logs. This separates logs into different environments or domains.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#namespace ObservabilityPipeline#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#namespace | ObservabilityPipeline#namespace}
 
 ---
 
@@ -11187,7 +11189,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpentele
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -11201,7 +11203,7 @@ public java.lang.String getHttpClientUriKey();
 
 Environment variable name containing the URI of the OTLP HTTP endpoint to send metrics or traces to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_client_uri_key ObservabilityPipeline#http_client_uri_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_client_uri_key | ObservabilityPipeline#http_client_uri_key}
 
 ---
 
@@ -11215,7 +11217,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpentele
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -11251,7 +11253,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpentele
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -11265,7 +11267,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpentele
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -11301,7 +11303,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -11315,7 +11317,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -11353,7 +11355,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -11367,7 +11369,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -11381,7 +11383,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -11421,7 +11423,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -11435,7 +11437,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -11449,7 +11451,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -11463,7 +11465,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -11513,7 +11515,7 @@ public java.lang.String getAuthStrategy();
 
 The authentication strategy to use for outgoing Prometheus Remote Write requests. Valid values are `none`, `basic`, `bearer`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy ObservabilityPipeline#auth_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy | ObservabilityPipeline#auth_strategy}
 
 ---
 
@@ -11527,7 +11529,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationPromethe
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -11541,7 +11543,7 @@ public java.lang.String getDefaultNamespace();
 
 The default namespace to prefix onto metric names that don't already have one.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default_namespace ObservabilityPipeline#default_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default_namespace | ObservabilityPipeline#default_namespace}
 
 ---
 
@@ -11555,7 +11557,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Prometheus Remote Write endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -11569,7 +11571,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the password. Used when `auth_strategy` is `basic`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -11583,7 +11585,7 @@ public java.lang.String getTenantId();
 
 The tenant ID to include with outgoing requests. Used by multi-tenant Prometheus Remote Write receivers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tenant_id ObservabilityPipeline#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tenant_id | ObservabilityPipeline#tenant_id}
 
 ---
 
@@ -11597,7 +11599,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationPromethe
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -11611,7 +11613,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the bearer token. Used when `auth_strategy` is `bearer`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -11625,7 +11627,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the username. Used when `auth_strategy` is `basic`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -11661,7 +11663,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationPromethe
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -11675,7 +11677,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationPromethe
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -11711,7 +11713,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -11725,7 +11727,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -11763,7 +11765,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -11777,7 +11779,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -11791,7 +11793,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -11833,7 +11835,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -11847,7 +11849,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -11861,7 +11863,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -11875,7 +11877,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -11891,7 +11893,7 @@ Server name to use for Server Name Indication (SNI) and to verify against the ce
 
 Use this when the address you connect to doesn't match the certificate's Common Name or Subject Alternative Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name ObservabilityPipeline#server_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name | ObservabilityPipeline#server_name}
 
 ---
 
@@ -11931,7 +11933,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationRsyslogB
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -11945,7 +11947,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the rsyslog endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -11959,7 +11961,7 @@ public java.lang.Number getKeepalive();
 
 Optional socket keepalive duration in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keepalive ObservabilityPipeline#keepalive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keepalive | ObservabilityPipeline#keepalive}
 
 ---
 
@@ -11973,7 +11975,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationRsyslogT
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -12009,7 +12011,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationRsyslogB
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -12023,7 +12025,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationRsyslogB
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -12059,7 +12061,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -12073,7 +12075,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -12111,7 +12113,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -12125,7 +12127,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -12139,7 +12141,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -12179,7 +12181,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -12193,7 +12195,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -12207,7 +12209,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -12221,7 +12223,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -12259,7 +12261,7 @@ public java.lang.String getRegion();
 
 The SentinelOne region to send logs to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -12273,7 +12275,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSentinel
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -12287,7 +12289,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the SentinelOne API token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -12323,7 +12325,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSentinel
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -12337,7 +12339,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSentinel
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -12373,7 +12375,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -12387,7 +12389,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -12425,7 +12427,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -12439,7 +12441,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -12453,7 +12455,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -12497,7 +12499,7 @@ public java.lang.String getEncoding();
 
 Encoding format for log events. Valid values are `json`, `raw_message`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -12511,7 +12513,7 @@ public java.lang.String getMode();
 
 The protocol used to send logs. Valid values are `tcp`, `udp`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -12525,7 +12527,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the socket address (host:port).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -12539,7 +12541,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocketBu
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -12553,7 +12555,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocketFr
 
 framing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#framing ObservabilityPipeline#framing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#framing | ObservabilityPipeline#framing}
 
 ---
 
@@ -12567,7 +12569,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocketTl
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -12603,7 +12605,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocketBu
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -12617,7 +12619,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocketBu
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -12653,7 +12655,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -12667,7 +12669,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -12705,7 +12707,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -12719,7 +12721,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -12733,7 +12735,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -12769,7 +12771,7 @@ public java.lang.String getMethod();
 
 The framing method. Valid values are `newline_delimited`, `bytes`, `character_delimited`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#method ObservabilityPipeline#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#method | ObservabilityPipeline#method}
 
 ---
 
@@ -12783,7 +12785,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocketFr
 
 character_delimited block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#character_delimited ObservabilityPipeline#character_delimited}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#character_delimited | ObservabilityPipeline#character_delimited}
 
 ---
 
@@ -12817,7 +12819,7 @@ public java.lang.String getDelimiter();
 
 A single ASCII character used as a delimiter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter ObservabilityPipeline#delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter | ObservabilityPipeline#delimiter}
 
 ---
 
@@ -12859,7 +12861,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -12873,7 +12875,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -12887,7 +12889,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -12901,7 +12903,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -12917,7 +12919,7 @@ Server name to use for Server Name Indication (SNI) and to verify against the ce
 
 Use this when the address you connect to doesn't match the certificate's Common Name or Subject Alternative Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name ObservabilityPipeline#server_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name | ObservabilityPipeline#server_name}
 
 ---
 
@@ -12969,7 +12971,7 @@ public java.lang.String getEncoding();
 
 Encoding format for log events. Valid values are `json`, `raw_message`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -12985,7 +12987,7 @@ If `true`, Splunk tries to extract timestamps from incoming log events.
 
 If `false`, Splunk assigns the time the event was received. Only applies when `endpoint_target` is `event`; cannot be `true` when `endpoint_target` is `raw`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auto_extract_timestamp ObservabilityPipeline#auto_extract_timestamp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auto_extract_timestamp | ObservabilityPipeline#auto_extract_timestamp}
 
 ---
 
@@ -12999,7 +13001,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -13015,7 +13017,7 @@ The Splunk HEC endpoint to send events to.
 
 Use `event` to send structured events to the `/event` endpoint, or `raw` to send the raw message to the `/raw` endpoint. Valid values are `event`, `raw`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_target ObservabilityPipeline#endpoint_target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_target | ObservabilityPipeline#endpoint_target}
 
 ---
 
@@ -13029,7 +13031,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Splunk HEC endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -13043,7 +13045,7 @@ public java.lang.String getIndex();
 
 Optional name of the Splunk index where logs are written.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#index ObservabilityPipeline#index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#index | ObservabilityPipeline#index}
 
 ---
 
@@ -13057,7 +13059,7 @@ public java.util.List<java.lang.String> getIndexedFields();
 
 List of log field names to send as indexed fields to Splunk HEC. Available only when `encoding` is `json`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#indexed_fields ObservabilityPipeline#indexed_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#indexed_fields | ObservabilityPipeline#indexed_fields}
 
 ---
 
@@ -13071,7 +13073,7 @@ public java.lang.String getSourcetype();
 
 The Splunk sourcetype to assign to log events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sourcetype ObservabilityPipeline#sourcetype}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sourcetype | ObservabilityPipeline#sourcetype}
 
 ---
 
@@ -13085,7 +13087,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the Splunk HEC token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -13101,7 +13103,7 @@ Controls how the Splunk HEC token is supplied.
 
 Use `custom` to provide a token via `token_key`, or `from_source` to forward the token received from an upstream Splunk HEC source. Valid values are `custom`, `from_source`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_strategy ObservabilityPipeline#token_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_strategy | ObservabilityPipeline#token_strategy}
 
 ---
 
@@ -13137,7 +13139,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -13151,7 +13153,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -13187,7 +13189,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -13201,7 +13203,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -13239,7 +13241,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -13253,7 +13255,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -13267,7 +13269,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -13317,7 +13319,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -13331,7 +13333,7 @@ public java.lang.String getCompression();
 
 Compression algorithm applied when sending metrics to Splunk HEC. Valid values are `none`, `gzip`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -13345,7 +13347,7 @@ public java.lang.String getDefaultNamespace();
 
 Optional default namespace for metrics sent to Splunk HEC.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default_namespace ObservabilityPipeline#default_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default_namespace | ObservabilityPipeline#default_namespace}
 
 ---
 
@@ -13359,7 +13361,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Splunk HEC endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -13373,7 +13375,7 @@ public java.lang.String getIndex();
 
 Optional name of the Splunk index where metrics are written.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#index ObservabilityPipeline#index}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#index | ObservabilityPipeline#index}
 
 ---
 
@@ -13387,7 +13389,7 @@ public java.lang.String getSource();
 
 The Splunk source field value for metric events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -13401,7 +13403,7 @@ public java.lang.String getSourcetype();
 
 The Splunk sourcetype to assign to metric events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sourcetype ObservabilityPipeline#sourcetype}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sourcetype | ObservabilityPipeline#sourcetype}
 
 ---
 
@@ -13415,7 +13417,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -13429,7 +13431,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the Splunk HEC token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -13465,7 +13467,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -13479,7 +13481,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -13515,7 +13517,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -13529,7 +13531,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -13567,7 +13569,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -13581,7 +13583,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -13595,7 +13597,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -13635,7 +13637,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -13649,7 +13651,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -13663,7 +13665,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -13677,7 +13679,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -13723,7 +13725,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -13737,7 +13739,7 @@ public java.lang.String getEncoding();
 
 The output encoding format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -13751,7 +13753,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the Sumo Logic endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -13765,7 +13767,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 header_custom_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_custom_field ObservabilityPipeline#header_custom_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_custom_field | ObservabilityPipeline#header_custom_field}
 
 ---
 
@@ -13779,7 +13781,7 @@ public java.lang.String getHeaderHostName();
 
 Optional override for the host name header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_host_name ObservabilityPipeline#header_host_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_host_name | ObservabilityPipeline#header_host_name}
 
 ---
 
@@ -13793,7 +13795,7 @@ public java.lang.String getHeaderSourceCategory();
 
 Optional override for the source category header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_source_category ObservabilityPipeline#header_source_category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_source_category | ObservabilityPipeline#header_source_category}
 
 ---
 
@@ -13807,7 +13809,7 @@ public java.lang.String getHeaderSourceName();
 
 Optional override for the source name header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_source_name ObservabilityPipeline#header_source_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header_source_name | ObservabilityPipeline#header_source_name}
 
 ---
 
@@ -13843,7 +13845,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -13857,7 +13859,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -13893,7 +13895,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -13907,7 +13909,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -13945,7 +13947,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -13959,7 +13961,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -13973,7 +13975,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -14009,7 +14011,7 @@ public java.lang.String getName();
 
 The header field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -14023,7 +14025,7 @@ public java.lang.String getValue();
 
 The header field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -14063,7 +14065,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSyslogNg
 
 buffer block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer ObservabilityPipeline#buffer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#buffer | ObservabilityPipeline#buffer}
 
 ---
 
@@ -14077,7 +14079,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the syslog-ng endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -14091,7 +14093,7 @@ public java.lang.Number getKeepalive();
 
 Optional socket keepalive duration in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keepalive ObservabilityPipeline#keepalive}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keepalive | ObservabilityPipeline#keepalive}
 
 ---
 
@@ -14105,7 +14107,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSyslogNg
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -14141,7 +14143,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSyslogNg
 
 disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk ObservabilityPipeline#disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disk | ObservabilityPipeline#disk}
 
 ---
 
@@ -14155,7 +14157,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSyslogNg
 
 memory block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory ObservabilityPipeline#memory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#memory | ObservabilityPipeline#memory}
 
 ---
 
@@ -14191,7 +14193,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the disk buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -14205,7 +14207,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -14243,7 +14245,7 @@ public java.lang.Number getMaxEvents();
 
 Maximum events for the memory buffer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events ObservabilityPipeline#max_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_events | ObservabilityPipeline#max_events}
 
 ---
 
@@ -14257,7 +14259,7 @@ public java.lang.Number getMaxSize();
 
 Maximum size of the memory buffer (in bytes).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size ObservabilityPipeline#max_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_size | ObservabilityPipeline#max_size}
 
 ---
 
@@ -14271,7 +14273,7 @@ public java.lang.String getWhenFull();
 
 Behavior when the buffer is full. Valid values are `block` or `drop_newest`. Defaults to `"block"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full ObservabilityPipeline#when_full}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#when_full | ObservabilityPipeline#when_full}
 
 ---
 
@@ -14313,7 +14315,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -14327,7 +14329,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -14341,7 +14343,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -14355,7 +14357,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -14371,7 +14373,7 @@ Server name to use for Server Name Indication (SNI) and to verify against the ce
 
 Use this when the address you connect to doesn't match the certificate's Common Name or Subject Alternative Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name ObservabilityPipeline#server_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name | ObservabilityPipeline#server_name}
 
 ---
 
@@ -14415,7 +14417,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether this processor group is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -14429,7 +14431,7 @@ public java.lang.String getId();
 
 The unique ID of the processor group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id ObservabilityPipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id | ObservabilityPipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -14446,7 +14448,7 @@ public java.lang.String getInclude();
 
 A Datadog search query used to determine which logs this processor group targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -14460,7 +14462,7 @@ public java.util.List<java.lang.String> getInputs();
 
 A list of component IDs whose output is used as the input for this processor group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#inputs ObservabilityPipeline#inputs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#inputs | ObservabilityPipeline#inputs}
 
 ---
 
@@ -14474,7 +14476,7 @@ public java.lang.String getDisplayName();
 
 A human-friendly name of the processor group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#display_name ObservabilityPipeline#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#display_name | ObservabilityPipeline#display_name}
 
 ---
 
@@ -14488,7 +14490,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 processor block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#processor ObservabilityPipeline#processor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#processor | ObservabilityPipeline#processor}
 
 ---
 
@@ -14586,7 +14588,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether this processor is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -14600,7 +14602,7 @@ public java.lang.String getId();
 
 The unique identifier for this processor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id ObservabilityPipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id | ObservabilityPipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -14617,7 +14619,7 @@ public java.lang.String getInclude();
 
 A Datadog search query used to determine which logs this processor targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -14631,7 +14633,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 add_env_vars block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_env_vars ObservabilityPipeline#add_env_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_env_vars | ObservabilityPipeline#add_env_vars}
 
 ---
 
@@ -14645,7 +14647,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 add_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_fields ObservabilityPipeline#add_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_fields | ObservabilityPipeline#add_fields}
 
 ---
 
@@ -14659,7 +14661,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 add_hostname block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_hostname ObservabilityPipeline#add_hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_hostname | ObservabilityPipeline#add_hostname}
 
 ---
 
@@ -14673,7 +14675,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 add_metric_tags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_metric_tags ObservabilityPipeline#add_metric_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#add_metric_tags | ObservabilityPipeline#add_metric_tags}
 
 ---
 
@@ -14687,7 +14689,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 aggregate block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#aggregate ObservabilityPipeline#aggregate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#aggregate | ObservabilityPipeline#aggregate}
 
 ---
 
@@ -14701,7 +14703,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 custom_processor block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_processor ObservabilityPipeline#custom_processor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_processor | ObservabilityPipeline#custom_processor}
 
 ---
 
@@ -14715,7 +14717,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 datadog_tags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_tags ObservabilityPipeline#datadog_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_tags | ObservabilityPipeline#datadog_tags}
 
 ---
 
@@ -14729,7 +14731,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 dedupe block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dedupe ObservabilityPipeline#dedupe}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dedupe | ObservabilityPipeline#dedupe}
 
 ---
 
@@ -14743,7 +14745,7 @@ public java.lang.String getDisplayName();
 
 A human-friendly name for this processor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#display_name ObservabilityPipeline#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#display_name | ObservabilityPipeline#display_name}
 
 ---
 
@@ -14757,7 +14759,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 enrichment_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enrichment_table ObservabilityPipeline#enrichment_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enrichment_table | ObservabilityPipeline#enrichment_table}
 
 ---
 
@@ -14771,7 +14773,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#filter ObservabilityPipeline#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#filter | ObservabilityPipeline#filter}
 
 ---
 
@@ -14785,7 +14787,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 generate_datadog_metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#generate_datadog_metrics ObservabilityPipeline#generate_datadog_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#generate_datadog_metrics | ObservabilityPipeline#generate_datadog_metrics}
 
 ---
 
@@ -14799,7 +14801,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 generate_metrics block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#generate_metrics ObservabilityPipeline#generate_metrics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#generate_metrics | ObservabilityPipeline#generate_metrics}
 
 ---
 
@@ -14813,7 +14815,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 metric_enrichment_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_enrichment_table ObservabilityPipeline#metric_enrichment_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_enrichment_table | ObservabilityPipeline#metric_enrichment_table}
 
 ---
 
@@ -14827,7 +14829,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 metric_tags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_tags ObservabilityPipeline#metric_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_tags | ObservabilityPipeline#metric_tags}
 
 ---
 
@@ -14841,7 +14843,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ocsf_mapper block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ocsf_mapper ObservabilityPipeline#ocsf_mapper}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ocsf_mapper | ObservabilityPipeline#ocsf_mapper}
 
 ---
 
@@ -14855,7 +14857,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 parse_grok block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_grok ObservabilityPipeline#parse_grok}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_grok | ObservabilityPipeline#parse_grok}
 
 ---
 
@@ -14869,7 +14871,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 parse_json block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_json ObservabilityPipeline#parse_json}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_json | ObservabilityPipeline#parse_json}
 
 ---
 
@@ -14883,7 +14885,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 parse_xml block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_xml ObservabilityPipeline#parse_xml}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_xml | ObservabilityPipeline#parse_xml}
 
 ---
 
@@ -14897,7 +14899,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 quota block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#quota ObservabilityPipeline#quota}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#quota | ObservabilityPipeline#quota}
 
 ---
 
@@ -14911,7 +14913,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 reduce block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#reduce ObservabilityPipeline#reduce}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#reduce | ObservabilityPipeline#reduce}
 
 ---
 
@@ -14925,7 +14927,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 remove_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#remove_fields ObservabilityPipeline#remove_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#remove_fields | ObservabilityPipeline#remove_fields}
 
 ---
 
@@ -14939,7 +14941,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 rename_fields block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rename_fields ObservabilityPipeline#rename_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rename_fields | ObservabilityPipeline#rename_fields}
 
 ---
 
@@ -14953,7 +14955,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 rename_metric_tags block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rename_metric_tags ObservabilityPipeline#rename_metric_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rename_metric_tags | ObservabilityPipeline#rename_metric_tags}
 
 ---
 
@@ -14967,7 +14969,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 sample block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sample ObservabilityPipeline#sample}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sample | ObservabilityPipeline#sample}
 
 ---
 
@@ -14981,7 +14983,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 sensitive_data_scanner block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sensitive_data_scanner ObservabilityPipeline#sensitive_data_scanner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sensitive_data_scanner | ObservabilityPipeline#sensitive_data_scanner}
 
 ---
 
@@ -14995,7 +14997,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 spike_protection block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#spike_protection ObservabilityPipeline#spike_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#spike_protection | ObservabilityPipeline#spike_protection}
 
 ---
 
@@ -15009,7 +15011,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 split_array block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#split_array ObservabilityPipeline#split_array}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#split_array | ObservabilityPipeline#split_array}
 
 ---
 
@@ -15023,7 +15025,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 tag_cardinality_limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag_cardinality_limit ObservabilityPipeline#tag_cardinality_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag_cardinality_limit | ObservabilityPipeline#tag_cardinality_limit}
 
 ---
 
@@ -15037,7 +15039,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 throttle block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#throttle ObservabilityPipeline#throttle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#throttle | ObservabilityPipeline#throttle}
 
 ---
 
@@ -15071,7 +15073,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 variable block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#variable ObservabilityPipeline#variable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#variable | ObservabilityPipeline#variable}
 
 ---
 
@@ -15107,7 +15109,7 @@ public java.lang.String getField();
 
 The target field in the log event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -15121,7 +15123,7 @@ public java.lang.String getName();
 
 The name of the environment variable to read.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -15155,7 +15157,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -15191,7 +15193,7 @@ public java.lang.String getName();
 
 The field name to add.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -15205,7 +15207,7 @@ public java.lang.String getValue();
 
 The value to assign to the field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -15251,7 +15253,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag ObservabilityPipeline#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag | ObservabilityPipeline#tag}
 
 ---
 
@@ -15287,7 +15289,7 @@ public java.lang.String getName();
 
 The tag name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -15301,7 +15303,7 @@ public java.lang.String getValue();
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -15341,7 +15343,7 @@ The interval, in seconds, over which metrics are aggregated.
 
 Must be between 1 and 60. Value must be between 1 and 60.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#interval_secs ObservabilityPipeline#interval_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#interval_secs | ObservabilityPipeline#interval_secs}
 
 ---
 
@@ -15357,7 +15359,7 @@ The aggregation mode.
 
 One of `auto`, `sum`, `latest`, `count`, `max`, `min`, `mean`. Valid values are `auto`, `sum`, `latest`, `count`, `max`, `min`, `mean`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -15371,7 +15373,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 aggregation_timing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#aggregation_timing ObservabilityPipeline#aggregation_timing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#aggregation_timing | ObservabilityPipeline#aggregation_timing}
 
 ---
 
@@ -15409,7 +15411,7 @@ Determines whether metrics are assigned to aggregation windows based on when the
 
 Valid values are `system_time`, `event_time`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -15425,7 +15427,7 @@ Grace period, in seconds, for late-arriving metrics when using event time.
 
 Defaults to 10 seconds when omitted. Value must be between 0 and 3600.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowed_lateness_secs ObservabilityPipeline#allowed_lateness_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowed_lateness_secs | ObservabilityPipeline#allowed_lateness_secs}
 
 ---
 
@@ -15459,7 +15461,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 remap block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#remap ObservabilityPipeline#remap}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#remap | ObservabilityPipeline#remap}
 
 ---
 
@@ -15503,7 +15505,7 @@ public java.lang.Boolean|IResolvable getDropOnError();
 
 Whether to drop events that cause errors during transformation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#drop_on_error ObservabilityPipeline#drop_on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#drop_on_error | ObservabilityPipeline#drop_on_error}
 
 ---
 
@@ -15517,7 +15519,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether this remap rule is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -15531,7 +15533,7 @@ public java.lang.String getInclude();
 
 A Datadog search query used to filter events for this specific remap rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -15545,7 +15547,7 @@ public java.lang.String getName();
 
 A descriptive name for this remap rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -15559,7 +15561,7 @@ public java.lang.String getSource();
 
 The VRL script source code that defines the transformation logic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -15573,7 +15575,7 @@ public java.lang.String getSample();
 
 A sample event used to test the VRL script in the pipeline editor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sample ObservabilityPipeline#sample}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sample | ObservabilityPipeline#sample}
 
 ---
 
@@ -15596,7 +15598,7 @@ ObservabilityPipelineConfigProcessorGroupProcessorDatadogTags.builder()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTags.property.action">action</a></code> | <code>java.lang.String</code> | Valid values are `include`, `exclude`. |
-| <code><a href="#@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTags.property.keys">keys</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keys ObservabilityPipeline#keys}. |
+| <code><a href="#@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTags.property.keys">keys</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keys \| ObservabilityPipeline#keys}. |
 | <code><a href="#@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTags.property.mode">mode</a></code> | <code>java.lang.String</code> | Valid values are `filter`. |
 
 ---
@@ -15611,7 +15613,7 @@ public java.lang.String getAction();
 
 Valid values are `include`, `exclude`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#action ObservabilityPipeline#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#action | ObservabilityPipeline#action}
 
 ---
 
@@ -15623,7 +15625,7 @@ public java.util.List<java.lang.String> getKeys();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keys ObservabilityPipeline#keys}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keys | ObservabilityPipeline#keys}.
 
 ---
 
@@ -15637,7 +15639,7 @@ public java.lang.String getMode();
 
 Valid values are `filter`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -15673,7 +15675,7 @@ public java.util.List<java.lang.String> getFields();
 
 A list of log field paths to check for duplicates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields ObservabilityPipeline#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields | ObservabilityPipeline#fields}
 
 ---
 
@@ -15687,7 +15689,7 @@ public java.lang.String getMode();
 
 The deduplication mode to apply to the fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -15727,7 +15729,7 @@ public java.lang.String getTarget();
 
 Path where enrichment results should be stored in the log.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#target ObservabilityPipeline#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#target | ObservabilityPipeline#target}
 
 ---
 
@@ -15741,7 +15743,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#file ObservabilityPipeline#file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#file | ObservabilityPipeline#file}
 
 ---
 
@@ -15755,7 +15757,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 geoip block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#geoip ObservabilityPipeline#geoip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#geoip | ObservabilityPipeline#geoip}
 
 ---
 
@@ -15769,7 +15771,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#reference_table ObservabilityPipeline#reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#reference_table | ObservabilityPipeline#reference_table}
 
 ---
 
@@ -15807,7 +15809,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 encoding block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -15821,7 +15823,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key | ObservabilityPipeline#key}
 
 ---
 
@@ -15835,7 +15837,7 @@ public java.lang.String getPath();
 
 Path to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path | ObservabilityPipeline#path}
 
 ---
 
@@ -15873,7 +15875,7 @@ public java.lang.String getDelimiter();
 
 The `encoding` `delimiter`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter ObservabilityPipeline#delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter | ObservabilityPipeline#delimiter}
 
 ---
 
@@ -15887,7 +15889,7 @@ public java.lang.String getType();
 
 File encoding format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -15901,7 +15903,7 @@ public java.lang.Boolean|IResolvable getIncludesHeaders();
 
 The `encoding` `includes_headers`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#includes_headers ObservabilityPipeline#includes_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#includes_headers | ObservabilityPipeline#includes_headers}
 
 ---
 
@@ -15939,7 +15941,7 @@ public java.lang.String getColumn();
 
 The `items` `column`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#column ObservabilityPipeline#column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#column | ObservabilityPipeline#column}
 
 ---
 
@@ -15953,7 +15955,7 @@ public java.lang.String getComparison();
 
 The comparison method (e.g. equals).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#comparison ObservabilityPipeline#comparison}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#comparison | ObservabilityPipeline#comparison}
 
 ---
 
@@ -15967,7 +15969,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -16007,7 +16009,7 @@ public java.lang.String getEvent();
 
 The path to the field in the log event to use as the lookup key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#event ObservabilityPipeline#event}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#event | ObservabilityPipeline#event}
 
 ---
 
@@ -16021,7 +16023,7 @@ public java.lang.String getSecret();
 
 The name of the secret containing the lookup key value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#secret ObservabilityPipeline#secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#secret | ObservabilityPipeline#secret}
 
 ---
 
@@ -16035,7 +16037,7 @@ public java.lang.String getStringPath();
 
 A plain field path in the log event (for example, `log.user.id`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#string_path ObservabilityPipeline#string_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#string_path | ObservabilityPipeline#string_path}
 
 ---
 
@@ -16049,7 +16051,7 @@ public java.lang.String getVrl();
 
 A VRL expression that returns the value to use as the lookup key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#vrl ObservabilityPipeline#vrl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#vrl | ObservabilityPipeline#vrl}
 
 ---
 
@@ -16087,7 +16089,7 @@ public java.lang.String getKeyField();
 
 Path to the IP field in the log.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_field ObservabilityPipeline#key_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_field | ObservabilityPipeline#key_field}
 
 ---
 
@@ -16101,7 +16103,7 @@ public java.lang.String getLocale();
 
 Locale used to resolve geographical names.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#locale ObservabilityPipeline#locale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#locale | ObservabilityPipeline#locale}
 
 ---
 
@@ -16115,7 +16117,7 @@ public java.lang.String getPath();
 
 Path to the GeoIP database file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path | ObservabilityPipeline#path}
 
 ---
 
@@ -16155,7 +16157,7 @@ public java.lang.String getKeyField();
 
 Path to the field in the log event to match against the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_field ObservabilityPipeline#key_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_field | ObservabilityPipeline#key_field}
 
 ---
 
@@ -16169,7 +16171,7 @@ public java.lang.String getTableId();
 
 The unique identifier of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table_id ObservabilityPipeline#table_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table_id | ObservabilityPipeline#table_id}
 
 ---
 
@@ -16183,7 +16185,7 @@ public java.lang.String getAppKeyKey();
 
 Name of the environment variable or secret that holds the Datadog application key for the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#app_key_key ObservabilityPipeline#app_key_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#app_key_key | ObservabilityPipeline#app_key_key}
 
 ---
 
@@ -16197,7 +16199,7 @@ public java.util.List<java.lang.String> getColumns();
 
 List of column names to include from the reference table. If not provided, all columns are included.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#columns ObservabilityPipeline#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#columns | ObservabilityPipeline#columns}
 
 ---
 
@@ -16243,7 +16245,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 metric block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric ObservabilityPipeline#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric | ObservabilityPipeline#metric}
 
 ---
 
@@ -16285,7 +16287,7 @@ public java.lang.String getInclude();
 
 Datadog filter query to match logs for metric generation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -16299,7 +16301,7 @@ public java.lang.String getMetricType();
 
 Type of metric to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_type ObservabilityPipeline#metric_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_type | ObservabilityPipeline#metric_type}
 
 ---
 
@@ -16313,7 +16315,7 @@ public java.lang.String getName();
 
 Name of the custom metric to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -16327,7 +16329,7 @@ public java.util.List<java.lang.String> getGroupBy();
 
 Optional fields used to group the metric series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by ObservabilityPipeline#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by | ObservabilityPipeline#group_by}
 
 ---
 
@@ -16341,7 +16343,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -16377,7 +16379,7 @@ public java.lang.String getStrategy();
 
 Metric value strategy: `increment_by_one` or `increment_by_field`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -16391,7 +16393,7 @@ public java.lang.String getField();
 
 Name of the log field containing the numeric value to increment the metric by (used only for `increment_by_field`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -16427,7 +16429,7 @@ public java.lang.Boolean|IResolvable getEnabledMetricAggregation();
 
 [Recommended] Indicates whether generated metrics are automatically aggregated and enriched with the `worker_uuid` tag before being sent to the metric destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled_metric_aggregation ObservabilityPipeline#enabled_metric_aggregation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled_metric_aggregation | ObservabilityPipeline#enabled_metric_aggregation}
 
 ---
 
@@ -16441,7 +16443,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 metric block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric ObservabilityPipeline#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric | ObservabilityPipeline#metric}
 
 ---
 
@@ -16483,7 +16485,7 @@ public java.lang.String getInclude();
 
 Datadog filter query to match logs for metric generation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -16497,7 +16499,7 @@ public java.lang.String getMetricType();
 
 Type of metric to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_type ObservabilityPipeline#metric_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_type | ObservabilityPipeline#metric_type}
 
 ---
 
@@ -16511,7 +16513,7 @@ public java.lang.String getName();
 
 Name of the custom metric to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -16525,7 +16527,7 @@ public java.util.List<java.lang.String> getGroupBy();
 
 Optional fields used to group the metric series.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by ObservabilityPipeline#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by | ObservabilityPipeline#group_by}
 
 ---
 
@@ -16539,7 +16541,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 value block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -16575,7 +16577,7 @@ public java.lang.String getStrategy();
 
 Metric value strategy: `increment_by_one` or `increment_by_field`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -16589,7 +16591,7 @@ public java.lang.String getField();
 
 Name of the log field containing the numeric value to increment the metric by (used only for `increment_by_field`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -16625,7 +16627,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 file block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#file ObservabilityPipeline#file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#file | ObservabilityPipeline#file}
 
 ---
 
@@ -16639,7 +16641,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#reference_table ObservabilityPipeline#reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#reference_table | ObservabilityPipeline#reference_table}
 
 ---
 
@@ -16677,7 +16679,7 @@ public java.lang.String getPath();
 
 Path to the CSV file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path | ObservabilityPipeline#path}
 
 ---
 
@@ -16691,7 +16693,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 encoding block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding ObservabilityPipeline#encoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#encoding | ObservabilityPipeline#encoding}
 
 ---
 
@@ -16705,7 +16707,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key | ObservabilityPipeline#key}
 
 ---
 
@@ -16743,7 +16745,7 @@ public java.lang.String getDelimiter();
 
 The single character that separates columns in the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter ObservabilityPipeline#delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter | ObservabilityPipeline#delimiter}
 
 ---
 
@@ -16757,7 +16759,7 @@ public java.lang.Boolean|IResolvable getIncludesHeaders();
 
 Whether the first row of the file contains column headers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#includes_headers ObservabilityPipeline#includes_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#includes_headers | ObservabilityPipeline#includes_headers}
 
 ---
 
@@ -16771,7 +16773,7 @@ public java.lang.String getType();
 
 The encoding format of the file. The value should always be `csv`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -16807,7 +16809,7 @@ public java.lang.String getColumn();
 
 The CSV column name or index to match against the lookup value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#column ObservabilityPipeline#column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#column | ObservabilityPipeline#column}
 
 ---
 
@@ -16821,7 +16823,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -16859,7 +16861,7 @@ The lookup source type.
 
 Use `metric_name` to look up the metric name, or `tag` to look up the value of the metric tag set in `name`. Valid values are `metric_name`, `tag`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -16873,7 +16875,7 @@ public java.lang.String getName();
 
 The Datadog tag key used as the lookup key. Required when `type` is `tag`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -16913,7 +16915,7 @@ public java.lang.String getTableId();
 
 The unique identifier of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table_id ObservabilityPipeline#table_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table_id | ObservabilityPipeline#table_id}
 
 ---
 
@@ -16927,7 +16929,7 @@ public java.lang.String getAppKeyKey();
 
 The name of the environment variable or secret that holds the Datadog application key used to access the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#app_key_key ObservabilityPipeline#app_key_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#app_key_key | ObservabilityPipeline#app_key_key}
 
 ---
 
@@ -16941,7 +16943,7 @@ public java.util.List<java.lang.String> getColumns();
 
 A list of column names to include from the reference table. If not provided, all columns are included.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#columns ObservabilityPipeline#columns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#columns | ObservabilityPipeline#columns}
 
 ---
 
@@ -16955,7 +16957,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key | ObservabilityPipeline#key}
 
 ---
 
@@ -16989,7 +16991,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -17027,7 +17029,7 @@ The lookup source type.
 
 Use `metric_name` to look up the metric name, or `tag` to look up the value of the metric tag set in `name`. Valid values are `metric_name`, `tag`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -17041,7 +17043,7 @@ public java.lang.String getName();
 
 The Datadog tag key used as the lookup key. Required when `type` is `tag`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -17075,7 +17077,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -17115,7 +17117,7 @@ public java.lang.String getAction();
 
 The action to take on tags with matching keys. Valid values are `include`, `exclude`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#action ObservabilityPipeline#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#action | ObservabilityPipeline#action}
 
 ---
 
@@ -17129,7 +17131,7 @@ public java.lang.String getInclude();
 
 A Datadog search query used to determine which metrics this rule targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -17143,7 +17145,7 @@ public java.util.List<java.lang.String> getKeys();
 
 A list of tag keys to include or exclude.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keys ObservabilityPipeline#keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keys | ObservabilityPipeline#keys}
 
 ---
 
@@ -17157,7 +17159,7 @@ public java.lang.String getMode();
 
 The processing mode for tag filtering. Valid values are `filter`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -17193,7 +17195,7 @@ public java.lang.Boolean|IResolvable getKeepUnmatched();
 
 Whether to keep an event that does not match any of the mapping filters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keep_unmatched ObservabilityPipeline#keep_unmatched}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keep_unmatched | ObservabilityPipeline#keep_unmatched}
 
 ---
 
@@ -17207,7 +17209,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 mapping block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mapping ObservabilityPipeline#mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mapping | ObservabilityPipeline#mapping}
 
 ---
 
@@ -17245,7 +17247,7 @@ public java.lang.String getInclude();
 
 Search query for selecting which logs the mapping applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -17259,7 +17261,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 custom_mapping block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_mapping ObservabilityPipeline#custom_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_mapping | ObservabilityPipeline#custom_mapping}
 
 ---
 
@@ -17273,7 +17275,7 @@ public java.lang.String getLibraryMapping();
 
 Predefined library mapping for log transformation. Use this or custom_mapping, not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#library_mapping ObservabilityPipeline#library_mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#library_mapping | ObservabilityPipeline#library_mapping}
 
 ---
 
@@ -17311,7 +17313,7 @@ public java.lang.Number getVersion();
 
 The version of the custom mapping configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#version ObservabilityPipeline#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#version | ObservabilityPipeline#version}
 
 ---
 
@@ -17325,7 +17327,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 mapping block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mapping ObservabilityPipeline#mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mapping | ObservabilityPipeline#mapping}
 
 ---
 
@@ -17339,7 +17341,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 metadata block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metadata ObservabilityPipeline#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metadata | ObservabilityPipeline#metadata}
 
 ---
 
@@ -17383,7 +17385,7 @@ public java.lang.String getDest();
 
 The destination OCSF field path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dest ObservabilityPipeline#dest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dest | ObservabilityPipeline#dest}
 
 ---
 
@@ -17397,7 +17399,7 @@ public java.lang.String getDefault();
 
 The default value to use if the source field is missing or empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default ObservabilityPipeline#default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default | ObservabilityPipeline#default}
 
 ---
 
@@ -17411,7 +17413,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 lookup block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#lookup ObservabilityPipeline#lookup}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#lookup | ObservabilityPipeline#lookup}
 
 ---
 
@@ -17425,7 +17427,7 @@ public java.lang.String getSource();
 
 The source field path from the log event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -17439,7 +17441,7 @@ public java.util.List<java.lang.String> getSources();
 
 Multiple source field paths for combined mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sources ObservabilityPipeline#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sources | ObservabilityPipeline#sources}
 
 ---
 
@@ -17453,7 +17455,7 @@ public java.lang.String getValue();
 
 A static value to use for the destination field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -17489,7 +17491,7 @@ public java.lang.String getDefault();
 
 The default value to use if no lookup match is found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default ObservabilityPipeline#default}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#default | ObservabilityPipeline#default}
 
 ---
 
@@ -17503,7 +17505,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table ObservabilityPipeline#table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#table | ObservabilityPipeline#table}
 
 ---
 
@@ -17547,7 +17549,7 @@ public java.lang.String getContains();
 
 The substring to match in the source value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#contains ObservabilityPipeline#contains}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#contains | ObservabilityPipeline#contains}
 
 ---
 
@@ -17561,7 +17563,7 @@ public java.lang.String getEqualsSource();
 
 The source field to match against.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#equals_source ObservabilityPipeline#equals_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#equals_source | ObservabilityPipeline#equals_source}
 
 ---
 
@@ -17575,7 +17577,7 @@ public java.lang.String getEqualTo();
 
 The exact value to match in the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#equals ObservabilityPipeline#equals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#equals | ObservabilityPipeline#equals}
 
 ---
 
@@ -17589,7 +17591,7 @@ public java.lang.String getMatches();
 
 A regex pattern to match in the source value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#matches ObservabilityPipeline#matches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#matches | ObservabilityPipeline#matches}
 
 ---
 
@@ -17603,7 +17605,7 @@ public java.lang.String getNotMatches();
 
 A regex pattern that must not match the source value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#not_matches ObservabilityPipeline#not_matches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#not_matches | ObservabilityPipeline#not_matches}
 
 ---
 
@@ -17617,7 +17619,7 @@ public java.lang.String getValue();
 
 The value to use when a match is found.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -17655,7 +17657,7 @@ public java.lang.String getClass();
 
 The OCSF event class name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#class ObservabilityPipeline#class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#class | ObservabilityPipeline#class}
 
 ---
 
@@ -17669,7 +17671,7 @@ public java.lang.String getVersion();
 
 The OCSF schema version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#version ObservabilityPipeline#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#version | ObservabilityPipeline#version}
 
 ---
 
@@ -17683,7 +17685,7 @@ public java.util.List<java.lang.String> getProfiles();
 
 A list of OCSF profiles to apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#profiles ObservabilityPipeline#profiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#profiles | ObservabilityPipeline#profiles}
 
 ---
 
@@ -17723,7 +17725,7 @@ public java.lang.Boolean|IResolvable getDisableLibraryRules();
 
 If set to `true`, disables the default Grok rules provided by Datadog. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disable_library_rules ObservabilityPipeline#disable_library_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#disable_library_rules | ObservabilityPipeline#disable_library_rules}
 
 ---
 
@@ -17737,7 +17739,7 @@ public java.lang.String getField();
 
 The log field to parse with the Grok rules. Defaults to `"message"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -17751,7 +17753,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 include_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include_rule ObservabilityPipeline#include_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include_rule | ObservabilityPipeline#include_rule}
 
 ---
 
@@ -17765,7 +17767,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -17805,7 +17807,7 @@ public java.lang.String getInclude();
 
 A Datadog search query used to determine which logs this Grok rule targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -17819,7 +17821,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 match_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#match_rule ObservabilityPipeline#match_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#match_rule | ObservabilityPipeline#match_rule}
 
 ---
 
@@ -17833,7 +17835,7 @@ public java.lang.String getName();
 
 Optional name identifying this Grok rule in worker diagnostics. Names must be unique within the processor.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -17847,7 +17849,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 support_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#support_rule ObservabilityPipeline#support_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#support_rule | ObservabilityPipeline#support_rule}
 
 ---
 
@@ -17883,7 +17885,7 @@ public java.lang.String getName();
 
 The name of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -17897,7 +17899,7 @@ public java.lang.String getRule();
 
 The definition of the Grok rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -17933,7 +17935,7 @@ public java.lang.String getName();
 
 The name of the helper Grok rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -17947,7 +17949,7 @@ public java.lang.String getRule();
 
 The definition of the helper Grok rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -17985,7 +17987,7 @@ public java.lang.String getSource();
 
 The value of the source field in log events which should be processed by the Grok rules.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -17999,7 +18001,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 match_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#match_rule ObservabilityPipeline#match_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#match_rule | ObservabilityPipeline#match_rule}
 
 ---
 
@@ -18013,7 +18015,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 support_rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#support_rule ObservabilityPipeline#support_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#support_rule | ObservabilityPipeline#support_rule}
 
 ---
 
@@ -18049,7 +18051,7 @@ public java.lang.String getName();
 
 The name of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -18063,7 +18065,7 @@ public java.lang.String getRule();
 
 The definition of the Grok rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -18099,7 +18101,7 @@ public java.lang.String getName();
 
 The name of the helper Grok rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -18113,7 +18115,7 @@ public java.lang.String getRule();
 
 The definition of the helper Grok rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -18147,7 +18149,7 @@ public java.lang.String getField();
 
 The field to parse.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -18195,7 +18197,7 @@ public java.lang.String getField();
 
 The path to the log field on which you want to parse XML.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -18209,7 +18211,7 @@ public java.lang.Boolean|IResolvable getAlwaysUseTextKey();
 
 Whether to always store text inside an object using the text key even when no attributes exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#always_use_text_key ObservabilityPipeline#always_use_text_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#always_use_text_key | ObservabilityPipeline#always_use_text_key}
 
 ---
 
@@ -18225,7 +18227,7 @@ The prefix to use for XML attributes in the parsed output.
 
 If the field is left empty, the original attribute key is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#attr_prefix ObservabilityPipeline#attr_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#attr_prefix | ObservabilityPipeline#attr_prefix}
 
 ---
 
@@ -18239,7 +18241,7 @@ public java.lang.Boolean|IResolvable getIncludeAttr();
 
 Whether to include XML attributes in the parsed output.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include_attr ObservabilityPipeline#include_attr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include_attr | ObservabilityPipeline#include_attr}
 
 ---
 
@@ -18253,7 +18255,7 @@ public java.lang.Boolean|IResolvable getParseBool();
 
 Whether to parse boolean values from strings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_bool ObservabilityPipeline#parse_bool}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_bool | ObservabilityPipeline#parse_bool}
 
 ---
 
@@ -18267,7 +18269,7 @@ public java.lang.Boolean|IResolvable getParseNull();
 
 Whether to parse null values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_null ObservabilityPipeline#parse_null}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_null | ObservabilityPipeline#parse_null}
 
 ---
 
@@ -18281,7 +18283,7 @@ public java.lang.Boolean|IResolvable getParseNumber();
 
 Whether to parse numeric values from strings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_number ObservabilityPipeline#parse_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#parse_number | ObservabilityPipeline#parse_number}
 
 ---
 
@@ -18295,7 +18297,7 @@ public java.lang.String getTextKey();
 
 The key name to use for the text node when XML attributes are appended.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#text_key ObservabilityPipeline#text_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#text_key | ObservabilityPipeline#text_key}
 
 ---
 
@@ -18343,7 +18345,7 @@ public java.lang.String getName();
 
 The name of the quota.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -18357,7 +18359,7 @@ public java.lang.Boolean|IResolvable getDropEvents();
 
 Whether to drop events exceeding the limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#drop_events ObservabilityPipeline#drop_events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#drop_events | ObservabilityPipeline#drop_events}
 
 ---
 
@@ -18371,7 +18373,7 @@ public java.lang.Boolean|IResolvable getIgnoreWhenMissingPartitions();
 
 Whether to ignore when partition fields are missing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ignore_when_missing_partitions ObservabilityPipeline#ignore_when_missing_partitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ignore_when_missing_partitions | ObservabilityPipeline#ignore_when_missing_partitions}
 
 ---
 
@@ -18385,7 +18387,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit ObservabilityPipeline#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit | ObservabilityPipeline#limit}
 
 ---
 
@@ -18401,7 +18403,7 @@ The action to take when the quota is exceeded: `drop`, `no_action`, or `overflow
 
 When `overflow_routing` is used, there must be a destination whose `inputs` reference this processor with the `<processor-id>.overflow_events` suffix to route the overflowing events. Only the following destination types support overflow inputs: `amazon_s3_generic`, `amazon_s3`, `google_cloud_storage`, and `azure_storage`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#overflow_action ObservabilityPipeline#overflow_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#overflow_action | ObservabilityPipeline#overflow_action}
 
 ---
 
@@ -18415,7 +18417,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 override block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#override ObservabilityPipeline#override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#override | ObservabilityPipeline#override}
 
 ---
 
@@ -18429,7 +18431,7 @@ public java.util.List<java.lang.String> getPartitionFields();
 
 List of partition fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#partition_fields ObservabilityPipeline#partition_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#partition_fields | ObservabilityPipeline#partition_fields}
 
 ---
 
@@ -18443,7 +18445,7 @@ public java.lang.String getTooManyBucketsAction();
 
 The action to take when the max number of buckets is exceeded: `drop`, `no_action`, or `overflow_routing`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#too_many_buckets_action ObservabilityPipeline#too_many_buckets_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#too_many_buckets_action | ObservabilityPipeline#too_many_buckets_action}
 
 ---
 
@@ -18479,7 +18481,7 @@ public java.lang.String getEnforce();
 
 Whether to enforce by 'bytes' or 'events'. Valid values are `bytes`, `events`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enforce ObservabilityPipeline#enforce}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enforce | ObservabilityPipeline#enforce}
 
 ---
 
@@ -18493,7 +18495,7 @@ public java.lang.Number getLimit();
 
 The daily quota limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit ObservabilityPipeline#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit | ObservabilityPipeline#limit}
 
 ---
 
@@ -18529,7 +18531,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -18543,7 +18545,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit ObservabilityPipeline#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit | ObservabilityPipeline#limit}
 
 ---
 
@@ -18579,7 +18581,7 @@ public java.lang.String getName();
 
 The field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -18593,7 +18595,7 @@ public java.lang.String getValue();
 
 The field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -18629,7 +18631,7 @@ public java.lang.String getEnforce();
 
 Whether to enforce by 'bytes' or 'events'. Valid values are `bytes`, `events`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enforce ObservabilityPipeline#enforce}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enforce | ObservabilityPipeline#enforce}
 
 ---
 
@@ -18643,7 +18645,7 @@ public java.lang.Number getLimit();
 
 The daily quota limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit ObservabilityPipeline#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit | ObservabilityPipeline#limit}
 
 ---
 
@@ -18679,7 +18681,7 @@ public java.util.List<java.lang.String> getGroupBy();
 
 A list of fields used to group log events for merging.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by ObservabilityPipeline#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by | ObservabilityPipeline#group_by}
 
 ---
 
@@ -18693,7 +18695,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 merge_strategy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#merge_strategy ObservabilityPipeline#merge_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#merge_strategy | ObservabilityPipeline#merge_strategy}
 
 ---
 
@@ -18729,7 +18731,7 @@ public java.lang.String getPath();
 
 The field path in the log event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path | ObservabilityPipeline#path}
 
 ---
 
@@ -18743,7 +18745,7 @@ public java.lang.String getStrategy();
 
 The merge strategy to apply.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy ObservabilityPipeline#strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#strategy | ObservabilityPipeline#strategy}
 
 ---
 
@@ -18777,7 +18779,7 @@ public java.util.List<java.lang.String> getFields();
 
 List of fields to remove from the events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields ObservabilityPipeline#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields | ObservabilityPipeline#fields}
 
 ---
 
@@ -18811,7 +18813,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -18849,7 +18851,7 @@ public java.lang.String getDestination();
 
 Destination field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#destination ObservabilityPipeline#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#destination | ObservabilityPipeline#destination}
 
 ---
 
@@ -18863,7 +18865,7 @@ public java.lang.Boolean|IResolvable getPreserveSource();
 
 Whether to keep the original field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#preserve_source ObservabilityPipeline#preserve_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#preserve_source | ObservabilityPipeline#preserve_source}
 
 ---
 
@@ -18877,7 +18879,7 @@ public java.lang.String getSource();
 
 Source field to rename.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source ObservabilityPipeline#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#source | ObservabilityPipeline#source}
 
 ---
 
@@ -18911,7 +18913,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag ObservabilityPipeline#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag | ObservabilityPipeline#tag}
 
 ---
 
@@ -18947,7 +18949,7 @@ public java.lang.String getRenameTo();
 
 The new tag key to assign in place of the original.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rename_to ObservabilityPipeline#rename_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rename_to | ObservabilityPipeline#rename_to}
 
 ---
 
@@ -18961,7 +18963,7 @@ public java.lang.String getTag();
 
 The original tag key on the metric event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag ObservabilityPipeline#tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag | ObservabilityPipeline#tag}
 
 ---
 
@@ -18997,7 +18999,7 @@ public java.lang.Number getPercentage();
 
 The percentage of logs to sample.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#percentage ObservabilityPipeline#percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#percentage | ObservabilityPipeline#percentage}
 
 ---
 
@@ -19011,7 +19013,7 @@ public java.util.List<java.lang.String> getGroupBy();
 
 Optional list of fields to group events by. Each group is sampled independently.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by ObservabilityPipeline#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by | ObservabilityPipeline#group_by}
 
 ---
 
@@ -19045,7 +19047,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -19089,7 +19091,7 @@ public java.lang.String getName();
 
 A name identifying the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -19103,7 +19105,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 keyword_options block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keyword_options ObservabilityPipeline#keyword_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keyword_options | ObservabilityPipeline#keyword_options}
 
 ---
 
@@ -19117,7 +19119,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 on_match block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#on_match ObservabilityPipeline#on_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#on_match | ObservabilityPipeline#on_match}
 
 ---
 
@@ -19131,7 +19133,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 pattern block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#pattern ObservabilityPipeline#pattern}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#pattern | ObservabilityPipeline#pattern}
 
 ---
 
@@ -19145,7 +19147,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 scope block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#scope ObservabilityPipeline#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#scope | ObservabilityPipeline#scope}
 
 ---
 
@@ -19159,7 +19161,7 @@ public java.util.List<java.lang.String> getTags();
 
 Tags assigned to this rule for filtering and classification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tags ObservabilityPipeline#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tags | ObservabilityPipeline#tags}
 
 ---
 
@@ -19195,7 +19197,7 @@ public java.util.List<java.lang.String> getKeywords();
 
 A list of keywords to match near the sensitive pattern.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keywords ObservabilityPipeline#keywords}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#keywords | ObservabilityPipeline#keywords}
 
 ---
 
@@ -19209,7 +19211,7 @@ public java.lang.Number getProximity();
 
 Maximum number of tokens between a keyword and a sensitive value match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#proximity ObservabilityPipeline#proximity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#proximity | ObservabilityPipeline#proximity}
 
 ---
 
@@ -19247,7 +19249,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 hash block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#hash ObservabilityPipeline#hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#hash | ObservabilityPipeline#hash}
 
 ---
 
@@ -19261,7 +19263,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 partial_redact block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#partial_redact ObservabilityPipeline#partial_redact}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#partial_redact | ObservabilityPipeline#partial_redact}
 
 ---
 
@@ -19275,7 +19277,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 redact block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#redact ObservabilityPipeline#redact}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#redact | ObservabilityPipeline#redact}
 
 ---
 
@@ -19323,7 +19325,7 @@ public java.lang.Number getCharacters();
 
 Number of characters to keep.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#characters ObservabilityPipeline#characters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#characters | ObservabilityPipeline#characters}
 
 ---
 
@@ -19337,7 +19339,7 @@ public java.lang.String getDirection();
 
 Direction from which to keep characters: `first` or `last`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#direction ObservabilityPipeline#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#direction | ObservabilityPipeline#direction}
 
 ---
 
@@ -19371,7 +19373,7 @@ public java.lang.String getReplace();
 
 Replacement string for redacted values (e.g., `***`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#replace ObservabilityPipeline#replace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#replace | ObservabilityPipeline#replace}
 
 ---
 
@@ -19407,7 +19409,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 custom block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom ObservabilityPipeline#custom}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom | ObservabilityPipeline#custom}
 
 ---
 
@@ -19421,7 +19423,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 library block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#library ObservabilityPipeline#library}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#library | ObservabilityPipeline#library}
 
 ---
 
@@ -19457,7 +19459,7 @@ public java.lang.String getDescription();
 
 Human-readable description providing context about a sensitive data scanner rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#description ObservabilityPipeline#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#description | ObservabilityPipeline#description}
 
 ---
 
@@ -19471,7 +19473,7 @@ public java.lang.String getRule();
 
 A regular expression used to detect sensitive values. Must be a valid regex.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -19509,7 +19511,7 @@ public java.lang.String getDescription();
 
 Human-readable description providing context about a sensitive data scanner rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#description ObservabilityPipeline#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#description | ObservabilityPipeline#description}
 
 ---
 
@@ -19523,7 +19525,7 @@ public java.lang.String getId();
 
 Identifier for a predefined pattern from the sensitive data scanner pattern library.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id ObservabilityPipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id | ObservabilityPipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -19540,7 +19542,7 @@ public java.lang.Boolean|IResolvable getUseRecommendedKeywords();
 
 Whether to augment the pattern with recommended keywords (optional).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#use_recommended_keywords ObservabilityPipeline#use_recommended_keywords}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#use_recommended_keywords | ObservabilityPipeline#use_recommended_keywords}
 
 ---
 
@@ -19578,7 +19580,7 @@ public java.lang.Boolean|IResolvable getAll();
 
 Scan all fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#all ObservabilityPipeline#all}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#all | ObservabilityPipeline#all}
 
 ---
 
@@ -19592,7 +19594,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 exclude block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#exclude ObservabilityPipeline#exclude}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#exclude | ObservabilityPipeline#exclude}
 
 ---
 
@@ -19606,7 +19608,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 include block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -19640,7 +19642,7 @@ public java.util.List<java.lang.String> getFields();
 
 The fields to exclude from scanning.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields ObservabilityPipeline#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields | ObservabilityPipeline#fields}
 
 ---
 
@@ -19674,7 +19676,7 @@ public java.util.List<java.lang.String> getFields();
 
 The fields to include in scanning.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields ObservabilityPipeline#fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fields | ObservabilityPipeline#fields}
 
 ---
 
@@ -19720,7 +19722,7 @@ public java.lang.String getName();
 
 Name of the spike protection rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -19736,7 +19738,7 @@ The action to take when a spike is detected.
 
 One of `drop`, `no_action`, `overflow_routing`. When `overflow_routing` is used, there must be a destination whose `inputs` reference this processor with the `<processor-id>.overflow_events` suffix to route the overflowing events. Valid values are `drop`, `no_action`, `overflow_routing`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#spike_action ObservabilityPipeline#spike_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#spike_action | ObservabilityPipeline#spike_action}
 
 ---
 
@@ -19752,7 +19754,7 @@ The action to take when an event is missing one of the `partition_fields`.
 
 One of `ignore`, `default_bucket`. Valid values are `ignore`, `default_bucket`. Defaults to `"ignore"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#action_when_missing_partitions ObservabilityPipeline#action_when_missing_partitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#action_when_missing_partitions | ObservabilityPipeline#action_when_missing_partitions}
 
 ---
 
@@ -19768,7 +19770,7 @@ The minimum volume, in bytes, that must be observed within 24 hours before spike
 
 Defaults to 100 GiB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#minimal_threshold ObservabilityPipeline#minimal_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#minimal_threshold | ObservabilityPipeline#minimal_threshold}
 
 ---
 
@@ -19782,7 +19784,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 minimal_threshold_override block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#minimal_threshold_override ObservabilityPipeline#minimal_threshold_override}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#minimal_threshold_override | ObservabilityPipeline#minimal_threshold_override}
 
 ---
 
@@ -19798,7 +19800,7 @@ A list of fields used to segment log traffic.
 
 Volume is learned and evaluated independently for each unique combination of these field values. A maximum of five fields is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#partition_fields ObservabilityPipeline#partition_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#partition_fields | ObservabilityPipeline#partition_fields}
 
 ---
 
@@ -19814,7 +19816,7 @@ The number of standard deviations above the learned mean volume that must be exc
 
 Defaults to `5`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#spike_threshold ObservabilityPipeline#spike_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#spike_threshold | ObservabilityPipeline#spike_threshold}
 
 ---
 
@@ -19850,7 +19852,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -19864,7 +19866,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 minimal_threshold block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#minimal_threshold ObservabilityPipeline#minimal_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#minimal_threshold | ObservabilityPipeline#minimal_threshold}
 
 ---
 
@@ -19900,7 +19902,7 @@ public java.lang.String getName();
 
 The field name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -19914,7 +19916,7 @@ public java.lang.String getValue();
 
 The field value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -19952,7 +19954,7 @@ The minimal threshold type.
 
 One of `threshold`, `always_keep`. `always_keep` exempts the matching partition from spike protection. Valid values are `threshold`, `always_keep`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type ObservabilityPipeline#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#type | ObservabilityPipeline#type}
 
 ---
 
@@ -19968,7 +19970,7 @@ The minimum volume, in bytes, that must be observed within 24 hours before spike
 
 Used only when `type` is `threshold`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bytes ObservabilityPipeline#bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bytes | ObservabilityPipeline#bytes}
 
 ---
 
@@ -20002,7 +20004,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 array block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#array ObservabilityPipeline#array}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#array | ObservabilityPipeline#array}
 
 ---
 
@@ -20038,7 +20040,7 @@ public java.lang.String getField();
 
 The path to the array field to split.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field ObservabilityPipeline#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field | ObservabilityPipeline#field}
 
 ---
 
@@ -20052,7 +20054,7 @@ public java.lang.String getInclude();
 
 A Datadog search query used to determine which logs this array split operation targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include ObservabilityPipeline#include}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#include | ObservabilityPipeline#include}
 
 ---
 
@@ -20094,7 +20096,7 @@ The default action to take when the cardinality limit is exceeded.
 
 One of `drop_tag`, `drop_event`. Valid values are `drop_tag`, `drop_event`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit_exceeded_action ObservabilityPipeline#limit_exceeded_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit_exceeded_action | ObservabilityPipeline#limit_exceeded_action}
 
 ---
 
@@ -20110,7 +20112,7 @@ The default maximum number of distinct tag value combinations allowed per metric
 
 Between 0 and 1000000. Value must be between 0 and 1000000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value_limit ObservabilityPipeline#value_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value_limit | ObservabilityPipeline#value_limit}
 
 ---
 
@@ -20124,7 +20126,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 per_metric_limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#per_metric_limit ObservabilityPipeline#per_metric_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#per_metric_limit | ObservabilityPipeline#per_metric_limit}
 
 ---
 
@@ -20138,7 +20140,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 tracking_mode block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tracking_mode ObservabilityPipeline#tracking_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tracking_mode | ObservabilityPipeline#tracking_mode}
 
 ---
 
@@ -20180,7 +20182,7 @@ public java.lang.String getMetricName();
 
 The metric name this override applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_name ObservabilityPipeline#metric_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#metric_name | ObservabilityPipeline#metric_name}
 
 ---
 
@@ -20194,7 +20196,7 @@ public java.lang.String getOverrideType();
 
 How the per-metric override is applied. One of `limit_override`, `excluded`. Valid values are `limit_override`, `excluded`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#override_type ObservabilityPipeline#override_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#override_type | ObservabilityPipeline#override_type}
 
 ---
 
@@ -20210,7 +20212,7 @@ The action to take on this metric when the limit is exceeded.
 
 Required when `override_type` is `limit_override`; must be omitted when `override_type` is `excluded`. Valid values are `drop_tag`, `drop_event`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit_exceeded_action ObservabilityPipeline#limit_exceeded_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#limit_exceeded_action | ObservabilityPipeline#limit_exceeded_action}
 
 ---
 
@@ -20224,7 +20226,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 per_tag_limit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#per_tag_limit ObservabilityPipeline#per_tag_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#per_tag_limit | ObservabilityPipeline#per_tag_limit}
 
 ---
 
@@ -20240,7 +20242,7 @@ The cardinality cap for this metric.
 
 Required when `override_type` is `limit_override`; must be omitted when `override_type` is `excluded`. Value must be between 0 and 1000000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value_limit ObservabilityPipeline#value_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value_limit | ObservabilityPipeline#value_limit}
 
 ---
 
@@ -20278,7 +20280,7 @@ public java.lang.String getOverrideType();
 
 How the per-tag override is applied. One of `limit_override`, `excluded`. Valid values are `limit_override`, `excluded`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#override_type ObservabilityPipeline#override_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#override_type | ObservabilityPipeline#override_type}
 
 ---
 
@@ -20292,7 +20294,7 @@ public java.lang.String getTagKey();
 
 The tag key this override applies to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag_key ObservabilityPipeline#tag_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tag_key | ObservabilityPipeline#tag_key}
 
 ---
 
@@ -20308,7 +20310,7 @@ The cardinality cap for this tag.
 
 Required when `override_type` is `limit_override`; must be omitted when `override_type` is `excluded`. Value must be between 0 and 1000000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value_limit ObservabilityPipeline#value_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value_limit | ObservabilityPipeline#value_limit}
 
 ---
 
@@ -20342,7 +20344,7 @@ public java.lang.String getMode();
 
 The cardinality tracking algorithm to use. One of `exact_fingerprint`, `probabilistic`. Valid values are `exact_fingerprint`, `probabilistic`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -20380,7 +20382,7 @@ public java.lang.Number getThreshold();
 
 The number of events to allow before throttling is applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#threshold ObservabilityPipeline#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#threshold | ObservabilityPipeline#threshold}
 
 ---
 
@@ -20394,7 +20396,7 @@ public java.lang.Number getWindow();
 
 The time window in seconds over which the threshold applies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#window ObservabilityPipeline#window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#window | ObservabilityPipeline#window}
 
 ---
 
@@ -20408,7 +20410,7 @@ public java.util.List<java.lang.String> getGroupBy();
 
 Optional list of fields used to group events before applying throttling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by ObservabilityPipeline#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_by | ObservabilityPipeline#group_by}
 
 ---
 
@@ -20482,7 +20484,7 @@ public java.lang.String getId();
 
 The unique identifier for this source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id ObservabilityPipeline#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#id | ObservabilityPipeline#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -20499,7 +20501,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonDataFir
 
 amazon_data_firehose block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_data_firehose ObservabilityPipeline#amazon_data_firehose}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_data_firehose | ObservabilityPipeline#amazon_data_firehose}
 
 ---
 
@@ -20513,7 +20515,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonS3> get
 
 amazon_s3 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_s3 ObservabilityPipeline#amazon_s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#amazon_s3 | ObservabilityPipeline#amazon_s3}
 
 ---
 
@@ -20527,7 +20529,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceCrowdstrikeFd
 
 crowdstrike_fdr block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crowdstrike_fdr ObservabilityPipeline#crowdstrike_fdr}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crowdstrike_fdr | ObservabilityPipeline#crowdstrike_fdr}
 
 ---
 
@@ -20541,7 +20543,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceDatadogAgent>
 
 datadog_agent block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_agent ObservabilityPipeline#datadog_agent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#datadog_agent | ObservabilityPipeline#datadog_agent}
 
 ---
 
@@ -20555,7 +20557,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceFluentBit> ge
 
 fluent_bit block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fluent_bit ObservabilityPipeline#fluent_bit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fluent_bit | ObservabilityPipeline#fluent_bit}
 
 ---
 
@@ -20569,7 +20571,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceFluentd> getF
 
 fluentd block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fluentd ObservabilityPipeline#fluentd}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#fluentd | ObservabilityPipeline#fluentd}
 
 ---
 
@@ -20583,7 +20585,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceGooglePubsub>
 
 google_pubsub block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_pubsub ObservabilityPipeline#google_pubsub}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#google_pubsub | ObservabilityPipeline#google_pubsub}
 
 ---
 
@@ -20597,7 +20599,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpClient> g
 
 http_client block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_client ObservabilityPipeline#http_client}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_client | ObservabilityPipeline#http_client}
 
 ---
 
@@ -20611,7 +20613,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServer> g
 
 http_server block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_server ObservabilityPipeline#http_server}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_server | ObservabilityPipeline#http_server}
 
 ---
 
@@ -20625,7 +20627,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafka> getKaf
 
 kafka block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#kafka ObservabilityPipeline#kafka}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#kafka | ObservabilityPipeline#kafka}
 
 ---
 
@@ -20639,7 +20641,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceLogstash> get
 
 logstash block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#logstash ObservabilityPipeline#logstash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#logstash | ObservabilityPipeline#logstash}
 
 ---
 
@@ -20653,7 +20655,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceOpentelemetry
 
 opentelemetry block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#opentelemetry ObservabilityPipeline#opentelemetry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#opentelemetry | ObservabilityPipeline#opentelemetry}
 
 ---
 
@@ -20667,7 +20669,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourcePrometheusRem
 
 prometheus_remote_write block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#prometheus_remote_write ObservabilityPipeline#prometheus_remote_write}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#prometheus_remote_write | ObservabilityPipeline#prometheus_remote_write}
 
 ---
 
@@ -20681,7 +20683,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceRsyslog> getR
 
 rsyslog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rsyslog ObservabilityPipeline#rsyslog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rsyslog | ObservabilityPipeline#rsyslog}
 
 ---
 
@@ -20695,7 +20697,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocket> getSo
 
 socket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#socket ObservabilityPipeline#socket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#socket | ObservabilityPipeline#socket}
 
 ---
 
@@ -20709,7 +20711,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHec> ge
 
 splunk_hec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_hec ObservabilityPipeline#splunk_hec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_hec | ObservabilityPipeline#splunk_hec}
 
 ---
 
@@ -20723,7 +20725,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkTcp> ge
 
 splunk_tcp block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_tcp ObservabilityPipeline#splunk_tcp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#splunk_tcp | ObservabilityPipeline#splunk_tcp}
 
 ---
 
@@ -20737,7 +20739,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSumoLogic> ge
 
 sumo_logic block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sumo_logic ObservabilityPipeline#sumo_logic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sumo_logic | ObservabilityPipeline#sumo_logic}
 
 ---
 
@@ -20751,7 +20753,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSyslogNg> get
 
 syslog_ng block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#syslog_ng ObservabilityPipeline#syslog_ng}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#syslog_ng | ObservabilityPipeline#syslog_ng}
 
 ---
 
@@ -20765,7 +20767,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceWebsocket> ge
 
 websocket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#websocket ObservabilityPipeline#websocket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#websocket | ObservabilityPipeline#websocket}
 
 ---
 
@@ -20803,7 +20805,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -20817,7 +20819,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonDataFir
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -20831,7 +20833,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonDataFir
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -20869,7 +20871,7 @@ public java.lang.String getAssumeRole();
 
 The Amazon Resource Name (ARN) of the role to assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role ObservabilityPipeline#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role | ObservabilityPipeline#assume_role}
 
 ---
 
@@ -20883,7 +20885,7 @@ public java.lang.String getExternalId();
 
 A unique identifier for cross-account role assumption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id ObservabilityPipeline#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id | ObservabilityPipeline#external_id}
 
 ---
 
@@ -20897,7 +20899,7 @@ public java.lang.String getSessionName();
 
 A session identifier used for logging and tracing the assumed role session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name ObservabilityPipeline#session_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name | ObservabilityPipeline#session_name}
 
 ---
 
@@ -20937,7 +20939,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -20951,7 +20953,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -20965,7 +20967,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -20979,7 +20981,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -21021,7 +21023,7 @@ public java.lang.String getRegion();
 
 AWS region where the S3 bucket resides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -21035,7 +21037,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonS3Auth>
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -21051,7 +21053,7 @@ Compression format for objects retrieved from the S3 bucket.
 
 Use `auto` to detect compression from the object's Content-Encoding header or file extension. Valid values are `auto`, `none`, `gzip`, `zstd`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression ObservabilityPipeline#compression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#compression | ObservabilityPipeline#compression}
 
 ---
 
@@ -21065,7 +21067,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonS3Tls> 
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -21079,7 +21081,7 @@ public java.lang.String getUrlKey();
 
 Name of the environment variable or secret that holds the S3 bucket URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#url_key ObservabilityPipeline#url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#url_key | ObservabilityPipeline#url_key}
 
 ---
 
@@ -21117,7 +21119,7 @@ public java.lang.String getAssumeRole();
 
 The Amazon Resource Name (ARN) of the role to assume.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role ObservabilityPipeline#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#assume_role | ObservabilityPipeline#assume_role}
 
 ---
 
@@ -21131,7 +21133,7 @@ public java.lang.String getExternalId();
 
 A unique identifier for cross-account role assumption.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id ObservabilityPipeline#external_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#external_id | ObservabilityPipeline#external_id}
 
 ---
 
@@ -21145,7 +21147,7 @@ public java.lang.String getSessionName();
 
 A session identifier used for logging and tracing the assumed role session.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name ObservabilityPipeline#session_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#session_name | ObservabilityPipeline#session_name}
 
 ---
 
@@ -21185,7 +21187,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -21199,7 +21201,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -21213,7 +21215,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -21227,7 +21229,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -21275,7 +21277,7 @@ public java.lang.String getRegion();
 
 AWS region of the FDR feed's SQS queue and S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region ObservabilityPipeline#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#region | ObservabilityPipeline#region}
 
 ---
 
@@ -21289,7 +21291,7 @@ public java.lang.String getAccessKeyIdKey();
 
 Name of the environment variable or secret that holds the AWS access key ID that CrowdStrike generated for the FDR feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#access_key_id_key ObservabilityPipeline#access_key_id_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#access_key_id_key | ObservabilityPipeline#access_key_id_key}
 
 ---
 
@@ -21303,7 +21305,7 @@ public java.lang.Number getClientConcurrency();
 
 Number of concurrent tasks polling the SQS queue. Defaults to the number of Worker threads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_concurrency ObservabilityPipeline#client_concurrency}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_concurrency | ObservabilityPipeline#client_concurrency}
 
 ---
 
@@ -21317,7 +21319,7 @@ public java.lang.Number getMaxNumberOfMessages();
 
 Maximum number of SQS messages to receive per poll. Each message can reference multiple files. Defaults to 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_number_of_messages ObservabilityPipeline#max_number_of_messages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_number_of_messages | ObservabilityPipeline#max_number_of_messages}
 
 ---
 
@@ -21331,7 +21333,7 @@ public java.lang.String getSecretAccessKeyKey();
 
 Name of the environment variable or secret that holds the AWS secret access key that CrowdStrike generated for the FDR feed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#secret_access_key_key ObservabilityPipeline#secret_access_key_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#secret_access_key_key | ObservabilityPipeline#secret_access_key_key}
 
 ---
 
@@ -21345,7 +21347,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceCrowdstrikeFd
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -21359,7 +21361,7 @@ public java.lang.String getUrlKey();
 
 Name of the environment variable or secret that holds the URL of the FDR feed's SQS queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#url_key ObservabilityPipeline#url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#url_key | ObservabilityPipeline#url_key}
 
 ---
 
@@ -21375,7 +21377,7 @@ Number of seconds a received SQS message is hidden from other consumers.
 
 Set it higher than the time needed to download and process the largest FDR file. `0` makes a message visible to other consumers right away, which can cause duplicate logs. Defaults to `600` (10 minutes) for Worker version 2.27.0 and later, and `300` (5 minutes) for earlier supported versions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#visibility_timeout_secs ObservabilityPipeline#visibility_timeout_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#visibility_timeout_secs | ObservabilityPipeline#visibility_timeout_secs}
 
 ---
 
@@ -21415,7 +21417,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -21429,7 +21431,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -21443,7 +21445,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -21457,7 +21459,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -21493,7 +21495,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address for the Datadog Agent source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -21507,7 +21509,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceDatadogAgentT
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -21547,7 +21549,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -21561,7 +21563,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -21575,7 +21577,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -21589,7 +21591,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -21625,7 +21627,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -21639,7 +21641,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceFluentBitTls>
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -21681,7 +21683,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -21695,7 +21697,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -21709,7 +21711,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -21723,7 +21725,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -21737,7 +21739,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -21773,7 +21775,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -21787,7 +21789,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceFluentdTls> g
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -21829,7 +21831,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -21843,7 +21845,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -21857,7 +21859,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -21871,7 +21873,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -21885,7 +21887,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -21927,7 +21929,7 @@ public java.lang.String getDecoding();
 
 The decoding format used to interpret incoming logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding ObservabilityPipeline#decoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding | ObservabilityPipeline#decoding}
 
 ---
 
@@ -21941,7 +21943,7 @@ public java.lang.String getProject();
 
 The Google Cloud project ID that owns the Pub/Sub subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#project ObservabilityPipeline#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#project | ObservabilityPipeline#project}
 
 ---
 
@@ -21955,7 +21957,7 @@ public java.lang.String getSubscription();
 
 The Pub/Sub subscription name from which messages are consumed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#subscription ObservabilityPipeline#subscription}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#subscription | ObservabilityPipeline#subscription}
 
 ---
 
@@ -21969,7 +21971,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceGooglePubsubA
 
 auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth ObservabilityPipeline#auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth | ObservabilityPipeline#auth}
 
 ---
 
@@ -21983,7 +21985,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceGooglePubsubT
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -22017,7 +22019,7 @@ public java.lang.String getCredentialsFile();
 
 Path to the Google Cloud service account key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file ObservabilityPipeline#credentials_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#credentials_file | ObservabilityPipeline#credentials_file}
 
 ---
 
@@ -22057,7 +22059,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -22071,7 +22073,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -22085,7 +22087,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -22099,7 +22101,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -22151,7 +22153,7 @@ public java.lang.String getDecoding();
 
 The decoding format used to interpret incoming logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding ObservabilityPipeline#decoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding | ObservabilityPipeline#decoding}
 
 ---
 
@@ -22165,7 +22167,7 @@ public java.lang.String getAuthStrategy();
 
 Optional authentication strategy for HTTP requests. Valid values are `none`, `basic`, `bearer`, `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy ObservabilityPipeline#auth_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy | ObservabilityPipeline#auth_strategy}
 
 ---
 
@@ -22179,7 +22181,7 @@ public java.lang.String getCustomKey();
 
 Name of the environment variable or secret that holds a custom header value (used with custom auth strategies).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_key ObservabilityPipeline#custom_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_key | ObservabilityPipeline#custom_key}
 
 ---
 
@@ -22193,7 +22195,7 @@ public java.lang.String getEndpointUrlKey();
 
 Name of the environment variable or secret that holds the HTTP endpoint URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key ObservabilityPipeline#endpoint_url_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#endpoint_url_key | ObservabilityPipeline#endpoint_url_key}
 
 ---
 
@@ -22207,7 +22209,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -22221,7 +22223,7 @@ public java.lang.Number getScrapeIntervalSecs();
 
 The interval (in seconds) between HTTP scrape requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#scrape_interval_secs ObservabilityPipeline#scrape_interval_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#scrape_interval_secs | ObservabilityPipeline#scrape_interval_secs}
 
 ---
 
@@ -22235,7 +22237,7 @@ public java.lang.Number getScrapeTimeoutSecs();
 
 The timeout (in seconds) for each scrape request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#scrape_timeout_secs ObservabilityPipeline#scrape_timeout_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#scrape_timeout_secs | ObservabilityPipeline#scrape_timeout_secs}
 
 ---
 
@@ -22249,7 +22251,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpClientTls
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -22263,7 +22265,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the authentication token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -22277,7 +22279,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -22319,7 +22321,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -22333,7 +22335,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -22347,7 +22349,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -22361,7 +22363,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -22377,7 +22379,7 @@ Server name to use for Server Name Indication (SNI) and to verify against the ce
 
 Use this when the address you connect to doesn't match the certificate's Common Name or Subject Alternative Name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name ObservabilityPipeline#server_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#server_name | ObservabilityPipeline#server_name}
 
 ---
 
@@ -22423,7 +22425,7 @@ public java.lang.String getAuthStrategy();
 
 HTTP authentication method. Valid values are `none`, `plain`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy ObservabilityPipeline#auth_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy | ObservabilityPipeline#auth_strategy}
 
 ---
 
@@ -22437,7 +22439,7 @@ public java.lang.String getDecoding();
 
 The decoding format used to interpret incoming logs. Valid values are `json`, `gelf`, `syslog`, `bytes`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding ObservabilityPipeline#decoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding | ObservabilityPipeline#decoding}
 
 ---
 
@@ -22451,7 +22453,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -22465,7 +22467,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -22479,7 +22481,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerTls
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -22493,7 +22495,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -22507,7 +22509,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerVal
 
 valid_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#valid_token ObservabilityPipeline#valid_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#valid_token | ObservabilityPipeline#valid_token}
 
 ---
 
@@ -22551,7 +22553,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -22565,7 +22567,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -22579,7 +22581,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerTls
 
 client_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity ObservabilityPipeline#client_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity | ObservabilityPipeline#client_identity}
 
 ---
 
@@ -22593,7 +22595,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -22607,7 +22609,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -22621,7 +22623,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -22659,7 +22661,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerTls
 
 allowlist block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist ObservabilityPipeline#allowlist}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist | ObservabilityPipeline#allowlist}
 
 ---
 
@@ -22675,7 +22677,7 @@ Path to an allowlist file, relative to the `config` subdirectory of the Worker's
 
 The Worker reloads the file when it changes. Must not contain parent directory (`..`) references. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file ObservabilityPipeline#allowlist_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file | ObservabilityPipeline#allowlist_file}
 
 ---
 
@@ -22691,7 +22693,7 @@ What happens to a client that no rule allows.
 
 `enforce` rejects the TLS handshake. `audit` accepts the client and reports that it would have been rejected. Valid values are `enforce`, `audit`. Defaults to `"enforce"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -22731,7 +22733,7 @@ public java.lang.String getName();
 
 Unique rule name, reported in metrics. Must contain only letters, digits, `.`, `_`, or `-`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -22745,7 +22747,7 @@ public java.util.List<java.lang.String> getCommonNames();
 
 Patterns for the certificate subject common name. Matching is case-sensitive, and `*` matches any characters, including dots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names ObservabilityPipeline#common_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names | ObservabilityPipeline#common_names}
 
 ---
 
@@ -22759,7 +22761,7 @@ public java.util.List<java.lang.String> getDnsSans();
 
 Patterns for DNS subject alternative names. Matching is case-insensitive, and `*` matches any characters within one DNS label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans ObservabilityPipeline#dns_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans | ObservabilityPipeline#dns_sans}
 
 ---
 
@@ -22775,7 +22777,7 @@ Patterns for URI subject alternative names.
 
 Matching is case-sensitive. `*` matches any characters within one path segment, and a trailing `/**` matches the path and everything below it. Wildcards are only supported in the path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans ObservabilityPipeline#uri_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans | ObservabilityPipeline#uri_sans}
 
 ---
 
@@ -22809,7 +22811,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerTls
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -22849,7 +22851,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the expected token value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -22863,7 +22865,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether this token is currently accepted. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -22877,7 +22879,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerVal
 
 field_to_add block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field_to_add ObservabilityPipeline#field_to_add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field_to_add | ObservabilityPipeline#field_to_add}
 
 ---
 
@@ -22891,7 +22893,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerVal
 
 path_to_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path_to_token ObservabilityPipeline#path_to_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path_to_token | ObservabilityPipeline#path_to_token}
 
 ---
 
@@ -22927,7 +22929,7 @@ public java.lang.String getKey();
 
 The metadata field name to add to incoming events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key | ObservabilityPipeline#key}
 
 ---
 
@@ -22941,7 +22943,7 @@ public java.lang.String getValue();
 
 The metadata field value to add to incoming events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -22977,7 +22979,7 @@ public java.lang.String getHeader();
 
 The name of the HTTP header that carries the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header ObservabilityPipeline#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header | ObservabilityPipeline#header}
 
 ---
 
@@ -22991,7 +22993,7 @@ public java.lang.String getLocation();
 
 Built-in token location on the incoming HTTP request. One of `path`, `address`. Valid values are `path`, `address`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#location ObservabilityPipeline#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#location | ObservabilityPipeline#location}
 
 ---
 
@@ -23035,7 +23037,7 @@ public java.lang.String getGroupId();
 
 The Kafka consumer group ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_id ObservabilityPipeline#group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#group_id | ObservabilityPipeline#group_id}
 
 ---
 
@@ -23049,7 +23051,7 @@ public java.util.List<java.lang.String> getTopics();
 
 A list of Kafka topic names to subscribe to. The source ingests messages from each topic specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#topics ObservabilityPipeline#topics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#topics | ObservabilityPipeline#topics}
 
 ---
 
@@ -23063,7 +23065,7 @@ public java.lang.String getBootstrapServersKey();
 
 Name of the environment variable or secret that holds the Kafka bootstrap servers connection string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bootstrap_servers_key ObservabilityPipeline#bootstrap_servers_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#bootstrap_servers_key | ObservabilityPipeline#bootstrap_servers_key}
 
 ---
 
@@ -23077,7 +23079,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafkaLibrdkaf
 
 librdkafka_option block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#librdkafka_option ObservabilityPipeline#librdkafka_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#librdkafka_option | ObservabilityPipeline#librdkafka_option}
 
 ---
 
@@ -23091,7 +23093,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafkaSasl> ge
 
 sasl block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sasl ObservabilityPipeline#sasl}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#sasl | ObservabilityPipeline#sasl}
 
 ---
 
@@ -23105,7 +23107,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafkaTls> get
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -23141,7 +23143,7 @@ public java.lang.String getName();
 
 The name of the librdkafka option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -23155,7 +23157,7 @@ public java.lang.String getValue();
 
 The value of the librdkafka option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -23193,7 +23195,7 @@ public java.lang.String getMechanism();
 
 SASL mechanism to use (e.g., PLAIN, SCRAM-SHA-256, SCRAM-SHA-512). Valid values are `PLAIN`, `SCRAM-SHA-256`, `SCRAM-SHA-512`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mechanism ObservabilityPipeline#mechanism}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mechanism | ObservabilityPipeline#mechanism}
 
 ---
 
@@ -23207,7 +23209,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the SASL password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -23221,7 +23223,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the SASL username.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -23261,7 +23263,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS client certificate file used to authenticate the pipeline component with upstream or downstream services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -23275,7 +23277,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -23289,7 +23291,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS client certificate. Used for mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -23303,7 +23305,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -23339,7 +23341,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -23353,7 +23355,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceLogstashTls> 
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -23395,7 +23397,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -23409,7 +23411,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -23423,7 +23425,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -23437,7 +23439,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -23451,7 +23453,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -23489,7 +23491,7 @@ public java.lang.String getGrpcAddressKey();
 
 Environment variable name containing the gRPC server address for receiving OTLP data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#grpc_address_key ObservabilityPipeline#grpc_address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#grpc_address_key | ObservabilityPipeline#grpc_address_key}
 
 ---
 
@@ -23503,7 +23505,7 @@ public java.lang.String getHttpAddressKey();
 
 Environment variable name containing the HTTP server address for receiving OTLP data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_address_key ObservabilityPipeline#http_address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#http_address_key | ObservabilityPipeline#http_address_key}
 
 ---
 
@@ -23517,7 +23519,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceOpentelemetry
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -23561,7 +23563,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -23575,7 +23577,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -23589,7 +23591,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceOpentelemetry
 
 client_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity ObservabilityPipeline#client_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity | ObservabilityPipeline#client_identity}
 
 ---
 
@@ -23603,7 +23605,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -23617,7 +23619,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -23631,7 +23633,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -23669,7 +23671,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceOpentelemetry
 
 allowlist block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist ObservabilityPipeline#allowlist}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist | ObservabilityPipeline#allowlist}
 
 ---
 
@@ -23685,7 +23687,7 @@ Path to an allowlist file, relative to the `config` subdirectory of the Worker's
 
 The Worker reloads the file when it changes. Must not contain parent directory (`..`) references. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file ObservabilityPipeline#allowlist_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file | ObservabilityPipeline#allowlist_file}
 
 ---
 
@@ -23701,7 +23703,7 @@ What happens to a client that no rule allows.
 
 `enforce` rejects the TLS handshake. `audit` accepts the client and reports that it would have been rejected. Valid values are `enforce`, `audit`. Defaults to `"enforce"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -23741,7 +23743,7 @@ public java.lang.String getName();
 
 Unique rule name, reported in metrics. Must contain only letters, digits, `.`, `_`, or `-`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -23755,7 +23757,7 @@ public java.util.List<java.lang.String> getCommonNames();
 
 Patterns for the certificate subject common name. Matching is case-sensitive, and `*` matches any characters, including dots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names ObservabilityPipeline#common_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names | ObservabilityPipeline#common_names}
 
 ---
 
@@ -23769,7 +23771,7 @@ public java.util.List<java.lang.String> getDnsSans();
 
 Patterns for DNS subject alternative names. Matching is case-insensitive, and `*` matches any characters within one DNS label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans ObservabilityPipeline#dns_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans | ObservabilityPipeline#dns_sans}
 
 ---
 
@@ -23785,7 +23787,7 @@ Patterns for URI subject alternative names.
 
 Matching is case-sensitive. `*` matches any characters within one path segment, and a trailing `/**` matches the path and everything below it. Wildcards are only supported in the path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans ObservabilityPipeline#uri_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans | ObservabilityPipeline#uri_sans}
 
 ---
 
@@ -23819,7 +23821,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceOpentelemetry
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -23865,7 +23867,7 @@ public java.lang.String getAuthStrategy();
 
 HTTP authentication method. Valid values are `none`, `plain`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy ObservabilityPipeline#auth_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy | ObservabilityPipeline#auth_strategy}
 
 ---
 
@@ -23879,7 +23881,7 @@ public java.lang.String getPath();
 
 The HTTP path on which the source listens for incoming Prometheus Remote Write requests.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path ObservabilityPipeline#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path | ObservabilityPipeline#path}
 
 ---
 
@@ -23893,7 +23895,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address for the Prometheus Remote Write endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -23907,7 +23909,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the password. Used when `auth_strategy` is `plain`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -23921,7 +23923,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourcePrometheusRem
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -23935,7 +23937,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the username. Used when `auth_strategy` is `plain`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -23949,7 +23951,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourcePrometheusRem
 
 valid_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#valid_token ObservabilityPipeline#valid_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#valid_token | ObservabilityPipeline#valid_token}
 
 ---
 
@@ -23991,7 +23993,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -24005,7 +24007,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -24019,7 +24021,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -24033,7 +24035,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -24047,7 +24049,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -24085,7 +24087,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the expected token value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -24099,7 +24101,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether this token is currently accepted. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -24113,7 +24115,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourcePrometheusRem
 
 path_to_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path_to_token ObservabilityPipeline#path_to_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#path_to_token | ObservabilityPipeline#path_to_token}
 
 ---
 
@@ -24149,7 +24151,7 @@ public java.lang.String getHeader();
 
 The name of the HTTP header that carries the token. Exactly one of `location` or `header` must be set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header ObservabilityPipeline#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#header | ObservabilityPipeline#header}
 
 ---
 
@@ -24165,7 +24167,7 @@ Built-in token location on the incoming HTTP request.
 
 One of `path`, `address`. Exactly one of `location` or `header` must be set. Valid values are `path`, `address`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#location ObservabilityPipeline#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#location | ObservabilityPipeline#location}
 
 ---
 
@@ -24203,7 +24205,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -24217,7 +24219,7 @@ public java.lang.String getMode();
 
 Protocol used by the syslog source to receive messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -24231,7 +24233,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceRsyslogTls> g
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -24273,7 +24275,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -24287,7 +24289,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -24301,7 +24303,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -24315,7 +24317,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -24329,7 +24331,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -24369,7 +24371,7 @@ public java.lang.String getMode();
 
 The protocol used to receive logs. Valid values are `tcp`, `udp`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -24383,7 +24385,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address for the socket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -24397,7 +24399,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocketFraming
 
 framing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#framing ObservabilityPipeline#framing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#framing | ObservabilityPipeline#framing}
 
 ---
 
@@ -24411,7 +24413,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocketTls> ge
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -24447,7 +24449,7 @@ public java.lang.String getMethod();
 
 The framing method. Valid values are `newline_delimited`, `bytes`, `character_delimited`, `octet_counting`, `chunked_gelf`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#method ObservabilityPipeline#method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#method | ObservabilityPipeline#method}
 
 ---
 
@@ -24461,7 +24463,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocketFraming
 
 character_delimited block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#character_delimited ObservabilityPipeline#character_delimited}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#character_delimited | ObservabilityPipeline#character_delimited}
 
 ---
 
@@ -24495,7 +24497,7 @@ public java.lang.String getDelimiter();
 
 A single ASCII character used as a delimiter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter ObservabilityPipeline#delimiter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#delimiter | ObservabilityPipeline#delimiter}
 
 ---
 
@@ -24537,7 +24539,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -24551,7 +24553,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -24565,7 +24567,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -24579,7 +24581,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -24593,7 +24595,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -24633,7 +24635,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address for the HEC API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -24647,7 +24649,7 @@ public java.lang.Boolean|IResolvable getStoreHecToken();
 
 When `true`, the Splunk HEC token from the incoming request is stored in the event, allowing downstream components to forward it to other Splunk HEC destinations.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#store_hec_token ObservabilityPipeline#store_hec_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#store_hec_token | ObservabilityPipeline#store_hec_token}
 
 ---
 
@@ -24661,7 +24663,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTls>
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -24675,7 +24677,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecVali
 
 valid_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#valid_token ObservabilityPipeline#valid_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#valid_token | ObservabilityPipeline#valid_token}
 
 ---
 
@@ -24719,7 +24721,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -24733,7 +24735,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -24747,7 +24749,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTlsC
 
 client_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity ObservabilityPipeline#client_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity | ObservabilityPipeline#client_identity}
 
 ---
 
@@ -24761,7 +24763,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -24775,7 +24777,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -24789,7 +24791,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -24827,7 +24829,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTlsC
 
 allowlist block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist ObservabilityPipeline#allowlist}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist | ObservabilityPipeline#allowlist}
 
 ---
 
@@ -24843,7 +24845,7 @@ Path to an allowlist file, relative to the `config` subdirectory of the Worker's
 
 The Worker reloads the file when it changes. Must not contain parent directory (`..`) references. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file ObservabilityPipeline#allowlist_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file | ObservabilityPipeline#allowlist_file}
 
 ---
 
@@ -24859,7 +24861,7 @@ What happens to a client that no rule allows.
 
 `enforce` rejects the TLS handshake. `audit` accepts the client and reports that it would have been rejected. Valid values are `enforce`, `audit`. Defaults to `"enforce"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -24899,7 +24901,7 @@ public java.lang.String getName();
 
 Unique rule name, reported in metrics. Must contain only letters, digits, `.`, `_`, or `-`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -24913,7 +24915,7 @@ public java.util.List<java.lang.String> getCommonNames();
 
 Patterns for the certificate subject common name. Matching is case-sensitive, and `*` matches any characters, including dots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names ObservabilityPipeline#common_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names | ObservabilityPipeline#common_names}
 
 ---
 
@@ -24927,7 +24929,7 @@ public java.util.List<java.lang.String> getDnsSans();
 
 Patterns for DNS subject alternative names. Matching is case-insensitive, and `*` matches any characters within one DNS label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans ObservabilityPipeline#dns_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans | ObservabilityPipeline#dns_sans}
 
 ---
 
@@ -24943,7 +24945,7 @@ Patterns for URI subject alternative names.
 
 Matching is case-sensitive. `*` matches any characters within one path segment, and a trailing `/**` matches the path and everything below it. Wildcards are only supported in the path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans ObservabilityPipeline#uri_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans | ObservabilityPipeline#uri_sans}
 
 ---
 
@@ -24977,7 +24979,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTlsC
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -25015,7 +25017,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the expected HEC token value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -25029,7 +25031,7 @@ public java.lang.Boolean|IResolvable getEnabled();
 
 Whether this token is currently accepted. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled ObservabilityPipeline#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#enabled | ObservabilityPipeline#enabled}
 
 ---
 
@@ -25043,7 +25045,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecVali
 
 field_to_add block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field_to_add ObservabilityPipeline#field_to_add}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#field_to_add | ObservabilityPipeline#field_to_add}
 
 ---
 
@@ -25079,7 +25081,7 @@ public java.lang.String getKey();
 
 The metadata field name to add to incoming events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key ObservabilityPipeline#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key | ObservabilityPipeline#key}
 
 ---
 
@@ -25093,7 +25095,7 @@ public java.lang.String getValue();
 
 The metadata field value to add to incoming events.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value ObservabilityPipeline#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#value | ObservabilityPipeline#value}
 
 ---
 
@@ -25131,7 +25133,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address for the Splunk TCP receiver.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -25147,7 +25149,7 @@ Maximum duration, in seconds, that a connection can remain open before it is clo
 
 When unset, connections can remain open indefinitely.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_connection_duration_secs ObservabilityPipeline#max_connection_duration_secs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#max_connection_duration_secs | ObservabilityPipeline#max_connection_duration_secs}
 
 ---
 
@@ -25161,7 +25163,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkTcpTls>
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -25205,7 +25207,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -25219,7 +25221,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -25233,7 +25235,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkTcpTlsC
 
 client_identity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity ObservabilityPipeline#client_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#client_identity | ObservabilityPipeline#client_identity}
 
 ---
 
@@ -25247,7 +25249,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -25261,7 +25263,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -25275,7 +25277,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -25313,7 +25315,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkTcpTlsC
 
 allowlist block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist ObservabilityPipeline#allowlist}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist | ObservabilityPipeline#allowlist}
 
 ---
 
@@ -25329,7 +25331,7 @@ Path to an allowlist file, relative to the `config` subdirectory of the Worker's
 
 The Worker reloads the file when it changes. Must not contain parent directory (`..`) references. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file ObservabilityPipeline#allowlist_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#allowlist_file | ObservabilityPipeline#allowlist_file}
 
 ---
 
@@ -25345,7 +25347,7 @@ What happens to a client that no rule allows.
 
 `enforce` rejects the TLS handshake. `audit` accepts the client and reports that it would have been rejected. Valid values are `enforce`, `audit`. Defaults to `"enforce"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -25385,7 +25387,7 @@ public java.lang.String getName();
 
 Unique rule name, reported in metrics. Must contain only letters, digits, `.`, `_`, or `-`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name ObservabilityPipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#name | ObservabilityPipeline#name}
 
 ---
 
@@ -25399,7 +25401,7 @@ public java.util.List<java.lang.String> getCommonNames();
 
 Patterns for the certificate subject common name. Matching is case-sensitive, and `*` matches any characters, including dots.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names ObservabilityPipeline#common_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#common_names | ObservabilityPipeline#common_names}
 
 ---
 
@@ -25413,7 +25415,7 @@ public java.util.List<java.lang.String> getDnsSans();
 
 Patterns for DNS subject alternative names. Matching is case-insensitive, and `*` matches any characters within one DNS label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans ObservabilityPipeline#dns_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#dns_sans | ObservabilityPipeline#dns_sans}
 
 ---
 
@@ -25429,7 +25431,7 @@ Patterns for URI subject alternative names.
 
 Matching is case-sensitive. `*` matches any characters within one path segment, and a trailing `/**` matches the path and everything below it. Wildcards are only supported in the path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans ObservabilityPipeline#uri_sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_sans | ObservabilityPipeline#uri_sans}
 
 ---
 
@@ -25463,7 +25465,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkTcpTlsC
 
 rule block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule ObservabilityPipeline#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#rule | ObservabilityPipeline#rule}
 
 ---
 
@@ -25497,7 +25499,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -25535,7 +25537,7 @@ public java.lang.String getAddressKey();
 
 Name of the environment variable or secret that holds the listen address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key ObservabilityPipeline#address_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#address_key | ObservabilityPipeline#address_key}
 
 ---
 
@@ -25549,7 +25551,7 @@ public java.lang.String getMode();
 
 Protocol used by the syslog source to receive messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -25563,7 +25565,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSyslogNgTls> 
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -25605,7 +25607,7 @@ public java.lang.String getCrtFile();
 
 Path to the TLS server certificate file used to identify the pipeline component to connecting clients.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -25619,7 +25621,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate connecting clients' TLS certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -25633,7 +25635,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the TLS server certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -25647,7 +25649,7 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
@@ -25661,7 +25663,7 @@ public java.lang.Boolean|IResolvable getVerifyCertificate();
 
 When `true`, requires client connections to present a valid certificate, enabling mutual TLS authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate ObservabilityPipeline#verify_certificate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#verify_certificate | ObservabilityPipeline#verify_certificate}
 
 ---
 
@@ -25709,7 +25711,7 @@ public java.lang.String getAuthStrategy();
 
 The authentication strategy used when connecting to the WebSocket server. Valid values are `none`, `basic`, `bearer`, `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy ObservabilityPipeline#auth_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#auth_strategy | ObservabilityPipeline#auth_strategy}
 
 ---
 
@@ -25723,7 +25725,7 @@ public java.lang.String getDecoding();
 
 The decoding format used to interpret incoming log events. Valid values are `bytes`, `gelf`, `json`, `syslog`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding ObservabilityPipeline#decoding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#decoding | ObservabilityPipeline#decoding}
 
 ---
 
@@ -25737,7 +25739,7 @@ public java.lang.String getCustomKey();
 
 Name of the environment variable or secret that holds a custom header value. Used when `auth_strategy` is `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_key ObservabilityPipeline#custom_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#custom_key | ObservabilityPipeline#custom_key}
 
 ---
 
@@ -25751,7 +25753,7 @@ public java.lang.String getPasswordKey();
 
 Name of the environment variable or secret that holds the password. Used when `auth_strategy` is `basic`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key ObservabilityPipeline#password_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#password_key | ObservabilityPipeline#password_key}
 
 ---
 
@@ -25765,7 +25767,7 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceWebsocketTls>
 
 tls block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls ObservabilityPipeline#tls}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#tls | ObservabilityPipeline#tls}
 
 ---
 
@@ -25779,7 +25781,7 @@ public java.lang.String getTokenKey();
 
 Name of the environment variable or secret that holds the bearer token. Used when `auth_strategy` is `bearer`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key ObservabilityPipeline#token_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#token_key | ObservabilityPipeline#token_key}
 
 ---
 
@@ -25793,7 +25795,7 @@ public java.lang.String getUriKey();
 
 Name of the environment variable or secret that holds the WebSocket URI to connect to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_key ObservabilityPipeline#uri_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#uri_key | ObservabilityPipeline#uri_key}
 
 ---
 
@@ -25807,7 +25809,7 @@ public java.lang.String getUsernameKey();
 
 Name of the environment variable or secret that holds the username. Used when `auth_strategy` is `basic`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key ObservabilityPipeline#username_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#username_key | ObservabilityPipeline#username_key}
 
 ---
 
@@ -25851,7 +25853,7 @@ The TLS mode.
 
 Use `enabled` for server-only TLS, or `with_client_cert` for mutual TLS with a client certificate. Valid values are `enabled`, `with_client_cert`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode ObservabilityPipeline#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#mode | ObservabilityPipeline#mode}
 
 ---
 
@@ -25865,7 +25867,7 @@ public java.lang.String getCaFile();
 
 Path to the Certificate Authority (CA) file used to validate the server's TLS certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file ObservabilityPipeline#ca_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#ca_file | ObservabilityPipeline#ca_file}
 
 ---
 
@@ -25879,7 +25881,7 @@ public java.lang.String getCrtFile();
 
 Path to the client certificate file. Required when `mode` is `with_client_cert`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file ObservabilityPipeline#crt_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#crt_file | ObservabilityPipeline#crt_file}
 
 ---
 
@@ -25893,7 +25895,7 @@ public java.lang.String getKeyFile();
 
 Path to the private key file associated with the client certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file ObservabilityPipeline#key_file}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_file | ObservabilityPipeline#key_file}
 
 ---
 
@@ -25907,13 +25909,15 @@ public java.lang.String getKeyPassKey();
 
 Name of the environment variable or secret that holds the passphrase for the private key file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key ObservabilityPipeline#key_pass_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/observability_pipeline#key_pass_key | ObservabilityPipeline#key_pass_key}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ObservabilityPipelineConfigAList <a name="ObservabilityPipelineConfigAList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAList.Initializer"></a>
 
@@ -26075,6 +26079,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigA> getInternalValue
 
 ### ObservabilityPipelineConfigAnomalyDetectionList <a name="ObservabilityPipelineConfigAnomalyDetectionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAnomalyDetectionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAnomalyDetectionList.Initializer"></a>
 
 ```java
@@ -26234,6 +26240,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigAnomalyDetection> g
 
 
 ### ObservabilityPipelineConfigAnomalyDetectionOutputReference <a name="ObservabilityPipelineConfigAnomalyDetectionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAnomalyDetectionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAnomalyDetectionOutputReference.Initializer"></a>
 
@@ -26523,6 +26531,8 @@ public IResolvable|ObservabilityPipelineConfigAnomalyDetection getInternalValue(
 
 
 ### ObservabilityPipelineConfigAOutputReference <a name="ObservabilityPipelineConfigAOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigAOutputReference.Initializer"></a>
 
@@ -27046,6 +27056,8 @@ public IResolvable|ObservabilityPipelineConfigA getInternalValue();
 
 ### ObservabilityPipelineConfigDestinationAmazonOpensearchAuthList <a name="ObservabilityPipelineConfigDestinationAmazonOpensearchAuthList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchAuthList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchAuthList.Initializer"></a>
 
 ```java
@@ -27205,6 +27217,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 
 ### ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchAuthOutputReference.Initializer"></a>
 
@@ -27669,6 +27683,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonOpensearchAuth ge
 
 ### ObservabilityPipelineConfigDestinationAmazonOpensearchList <a name="ObservabilityPipelineConfigDestinationAmazonOpensearchList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchList.Initializer"></a>
 
 ```java
@@ -27828,6 +27844,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonOp
 
 
 ### ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonOpensearchOutputReference.Initializer"></a>
 
@@ -28280,6 +28298,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonOpensearch getInt
 
 ### ObservabilityPipelineConfigDestinationAmazonS3CompressionList <a name="ObservabilityPipelineConfigDestinationAmazonS3CompressionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3CompressionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3CompressionList.Initializer"></a>
 
 ```java
@@ -28439,6 +28459,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 
 ### ObservabilityPipelineConfigDestinationAmazonS3CompressionOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonS3CompressionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3CompressionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3CompressionOutputReference.Initializer"></a>
 
@@ -28751,6 +28773,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonS3Compression get
 
 ### ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsList <a name="ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsList.Initializer"></a>
 
 ```java
@@ -28910,6 +28934,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 
 ### ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSettingsOutputReference.Initializer"></a>
 
@@ -29236,6 +29262,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonS3GenericBatchSet
 
 ### ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingList <a name="ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingList.Initializer"></a>
 
 ```java
@@ -29395,6 +29423,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 
 ### ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericEncodingOutputReference.Initializer"></a>
 
@@ -29685,6 +29715,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonS3GenericEncoding
 
 ### ObservabilityPipelineConfigDestinationAmazonS3GenericList <a name="ObservabilityPipelineConfigDestinationAmazonS3GenericList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericList.Initializer"></a>
 
 ```java
@@ -29844,6 +29876,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 
 ### ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3GenericOutputReference.Initializer"></a>
 
@@ -30475,6 +30509,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonS3Generic getInte
 
 ### ObservabilityPipelineConfigDestinationAmazonS3List <a name="ObservabilityPipelineConfigDestinationAmazonS3List" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3List"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3List.Initializer"></a>
 
 ```java
@@ -30634,6 +30670,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonS3
 
 
 ### ObservabilityPipelineConfigDestinationAmazonS3OutputReference <a name="ObservabilityPipelineConfigDestinationAmazonS3OutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3OutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonS3OutputReference.Initializer"></a>
 
@@ -31174,6 +31212,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonS3 getInternalVal
 
 ### ObservabilityPipelineConfigDestinationAmazonSecurityLakeList <a name="ObservabilityPipelineConfigDestinationAmazonSecurityLakeList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonSecurityLakeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonSecurityLakeList.Initializer"></a>
 
 ```java
@@ -31333,6 +31373,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAmazonSe
 
 
 ### ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference <a name="ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAmazonSecurityLakeOutputReference.Initializer"></a>
 
@@ -31793,6 +31835,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAmazonSecurityLake getI
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateList.Initializer"></a>
 
 ```java
@@ -31952,6 +31996,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientCertificateOutputReference.Initializer"></a>
 
@@ -32315,6 +32361,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerAuthCl
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretList.Initializer"></a>
 
 ```java
@@ -32474,6 +32522,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthClientSecretOutputReference.Initializer"></a>
 
@@ -32808,6 +32858,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerAuthCl
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthList.Initializer"></a>
 
 ```java
@@ -32968,6 +33020,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionList.Initializer"></a>
 
 ```java
@@ -33127,6 +33181,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityClientAssertionOutputReference.Initializer"></a>
 
@@ -33497,6 +33553,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerAuthMa
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityList.Initializer"></a>
 
 ```java
@@ -33656,6 +33714,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthManagedIdentityOutputReference.Initializer"></a>
 
@@ -33981,6 +34041,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerAuthMa
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthOutputReference.Initializer"></a>
 
@@ -34501,6 +34563,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerAuth g
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityList.Initializer"></a>
 
 ```java
@@ -34660,6 +34724,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWorkloadIdentityOutputReference.Initializer"></a>
 
@@ -35015,6 +35081,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerAuthWo
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerBatchList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerBatchList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerBatchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerBatchList.Initializer"></a>
 
 ```java
@@ -35174,6 +35242,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerBatchOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerBatchOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerBatchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerBatchOutputReference.Initializer"></a>
 
@@ -35529,6 +35599,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorerBatch 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerList <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerList.Initializer"></a>
 
 ```java
@@ -35688,6 +35760,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureDat
 
 
 ### ObservabilityPipelineConfigDestinationAzureDataExplorerOutputReference <a name="ObservabilityPipelineConfigDestinationAzureDataExplorerOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureDataExplorerOutputReference.Initializer"></a>
 
@@ -36255,6 +36329,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureDataExplorer getIn
 
 ### ObservabilityPipelineConfigDestinationAzureStorageList <a name="ObservabilityPipelineConfigDestinationAzureStorageList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureStorageList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureStorageList.Initializer"></a>
 
 ```java
@@ -36414,6 +36490,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationAzureSto
 
 
 ### ObservabilityPipelineConfigDestinationAzureStorageOutputReference <a name="ObservabilityPipelineConfigDestinationAzureStorageOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureStorageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationAzureStorageOutputReference.Initializer"></a>
 
@@ -36846,6 +36924,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationAzureStorage getInterna
 
 ### ObservabilityPipelineConfigDestinationClickhouseAuthList <a name="ObservabilityPipelineConfigDestinationClickhouseAuthList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseAuthList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseAuthList.Initializer"></a>
 
 ```java
@@ -37005,6 +37085,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 
 ### ObservabilityPipelineConfigDestinationClickhouseAuthOutputReference <a name="ObservabilityPipelineConfigDestinationClickhouseAuthOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseAuthOutputReference.Initializer"></a>
 
@@ -37353,6 +37435,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationClickhouseAuth getInter
 
 ### ObservabilityPipelineConfigDestinationClickhouseBatchEncodingList <a name="ObservabilityPipelineConfigDestinationClickhouseBatchEncodingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchEncodingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchEncodingList.Initializer"></a>
 
 ```java
@@ -37512,6 +37596,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 
 ### ObservabilityPipelineConfigDestinationClickhouseBatchEncodingOutputReference <a name="ObservabilityPipelineConfigDestinationClickhouseBatchEncodingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchEncodingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchEncodingOutputReference.Initializer"></a>
 
@@ -37831,6 +37917,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationClickhouseBatchEncoding
 
 ### ObservabilityPipelineConfigDestinationClickhouseBatchList <a name="ObservabilityPipelineConfigDestinationClickhouseBatchList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchList.Initializer"></a>
 
 ```java
@@ -37990,6 +38078,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 
 ### ObservabilityPipelineConfigDestinationClickhouseBatchOutputReference <a name="ObservabilityPipelineConfigDestinationClickhouseBatchOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseBatchOutputReference.Initializer"></a>
 
@@ -38316,6 +38406,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationClickhouseBatch getInte
 
 ### ObservabilityPipelineConfigDestinationClickhouseCompressionList <a name="ObservabilityPipelineConfigDestinationClickhouseCompressionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseCompressionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseCompressionList.Initializer"></a>
 
 ```java
@@ -38475,6 +38567,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 
 ### ObservabilityPipelineConfigDestinationClickhouseCompressionOutputReference <a name="ObservabilityPipelineConfigDestinationClickhouseCompressionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseCompressionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseCompressionOutputReference.Initializer"></a>
 
@@ -38794,6 +38888,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationClickhouseCompression g
 
 ### ObservabilityPipelineConfigDestinationClickhouseList <a name="ObservabilityPipelineConfigDestinationClickhouseList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseList.Initializer"></a>
 
 ```java
@@ -38953,6 +39049,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationClickhou
 
 
 ### ObservabilityPipelineConfigDestinationClickhouseOutputReference <a name="ObservabilityPipelineConfigDestinationClickhouseOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationClickhouseOutputReference.Initializer"></a>
 
@@ -39640,6 +39738,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationClickhouse getInternalV
 
 ### ObservabilityPipelineConfigDestinationCloudPremList <a name="ObservabilityPipelineConfigDestinationCloudPremList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCloudPremList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCloudPremList.Initializer"></a>
 
 ```java
@@ -39799,6 +39899,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCloudPre
 
 
 ### ObservabilityPipelineConfigDestinationCloudPremOutputReference <a name="ObservabilityPipelineConfigDestinationCloudPremOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCloudPremOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCloudPremOutputReference.Initializer"></a>
 
@@ -40180,6 +40282,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationCloudPrem getInternalVa
 
 ### ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemList <a name="ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemList.Initializer"></a>
 
 ```java
@@ -40339,6 +40443,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationCrowdstr
 
 
 ### ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemOutputReference <a name="ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiemOutputReference.Initializer"></a>
 
@@ -40813,6 +40919,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationCrowdstrikeNextGenSiem 
 
 ### ObservabilityPipelineConfigDestinationDatabricksZerobusAuthList <a name="ObservabilityPipelineConfigDestinationDatabricksZerobusAuthList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusAuthList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusAuthList.Initializer"></a>
 
 ```java
@@ -40972,6 +41080,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatabric
 
 
 ### ObservabilityPipelineConfigDestinationDatabricksZerobusAuthOutputReference <a name="ObservabilityPipelineConfigDestinationDatabricksZerobusAuthOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusAuthOutputReference.Initializer"></a>
 
@@ -41291,6 +41401,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationDatabricksZerobusAuth g
 
 ### ObservabilityPipelineConfigDestinationDatabricksZerobusList <a name="ObservabilityPipelineConfigDestinationDatabricksZerobusList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusList.Initializer"></a>
 
 ```java
@@ -41450,6 +41562,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatabric
 
 
 ### ObservabilityPipelineConfigDestinationDatabricksZerobusOutputReference <a name="ObservabilityPipelineConfigDestinationDatabricksZerobusOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatabricksZerobusOutputReference.Initializer"></a>
 
@@ -41840,6 +41954,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationDatabricksZerobus getIn
 
 ### ObservabilityPipelineConfigDestinationDatadogLogsList <a name="ObservabilityPipelineConfigDestinationDatadogLogsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsList.Initializer"></a>
 
 ```java
@@ -41999,6 +42115,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 
 ### ObservabilityPipelineConfigDestinationDatadogLogsOutputReference <a name="ObservabilityPipelineConfigDestinationDatadogLogsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsOutputReference.Initializer"></a>
 
@@ -42351,6 +42469,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationDatadogLogs getInternal
 
 ### ObservabilityPipelineConfigDestinationDatadogLogsRoutesList <a name="ObservabilityPipelineConfigDestinationDatadogLogsRoutesList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsRoutesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsRoutesList.Initializer"></a>
 
 ```java
@@ -42510,6 +42630,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogL
 
 
 ### ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference <a name="ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogLogsRoutesOutputReference.Initializer"></a>
 
@@ -42937,6 +43059,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationDatadogLogsRoutes getIn
 
 ### ObservabilityPipelineConfigDestinationDatadogTracesList <a name="ObservabilityPipelineConfigDestinationDatadogTracesList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogTracesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogTracesList.Initializer"></a>
 
 ```java
@@ -43096,6 +43220,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationDatadogT
 
 
 ### ObservabilityPipelineConfigDestinationDatadogTracesOutputReference <a name="ObservabilityPipelineConfigDestinationDatadogTracesOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogTracesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationDatadogTracesOutputReference.Initializer"></a>
 
@@ -43406,6 +43532,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationDatadogTraces getIntern
 
 ### ObservabilityPipelineConfigDestinationElasticsearchDataStreamList <a name="ObservabilityPipelineConfigDestinationElasticsearchDataStreamList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchDataStreamList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchDataStreamList.Initializer"></a>
 
 ```java
@@ -43565,6 +43693,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 
 ### ObservabilityPipelineConfigDestinationElasticsearchDataStreamOutputReference <a name="ObservabilityPipelineConfigDestinationElasticsearchDataStreamOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchDataStreamOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchDataStreamOutputReference.Initializer"></a>
 
@@ -43978,6 +44108,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationElasticsearchDataStream
 
 ### ObservabilityPipelineConfigDestinationElasticsearchList <a name="ObservabilityPipelineConfigDestinationElasticsearchList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchList.Initializer"></a>
 
 ```java
@@ -44137,6 +44269,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationElastics
 
 
 ### ObservabilityPipelineConfigDestinationElasticsearchOutputReference <a name="ObservabilityPipelineConfigDestinationElasticsearchOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationElasticsearchOutputReference.Initializer"></a>
 
@@ -44789,6 +44923,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationElasticsearch getIntern
 
 ### ObservabilityPipelineConfigDestinationGoogleCloudStorageList <a name="ObservabilityPipelineConfigDestinationGoogleCloudStorageList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleCloudStorageList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleCloudStorageList.Initializer"></a>
 
 ```java
@@ -44948,6 +45084,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleCl
 
 
 ### ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference <a name="ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleCloudStorageOutputReference.Initializer"></a>
 
@@ -45486,6 +45624,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationGoogleCloudStorage getI
 
 ### ObservabilityPipelineConfigDestinationGooglePubsubList <a name="ObservabilityPipelineConfigDestinationGooglePubsubList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGooglePubsubList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGooglePubsubList.Initializer"></a>
 
 ```java
@@ -45645,6 +45785,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGooglePu
 
 
 ### ObservabilityPipelineConfigDestinationGooglePubsubOutputReference <a name="ObservabilityPipelineConfigDestinationGooglePubsubOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGooglePubsubOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGooglePubsubOutputReference.Initializer"></a>
 
@@ -46134,6 +46276,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationGooglePubsub getInterna
 
 ### ObservabilityPipelineConfigDestinationGoogleSecopsList <a name="ObservabilityPipelineConfigDestinationGoogleSecopsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleSecopsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleSecopsList.Initializer"></a>
 
 ```java
@@ -46293,6 +46437,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationGoogleSe
 
 
 ### ObservabilityPipelineConfigDestinationGoogleSecopsOutputReference <a name="ObservabilityPipelineConfigDestinationGoogleSecopsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleSecopsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationGoogleSecopsOutputReference.Initializer"></a>
 
@@ -46740,6 +46886,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationGoogleSecops getInterna
 
 ### ObservabilityPipelineConfigDestinationHttpClientCompressionList <a name="ObservabilityPipelineConfigDestinationHttpClientCompressionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientCompressionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientCompressionList.Initializer"></a>
 
 ```java
@@ -46899,6 +47047,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 
 ### ObservabilityPipelineConfigDestinationHttpClientCompressionOutputReference <a name="ObservabilityPipelineConfigDestinationHttpClientCompressionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientCompressionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientCompressionOutputReference.Initializer"></a>
 
@@ -47189,6 +47339,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationHttpClientCompression g
 
 ### ObservabilityPipelineConfigDestinationHttpClientList <a name="ObservabilityPipelineConfigDestinationHttpClientList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientList.Initializer"></a>
 
 ```java
@@ -47348,6 +47500,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationHttpClie
 
 
 ### ObservabilityPipelineConfigDestinationHttpClientOutputReference <a name="ObservabilityPipelineConfigDestinationHttpClientOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationHttpClientOutputReference.Initializer"></a>
 
@@ -47938,6 +48092,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationHttpClient getInternalV
 
 ### ObservabilityPipelineConfigDestinationKafkaBufferDiskList <a name="ObservabilityPipelineConfigDestinationKafkaBufferDiskList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferDiskList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferDiskList.Initializer"></a>
 
 ```java
@@ -48097,6 +48253,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaBuf
 
 
 ### ObservabilityPipelineConfigDestinationKafkaBufferDiskOutputReference <a name="ObservabilityPipelineConfigDestinationKafkaBufferDiskOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferDiskOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferDiskOutputReference.Initializer"></a>
 
@@ -48423,6 +48581,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationKafkaBufferDisk getInte
 
 ### ObservabilityPipelineConfigDestinationKafkaBufferList <a name="ObservabilityPipelineConfigDestinationKafkaBufferList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferList.Initializer"></a>
 
 ```java
@@ -48583,6 +48743,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaBuf
 
 ### ObservabilityPipelineConfigDestinationKafkaBufferMemoryList <a name="ObservabilityPipelineConfigDestinationKafkaBufferMemoryList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferMemoryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferMemoryList.Initializer"></a>
 
 ```java
@@ -48742,6 +48904,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafkaBuf
 
 
 ### ObservabilityPipelineConfigDestinationKafkaBufferMemoryOutputReference <a name="ObservabilityPipelineConfigDestinationKafkaBufferMemoryOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferMemoryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferMemoryOutputReference.Initializer"></a>
 
@@ -49097,6 +49261,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationKafkaBufferMemory getIn
 
 ### ObservabilityPipelineConfigDestinationKafkaBufferOutputReference <a name="ObservabilityPipelineConfigDestinationKafkaBufferOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaBufferOutputReference.Initializer"></a>
 
 ```java
@@ -49448,6 +49614,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationKafkaBuffer getInternal
 
 ### ObservabilityPipelineConfigDestinationKafkaList <a name="ObservabilityPipelineConfigDestinationKafkaList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaList.Initializer"></a>
 
 ```java
@@ -49607,6 +49775,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationKafka> g
 
 
 ### ObservabilityPipelineConfigDestinationKafkaOutputReference <a name="ObservabilityPipelineConfigDestinationKafkaOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationKafkaOutputReference.Initializer"></a>
 
@@ -50319,6 +50489,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationKafka getInternalValue(
 
 ### ObservabilityPipelineConfigDestinationList <a name="ObservabilityPipelineConfigDestinationList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationList.Initializer"></a>
 
 ```java
@@ -50479,6 +50651,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestination> getInt
 
 ### ObservabilityPipelineConfigDestinationMicrosoftSentinelList <a name="ObservabilityPipelineConfigDestinationMicrosoftSentinelList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationMicrosoftSentinelList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationMicrosoftSentinelList.Initializer"></a>
 
 ```java
@@ -50638,6 +50812,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationMicrosof
 
 
 ### ObservabilityPipelineConfigDestinationMicrosoftSentinelOutputReference <a name="ObservabilityPipelineConfigDestinationMicrosoftSentinelOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationMicrosoftSentinelOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationMicrosoftSentinelOutputReference.Initializer"></a>
 
@@ -51094,6 +51270,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationMicrosoftSentinel getIn
 
 ### ObservabilityPipelineConfigDestinationNewRelicList <a name="ObservabilityPipelineConfigDestinationNewRelicList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationNewRelicList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationNewRelicList.Initializer"></a>
 
 ```java
@@ -51253,6 +51431,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationNewRelic
 
 
 ### ObservabilityPipelineConfigDestinationNewRelicOutputReference <a name="ObservabilityPipelineConfigDestinationNewRelicOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationNewRelicOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationNewRelicOutputReference.Initializer"></a>
 
@@ -51643,6 +51823,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationNewRelic getInternalVal
 
 ### ObservabilityPipelineConfigDestinationOpensearchDataStreamList <a name="ObservabilityPipelineConfigDestinationOpensearchDataStreamList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchDataStreamList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchDataStreamList.Initializer"></a>
 
 ```java
@@ -51802,6 +51984,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 
 ### ObservabilityPipelineConfigDestinationOpensearchDataStreamOutputReference <a name="ObservabilityPipelineConfigDestinationOpensearchDataStreamOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchDataStreamOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchDataStreamOutputReference.Initializer"></a>
 
@@ -52157,6 +52341,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationOpensearchDataStream ge
 
 ### ObservabilityPipelineConfigDestinationOpensearchList <a name="ObservabilityPipelineConfigDestinationOpensearchList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchList.Initializer"></a>
 
 ```java
@@ -52316,6 +52502,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpensear
 
 
 ### ObservabilityPipelineConfigDestinationOpensearchOutputReference <a name="ObservabilityPipelineConfigDestinationOpensearchOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpensearchOutputReference.Initializer"></a>
 
@@ -52768,6 +52956,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationOpensearch getInternalV
 
 ### ObservabilityPipelineConfigDestinationOpentelemetryList <a name="ObservabilityPipelineConfigDestinationOpentelemetryList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpentelemetryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpentelemetryList.Initializer"></a>
 
 ```java
@@ -52927,6 +53117,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationOpentele
 
 
 ### ObservabilityPipelineConfigDestinationOpentelemetryOutputReference <a name="ObservabilityPipelineConfigDestinationOpentelemetryOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpentelemetryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOpentelemetryOutputReference.Initializer"></a>
 
@@ -53307,6 +53499,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationOpentelemetry getIntern
 
 
 ### ObservabilityPipelineConfigDestinationOutputReference <a name="ObservabilityPipelineConfigDestinationOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationOutputReference.Initializer"></a>
 
@@ -54921,6 +55115,8 @@ public IResolvable|ObservabilityPipelineConfigDestination getInternalValue();
 
 ### ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList <a name="ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationPrometheusRemoteWriteList.Initializer"></a>
 
 ```java
@@ -55080,6 +55276,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationPromethe
 
 
 ### ObservabilityPipelineConfigDestinationPrometheusRemoteWriteOutputReference <a name="ObservabilityPipelineConfigDestinationPrometheusRemoteWriteOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationPrometheusRemoteWriteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationPrometheusRemoteWriteOutputReference.Initializer"></a>
 
@@ -55635,6 +55833,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationPrometheusRemoteWrite g
 
 ### ObservabilityPipelineConfigDestinationRsyslogList <a name="ObservabilityPipelineConfigDestinationRsyslogList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationRsyslogList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationRsyslogList.Initializer"></a>
 
 ```java
@@ -55794,6 +55994,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationRsyslog>
 
 
 ### ObservabilityPipelineConfigDestinationRsyslogOutputReference <a name="ObservabilityPipelineConfigDestinationRsyslogOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationRsyslogOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationRsyslogOutputReference.Initializer"></a>
 
@@ -56204,6 +56406,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationRsyslog getInternalValu
 
 ### ObservabilityPipelineConfigDestinationSentinelOneList <a name="ObservabilityPipelineConfigDestinationSentinelOneList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSentinelOneList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSentinelOneList.Initializer"></a>
 
 ```java
@@ -56363,6 +56567,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSentinel
 
 
 ### ObservabilityPipelineConfigDestinationSentinelOneOutputReference <a name="ObservabilityPipelineConfigDestinationSentinelOneOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSentinelOneOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSentinelOneOutputReference.Initializer"></a>
 
@@ -56724,6 +56930,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSentinelOne getInternal
 
 ### ObservabilityPipelineConfigDestinationSocketList <a name="ObservabilityPipelineConfigDestinationSocketList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSocketList.Initializer"></a>
 
 ```java
@@ -56883,6 +57091,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSocket> 
 
 
 ### ObservabilityPipelineConfigDestinationSocketOutputReference <a name="ObservabilityPipelineConfigDestinationSocketOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSocketOutputReference.Initializer"></a>
 
@@ -57350,6 +57560,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSocket getInternalValue
 
 ### ObservabilityPipelineConfigDestinationSplunkHecList <a name="ObservabilityPipelineConfigDestinationSplunkHecList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecList.Initializer"></a>
 
 ```java
@@ -57510,6 +57722,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 ### ObservabilityPipelineConfigDestinationSplunkHecMetricsList <a name="ObservabilityPipelineConfigDestinationSplunkHecMetricsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecMetricsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecMetricsList.Initializer"></a>
 
 ```java
@@ -57669,6 +57883,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSplunkHe
 
 
 ### ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference <a name="ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecMetricsOutputReference.Initializer"></a>
 
@@ -58223,6 +58439,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSplunkHecMetrics getInt
 
 
 ### ObservabilityPipelineConfigDestinationSplunkHecOutputReference <a name="ObservabilityPipelineConfigDestinationSplunkHecOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSplunkHecOutputReference.Initializer"></a>
 
@@ -58787,6 +59005,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSplunkHec getInternalVa
 
 ### ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldList <a name="ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldList.Initializer"></a>
 
 ```java
@@ -58946,6 +59166,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 
 ### ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldOutputReference <a name="ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFieldOutputReference.Initializer"></a>
 
@@ -59272,6 +59494,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSumoLogicHeaderCustomFi
 
 ### ObservabilityPipelineConfigDestinationSumoLogicList <a name="ObservabilityPipelineConfigDestinationSumoLogicList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicList.Initializer"></a>
 
 ```java
@@ -59431,6 +59655,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSumoLogi
 
 
 ### ObservabilityPipelineConfigDestinationSumoLogicOutputReference <a name="ObservabilityPipelineConfigDestinationSumoLogicOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSumoLogicOutputReference.Initializer"></a>
 
@@ -59928,6 +60154,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSumoLogic getInternalVa
 
 ### ObservabilityPipelineConfigDestinationSyslogNgList <a name="ObservabilityPipelineConfigDestinationSyslogNgList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSyslogNgList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSyslogNgList.Initializer"></a>
 
 ```java
@@ -60087,6 +60315,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigDestinationSyslogNg
 
 
 ### ObservabilityPipelineConfigDestinationSyslogNgOutputReference <a name="ObservabilityPipelineConfigDestinationSyslogNgOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSyslogNgOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigDestinationSyslogNgOutputReference.Initializer"></a>
 
@@ -60497,6 +60727,8 @@ public IResolvable|ObservabilityPipelineConfigDestinationSyslogNg getInternalVal
 
 ### ObservabilityPipelineConfigProcessorGroupList <a name="ObservabilityPipelineConfigProcessorGroupList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupList.Initializer"></a>
 
 ```java
@@ -60656,6 +60888,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroup> get
 
 
 ### ObservabilityPipelineConfigProcessorGroupOutputReference <a name="ObservabilityPipelineConfigProcessorGroupOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupOutputReference.Initializer"></a>
 
@@ -61083,6 +61317,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroup getInternalValue();
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsList.Initializer"></a>
 
 ```java
@@ -61242,6 +61478,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsOutputReference.Initializer"></a>
 
@@ -61552,6 +61790,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVars 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableList <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableList.Initializer"></a>
 
 ```java
@@ -61711,6 +61951,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsVariableOutputReference.Initializer"></a>
 
@@ -62023,6 +62265,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorAddEnvVarsV
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsList.Initializer"></a>
 
 ```java
@@ -62182,6 +62426,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddFieldsOutputReference.Initializer"></a>
 
@@ -62492,6 +62738,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorAddFields g
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsList.Initializer"></a>
 
 ```java
@@ -62651,6 +62899,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTagsOutputReference.Initializer"></a>
 
@@ -62961,6 +63211,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorAddMetricTa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList <a name="ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingList.Initializer"></a>
 
 ```java
@@ -63120,6 +63372,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateAggregationTimingOutputReference.Initializer"></a>
 
@@ -63439,6 +63693,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorAggregateAg
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAggregateList <a name="ObservabilityPipelineConfigProcessorGroupProcessorAggregateList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateList.Initializer"></a>
 
 ```java
@@ -63598,6 +63854,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorAggregateOutputReference.Initializer"></a>
 
@@ -63952,6 +64210,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorAggregate g
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorList <a name="ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorList.Initializer"></a>
 
 ```java
@@ -64111,6 +64371,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorOutputReference.Initializer"></a>
 
@@ -64421,6 +64683,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorCustomProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapList <a name="ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapList.Initializer"></a>
 
 ```java
@@ -64580,6 +64844,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorCustomProcessorRemapOutputReference.Initializer"></a>
 
@@ -64987,6 +65253,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorCustomProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsList.Initializer"></a>
 
 ```java
@@ -65146,6 +65414,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDatadogTagsOutputReference.Initializer"></a>
 
@@ -65480,6 +65750,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorDatadogTags
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorDedupeList <a name="ObservabilityPipelineConfigProcessorGroupProcessorDedupeList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDedupeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDedupeList.Initializer"></a>
 
 ```java
@@ -65639,6 +65911,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorDedupeOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorDedupeOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDedupeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorDedupeOutputReference.Initializer"></a>
 
@@ -65951,6 +66225,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorDedupe getI
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingList.Initializer"></a>
 
 ```java
@@ -66110,6 +66386,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileEncodingOutputReference.Initializer"></a>
 
@@ -66451,6 +66729,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldList.Initializer"></a>
 
 ```java
@@ -66610,6 +66890,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyFieldOutputReference.Initializer"></a>
 
@@ -66994,6 +67276,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyList.Initializer"></a>
 
 ```java
@@ -67153,6 +67437,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileKeyOutputReference.Initializer"></a>
 
@@ -67521,6 +67807,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileList.Initializer"></a>
 
 ```java
@@ -67680,6 +67968,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableFileOutputReference.Initializer"></a>
 
@@ -68061,6 +68351,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipList.Initializer"></a>
 
 ```java
@@ -68220,6 +68512,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableGeoipOutputReference.Initializer"></a>
 
@@ -68575,6 +68869,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableList.Initializer"></a>
 
 ```java
@@ -68734,6 +69030,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableOutputReference.Initializer"></a>
 
@@ -69150,6 +69448,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableList <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableList.Initializer"></a>
 
 ```java
@@ -69309,6 +69609,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentTableReferenceTableOutputReference.Initializer"></a>
 
@@ -69679,6 +69981,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorEnrichmentT
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorFilterList <a name="ObservabilityPipelineConfigProcessorGroupProcessorFilterList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorFilterList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorFilterList.Initializer"></a>
 
 ```java
@@ -69838,6 +70142,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorFilterOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorFilterOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorFilterOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorFilterOutputReference.Initializer"></a>
 
@@ -70106,6 +70412,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorFilter getI
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsList.Initializer"></a>
 
 ```java
@@ -70265,6 +70573,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateDatadogMetricsOutputReference.Initializer"></a>
 
@@ -70575,6 +70885,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorGenerateDat
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsList.Initializer"></a>
 
 ```java
@@ -70735,6 +71047,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricList.Initializer"></a>
 
 ```java
@@ -70894,6 +71208,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricOutputReference.Initializer"></a>
 
@@ -71299,6 +71615,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueList <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueList.Initializer"></a>
 
 ```java
@@ -71458,6 +71776,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsMetricValueOutputReference.Initializer"></a>
 
@@ -71776,6 +72096,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorGenerateMetricsOutputReference.Initializer"></a>
 
@@ -72115,6 +72437,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorGenerateMet
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorList <a name="ObservabilityPipelineConfigProcessorGroupProcessorList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorList.Initializer"></a>
 
 ```java
@@ -72275,6 +72599,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingList.Initializer"></a>
 
 ```java
@@ -72434,6 +72760,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileEncodingOutputReference.Initializer"></a>
 
@@ -72768,6 +73096,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyList.Initializer"></a>
 
 ```java
@@ -72927,6 +73257,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeyOutputReference.Initializer"></a>
 
@@ -73259,6 +73591,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceList.Initializer"></a>
 
 ```java
@@ -73418,6 +73752,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileKeySourceOutputReference.Initializer"></a>
 
@@ -73737,6 +74073,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileList.Initializer"></a>
 
 ```java
@@ -73896,6 +74234,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableFileOutputReference.Initializer"></a>
 
@@ -74270,6 +74610,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableList.Initializer"></a>
 
 ```java
@@ -74429,6 +74771,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableOutputReference.Initializer"></a>
 
@@ -74781,6 +75125,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyList.Initializer"></a>
 
 ```java
@@ -74940,6 +75286,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableKeyOutputReference.Initializer"></a>
 
@@ -75250,6 +75598,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableList.Initializer"></a>
 
 ```java
@@ -75409,6 +75759,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricEnrichmentTableReferenceTableOutputReference.Initializer"></a>
 
@@ -75799,6 +76151,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricEnric
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsList.Initializer"></a>
 
 ```java
@@ -75958,6 +76312,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsOutputReference.Initializer"></a>
 
@@ -76268,6 +76624,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricTags 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleList.Initializer"></a>
 
 ```java
@@ -76427,6 +76785,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsRuleOutputReference.Initializer"></a>
 
@@ -76783,6 +77143,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorMetricTagsR
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperList.Initializer"></a>
 
 ```java
@@ -76942,6 +77304,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingList.Initializer"></a>
 
@@ -77103,6 +77467,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingList.Initializer"></a>
 
 ```java
@@ -77263,6 +77629,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupList.Initializer"></a>
 
 ```java
@@ -77422,6 +77790,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupOutputReference.Initializer"></a>
 
@@ -77761,6 +78131,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperM
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableList.Initializer"></a>
 
 ```java
@@ -77920,6 +78292,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingLookupTableOutputReference.Initializer"></a>
 
@@ -78361,6 +78735,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperM
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMappingOutputReference.Initializer"></a>
 
@@ -78809,6 +79185,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperM
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataList.Initializer"></a>
 
 ```java
@@ -78968,6 +79346,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingMetadataOutputReference.Initializer"></a>
 
@@ -79308,6 +79688,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperM
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingCustomMappingOutputReference.Initializer"></a>
 
@@ -79682,6 +80064,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperM
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingList <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingList.Initializer"></a>
 
 ```java
@@ -79841,6 +80225,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperMappingOutputReference.Initializer"></a>
 
@@ -80202,6 +80588,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperM
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapperOutputReference.Initializer"></a>
 
 ```java
@@ -80539,6 +80927,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorOcsfMapper 
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorOutputReference.Initializer"></a>
 
@@ -82120,6 +82510,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessor getInterna
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleList.Initializer"></a>
 
 ```java
@@ -82279,6 +82671,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIncludeRuleOutputReference.Initializer"></a>
 
@@ -82682,6 +83076,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorParseGrokIn
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokList <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokList.Initializer"></a>
 
 ```java
@@ -82841,6 +83237,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokOutputReference.Initializer"></a>
 
@@ -83251,6 +83649,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorParseGrok g
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleList.Initializer"></a>
 
 ```java
@@ -83411,6 +83811,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleList.Initializer"></a>
 
 ```java
@@ -83570,6 +83972,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleMatchRuleOutputReference.Initializer"></a>
 
@@ -83881,6 +84285,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRu
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRuleOutputReference.Initializer"></a>
 
@@ -84255,6 +84661,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorParseGrokRu
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseJsonList <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseJsonList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseJsonList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseJsonList.Initializer"></a>
 
 ```java
@@ -84414,6 +84822,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseJsonOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseJsonOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseJsonOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseJsonOutputReference.Initializer"></a>
 
@@ -84704,6 +85114,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorParseJson g
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseXmlList <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseXmlList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseXmlList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseXmlList.Initializer"></a>
 
 ```java
@@ -84863,6 +85275,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorParseXmlOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorParseXmlOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseXmlOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorParseXmlOutputReference.Initializer"></a>
 
@@ -85356,6 +85770,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorParseXml ge
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList <a name="ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitList.Initializer"></a>
 
 ```java
@@ -85515,6 +85931,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimitOutputReference.Initializer"></a>
 
@@ -85827,6 +86245,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorQuotaLimit 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorQuotaList <a name="ObservabilityPipelineConfigProcessorGroupProcessorQuotaList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaList.Initializer"></a>
 
 ```java
@@ -85986,6 +86406,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorQuotaOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorQuotaOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaOutputReference.Initializer"></a>
 
@@ -86505,6 +86927,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorQuota getIn
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideList <a name="ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideList.Initializer"></a>
 
 ```java
@@ -86664,6 +87088,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverrideOutputReference.Initializer"></a>
 
@@ -87016,6 +87442,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorQuotaOverri
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorReduceList <a name="ObservabilityPipelineConfigProcessorGroupProcessorReduceList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceList.Initializer"></a>
 
 ```java
@@ -87176,6 +87604,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyList <a name="ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyList.Initializer"></a>
 
 ```java
@@ -87335,6 +87765,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceMergeStrategyOutputReference.Initializer"></a>
 
@@ -87646,6 +88078,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorReduceMerge
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorReduceOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorReduceOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorReduceOutputReference.Initializer"></a>
 
@@ -87978,6 +88412,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorReduce getI
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsList.Initializer"></a>
 
 ```java
@@ -88137,6 +88573,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRemoveFieldsOutputReference.Initializer"></a>
 
@@ -88427,6 +88865,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorRemoveField
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldList <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldList.Initializer"></a>
 
 ```java
@@ -88586,6 +89026,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsFieldOutputReference.Initializer"></a>
 
@@ -88920,6 +89362,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorRenameField
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsList.Initializer"></a>
 
 ```java
@@ -89079,6 +89523,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameFieldsOutputReference.Initializer"></a>
 
@@ -89389,6 +89835,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorRenameField
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsList.Initializer"></a>
 
 ```java
@@ -89548,6 +89996,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsOutputReference.Initializer"></a>
 
@@ -89858,6 +90308,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorRenameMetri
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagList <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagList.Initializer"></a>
 
 ```java
@@ -90017,6 +90469,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorRenameMetricTagsTagOutputReference.Initializer"></a>
 
@@ -90329,6 +90783,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorRenameMetri
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSampleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSampleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSampleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSampleList.Initializer"></a>
 
 ```java
@@ -90488,6 +90944,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSampleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSampleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSampleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSampleOutputReference.Initializer"></a>
 
@@ -90807,6 +91265,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSample getI
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerList.Initializer"></a>
 
 ```java
@@ -90966,6 +91426,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerOutputReference.Initializer"></a>
 
@@ -91276,6 +91738,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsList.Initializer"></a>
 
 ```java
@@ -91435,6 +91899,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleKeywordOptionsOutputReference.Initializer"></a>
 
@@ -91761,6 +92227,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleList.Initializer"></a>
 
 ```java
@@ -91921,6 +92389,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchList.Initializer"></a>
 
 ```java
@@ -92080,6 +92550,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchOutputReference.Initializer"></a>
 
@@ -92474,6 +92946,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactList.Initializer"></a>
 
 ```java
@@ -92633,6 +93107,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchPartialRedactOutputReference.Initializer"></a>
 
@@ -92959,6 +93435,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactList.Initializer"></a>
 
 ```java
@@ -93118,6 +93596,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOnMatchRedactOutputReference.Initializer"></a>
 
@@ -93414,6 +93894,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleOutputReference.Initializer"></a>
 
@@ -93901,6 +94383,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomList.Initializer"></a>
 
 ```java
@@ -94060,6 +94544,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternCustomOutputReference.Initializer"></a>
 
@@ -94386,6 +94872,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryList.Initializer"></a>
 
 ```java
@@ -94545,6 +95033,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternLibraryOutputReference.Initializer"></a>
 
@@ -94900,6 +95390,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternList.Initializer"></a>
 
 ```java
@@ -95059,6 +95551,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRulePatternOutputReference.Initializer"></a>
 
@@ -95411,6 +95905,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeList.Initializer"></a>
 
 ```java
@@ -95570,6 +96066,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeExcludeOutputReference.Initializer"></a>
 
@@ -95867,6 +96365,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeList.Initializer"></a>
 
 ```java
@@ -96026,6 +96526,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDataScannerRuleScopeOutputReference.Initializer"></a>
 
@@ -96407,6 +96909,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSensitiveDa
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionList.Initializer"></a>
 
 ```java
@@ -96566,6 +97070,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideList.Initializer"></a>
 
@@ -96727,6 +97233,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdList.Initializer"></a>
 
 ```java
@@ -96886,6 +97394,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideMinimalThresholdOutputReference.Initializer"></a>
 
@@ -97204,6 +97714,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtec
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionMinimalThresholdOverrideOutputReference.Initializer"></a>
 
@@ -97555,6 +98067,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtec
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtectionOutputReference.Initializer"></a>
 
@@ -98025,6 +98539,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSpikeProtec
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayList.Initializer"></a>
 
 ```java
@@ -98184,6 +98700,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayArrayOutputReference.Initializer"></a>
 
@@ -98496,6 +99014,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayA
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayList <a name="ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayList.Initializer"></a>
 
 ```java
@@ -98655,6 +99175,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorSplitArrayOutputReference.Initializer"></a>
 
@@ -98965,6 +99487,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorSplitArray 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitList <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitList.Initializer"></a>
 
 ```java
@@ -99124,6 +99648,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitOutputReference.Initializer"></a>
 
@@ -99520,6 +100046,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorTagCardinal
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitList <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitList.Initializer"></a>
 
 ```java
@@ -99679,6 +100207,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitOutputReference.Initializer"></a>
 
@@ -100091,6 +100621,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorTagCardinal
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitList <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitList.Initializer"></a>
 
 ```java
@@ -100250,6 +100782,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitPerMetricLimitPerTagLimitOutputReference.Initializer"></a>
 
@@ -100591,6 +101125,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorTagCardinal
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeList <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeList.Initializer"></a>
 
 ```java
@@ -100750,6 +101286,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorTagCardinalityLimitTrackingModeOutputReference.Initializer"></a>
 
@@ -101040,6 +101578,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorTagCardinal
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorThrottleList <a name="ObservabilityPipelineConfigProcessorGroupProcessorThrottleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorThrottleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorThrottleList.Initializer"></a>
 
 ```java
@@ -101199,6 +101739,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigProcessorGroupProce
 
 
 ### ObservabilityPipelineConfigProcessorGroupProcessorThrottleOutputReference <a name="ObservabilityPipelineConfigProcessorGroupProcessorThrottleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorThrottleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigProcessorGroupProcessorThrottleOutputReference.Initializer"></a>
 
@@ -101540,6 +102082,8 @@ public IResolvable|ObservabilityPipelineConfigProcessorGroupProcessorThrottle ge
 
 ### ObservabilityPipelineConfigSourceAmazonDataFirehoseList <a name="ObservabilityPipelineConfigSourceAmazonDataFirehoseList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonDataFirehoseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonDataFirehoseList.Initializer"></a>
 
 ```java
@@ -101699,6 +102243,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonDataFir
 
 
 ### ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference <a name="ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonDataFirehoseOutputReference.Initializer"></a>
 
@@ -102080,6 +102626,8 @@ public IResolvable|ObservabilityPipelineConfigSourceAmazonDataFirehose getIntern
 
 ### ObservabilityPipelineConfigSourceAmazonS3AuthList <a name="ObservabilityPipelineConfigSourceAmazonS3AuthList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3AuthList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3AuthList.Initializer"></a>
 
 ```java
@@ -102239,6 +102787,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonS3Auth>
 
 
 ### ObservabilityPipelineConfigSourceAmazonS3AuthOutputReference <a name="ObservabilityPipelineConfigSourceAmazonS3AuthOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3AuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3AuthOutputReference.Initializer"></a>
 
@@ -102594,6 +103144,8 @@ public IResolvable|ObservabilityPipelineConfigSourceAmazonS3Auth getInternalValu
 
 ### ObservabilityPipelineConfigSourceAmazonS3List <a name="ObservabilityPipelineConfigSourceAmazonS3List" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3List"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3List.Initializer"></a>
 
 ```java
@@ -102753,6 +103305,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceAmazonS3> get
 
 
 ### ObservabilityPipelineConfigSourceAmazonS3OutputReference <a name="ObservabilityPipelineConfigSourceAmazonS3OutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3OutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceAmazonS3OutputReference.Initializer"></a>
 
@@ -103185,6 +103739,8 @@ public IResolvable|ObservabilityPipelineConfigSourceAmazonS3 getInternalValue();
 
 ### ObservabilityPipelineConfigSourceCrowdstrikeFdrList <a name="ObservabilityPipelineConfigSourceCrowdstrikeFdrList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceCrowdstrikeFdrList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceCrowdstrikeFdrList.Initializer"></a>
 
 ```java
@@ -103344,6 +103900,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceCrowdstrikeFd
 
 
 ### ObservabilityPipelineConfigSourceCrowdstrikeFdrOutputReference <a name="ObservabilityPipelineConfigSourceCrowdstrikeFdrOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceCrowdstrikeFdrOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceCrowdstrikeFdrOutputReference.Initializer"></a>
 
@@ -103850,6 +104408,8 @@ public IResolvable|ObservabilityPipelineConfigSourceCrowdstrikeFdr getInternalVa
 
 ### ObservabilityPipelineConfigSourceDatadogAgentList <a name="ObservabilityPipelineConfigSourceDatadogAgentList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceDatadogAgentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceDatadogAgentList.Initializer"></a>
 
 ```java
@@ -104009,6 +104569,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceDatadogAgent>
 
 
 ### ObservabilityPipelineConfigSourceDatadogAgentOutputReference <a name="ObservabilityPipelineConfigSourceDatadogAgentOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceDatadogAgentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceDatadogAgentOutputReference.Initializer"></a>
 
@@ -104348,6 +104910,8 @@ public IResolvable|ObservabilityPipelineConfigSourceDatadogAgent getInternalValu
 
 ### ObservabilityPipelineConfigSourceFluentdList <a name="ObservabilityPipelineConfigSourceFluentdList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceFluentdList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceFluentdList.Initializer"></a>
 
 ```java
@@ -104507,6 +105071,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceFluentd> getI
 
 
 ### ObservabilityPipelineConfigSourceFluentdOutputReference <a name="ObservabilityPipelineConfigSourceFluentdOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceFluentdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceFluentdOutputReference.Initializer"></a>
 
@@ -104846,6 +105412,8 @@ public IResolvable|ObservabilityPipelineConfigSourceFluentd getInternalValue();
 
 ### ObservabilityPipelineConfigSourceGooglePubsubAuthList <a name="ObservabilityPipelineConfigSourceGooglePubsubAuthList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubAuthList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubAuthList.Initializer"></a>
 
 ```java
@@ -105005,6 +105573,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceGooglePubsubA
 
 
 ### ObservabilityPipelineConfigSourceGooglePubsubAuthOutputReference <a name="ObservabilityPipelineConfigSourceGooglePubsubAuthOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubAuthOutputReference.Initializer"></a>
 
@@ -105295,6 +105865,8 @@ public IResolvable|ObservabilityPipelineConfigSourceGooglePubsubAuth getInternal
 
 ### ObservabilityPipelineConfigSourceGooglePubsubList <a name="ObservabilityPipelineConfigSourceGooglePubsubList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubList.Initializer"></a>
 
 ```java
@@ -105454,6 +106026,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceGooglePubsub>
 
 
 ### ObservabilityPipelineConfigSourceGooglePubsubOutputReference <a name="ObservabilityPipelineConfigSourceGooglePubsubOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceGooglePubsubOutputReference.Initializer"></a>
 
@@ -105872,6 +106446,8 @@ public IResolvable|ObservabilityPipelineConfigSourceGooglePubsub getInternalValu
 
 ### ObservabilityPipelineConfigSourceHttpClientList <a name="ObservabilityPipelineConfigSourceHttpClientList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientList.Initializer"></a>
 
 ```java
@@ -106031,6 +106607,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpClient> g
 
 
 ### ObservabilityPipelineConfigSourceHttpClientOutputReference <a name="ObservabilityPipelineConfigSourceHttpClientOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientOutputReference.Initializer"></a>
 
@@ -106595,6 +107173,8 @@ public IResolvable|ObservabilityPipelineConfigSourceHttpClient getInternalValue(
 
 ### ObservabilityPipelineConfigSourceHttpClientTlsList <a name="ObservabilityPipelineConfigSourceHttpClientTlsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientTlsList.Initializer"></a>
 
 ```java
@@ -106754,6 +107334,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpClientTls
 
 
 ### ObservabilityPipelineConfigSourceHttpClientTlsOutputReference <a name="ObservabilityPipelineConfigSourceHttpClientTlsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpClientTlsOutputReference.Initializer"></a>
 
@@ -107160,6 +107742,8 @@ public IResolvable|ObservabilityPipelineConfigSourceHttpClientTls getInternalVal
 
 ### ObservabilityPipelineConfigSourceHttpServerList <a name="ObservabilityPipelineConfigSourceHttpServerList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerList.Initializer"></a>
 
 ```java
@@ -107319,6 +107903,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServer> g
 
 
 ### ObservabilityPipelineConfigSourceHttpServerOutputReference <a name="ObservabilityPipelineConfigSourceHttpServerOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerOutputReference.Initializer"></a>
 
@@ -107802,6 +108388,8 @@ public IResolvable|ObservabilityPipelineConfigSourceHttpServer getInternalValue(
 
 ### ObservabilityPipelineConfigSourceHttpServerValidTokenList <a name="ObservabilityPipelineConfigSourceHttpServerValidTokenList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenList.Initializer"></a>
 
 ```java
@@ -107961,6 +108549,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerVal
 
 
 ### ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference <a name="ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenOutputReference.Initializer"></a>
 
@@ -108364,6 +108954,8 @@ public IResolvable|ObservabilityPipelineConfigSourceHttpServerValidToken getInte
 
 ### ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenList <a name="ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenList.Initializer"></a>
 
 ```java
@@ -108523,6 +109115,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceHttpServerVal
 
 
 ### ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenOutputReference <a name="ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTokenOutputReference.Initializer"></a>
 
@@ -108849,6 +109443,8 @@ public IResolvable|ObservabilityPipelineConfigSourceHttpServerValidTokenPathToTo
 
 ### ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList <a name="ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionList.Initializer"></a>
 
 ```java
@@ -109008,6 +109604,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafkaLibrdkaf
 
 
 ### ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionOutputReference <a name="ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaLibrdkafkaOptionOutputReference.Initializer"></a>
 
@@ -109320,6 +109918,8 @@ public IResolvable|ObservabilityPipelineConfigSourceKafkaLibrdkafkaOption getInt
 
 ### ObservabilityPipelineConfigSourceKafkaList <a name="ObservabilityPipelineConfigSourceKafkaList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaList.Initializer"></a>
 
 ```java
@@ -109479,6 +110079,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafka> getInt
 
 
 ### ObservabilityPipelineConfigSourceKafkaOutputReference <a name="ObservabilityPipelineConfigSourceKafkaOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaOutputReference.Initializer"></a>
 
@@ -109946,6 +110548,8 @@ public IResolvable|ObservabilityPipelineConfigSourceKafka getInternalValue();
 
 ### ObservabilityPipelineConfigSourceKafkaSaslList <a name="ObservabilityPipelineConfigSourceKafkaSaslList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaSaslList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaSaslList.Initializer"></a>
 
 ```java
@@ -110105,6 +110709,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafkaSasl> ge
 
 
 ### ObservabilityPipelineConfigSourceKafkaSaslOutputReference <a name="ObservabilityPipelineConfigSourceKafkaSaslOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaSaslOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaSaslOutputReference.Initializer"></a>
 
@@ -110453,6 +111059,8 @@ public IResolvable|ObservabilityPipelineConfigSourceKafkaSasl getInternalValue()
 
 ### ObservabilityPipelineConfigSourceKafkaTlsList <a name="ObservabilityPipelineConfigSourceKafkaTlsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaTlsList.Initializer"></a>
 
 ```java
@@ -110612,6 +111220,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceKafkaTls> get
 
 
 ### ObservabilityPipelineConfigSourceKafkaTlsOutputReference <a name="ObservabilityPipelineConfigSourceKafkaTlsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceKafkaTlsOutputReference.Initializer"></a>
 
@@ -110989,6 +111599,8 @@ public IResolvable|ObservabilityPipelineConfigSourceKafkaTls getInternalValue();
 
 ### ObservabilityPipelineConfigSourceList <a name="ObservabilityPipelineConfigSourceList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceList.Initializer"></a>
 
 ```java
@@ -111149,6 +111761,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSource> getInternal
 
 ### ObservabilityPipelineConfigSourceOpentelemetryList <a name="ObservabilityPipelineConfigSourceOpentelemetryList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceOpentelemetryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceOpentelemetryList.Initializer"></a>
 
 ```java
@@ -111308,6 +111922,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceOpentelemetry
 
 
 ### ObservabilityPipelineConfigSourceOpentelemetryOutputReference <a name="ObservabilityPipelineConfigSourceOpentelemetryOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceOpentelemetryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceOpentelemetryOutputReference.Initializer"></a>
 
@@ -111675,6 +112291,8 @@ public IResolvable|ObservabilityPipelineConfigSourceOpentelemetry getInternalVal
 
 
 ### ObservabilityPipelineConfigSourceOutputReference <a name="ObservabilityPipelineConfigSourceOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceOutputReference.Initializer"></a>
 
@@ -112805,6 +113423,8 @@ public IResolvable|ObservabilityPipelineConfigSource getInternalValue();
 
 ### ObservabilityPipelineConfigSourcePrometheusRemoteWriteList <a name="ObservabilityPipelineConfigSourcePrometheusRemoteWriteList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteList.Initializer"></a>
 
 ```java
@@ -112964,6 +113584,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourcePrometheusRem
 
 
 ### ObservabilityPipelineConfigSourcePrometheusRemoteWriteOutputReference <a name="ObservabilityPipelineConfigSourcePrometheusRemoteWriteOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteOutputReference.Initializer"></a>
 
@@ -113447,6 +114069,8 @@ public IResolvable|ObservabilityPipelineConfigSourcePrometheusRemoteWrite getInt
 
 ### ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenList <a name="ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenList.Initializer"></a>
 
 ```java
@@ -113606,6 +114230,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourcePrometheusRem
 
 
 ### ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenOutputReference <a name="ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTokenOutputReference.Initializer"></a>
 
@@ -113967,6 +114593,8 @@ public IResolvable|ObservabilityPipelineConfigSourcePrometheusRemoteWriteValidTo
 
 ### ObservabilityPipelineConfigSourceRsyslogList <a name="ObservabilityPipelineConfigSourceRsyslogList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceRsyslogList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceRsyslogList.Initializer"></a>
 
 ```java
@@ -114126,6 +114754,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceRsyslog> getI
 
 
 ### ObservabilityPipelineConfigSourceRsyslogOutputReference <a name="ObservabilityPipelineConfigSourceRsyslogOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceRsyslogOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceRsyslogOutputReference.Initializer"></a>
 
@@ -114494,6 +115124,8 @@ public IResolvable|ObservabilityPipelineConfigSourceRsyslog getInternalValue();
 
 ### ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedList <a name="ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedList.Initializer"></a>
 
 ```java
@@ -114653,6 +115285,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocketFraming
 
 
 ### ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedOutputReference <a name="ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingCharacterDelimitedOutputReference.Initializer"></a>
 
@@ -114943,6 +115577,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSocketFramingCharacterDelimi
 
 ### ObservabilityPipelineConfigSourceSocketFramingList <a name="ObservabilityPipelineConfigSourceSocketFramingList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingList.Initializer"></a>
 
 ```java
@@ -115102,6 +115738,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocketFraming
 
 
 ### ObservabilityPipelineConfigSourceSocketFramingOutputReference <a name="ObservabilityPipelineConfigSourceSocketFramingOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketFramingOutputReference.Initializer"></a>
 
@@ -115434,6 +116072,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSocketFraming getInternalVal
 
 ### ObservabilityPipelineConfigSourceSocketList <a name="ObservabilityPipelineConfigSourceSocketList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketList.Initializer"></a>
 
 ```java
@@ -115593,6 +116233,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocket> getIn
 
 
 ### ObservabilityPipelineConfigSourceSocketOutputReference <a name="ObservabilityPipelineConfigSourceSocketOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketOutputReference.Initializer"></a>
 
@@ -115996,6 +116638,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSocket getInternalValue();
 
 ### ObservabilityPipelineConfigSourceSocketTlsList <a name="ObservabilityPipelineConfigSourceSocketTlsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketTlsList.Initializer"></a>
 
 ```java
@@ -116155,6 +116799,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSocketTls> ge
 
 
 ### ObservabilityPipelineConfigSourceSocketTlsOutputReference <a name="ObservabilityPipelineConfigSourceSocketTlsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSocketTlsOutputReference.Initializer"></a>
 
@@ -116561,6 +117207,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSocketTls getInternalValue()
 
 ### ObservabilityPipelineConfigSourceSplunkHecList <a name="ObservabilityPipelineConfigSourceSplunkHecList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecList.Initializer"></a>
 
 ```java
@@ -116720,6 +117368,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHec> ge
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecOutputReference.Initializer"></a>
 
@@ -117130,6 +117780,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHec getInternalValue()
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleList <a name="ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleList.Initializer"></a>
 
 ```java
@@ -117289,6 +117941,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTlsC
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistRuleOutputReference.Initializer"></a>
 
@@ -117666,6 +118320,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAl
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructList <a name="ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructList.Initializer"></a>
 
 ```java
@@ -117825,6 +118481,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTlsC
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAllowlistStructOutputReference.Initializer"></a>
 
@@ -118135,6 +118793,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityAl
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityList <a name="ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityList.Initializer"></a>
 
 ```java
@@ -118294,6 +118954,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTlsC
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentityOutputReference.Initializer"></a>
 
@@ -118662,6 +119324,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHecTlsClientIdentity g
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsList <a name="ObservabilityPipelineConfigSourceSplunkHecTlsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsList.Initializer"></a>
 
 ```java
@@ -118821,6 +119485,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecTls>
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecTlsOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecTlsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecTlsOutputReference.Initializer"></a>
 
@@ -119269,6 +119935,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHecTls getInternalValu
 
 ### ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList <a name="ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddList.Initializer"></a>
 
 ```java
@@ -119428,6 +120096,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecVali
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAddOutputReference.Initializer"></a>
 
@@ -119740,6 +120410,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHecValidTokenFieldToAd
 
 ### ObservabilityPipelineConfigSourceSplunkHecValidTokenList <a name="ObservabilityPipelineConfigSourceSplunkHecValidTokenList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenList.Initializer"></a>
 
 ```java
@@ -119899,6 +120571,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkHecVali
 
 
 ### ObservabilityPipelineConfigSourceSplunkHecValidTokenOutputReference <a name="ObservabilityPipelineConfigSourceSplunkHecValidTokenOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkHecValidTokenOutputReference.Initializer"></a>
 
@@ -120260,6 +120934,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkHecValidToken getInter
 
 ### ObservabilityPipelineConfigSourceSplunkTcpList <a name="ObservabilityPipelineConfigSourceSplunkTcpList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkTcpList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkTcpList.Initializer"></a>
 
 ```java
@@ -120419,6 +121095,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSplunkTcp> ge
 
 
 ### ObservabilityPipelineConfigSourceSplunkTcpOutputReference <a name="ObservabilityPipelineConfigSourceSplunkTcpOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkTcpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSplunkTcpOutputReference.Initializer"></a>
 
@@ -120787,6 +121465,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSplunkTcp getInternalValue()
 
 ### ObservabilityPipelineConfigSourceSumoLogicList <a name="ObservabilityPipelineConfigSourceSumoLogicList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSumoLogicList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSumoLogicList.Initializer"></a>
 
 ```java
@@ -120946,6 +121626,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceSumoLogic> ge
 
 
 ### ObservabilityPipelineConfigSourceSumoLogicOutputReference <a name="ObservabilityPipelineConfigSourceSumoLogicOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSumoLogicOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceSumoLogicOutputReference.Initializer"></a>
 
@@ -121243,6 +121925,8 @@ public IResolvable|ObservabilityPipelineConfigSourceSumoLogic getInternalValue()
 
 ### ObservabilityPipelineConfigSourceWebsocketList <a name="ObservabilityPipelineConfigSourceWebsocketList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketList.Initializer"></a>
 
 ```java
@@ -121402,6 +122086,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceWebsocket> ge
 
 
 ### ObservabilityPipelineConfigSourceWebsocketOutputReference <a name="ObservabilityPipelineConfigSourceWebsocketOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketOutputReference.Initializer"></a>
 
@@ -121901,6 +122587,8 @@ public IResolvable|ObservabilityPipelineConfigSourceWebsocket getInternalValue()
 
 ### ObservabilityPipelineConfigSourceWebsocketTlsList <a name="ObservabilityPipelineConfigSourceWebsocketTlsList" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketTlsList.Initializer"></a>
 
 ```java
@@ -122060,6 +122748,8 @@ public IResolvable|java.util.List<ObservabilityPipelineConfigSourceWebsocketTls>
 
 
 ### ObservabilityPipelineConfigSourceWebsocketTlsOutputReference <a name="ObservabilityPipelineConfigSourceWebsocketTlsOutputReference" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.observabilityPipeline.ObservabilityPipelineConfigSourceWebsocketTlsOutputReference.Initializer"></a>
 
