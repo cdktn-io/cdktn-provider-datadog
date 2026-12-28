@@ -4,7 +4,9 @@
 
 ### MonitorNotificationRule <a name="MonitorNotificationRule" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule datadog_monitor_notification_rule}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule | datadog_monitor_notification_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRule.Initializer"></a>
 
@@ -631,7 +633,7 @@ The construct id used in the generated config for the MonitorNotificationRule to
 
 The id of the existing MonitorNotificationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1023,7 +1025,7 @@ public double Duration { get; set; }
 
 Duration of the bundling period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#duration MonitorNotificationRule#duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#duration | MonitorNotificationRule#duration}
 
 ---
 
@@ -1039,7 +1041,7 @@ Whether alert bundling is enabled for this rule.
 
 **Note**: This field is in preview and is subject to change. If you have any feedback, contact [Datadog support](https://docs.datadoghq.com/help/).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#enabled MonitorNotificationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#enabled | MonitorNotificationRule#enabled}
 
 ---
 
@@ -1075,7 +1077,7 @@ public IResolvable|MonitorNotificationRuleConditionalRecipientsConditions[] Cond
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#conditions MonitorNotificationRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#conditions | MonitorNotificationRule#conditions}
 
 ---
 
@@ -1089,7 +1091,7 @@ public string[] FallbackRecipients { get; set; }
 
 If none of the `conditions` applied, `fallback_recipients` will get notified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#fallback_recipients MonitorNotificationRule#fallback_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#fallback_recipients | MonitorNotificationRule#fallback_recipients}
 
 ---
 
@@ -1127,7 +1129,7 @@ A list of recipients to notify.
 
 Uses the same format as the monitor message field. Must not start with an '@'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#recipients | MonitorNotificationRule#recipients}
 
 ---
 
@@ -1143,7 +1145,7 @@ Defines the condition under which the recipients are notified.
 
 Supported formats: Monitor status condition using `transition_type:<status>` (for example `transition_type:is_alert`) or a single tag `key:value pair` (for example `env:prod`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#scope MonitorNotificationRule#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#scope | MonitorNotificationRule#scope}
 
 ---
 
@@ -1273,7 +1275,7 @@ public string Name { get; set; }
 
 The name of the monitor notification rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#name MonitorNotificationRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#name | MonitorNotificationRule#name}
 
 ---
 
@@ -1287,7 +1289,7 @@ public MonitorNotificationRuleBundleConfig BundleConfig { get; set; }
 
 bundle_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#bundle_config MonitorNotificationRule#bundle_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#bundle_config | MonitorNotificationRule#bundle_config}
 
 ---
 
@@ -1301,7 +1303,7 @@ public MonitorNotificationRuleConditionalRecipients ConditionalRecipients { get;
 
 conditional_recipients block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#conditional_recipients MonitorNotificationRule#conditional_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#conditional_recipients | MonitorNotificationRule#conditional_recipients}
 
 ---
 
@@ -1317,7 +1319,7 @@ Use dynamic recipients to route notifications to the owners of the team or servi
 
 Cannot be used with `recipients` or `conditional_recipients`, or with an enabled `bundle_config`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#dynamic_recipients MonitorNotificationRule#dynamic_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#dynamic_recipients | MonitorNotificationRule#dynamic_recipients}
 
 ---
 
@@ -1331,7 +1333,7 @@ public MonitorNotificationRuleFilter Filter { get; set; }
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#filter MonitorNotificationRule#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#filter | MonitorNotificationRule#filter}
 
 ---
 
@@ -1345,7 +1347,7 @@ public string[] Recipients { get; set; }
 
 List of recipients to notify. Cannot be used with `conditional_recipients` or `dynamic_recipients`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#recipients MonitorNotificationRule#recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#recipients | MonitorNotificationRule#recipients}
 
 ---
 
@@ -1359,7 +1361,7 @@ public MonitorNotificationRuleRuleOptions RuleOptions { get; set; }
 
 Additional options for the monitor notification rule. If omitted, the value stored in Datadog is kept.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#rule_options MonitorNotificationRule#rule_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#rule_options | MonitorNotificationRule#rule_options}
 
 ---
 
@@ -1399,7 +1401,7 @@ Recipients to notify when no owner can be resolved from the alert.
 
 Uses the same format as the monitor `message` field. Must not start with an '@'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#fallback_recipients MonitorNotificationRule#fallback_recipients}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#fallback_recipients | MonitorNotificationRule#fallback_recipients}
 
 ---
 
@@ -1415,7 +1417,7 @@ How owners are resolved: `team` routes to the teams in the alert's `team` tag, a
 
 Valid values are `team`, `service`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#type MonitorNotificationRule#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#type | MonitorNotificationRule#type}
 
 ---
 
@@ -1431,7 +1433,7 @@ The notification channel types to route to.
 
 Each channel type must already be set up for the organization. When omitted, notifications are routed to all channel types, including channel types set up later.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#channel_types MonitorNotificationRule#channel_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#channel_types | MonitorNotificationRule#channel_types}
 
 ---
 
@@ -1467,7 +1469,7 @@ public string Scope { get; set; }
 
 A scope expression composed of `key:value` pairs (such as `env:prod`) with boolean operators (AND, OR, NOT) and parentheses for grouping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#scope MonitorNotificationRule#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#scope | MonitorNotificationRule#scope}
 
 ---
 
@@ -1481,7 +1483,7 @@ public string[] Tags { get; set; }
 
 A list of tag key:value pairs (e.g. team:product). All tags must match (AND semantics).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#tags MonitorNotificationRule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#tags | MonitorNotificationRule#tags}
 
 ---
 
@@ -1517,13 +1519,15 @@ Whether notifications from this rule are threaded.
 
 When `true`, follow-up notifications for the same monitor alert are posted in Slack as replies to the first notification. Cannot be `true` when `bundle_config` is set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#is_threaded MonitorNotificationRule#is_threaded}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/monitor_notification_rule#is_threaded | MonitorNotificationRule#is_threaded}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MonitorNotificationRuleBundleConfigOutputReference <a name="MonitorNotificationRuleBundleConfigOutputReference" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleBundleConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleBundleConfigOutputReference.Initializer"></a>
 
@@ -1832,6 +1836,8 @@ public IResolvable|MonitorNotificationRuleBundleConfig InternalValue { get; }
 
 ### MonitorNotificationRuleConditionalRecipientsConditionsList <a name="MonitorNotificationRuleConditionalRecipientsConditionsList" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleConditionalRecipientsConditionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleConditionalRecipientsConditionsList.Initializer"></a>
 
 ```csharp
@@ -1991,6 +1997,8 @@ public IResolvable|MonitorNotificationRuleConditionalRecipientsConditions[] Inte
 
 
 ### MonitorNotificationRuleConditionalRecipientsConditionsOutputReference <a name="MonitorNotificationRuleConditionalRecipientsConditionsOutputReference" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleConditionalRecipientsConditionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleConditionalRecipientsConditionsOutputReference.Initializer"></a>
 
@@ -2302,6 +2310,8 @@ public IResolvable|MonitorNotificationRuleConditionalRecipientsConditions Intern
 
 
 ### MonitorNotificationRuleConditionalRecipientsOutputReference <a name="MonitorNotificationRuleConditionalRecipientsOutputReference" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleConditionalRecipientsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleConditionalRecipientsOutputReference.Initializer"></a>
 
@@ -2622,6 +2632,8 @@ public IResolvable|MonitorNotificationRuleConditionalRecipients InternalValue { 
 
 
 ### MonitorNotificationRuleDynamicRecipientsOutputReference <a name="MonitorNotificationRuleDynamicRecipientsOutputReference" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleDynamicRecipientsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleDynamicRecipientsOutputReference.Initializer"></a>
 
@@ -2945,6 +2957,8 @@ public IResolvable|MonitorNotificationRuleDynamicRecipients InternalValue { get;
 
 ### MonitorNotificationRuleFilterOutputReference <a name="MonitorNotificationRuleFilterOutputReference" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleFilterOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleFilterOutputReference.Initializer"></a>
 
 ```csharp
@@ -3251,6 +3265,8 @@ public IResolvable|MonitorNotificationRuleFilter InternalValue { get; }
 
 
 ### MonitorNotificationRuleRuleOptionsOutputReference <a name="MonitorNotificationRuleRuleOptionsOutputReference" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleRuleOptionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.monitorNotificationRule.MonitorNotificationRuleRuleOptionsOutputReference.Initializer"></a>
 

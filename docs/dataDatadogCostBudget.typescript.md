@@ -4,7 +4,9 @@
 
 ### DataDatadogCostBudget <a name="DataDatadogCostBudget" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudget"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget datadog_cost_budget}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget | datadog_cost_budget}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudget.Initializer"></a>
 
@@ -462,7 +464,7 @@ The construct id used in the generated config for the DataDatadogCostBudget to i
 
 The id of the existing DataDatadogCostBudget that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -786,7 +788,7 @@ public readonly childTagFilters: IResolvable | DataDatadogCostBudgetBudgetLineCh
 
 child_tag_filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#child_tag_filters DataDatadogCostBudget#child_tag_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#child_tag_filters | DataDatadogCostBudget#child_tag_filters}
 
 ---
 
@@ -800,7 +802,7 @@ public readonly parentTagFilters: IResolvable | DataDatadogCostBudgetBudgetLineP
 
 parent_tag_filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#parent_tag_filters DataDatadogCostBudget#parent_tag_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#parent_tag_filters | DataDatadogCostBudget#parent_tag_filters}
 
 ---
 
@@ -814,7 +816,7 @@ public readonly tagFilters: IResolvable | DataDatadogCostBudgetBudgetLineTagFilt
 
 tag_filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#tag_filters DataDatadogCostBudget#tag_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#tag_filters | DataDatadogCostBudget#tag_filters}
 
 ---
 
@@ -958,7 +960,7 @@ public readonly id: string;
 
 The ID of the budget.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#id DataDatadogCostBudget#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#id | DataDatadogCostBudget#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -975,7 +977,7 @@ public readonly budgetLine: IResolvable | DataDatadogCostBudgetBudgetLine[];
 
 budget_line block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#budget_line DataDatadogCostBudget#budget_line}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#budget_line | DataDatadogCostBudget#budget_line}
 
 ---
 
@@ -989,7 +991,7 @@ public readonly entries: IResolvable | DataDatadogCostBudgetEntries[];
 
 entries block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#entries DataDatadogCostBudget#entries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#entries | DataDatadogCostBudget#entries}
 
 ---
 
@@ -1021,7 +1023,7 @@ public readonly tagFilters: IResolvable | DataDatadogCostBudgetEntriesTagFilters
 
 tag_filters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#tag_filters DataDatadogCostBudget#tag_filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/cost_budget#tag_filters | DataDatadogCostBudget#tag_filters}
 
 ---
 
@@ -1039,6 +1041,8 @@ const dataDatadogCostBudgetEntriesTagFilters: dataDatadogCostBudget.DataDatadogC
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogCostBudgetBudgetLineList <a name="DataDatadogCostBudgetBudgetLineList" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetBudgetLineList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetBudgetLineList.Initializer"></a>
 
@@ -1199,6 +1203,8 @@ public readonly internalValue: IResolvable | DataDatadogCostBudgetBudgetLine[];
 
 
 ### DataDatadogCostBudgetBudgetLineOutputReference <a name="DataDatadogCostBudgetBudgetLineOutputReference" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetBudgetLineOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetBudgetLineOutputReference.Initializer"></a>
 
@@ -1604,6 +1610,8 @@ public readonly internalValue: IResolvable | DataDatadogCostBudgetBudgetLine;
 
 ### DataDatadogCostBudgetEntriesList <a name="DataDatadogCostBudgetEntriesList" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesList.Initializer"></a>
 
 ```typescript
@@ -1763,6 +1771,8 @@ public readonly internalValue: IResolvable | DataDatadogCostBudgetEntries[];
 
 
 ### DataDatadogCostBudgetEntriesOutputReference <a name="DataDatadogCostBudgetEntriesOutputReference" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesOutputReference.Initializer"></a>
 
@@ -2095,6 +2105,8 @@ public readonly internalValue: IResolvable | DataDatadogCostBudgetEntries;
 
 ### DataDatadogCostBudgetEntriesTagFiltersList <a name="DataDatadogCostBudgetEntriesTagFiltersList" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesTagFiltersList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesTagFiltersList.Initializer"></a>
 
 ```typescript
@@ -2254,6 +2266,8 @@ public readonly internalValue: IResolvable | DataDatadogCostBudgetEntriesTagFilt
 
 
 ### DataDatadogCostBudgetEntriesTagFiltersOutputReference <a name="DataDatadogCostBudgetEntriesTagFiltersOutputReference" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesTagFiltersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogCostBudget.DataDatadogCostBudgetEntriesTagFiltersOutputReference.Initializer"></a>
 

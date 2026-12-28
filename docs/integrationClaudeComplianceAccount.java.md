@@ -4,7 +4,9 @@
 
 ### IntegrationClaudeComplianceAccount <a name="IntegrationClaudeComplianceAccount" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account datadog_integration_claude_compliance_account}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account | datadog_integration_claude_compliance_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccount.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Authentication configured on the Claude Compliance integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#authentication IntegrationClaudeComplianceAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#authentication | IntegrationClaudeComplianceAccount#authentication}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Human-readable name of the Claude Compliance integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#name IntegrationClaudeComplianceAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#name | IntegrationClaudeComplianceAccount#name}
 
 ---
 
@@ -613,7 +615,7 @@ The construct id used in the generated config for the IntegrationClaudeComplianc
 
 The id of the existing IntegrationClaudeComplianceAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -904,7 +906,7 @@ public IntegrationClaudeComplianceAccountAuthenticationClaudeComplianceIntegrati
 
 The bearer token authentication method configured on the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#claude_compliance_integration_account_bearer_token_auth IntegrationClaudeComplianceAccount#claude_compliance_integration_account_bearer_token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#claude_compliance_integration_account_bearer_token_auth | IntegrationClaudeComplianceAccount#claude_compliance_integration_account_bearer_token_auth}
 
 ---
 
@@ -944,7 +946,7 @@ public java.lang.String getAuthType();
 
 The authentication method type. Valid values are `bearer_token`. Defaults to `"bearer_token"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#auth_type IntegrationClaudeComplianceAccount#auth_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#auth_type | IntegrationClaudeComplianceAccount#auth_type}
 
 ---
 
@@ -960,7 +962,7 @@ Anthropic Admin API key (prefix `sk-ant-admin01-`) with the `read:compliance_act
 
 Generate an Admin API key in the Anthropic Console under **Organization settings > API keys**. Exactly one of `token` or `token_wo` must be set. Prefer `token_wo`, which Terraform 1.11+ keeps out of state; this attribute is stored in Terraform state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#token IntegrationClaudeComplianceAccount#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#token | IntegrationClaudeComplianceAccount#token}
 
 ---
 
@@ -976,7 +978,7 @@ Anthropic Admin API key (prefix `sk-ant-admin01-`) with the `read:compliance_act
 
 Generate an Admin API key in the Anthropic Console under **Organization settings > API keys**. This write-only value is not stored in Terraform state. Requires Terraform 1.11+.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#token_wo IntegrationClaudeComplianceAccount#token_wo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#token_wo | IntegrationClaudeComplianceAccount#token_wo}
 
 ---
 
@@ -990,7 +992,7 @@ public java.lang.String getTokenWoVersion();
 
 Version trigger for token_wo rotation. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#token_wo_version IntegrationClaudeComplianceAccount#token_wo_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#token_wo_version | IntegrationClaudeComplianceAccount#token_wo_version}
 
 ---
 
@@ -1110,7 +1112,7 @@ public IntegrationClaudeComplianceAccountAuthentication getAuthentication();
 
 Authentication configured on the Claude Compliance integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#authentication IntegrationClaudeComplianceAccount#authentication}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#authentication | IntegrationClaudeComplianceAccount#authentication}
 
 ---
 
@@ -1124,7 +1126,7 @@ public java.lang.String getName();
 
 Human-readable name of the Claude Compliance integration account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#name IntegrationClaudeComplianceAccount#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_claude_compliance_account#name | IntegrationClaudeComplianceAccount#name}
 
 ---
 
@@ -1167,6 +1169,8 @@ IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsStatus.builder
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IntegrationClaudeComplianceAccountAuthenticationClaudeComplianceIntegrationAccountBearerTokenAuthOutputReference <a name="IntegrationClaudeComplianceAccountAuthenticationClaudeComplianceIntegrationAccountBearerTokenAuthOutputReference" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountAuthenticationClaudeComplianceIntegrationAccountBearerTokenAuthOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountAuthenticationClaudeComplianceIntegrationAccountBearerTokenAuthOutputReference.Initializer"></a>
 
@@ -1535,6 +1539,8 @@ public IResolvable|IntegrationClaudeComplianceAccountAuthenticationClaudeComplia
 
 ### IntegrationClaudeComplianceAccountAuthenticationOutputReference <a name="IntegrationClaudeComplianceAccountAuthenticationOutputReference" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountAuthenticationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountAuthenticationOutputReference.Initializer"></a>
 
 ```java
@@ -1826,6 +1832,8 @@ public IResolvable|IntegrationClaudeComplianceAccountAuthentication getInternalV
 
 ### IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsOutputReference <a name="IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsOutputReference" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsOutputReference.Initializer"></a>
 
 ```java
@@ -2096,6 +2104,8 @@ public IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogs getInt
 
 
 ### IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsStatusOutputReference <a name="IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsStatusOutputReference" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsStatusOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsStatusOutputReference.Initializer"></a>
 
@@ -2378,6 +2388,8 @@ public IntegrationClaudeComplianceAccountDataflowsAnthropicComplianceLogsStatus 
 
 
 ### IntegrationClaudeComplianceAccountDataflowsOutputReference <a name="IntegrationClaudeComplianceAccountDataflowsOutputReference" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountDataflowsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationClaudeComplianceAccount.IntegrationClaudeComplianceAccountDataflowsOutputReference.Initializer"></a>
 

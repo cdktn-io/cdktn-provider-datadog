@@ -4,7 +4,9 @@
 
 ### FeatureFlagEnvironment <a name="FeatureFlagEnvironment" id="@cdktn/provider-datadog.featureFlagEnvironment.FeatureFlagEnvironment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment datadog_feature_flag_environment}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment | datadog_feature_flag_environment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.featureFlagEnvironment.FeatureFlagEnvironment.Initializer"></a>
 
@@ -559,7 +561,7 @@ The construct id used in the generated config for the FeatureFlagEnvironment to 
 
 The id of the existing FeatureFlagEnvironment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1078,7 +1080,7 @@ public string Name { get; set; }
 
 The name of the environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#name FeatureFlagEnvironment#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#name | FeatureFlagEnvironment#name}
 
 ---
 
@@ -1092,7 +1094,7 @@ public string[] Queries { get; set; }
 
 List of queries to define the environment scope.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#queries FeatureFlagEnvironment#queries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#queries | FeatureFlagEnvironment#queries}
 
 ---
 
@@ -1106,7 +1108,7 @@ public bool|IResolvable IsProduction { get; set; }
 
 Indicates whether this is a production environment. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#is_production FeatureFlagEnvironment#is_production}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#is_production | FeatureFlagEnvironment#is_production}
 
 ---
 
@@ -1120,7 +1122,7 @@ public bool|IResolvable ObserveFullEvaluationData { get; set; }
 
 Indicates whether feature flag evaluation events include original targeting identifiers and full evaluation context.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#observe_full_evaluation_data FeatureFlagEnvironment#observe_full_evaluation_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#observe_full_evaluation_data | FeatureFlagEnvironment#observe_full_evaluation_data}
 
 ---
 
@@ -1134,7 +1136,7 @@ public bool|IResolvable RequireFeatureFlagApproval { get; set; }
 
 Indicates whether feature flag changes require approval in this environment. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#require_feature_flag_approval FeatureFlagEnvironment#require_feature_flag_approval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#require_feature_flag_approval | FeatureFlagEnvironment#require_feature_flag_approval}
 
 ---
 
@@ -1150,7 +1152,7 @@ The associated Custom OIDC provider ID, or `null` when no provider is associated
 
 Disabled environments may retain a provider association.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#subject_authorization_oidc_provider_id FeatureFlagEnvironment#subject_authorization_oidc_provider_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#subject_authorization_oidc_provider_id | FeatureFlagEnvironment#subject_authorization_oidc_provider_id}
 
 ---
 
@@ -1166,7 +1168,7 @@ Whether assignment requests for this environment require subject authorization.
 
 Allowed values are `disabled` and `enabled`. Enabling requires a provider ID formatted as a nonzero UUID. If omitted on create, defaults to `disabled`. If omitted on update, the stored state is preserved. `null` is not accepted. This setting applies only to the current Datadog site and is not copied to other sites. Before you enable it, configure an eligible Custom OIDC provider in the same organization and site, and verify that the provider's keys are published. Assignment requests fail when the required verification configuration is unavailable. Valid values are `disabled`, `enabled`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#subject_authorization_state FeatureFlagEnvironment#subject_authorization_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/feature_flag_environment#subject_authorization_state | FeatureFlagEnvironment#subject_authorization_state}
 
 ---
 

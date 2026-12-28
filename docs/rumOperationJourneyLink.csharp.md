@@ -4,7 +4,9 @@
 
 ### RumOperationJourneyLink <a name="RumOperationJourneyLink" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link datadog_rum_operation_journey_link}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link | datadog_rum_operation_journey_link}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumOperationJourneyLink.RumOperationJourneyLink.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the RumOperationJourneyLink to
 
 The id of the existing RumOperationJourneyLink that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -890,7 +892,7 @@ public string JourneyId { get; set; }
 
 ID of the journey.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#journey_id RumOperationJourneyLink#journey_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#journey_id | RumOperationJourneyLink#journey_id}
 
 ---
 
@@ -904,7 +906,7 @@ public string OperationId { get; set; }
 
 ID of the RUM operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#operation_id RumOperationJourneyLink#operation_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_operation_journey_link#operation_id | RumOperationJourneyLink#operation_id}
 
 ---
 

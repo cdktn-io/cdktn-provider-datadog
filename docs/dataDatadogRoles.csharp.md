@@ -4,7 +4,9 @@
 
 ### DataDatadogRoles <a name="DataDatadogRoles" id="@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRoles"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles datadog_roles}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles | datadog_roles}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRoles.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataDatadogRoles to import
 
 The id of the existing DataDatadogRoles that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -696,7 +698,7 @@ new DataDatadogRolesConfig {
 | <code><a href="#@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesConfig.property.filter">Filter</a></code> | <code>string</code> | Filter all roles by the given string. |
-| <code><a href="#@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#id DataDatadogRoles#id}. |
+| <code><a href="#@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#id \| DataDatadogRoles#id}. |
 
 ---
 
@@ -780,7 +782,7 @@ public string Filter { get; set; }
 
 Filter all roles by the given string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#filter DataDatadogRoles#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#filter | DataDatadogRoles#filter}
 
 ---
 
@@ -792,7 +794,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#id DataDatadogRoles#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/roles#id | DataDatadogRoles#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -815,6 +817,8 @@ new DataDatadogRolesRoles {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogRolesRolesList <a name="DataDatadogRolesRolesList" id="@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesRolesList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesRolesList.Initializer"></a>
 
@@ -964,6 +968,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogRolesRolesOutputReference <a name="DataDatadogRolesRolesOutputReference" id="@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesRolesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogRoles.DataDatadogRolesRolesOutputReference.Initializer"></a>
 

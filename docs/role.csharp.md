@@ -4,7 +4,9 @@
 
 ### Role <a name="Role" id="@cdktn/provider-datadog.role.Role"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role datadog_role}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role | datadog_role}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.role.Role.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the Role to import.
 
 The id of the existing Role that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -917,7 +919,7 @@ new RoleConfig {
 | <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.name">Name</a></code> | <code>string</code> | Name of the role. |
 | <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.defaultPermissionsOptOut">DefaultPermissionsOptOut</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If set to `true`, the role does not have default (restricted) permissions unless they are explicitly set. |
-| <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#id Role#id}. |
+| <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#id \| Role#id}. |
 | <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.permission">Permission</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-datadog.role.RolePermission">RolePermission</a>[]</code> | permission block. |
 | <code><a href="#@cdktn/provider-datadog.role.RoleConfig.property.validate">Validate</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If set to `false`, skip the validation call done during plan. |
 
@@ -1003,7 +1005,7 @@ public string Name { get; set; }
 
 Name of the role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#name Role#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#name | Role#name}
 
 ---
 
@@ -1019,7 +1021,7 @@ If set to `true`, the role does not have default (restricted) permissions unless
 
 The `include_restricted` attribute for the `datadog_permissions` data source must be set to `true` to manage default permissions in Terraform.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#default_permissions_opt_out Role#default_permissions_opt_out}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#default_permissions_opt_out | Role#default_permissions_opt_out}
 
 ---
 
@@ -1031,7 +1033,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#id Role#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#id | Role#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1048,7 +1050,7 @@ public IResolvable|RolePermission[] Permission { get; set; }
 
 permission block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#permission Role#permission}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#permission | Role#permission}
 
 ---
 
@@ -1062,7 +1064,7 @@ public bool|IResolvable Validate { get; set; }
 
 If set to `false`, skip the validation call done during plan.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#validate Role#validate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#validate | Role#validate}
 
 ---
 
@@ -1096,7 +1098,7 @@ public string Id { get; set; }
 
 ID of the permission to assign.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#id Role#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/role#id | Role#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1106,6 +1108,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RolePermissionList <a name="RolePermissionList" id="@cdktn/provider-datadog.role.RolePermissionList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.role.RolePermissionList.Initializer"></a>
 
@@ -1266,6 +1270,8 @@ public IResolvable|RolePermission[] InternalValue { get; }
 
 
 ### RolePermissionOutputReference <a name="RolePermissionOutputReference" id="@cdktn/provider-datadog.role.RolePermissionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.role.RolePermissionOutputReference.Initializer"></a>
 

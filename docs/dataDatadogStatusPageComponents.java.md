@@ -4,7 +4,9 @@
 
 ### DataDatadogStatusPageComponents <a name="DataDatadogStatusPageComponents" id="@cdktn/provider-datadog.dataDatadogStatusPageComponents.DataDatadogStatusPageComponents"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components datadog_status_page_components}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components | datadog_status_page_components}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPageComponents.DataDatadogStatusPageComponents.Initializer"></a>
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the status page whose components to list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#page_id DataDatadogStatusPageComponents#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#page_id | DataDatadogStatusPageComponents#page_id}
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Filter the results to components with this exact name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#name DataDatadogStatusPageComponents#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#name | DataDatadogStatusPageComponents#name}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Filter the results by type (`component` or `group`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#type DataDatadogStatusPageComponents#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#type | DataDatadogStatusPageComponents#type}
 
 ---
 
@@ -522,7 +524,7 @@ The construct id used in the generated config for the DataDatadogStatusPageCompo
 
 The id of the existing DataDatadogStatusPageComponents that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -913,7 +915,7 @@ public java.lang.String getPageId();
 
 The ID of the status page whose components to list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#page_id DataDatadogStatusPageComponents#page_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#page_id | DataDatadogStatusPageComponents#page_id}
 
 ---
 
@@ -927,7 +929,7 @@ public java.lang.String getName();
 
 Filter the results to components with this exact name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#name DataDatadogStatusPageComponents#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#name | DataDatadogStatusPageComponents#name}
 
 ---
 
@@ -941,13 +943,15 @@ public java.lang.String getType();
 
 Filter the results by type (`component` or `group`).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#type DataDatadogStatusPageComponents#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/status_page_components#type | DataDatadogStatusPageComponents#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogStatusPageComponentsComponentsList <a name="DataDatadogStatusPageComponentsComponentsList" id="@cdktn/provider-datadog.dataDatadogStatusPageComponents.DataDatadogStatusPageComponentsComponentsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPageComponents.DataDatadogStatusPageComponentsComponentsList.Initializer"></a>
 
@@ -1097,6 +1101,8 @@ public java.lang.String getFqn();
 
 
 ### DataDatadogStatusPageComponentsComponentsOutputReference <a name="DataDatadogStatusPageComponentsComponentsOutputReference" id="@cdktn/provider-datadog.dataDatadogStatusPageComponents.DataDatadogStatusPageComponentsComponentsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogStatusPageComponents.DataDatadogStatusPageComponentsComponentsOutputReference.Initializer"></a>
 

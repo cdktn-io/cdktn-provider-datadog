@@ -4,7 +4,9 @@
 
 ### OrgGroup <a name="OrgGroup" id="@cdktn/provider-datadog.orgGroup.OrgGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group datadog_org_group}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group | datadog_org_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.orgGroup.OrgGroup.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the OrgGroup to import.
 
 The id of the existing OrgGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -888,7 +890,7 @@ Name *string
 
 The name of the org group. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group#name OrgGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group#name | OrgGroup#name}
 
 ---
 

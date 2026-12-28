@@ -4,7 +4,9 @@
 
 ### SecureEmbedDashboard <a name="SecureEmbedDashboard" id="@cdktn/provider-datadog.secureEmbedDashboard.SecureEmbedDashboard"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard datadog_secure_embed_dashboard}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard | datadog_secure_embed_dashboard}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.secureEmbedDashboard.SecureEmbedDashboard.Initializer"></a>
 
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the dashboard to create a secure embed for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#dashboard_id SecureEmbedDashboard#dashboard_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#dashboard_id | SecureEmbedDashboard#dashboard_id}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Title of the secure embed share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#title SecureEmbedDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#title | SecureEmbedDashboard#title}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The live span for the global time, e.g. `1h`, `4h`, `1d`, `2d`, `1w`. Defaults to `"1h"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_live_span SecureEmbedDashboard#global_time_live_span}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_live_span | SecureEmbedDashboard#global_time_live_span}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether viewers can change the global time range. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_selectable SecureEmbedDashboard#global_time_selectable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_selectable | SecureEmbedDashboard#global_time_selectable}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 selectable_template_vars block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#selectable_template_vars SecureEmbedDashboard#selectable_template_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#selectable_template_vars | SecureEmbedDashboard#selectable_template_vars}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Status of the secure embed. Valid values are `active` and `paused`. Defaults to `"active"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#status SecureEmbedDashboard#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#status | SecureEmbedDashboard#status}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Whether to display the dashboard in high density mode. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_high_density SecureEmbedDashboard#viewing_preferences_high_density}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_high_density | SecureEmbedDashboard#viewing_preferences_high_density}
 
 ---
 
@@ -188,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Display theme for the embedded dashboard. Valid values are `system`, `dark`, `light`. Defaults to `"system"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_theme SecureEmbedDashboard#viewing_preferences_theme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_theme | SecureEmbedDashboard#viewing_preferences_theme}
 
 ---
 
@@ -727,7 +729,7 @@ The construct id used in the generated config for the SecureEmbedDashboard to im
 
 The id of the existing SecureEmbedDashboard that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1270,7 +1272,7 @@ public java.lang.String getDashboardId();
 
 The ID of the dashboard to create a secure embed for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#dashboard_id SecureEmbedDashboard#dashboard_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#dashboard_id | SecureEmbedDashboard#dashboard_id}
 
 ---
 
@@ -1284,7 +1286,7 @@ public java.lang.String getTitle();
 
 Title of the secure embed share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#title SecureEmbedDashboard#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#title | SecureEmbedDashboard#title}
 
 ---
 
@@ -1298,7 +1300,7 @@ public java.lang.String getGlobalTimeLiveSpan();
 
 The live span for the global time, e.g. `1h`, `4h`, `1d`, `2d`, `1w`. Defaults to `"1h"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_live_span SecureEmbedDashboard#global_time_live_span}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_live_span | SecureEmbedDashboard#global_time_live_span}
 
 ---
 
@@ -1312,7 +1314,7 @@ public java.lang.Boolean|IResolvable getGlobalTimeSelectable();
 
 Whether viewers can change the global time range. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_selectable SecureEmbedDashboard#global_time_selectable}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#global_time_selectable | SecureEmbedDashboard#global_time_selectable}
 
 ---
 
@@ -1326,7 +1328,7 @@ public IResolvable|java.util.List<SecureEmbedDashboardSelectableTemplateVars> ge
 
 selectable_template_vars block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#selectable_template_vars SecureEmbedDashboard#selectable_template_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#selectable_template_vars | SecureEmbedDashboard#selectable_template_vars}
 
 ---
 
@@ -1340,7 +1342,7 @@ public java.lang.String getStatus();
 
 Status of the secure embed. Valid values are `active` and `paused`. Defaults to `"active"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#status SecureEmbedDashboard#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#status | SecureEmbedDashboard#status}
 
 ---
 
@@ -1354,7 +1356,7 @@ public java.lang.Boolean|IResolvable getViewingPreferencesHighDensity();
 
 Whether to display the dashboard in high density mode. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_high_density SecureEmbedDashboard#viewing_preferences_high_density}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_high_density | SecureEmbedDashboard#viewing_preferences_high_density}
 
 ---
 
@@ -1368,7 +1370,7 @@ public java.lang.String getViewingPreferencesTheme();
 
 Display theme for the embedded dashboard. Valid values are `system`, `dark`, `light`. Defaults to `"system"`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_theme SecureEmbedDashboard#viewing_preferences_theme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#viewing_preferences_theme | SecureEmbedDashboard#viewing_preferences_theme}
 
 ---
 
@@ -1410,7 +1412,7 @@ public java.lang.String getName();
 
 The name of the template variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#name SecureEmbedDashboard#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#name | SecureEmbedDashboard#name}
 
 ---
 
@@ -1424,7 +1426,7 @@ public java.util.List<java.lang.String> getDefaultValues();
 
 The default values for this template variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#default_values SecureEmbedDashboard#default_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#default_values | SecureEmbedDashboard#default_values}
 
 ---
 
@@ -1438,7 +1440,7 @@ public java.lang.String getPrefix();
 
 The tag prefix for this template variable. Defaults to `""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#prefix SecureEmbedDashboard#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#prefix | SecureEmbedDashboard#prefix}
 
 ---
 
@@ -1452,7 +1454,7 @@ public java.lang.String getType();
 
 The type of the template variable. Defaults to `""`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#type SecureEmbedDashboard#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#type | SecureEmbedDashboard#type}
 
 ---
 
@@ -1466,13 +1468,15 @@ public java.util.List<java.lang.String> getVisibleTags();
 
 The visible tag values for this template variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#visible_tags SecureEmbedDashboard#visible_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/secure_embed_dashboard#visible_tags | SecureEmbedDashboard#visible_tags}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecureEmbedDashboardSelectableTemplateVarsList <a name="SecureEmbedDashboardSelectableTemplateVarsList" id="@cdktn/provider-datadog.secureEmbedDashboard.SecureEmbedDashboardSelectableTemplateVarsList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.secureEmbedDashboard.SecureEmbedDashboardSelectableTemplateVarsList.Initializer"></a>
 
@@ -1633,6 +1637,8 @@ public IResolvable|java.util.List<SecureEmbedDashboardSelectableTemplateVars> ge
 
 
 ### SecureEmbedDashboardSelectableTemplateVarsOutputReference <a name="SecureEmbedDashboardSelectableTemplateVarsOutputReference" id="@cdktn/provider-datadog.secureEmbedDashboard.SecureEmbedDashboardSelectableTemplateVarsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.secureEmbedDashboard.SecureEmbedDashboardSelectableTemplateVarsOutputReference.Initializer"></a>
 

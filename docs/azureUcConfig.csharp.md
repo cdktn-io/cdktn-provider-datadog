@@ -4,7 +4,9 @@
 
 ### AzureUcConfig <a name="AzureUcConfig" id="@cdktn/provider-datadog.azureUcConfig.AzureUcConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config datadog_azure_uc_config}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config | datadog_azure_uc_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.azureUcConfig.AzureUcConfig.Initializer"></a>
 
@@ -550,7 +552,7 @@ The construct id used in the generated config for the AzureUcConfig to import.
 
 The id of the existing AzureUcConfig that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -957,7 +959,7 @@ public string ExportName { get; set; }
 
 The name of the configured Azure Export.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_name AzureUcConfig#export_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_name | AzureUcConfig#export_name}
 
 ---
 
@@ -971,7 +973,7 @@ public string ExportPath { get; set; }
 
 The path where the Azure Export is saved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_path AzureUcConfig#export_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_path | AzureUcConfig#export_path}
 
 ---
 
@@ -985,7 +987,7 @@ public string StorageAccount { get; set; }
 
 The name of the storage account where the Azure Export is saved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_account AzureUcConfig#storage_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_account | AzureUcConfig#storage_account}
 
 ---
 
@@ -999,7 +1001,7 @@ public string StorageContainer { get; set; }
 
 The name of the storage container where the Azure Export is saved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_container AzureUcConfig#storage_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_container | AzureUcConfig#storage_container}
 
 ---
 
@@ -1039,7 +1041,7 @@ public string ExportName { get; set; }
 
 The name of the configured Azure Export.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_name AzureUcConfig#export_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_name | AzureUcConfig#export_name}
 
 ---
 
@@ -1053,7 +1055,7 @@ public string ExportPath { get; set; }
 
 The path where the Azure Export is saved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_path AzureUcConfig#export_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#export_path | AzureUcConfig#export_path}
 
 ---
 
@@ -1067,7 +1069,7 @@ public string StorageAccount { get; set; }
 
 The name of the storage account where the Azure Export is saved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_account AzureUcConfig#storage_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_account | AzureUcConfig#storage_account}
 
 ---
 
@@ -1081,7 +1083,7 @@ public string StorageContainer { get; set; }
 
 The name of the storage container where the Azure Export is saved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_container AzureUcConfig#storage_container}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#storage_container | AzureUcConfig#storage_container}
 
 ---
 
@@ -1207,7 +1209,7 @@ public string AccountId { get; set; }
 
 The tenant ID of the Azure account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#account_id AzureUcConfig#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#account_id | AzureUcConfig#account_id}
 
 ---
 
@@ -1221,7 +1223,7 @@ public AzureUcConfigActualBillConfig ActualBillConfig { get; set; }
 
 actual_bill_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#actual_bill_config AzureUcConfig#actual_bill_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#actual_bill_config | AzureUcConfig#actual_bill_config}
 
 ---
 
@@ -1235,7 +1237,7 @@ public AzureUcConfigAmortizedBillConfig AmortizedBillConfig { get; set; }
 
 amortized_bill_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#amortized_bill_config AzureUcConfig#amortized_bill_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#amortized_bill_config | AzureUcConfig#amortized_bill_config}
 
 ---
 
@@ -1249,7 +1251,7 @@ public string ClientId { get; set; }
 
 The client ID of the Azure account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#client_id AzureUcConfig#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#client_id | AzureUcConfig#client_id}
 
 ---
 
@@ -1263,13 +1265,15 @@ public string Scope { get; set; }
 
 The scope of your observed subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#scope AzureUcConfig#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/azure_uc_config#scope | AzureUcConfig#scope}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AzureUcConfigActualBillConfigOutputReference <a name="AzureUcConfigActualBillConfigOutputReference" id="@cdktn/provider-datadog.azureUcConfig.AzureUcConfigActualBillConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.azureUcConfig.AzureUcConfigActualBillConfigOutputReference.Initializer"></a>
 

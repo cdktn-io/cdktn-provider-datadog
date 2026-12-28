@@ -4,7 +4,9 @@
 
 ### SecurityAnalystGlobalKnowledge <a name="SecurityAnalystGlobalKnowledge" id="@cdktn/provider-datadog.securityAnalystGlobalKnowledge.SecurityAnalystGlobalKnowledge"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge datadog_security_analyst_global_knowledge}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge | datadog_security_analyst_global_knowledge}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityAnalystGlobalKnowledge.SecurityAnalystGlobalKnowledge.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The content of the global knowledge document, in Markdown or plain text (at most 10,000 characters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge#content SecurityAnalystGlobalKnowledge#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge#content | SecurityAnalystGlobalKnowledge#content}
 
 ---
 
@@ -642,7 +644,7 @@ The construct id used in the generated config for the SecurityAnalystGlobalKnowl
 
 The id of the existing SecurityAnalystGlobalKnowledge that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1006,7 +1008,7 @@ content: str
 
 The content of the global knowledge document, in Markdown or plain text (at most 10,000 characters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge#content SecurityAnalystGlobalKnowledge#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_analyst_global_knowledge#content | SecurityAnalystGlobalKnowledge#content}
 
 ---
 

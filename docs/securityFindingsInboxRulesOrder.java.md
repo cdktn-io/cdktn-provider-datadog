@@ -4,7 +4,9 @@
 
 ### SecurityFindingsInboxRulesOrder <a name="SecurityFindingsInboxRulesOrder" id="@cdktn/provider-datadog.securityFindingsInboxRulesOrder.SecurityFindingsInboxRulesOrder"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order datadog_security_findings_inbox_rules_order}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order | datadog_security_findings_inbox_rules_order}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.securityFindingsInboxRulesOrder.SecurityFindingsInboxRulesOrder.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 A unique identifier for the order resource. This field has no server-side equivalent; Datadog recommends matching the resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#name SecurityFindingsInboxRulesOrder#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#name | SecurityFindingsInboxRulesOrder#name}
 
 ---
 
@@ -118,7 +120,7 @@ The ordered list of all inbox rule IDs.
 
 The first ID is evaluated first. Every inbox rule must be listed exactly once; the request fails with a `422` error if a rule is missing, unknown, or duplicated, and the order doesn't change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#rule_ids SecurityFindingsInboxRulesOrder#rule_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#rule_ids | SecurityFindingsInboxRulesOrder#rule_ids}
 
 ---
 
@@ -602,7 +604,7 @@ The construct id used in the generated config for the SecurityFindingsInboxRules
 
 The id of the existing SecurityFindingsInboxRulesOrder that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -968,7 +970,7 @@ public java.lang.String getName();
 
 A unique identifier for the order resource. This field has no server-side equivalent; Datadog recommends matching the resource name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#name SecurityFindingsInboxRulesOrder#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#name | SecurityFindingsInboxRulesOrder#name}
 
 ---
 
@@ -984,7 +986,7 @@ The ordered list of all inbox rule IDs.
 
 The first ID is evaluated first. Every inbox rule must be listed exactly once; the request fails with a `422` error if a rule is missing, unknown, or duplicated, and the order doesn't change.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#rule_ids SecurityFindingsInboxRulesOrder#rule_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/security_findings_inbox_rules_order#rule_ids | SecurityFindingsInboxRulesOrder#rule_ids}
 
 ---
 

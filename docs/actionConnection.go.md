@@ -4,7 +4,9 @@
 
 ### ActionConnection <a name="ActionConnection" id="@cdktn/provider-datadog.actionConnection.ActionConnection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection datadog_action_connection}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection | datadog_action_connection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnection.Initializer"></a>
 
@@ -1031,7 +1033,7 @@ The construct id used in the generated config for the ActionConnection to import
 
 The id of the existing ActionConnection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1872,7 +1874,7 @@ ApiKey ActionConnectionAnthropicApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -1908,7 +1910,7 @@ ApiToken *string
 
 Anthropic API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -1924,7 +1926,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -1964,7 +1966,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -1978,7 +1980,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -1992,7 +1994,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -2006,7 +2008,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -2040,7 +2042,7 @@ AccessToken ActionConnectionAsanaAccessToken
 
 access_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#access_token ActionConnection#access_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#access_token | ActionConnection#access_token}
 
 ---
 
@@ -2076,7 +2078,7 @@ AccessToken *string
 
 Asana access token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#access_token ActionConnection#access_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#access_token | ActionConnection#access_token}
 
 ---
 
@@ -2092,7 +2094,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#access_token_aws_secrets_manager ActionConnection#access_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#access_token_aws_secrets_manager | ActionConnection#access_token_aws_secrets_manager}
 
 ---
 
@@ -2132,7 +2134,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -2146,7 +2148,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -2160,7 +2162,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -2174,7 +2176,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -2208,7 +2210,7 @@ AssumeRole ActionConnectionAwsAssumeRole
 
 assume_role block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#assume_role ActionConnection#assume_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#assume_role | ActionConnection#assume_role}
 
 ---
 
@@ -2244,7 +2246,7 @@ AccountId *string
 
 AWS account that the connection is created for. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#account_id ActionConnection#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#account_id | ActionConnection#account_id}
 
 ---
 
@@ -2258,7 +2260,7 @@ Role *string
 
 Role to assume. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#role ActionConnection#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#role | ActionConnection#role}
 
 ---
 
@@ -2292,7 +2294,7 @@ Tenant ActionConnectionAzureTenant
 
 tenant block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#tenant ActionConnection#tenant}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#tenant | ActionConnection#tenant}
 
 ---
 
@@ -2332,7 +2334,7 @@ AppClientId *string
 
 Azure application client ID. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#app_client_id ActionConnection#app_client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#app_client_id | ActionConnection#app_client_id}
 
 ---
 
@@ -2346,7 +2348,7 @@ ClientSecret *string
 
 Azure application client secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#client_secret ActionConnection#client_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#client_secret | ActionConnection#client_secret}
 
 ---
 
@@ -2360,7 +2362,7 @@ CustomScopes *string
 
 Custom scope requested when acquiring an OAuth 2 access token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#custom_scopes ActionConnection#custom_scopes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#custom_scopes | ActionConnection#custom_scopes}
 
 ---
 
@@ -2374,7 +2376,7 @@ TenantId *string
 
 Azure Active Directory tenant ID. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#tenant_id ActionConnection#tenant_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#tenant_id | ActionConnection#tenant_id}
 
 ---
 
@@ -2408,7 +2410,7 @@ ApiKey ActionConnectionCircleCiApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -2444,7 +2446,7 @@ ApiToken *string
 
 CircleCI API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -2460,7 +2462,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -2500,7 +2502,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -2514,7 +2516,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -2528,7 +2530,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -2542,7 +2544,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -2576,7 +2578,7 @@ ApiKey ActionConnectionClickupApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -2612,7 +2614,7 @@ ApiToken *string
 
 ClickUp API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -2628,7 +2630,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -2668,7 +2670,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -2682,7 +2684,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -2696,7 +2698,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -2710,7 +2712,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -2746,7 +2748,7 @@ ApiToken ActionConnectionCloudflareApiToken
 
 api_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -2760,7 +2762,7 @@ GlobalApiToken ActionConnectionCloudflareGlobalApiToken
 
 global_api_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#global_api_token ActionConnection#global_api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#global_api_token | ActionConnection#global_api_token}
 
 ---
 
@@ -2796,7 +2798,7 @@ ApiToken *string
 
 Cloudflare API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -2812,7 +2814,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -2852,7 +2854,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -2866,7 +2868,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -2880,7 +2882,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -2894,7 +2896,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -2934,7 +2936,7 @@ AuthEmail *string
 
 Email address associated with the Cloudflare account. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#auth_email ActionConnection#auth_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#auth_email | ActionConnection#auth_email}
 
 ---
 
@@ -2950,7 +2952,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#auth_email_aws_secrets_manager ActionConnection#auth_email_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#auth_email_aws_secrets_manager | ActionConnection#auth_email_aws_secrets_manager}
 
 ---
 
@@ -2964,7 +2966,7 @@ GlobalApiKey *string
 
 Cloudflare global API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#global_api_key ActionConnection#global_api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#global_api_key | ActionConnection#global_api_key}
 
 ---
 
@@ -2980,7 +2982,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#global_api_key_aws_secrets_manager ActionConnection#global_api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#global_api_key_aws_secrets_manager | ActionConnection#global_api_key_aws_secrets_manager}
 
 ---
 
@@ -3020,7 +3022,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -3034,7 +3036,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -3048,7 +3050,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -3062,7 +3064,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -3102,7 +3104,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -3116,7 +3118,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -3130,7 +3132,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -3144,7 +3146,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -3314,7 +3316,7 @@ Name *string
 
 Name of the connection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name ActionConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name | ActionConnection#name}
 
 ---
 
@@ -3328,7 +3330,7 @@ Anthropic ActionConnectionAnthropic
 
 anthropic block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#anthropic ActionConnection#anthropic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#anthropic | ActionConnection#anthropic}
 
 ---
 
@@ -3342,7 +3344,7 @@ Asana ActionConnectionAsana
 
 asana block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#asana ActionConnection#asana}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#asana | ActionConnection#asana}
 
 ---
 
@@ -3356,7 +3358,7 @@ Aws ActionConnectionAws
 
 aws block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#aws ActionConnection#aws}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#aws | ActionConnection#aws}
 
 ---
 
@@ -3370,7 +3372,7 @@ Azure ActionConnectionAzure
 
 azure block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#azure ActionConnection#azure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#azure | ActionConnection#azure}
 
 ---
 
@@ -3384,7 +3386,7 @@ CircleCi ActionConnectionCircleCi
 
 circle_ci block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#circle_ci ActionConnection#circle_ci}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#circle_ci | ActionConnection#circle_ci}
 
 ---
 
@@ -3398,7 +3400,7 @@ Clickup ActionConnectionClickup
 
 clickup block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#clickup ActionConnection#clickup}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#clickup | ActionConnection#clickup}
 
 ---
 
@@ -3412,7 +3414,7 @@ Cloudflare ActionConnectionCloudflare
 
 cloudflare block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#cloudflare ActionConnection#cloudflare}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#cloudflare | ActionConnection#cloudflare}
 
 ---
 
@@ -3426,7 +3428,7 @@ ConfigCat ActionConnectionConfigCat
 
 config_cat block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#config_cat ActionConnection#config_cat}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#config_cat | ActionConnection#config_cat}
 
 ---
 
@@ -3440,7 +3442,7 @@ Datadog ActionConnectionDatadog
 
 datadog block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#datadog ActionConnection#datadog}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#datadog | ActionConnection#datadog}
 
 ---
 
@@ -3456,7 +3458,7 @@ AWS Secrets Manager settings shared by credential references.
 
 Required when a credential uses an AWS Secrets Manager reference. Optional for literal credentials. Available only on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#external_secrets_manager ActionConnection#external_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#external_secrets_manager | ActionConnection#external_secrets_manager}
 
 ---
 
@@ -3470,7 +3472,7 @@ Fastly ActionConnectionFastly
 
 fastly block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#fastly ActionConnection#fastly}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#fastly | ActionConnection#fastly}
 
 ---
 
@@ -3484,7 +3486,7 @@ Freshservice ActionConnectionFreshservice
 
 freshservice block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#freshservice ActionConnection#freshservice}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#freshservice | ActionConnection#freshservice}
 
 ---
 
@@ -3498,7 +3500,7 @@ Gcp ActionConnectionGcp
 
 gcp block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#gcp ActionConnection#gcp}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#gcp | ActionConnection#gcp}
 
 ---
 
@@ -3512,7 +3514,7 @@ Gemini ActionConnectionGemini
 
 gemini block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#gemini ActionConnection#gemini}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#gemini | ActionConnection#gemini}
 
 ---
 
@@ -3526,7 +3528,7 @@ Gitlab ActionConnectionGitlab
 
 gitlab block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#gitlab ActionConnection#gitlab}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#gitlab | ActionConnection#gitlab}
 
 ---
 
@@ -3540,7 +3542,7 @@ GreyNoise ActionConnectionGreyNoise
 
 grey_noise block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#grey_noise ActionConnection#grey_noise}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#grey_noise | ActionConnection#grey_noise}
 
 ---
 
@@ -3554,7 +3556,7 @@ Http ActionConnectionHttp
 
 http block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#http ActionConnection#http}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#http | ActionConnection#http}
 
 ---
 
@@ -3568,7 +3570,7 @@ LaunchDarkly ActionConnectionLaunchDarkly
 
 launch_darkly block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#launch_darkly ActionConnection#launch_darkly}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#launch_darkly | ActionConnection#launch_darkly}
 
 ---
 
@@ -3582,7 +3584,7 @@ Notion ActionConnectionNotion
 
 notion block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#notion ActionConnection#notion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#notion | ActionConnection#notion}
 
 ---
 
@@ -3596,7 +3598,7 @@ Okta ActionConnectionOkta
 
 okta block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#okta ActionConnection#okta}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#okta | ActionConnection#okta}
 
 ---
 
@@ -3610,7 +3612,7 @@ Openai ActionConnectionOpenai
 
 openai block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#openai ActionConnection#openai}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#openai | ActionConnection#openai}
 
 ---
 
@@ -3624,7 +3626,7 @@ ServiceNow ActionConnectionServiceNow
 
 service_now block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_now ActionConnection#service_now}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_now | ActionConnection#service_now}
 
 ---
 
@@ -3638,7 +3640,7 @@ Split ActionConnectionSplit
 
 split block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#split ActionConnection#split}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#split | ActionConnection#split}
 
 ---
 
@@ -3652,7 +3654,7 @@ Statsig ActionConnectionStatsig
 
 statsig block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#statsig ActionConnection#statsig}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#statsig | ActionConnection#statsig}
 
 ---
 
@@ -3668,7 +3670,7 @@ User-defined tags associated with the connection.
 
 Each tag must follow the `key:value` format. The `default` tag key is reserved. See also `effective_tags`, which includes provider-level `default_tags`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#tags ActionConnection#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#tags | ActionConnection#tags}
 
 ---
 
@@ -3682,7 +3684,7 @@ VirusTotal ActionConnectionVirusTotal
 
 virus_total block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#virus_total ActionConnection#virus_total}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#virus_total | ActionConnection#virus_total}
 
 ---
 
@@ -3716,7 +3718,7 @@ SdkKey ActionConnectionConfigCatSdkKey
 
 sdk_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#sdk_key ActionConnection#sdk_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#sdk_key | ActionConnection#sdk_key}
 
 ---
 
@@ -3760,7 +3762,7 @@ ApiPassword *string
 
 ConfigCat Public Management API password. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_password ActionConnection#api_password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_password | ActionConnection#api_password}
 
 ---
 
@@ -3776,7 +3778,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_password_aws_secrets_manager ActionConnection#api_password_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_password_aws_secrets_manager | ActionConnection#api_password_aws_secrets_manager}
 
 ---
 
@@ -3790,7 +3792,7 @@ ApiUsername *string
 
 ConfigCat Public Management API username. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_username ActionConnection#api_username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_username | ActionConnection#api_username}
 
 ---
 
@@ -3806,7 +3808,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_username_aws_secrets_manager ActionConnection#api_username_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_username_aws_secrets_manager | ActionConnection#api_username_aws_secrets_manager}
 
 ---
 
@@ -3820,7 +3822,7 @@ SdkKey *string
 
 ConfigCat SDK key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#sdk_key ActionConnection#sdk_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#sdk_key | ActionConnection#sdk_key}
 
 ---
 
@@ -3836,7 +3838,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#sdk_key_aws_secrets_manager ActionConnection#sdk_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#sdk_key_aws_secrets_manager | ActionConnection#sdk_key_aws_secrets_manager}
 
 ---
 
@@ -3876,7 +3878,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -3890,7 +3892,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -3904,7 +3906,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -3918,7 +3920,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -3958,7 +3960,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -3972,7 +3974,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -3986,7 +3988,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4000,7 +4002,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4040,7 +4042,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4054,7 +4056,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -4068,7 +4070,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4082,7 +4084,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4116,7 +4118,7 @@ ApiKey ActionConnectionDatadogApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -4164,7 +4166,7 @@ ApiKey *string
 
 Datadog API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -4180,7 +4182,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -4194,7 +4196,7 @@ AppKey *string
 
 Datadog application key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#app_key ActionConnection#app_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#app_key | ActionConnection#app_key}
 
 ---
 
@@ -4210,7 +4212,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#app_key_aws_secrets_manager ActionConnection#app_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#app_key_aws_secrets_manager | ActionConnection#app_key_aws_secrets_manager}
 
 ---
 
@@ -4224,7 +4226,7 @@ Datacenter *string
 
 Datadog site data center. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#datacenter ActionConnection#datacenter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#datacenter | ActionConnection#datacenter}
 
 ---
 
@@ -4240,7 +4242,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#datacenter_aws_secrets_manager ActionConnection#datacenter_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#datacenter_aws_secrets_manager | ActionConnection#datacenter_aws_secrets_manager}
 
 ---
 
@@ -4254,7 +4256,7 @@ Subdomain *string
 
 Custom subdomain used for URLs generated with this connection. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#subdomain ActionConnection#subdomain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#subdomain | ActionConnection#subdomain}
 
 ---
 
@@ -4270,7 +4272,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#subdomain_aws_secrets_manager ActionConnection#subdomain_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#subdomain_aws_secrets_manager | ActionConnection#subdomain_aws_secrets_manager}
 
 ---
 
@@ -4310,7 +4312,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4324,7 +4326,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -4338,7 +4340,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4352,7 +4354,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4392,7 +4394,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4406,7 +4408,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -4420,7 +4422,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4434,7 +4436,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4474,7 +4476,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4488,7 +4490,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -4502,7 +4504,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4516,7 +4518,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4556,7 +4558,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4570,7 +4572,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -4584,7 +4586,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4598,7 +4600,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4636,7 +4638,7 @@ ID of an AWS connection in the same organization used to retrieve secrets.
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#connection_id ActionConnection#connection_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#connection_id | ActionConnection#connection_id}
 
 ---
 
@@ -4650,7 +4652,7 @@ Region *string
 
 AWS region containing the secrets. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#region ActionConnection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#region | ActionConnection#region}
 
 ---
 
@@ -4684,7 +4686,7 @@ ApiKey ActionConnectionFastlyApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -4720,7 +4722,7 @@ ApiKey *string
 
 Fastly API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -4736,7 +4738,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -4776,7 +4778,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4790,7 +4792,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -4804,7 +4806,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -4818,7 +4820,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -4852,7 +4854,7 @@ ApiKey ActionConnectionFreshserviceApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -4892,7 +4894,7 @@ ApiKey *string
 
 Freshservice API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -4908,7 +4910,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -4922,7 +4924,7 @@ Domain *string
 
 Freshservice domain. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain ActionConnection#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain | ActionConnection#domain}
 
 ---
 
@@ -4938,7 +4940,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain_aws_secrets_manager ActionConnection#domain_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain_aws_secrets_manager | ActionConnection#domain_aws_secrets_manager}
 
 ---
 
@@ -4978,7 +4980,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -4992,7 +4994,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5006,7 +5008,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5020,7 +5022,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5060,7 +5062,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -5074,7 +5076,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5088,7 +5090,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5102,7 +5104,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5136,7 +5138,7 @@ ServiceAccount ActionConnectionGcpServiceAccount
 
 service_account block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_account ActionConnection#service_account}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_account | ActionConnection#service_account}
 
 ---
 
@@ -5176,7 +5178,7 @@ PrivateKey *string
 
 Google Cloud service account private key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#private_key ActionConnection#private_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#private_key | ActionConnection#private_key}
 
 ---
 
@@ -5192,7 +5194,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#private_key_aws_secrets_manager ActionConnection#private_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#private_key_aws_secrets_manager | ActionConnection#private_key_aws_secrets_manager}
 
 ---
 
@@ -5206,7 +5208,7 @@ ServiceAccountEmail *string
 
 Google Cloud service account email. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_account_email ActionConnection#service_account_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_account_email | ActionConnection#service_account_email}
 
 ---
 
@@ -5222,7 +5224,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_account_email_aws_secrets_manager ActionConnection#service_account_email_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#service_account_email_aws_secrets_manager | ActionConnection#service_account_email_aws_secrets_manager}
 
 ---
 
@@ -5262,7 +5264,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -5276,7 +5278,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5290,7 +5292,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5304,7 +5306,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5344,7 +5346,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -5358,7 +5360,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5372,7 +5374,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5386,7 +5388,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5420,7 +5422,7 @@ ApiKey ActionConnectionGeminiApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -5456,7 +5458,7 @@ ApiKey *string
 
 Gemini API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -5472,7 +5474,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -5512,7 +5514,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -5526,7 +5528,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5540,7 +5542,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5554,7 +5556,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5588,7 +5590,7 @@ ApiKey ActionConnectionGitlabApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -5624,7 +5626,7 @@ ApiToken *string
 
 GitLab API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -5640,7 +5642,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -5680,7 +5682,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -5694,7 +5696,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5708,7 +5710,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5722,7 +5724,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5756,7 +5758,7 @@ ApiKey ActionConnectionGreyNoiseApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -5792,7 +5794,7 @@ ApiKey *string
 
 GreyNoise API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -5808,7 +5810,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -5848,7 +5850,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -5862,7 +5864,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -5876,7 +5878,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -5890,7 +5892,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -5926,7 +5928,7 @@ BaseUrl *string
 
 Base HTTP url for the integration. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#base_url ActionConnection#base_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#base_url | ActionConnection#base_url}
 
 ---
 
@@ -5940,7 +5942,7 @@ TokenAuth ActionConnectionHttpTokenAuth
 
 token_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#token_auth ActionConnection#token_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#token_auth | ActionConnection#token_auth}
 
 ---
 
@@ -5980,7 +5982,7 @@ Body ActionConnectionHttpTokenAuthBody
 
 body block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#body ActionConnection#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#body | ActionConnection#body}
 
 ---
 
@@ -5994,7 +5996,7 @@ Header interface{}
 
 header block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#header ActionConnection#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#header | ActionConnection#header}
 
 ---
 
@@ -6008,7 +6010,7 @@ Token interface{}
 
 token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#token ActionConnection#token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#token | ActionConnection#token}
 
 ---
 
@@ -6022,7 +6024,7 @@ UrlParameter interface{}
 
 url_parameter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#url_parameter ActionConnection#url_parameter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#url_parameter | ActionConnection#url_parameter}
 
 ---
 
@@ -6058,7 +6060,7 @@ Content *string
 
 Serialized body content. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#content ActionConnection#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#content | ActionConnection#content}
 
 ---
 
@@ -6072,7 +6074,7 @@ ContentType *string
 
 Content type of the body. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#content_type ActionConnection#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#content_type | ActionConnection#content_type}
 
 ---
 
@@ -6108,7 +6110,7 @@ Name *string
 
 Header name. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name ActionConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name | ActionConnection#name}
 
 ---
 
@@ -6122,7 +6124,7 @@ Value *string
 
 String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value ActionConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value | ActionConnection#value}
 
 ---
 
@@ -6162,7 +6164,7 @@ Name *string
 
 Token name. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name ActionConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name | ActionConnection#name}
 
 ---
 
@@ -6176,7 +6178,7 @@ Type *string
 
 Token type Valid values are `SECRET`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#type ActionConnection#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#type | ActionConnection#type}
 
 ---
 
@@ -6190,7 +6192,7 @@ Value *string
 
 Token value. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value ActionConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value | ActionConnection#value}
 
 ---
 
@@ -6206,7 +6208,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value_aws_secrets_manager ActionConnection#value_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value_aws_secrets_manager | ActionConnection#value_aws_secrets_manager}
 
 ---
 
@@ -6246,7 +6248,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -6260,7 +6262,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -6274,7 +6276,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -6288,7 +6290,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -6324,7 +6326,7 @@ Name *string
 
 URL parameter name. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name ActionConnection#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#name | ActionConnection#name}
 
 ---
 
@@ -6338,7 +6340,7 @@ Value *string
 
 URL parameter value. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value ActionConnection#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#value | ActionConnection#value}
 
 ---
 
@@ -6372,7 +6374,7 @@ ApiKey ActionConnectionLaunchDarklyApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -6408,7 +6410,7 @@ ApiToken *string
 
 LaunchDarkly API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -6424,7 +6426,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -6464,7 +6466,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -6478,7 +6480,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -6492,7 +6494,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -6506,7 +6508,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -6540,7 +6542,7 @@ ApiKey ActionConnectionNotionApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -6576,7 +6578,7 @@ ApiToken *string
 
 Notion API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -6592,7 +6594,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -6632,7 +6634,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -6646,7 +6648,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -6660,7 +6662,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -6674,7 +6676,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -6708,7 +6710,7 @@ ApiToken ActionConnectionOktaApiToken
 
 api_token block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -6748,7 +6750,7 @@ ApiToken *string
 
 Okta API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -6764,7 +6766,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -6778,7 +6780,7 @@ Domain *string
 
 Okta domain. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain ActionConnection#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain | ActionConnection#domain}
 
 ---
 
@@ -6794,7 +6796,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain_aws_secrets_manager ActionConnection#domain_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#domain_aws_secrets_manager | ActionConnection#domain_aws_secrets_manager}
 
 ---
 
@@ -6834,7 +6836,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -6848,7 +6850,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -6862,7 +6864,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -6876,7 +6878,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -6916,7 +6918,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -6930,7 +6932,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -6944,7 +6946,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -6958,7 +6960,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -6992,7 +6994,7 @@ ApiKey ActionConnectionOpenaiApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7028,7 +7030,7 @@ ApiToken *string
 
 OpenAI API token. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token ActionConnection#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token | ActionConnection#api_token}
 
 ---
 
@@ -7044,7 +7046,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager ActionConnection#api_token_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_token_aws_secrets_manager | ActionConnection#api_token_aws_secrets_manager}
 
 ---
 
@@ -7084,7 +7086,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -7098,7 +7100,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -7112,7 +7114,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -7126,7 +7128,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -7160,7 +7162,7 @@ BasicAuth ActionConnectionServiceNowBasicAuth
 
 basic_auth block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#basic_auth ActionConnection#basic_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#basic_auth | ActionConnection#basic_auth}
 
 ---
 
@@ -7204,7 +7206,7 @@ Instance *string
 
 ServiceNow instance. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#instance ActionConnection#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#instance | ActionConnection#instance}
 
 ---
 
@@ -7220,7 +7222,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#instance_aws_secrets_manager ActionConnection#instance_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#instance_aws_secrets_manager | ActionConnection#instance_aws_secrets_manager}
 
 ---
 
@@ -7234,7 +7236,7 @@ Password *string
 
 ServiceNow password. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#password ActionConnection#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#password | ActionConnection#password}
 
 ---
 
@@ -7250,7 +7252,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#password_aws_secrets_manager ActionConnection#password_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#password_aws_secrets_manager | ActionConnection#password_aws_secrets_manager}
 
 ---
 
@@ -7264,7 +7266,7 @@ Username *string
 
 ServiceNow username. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#username ActionConnection#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#username | ActionConnection#username}
 
 ---
 
@@ -7280,7 +7282,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#username_aws_secrets_manager ActionConnection#username_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#username_aws_secrets_manager | ActionConnection#username_aws_secrets_manager}
 
 ---
 
@@ -7320,7 +7322,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -7334,7 +7336,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -7348,7 +7350,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -7362,7 +7364,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -7402,7 +7404,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -7416,7 +7418,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -7430,7 +7432,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -7444,7 +7446,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -7484,7 +7486,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -7498,7 +7500,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -7512,7 +7514,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -7526,7 +7528,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -7560,7 +7562,7 @@ ApiKey ActionConnectionSplitApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7596,7 +7598,7 @@ ApiKey *string
 
 Split API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7612,7 +7614,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -7652,7 +7654,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -7666,7 +7668,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -7680,7 +7682,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -7694,7 +7696,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -7728,7 +7730,7 @@ ApiKey ActionConnectionStatsigApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7764,7 +7766,7 @@ ApiKey *string
 
 Statsig API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7780,7 +7782,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -7820,7 +7822,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -7834,7 +7836,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -7848,7 +7850,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -7862,7 +7864,7 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
@@ -7896,7 +7898,7 @@ ApiKey ActionConnectionVirusTotalApiKey
 
 api_key block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7932,7 +7934,7 @@ ApiKey *string
 
 VirusTotal API key. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key ActionConnection#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key | ActionConnection#api_key}
 
 ---
 
@@ -7948,7 +7950,7 @@ AWS Secrets Manager reference for this field.
 
 To use it, set `external_secrets_manager` on the connection and omit the literal field. Available only for supported credential tokens on connections that run in Datadog's cloud.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager ActionConnection#api_key_aws_secrets_manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#api_key_aws_secrets_manager | ActionConnection#api_key_aws_secrets_manager}
 
 ---
 
@@ -7988,7 +7990,7 @@ SecretId *string
 
 Name or ARN of the secret. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id ActionConnection#secret_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#secret_id | ActionConnection#secret_id}
 
 ---
 
@@ -8002,7 +8004,7 @@ Key *string
 
 Top-level JSON key to extract. Omit to use the entire secret string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key ActionConnection#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#key | ActionConnection#key}
 
 ---
 
@@ -8016,7 +8018,7 @@ VersionId *string
 
 Secret version ID. Can't be used with `version_stage`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id ActionConnection#version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_id | ActionConnection#version_id}
 
 ---
 
@@ -8030,13 +8032,15 @@ VersionStage *string
 
 Secret version staging label. Can't be used with `version_id`. If neither is set, the current version is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage ActionConnection#version_stage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/action_connection#version_stage | ActionConnection#version_stage}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ActionConnectionAsanaAccessTokenOutputReference <a name="ActionConnectionAsanaAccessTokenOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAsanaAccessTokenOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAsanaAccessTokenOutputReference.Initializer"></a>
 
@@ -8358,6 +8362,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionAsanaOutputReference <a name="ActionConnectionAsanaOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAsanaOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAsanaOutputReference.Initializer"></a>
 
 ```go
@@ -8648,6 +8654,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionAwsAssumeRoleOutputReference <a name="ActionConnectionAwsAssumeRoleOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAwsAssumeRoleOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAwsAssumeRoleOutputReference.Initializer"></a>
 
@@ -8978,6 +8986,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionAwsOutputReference <a name="ActionConnectionAwsOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAwsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAwsOutputReference.Initializer"></a>
 
 ```go
@@ -9269,6 +9279,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionAzureOutputReference <a name="ActionConnectionAzureOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAzureOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAzureOutputReference.Initializer"></a>
 
 ```go
@@ -9559,6 +9571,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionAzureTenantOutputReference <a name="ActionConnectionAzureTenantOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAzureTenantOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionAzureTenantOutputReference.Initializer"></a>
 
@@ -9924,6 +9938,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionCloudflareGlobalApiTokenOutputReference <a name="ActionConnectionCloudflareGlobalApiTokenOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionCloudflareGlobalApiTokenOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionCloudflareGlobalApiTokenOutputReference.Initializer"></a>
 
@@ -10316,6 +10332,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionCloudflareOutputReference <a name="ActionConnectionCloudflareOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionCloudflareOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionCloudflareOutputReference.Initializer"></a>
 
 ```go
@@ -10649,6 +10667,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionConfigCatOutputReference <a name="ActionConnectionConfigCatOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionConfigCatOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionConfigCatOutputReference.Initializer"></a>
 
 ```go
@@ -10939,6 +10959,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionConfigCatSdkKeyOutputReference <a name="ActionConnectionConfigCatSdkKeyOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionConfigCatSdkKeyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionConfigCatSdkKeyOutputReference.Initializer"></a>
 
@@ -11401,6 +11423,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionDatadogApiKeyOutputReference <a name="ActionConnectionDatadogApiKeyOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionDatadogApiKeyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionDatadogApiKeyOutputReference.Initializer"></a>
 
@@ -11935,6 +11959,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionDatadogOutputReference <a name="ActionConnectionDatadogOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionDatadogOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionDatadogOutputReference.Initializer"></a>
 
 ```go
@@ -12225,6 +12251,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionExternalSecretsManagerOutputReference <a name="ActionConnectionExternalSecretsManagerOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionExternalSecretsManagerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionExternalSecretsManagerOutputReference.Initializer"></a>
 
@@ -12518,6 +12546,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionFreshserviceApiKeyOutputReference <a name="ActionConnectionFreshserviceApiKeyOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionFreshserviceApiKeyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionFreshserviceApiKeyOutputReference.Initializer"></a>
 
@@ -12910,6 +12940,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionFreshserviceOutputReference <a name="ActionConnectionFreshserviceOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionFreshserviceOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionFreshserviceOutputReference.Initializer"></a>
 
 ```go
@@ -13201,6 +13233,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionGcpOutputReference <a name="ActionConnectionGcpOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGcpOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGcpOutputReference.Initializer"></a>
 
 ```go
@@ -13491,6 +13525,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionGcpServiceAccountOutputReference <a name="ActionConnectionGcpServiceAccountOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGcpServiceAccountOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGcpServiceAccountOutputReference.Initializer"></a>
 
@@ -13883,6 +13919,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionGitlabApiKeyOutputReference <a name="ActionConnectionGitlabApiKeyOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGitlabApiKeyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGitlabApiKeyOutputReference.Initializer"></a>
 
 ```go
@@ -14203,6 +14241,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionGitlabOutputReference <a name="ActionConnectionGitlabOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGitlabOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionGitlabOutputReference.Initializer"></a>
 
 ```go
@@ -14493,6 +14533,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionHttpOutputReference <a name="ActionConnectionHttpOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpOutputReference.Initializer"></a>
 
@@ -14814,6 +14856,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionHttpTokenAuthBodyOutputReference <a name="ActionConnectionHttpTokenAuthBodyOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthBodyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthBodyOutputReference.Initializer"></a>
 
 ```go
@@ -15121,6 +15165,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionHttpTokenAuthHeaderList <a name="ActionConnectionHttpTokenAuthHeaderList" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthHeaderList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthHeaderList.Initializer"></a>
 
 ```go
@@ -15280,6 +15326,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionHttpTokenAuthHeaderOutputReference <a name="ActionConnectionHttpTokenAuthHeaderOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthHeaderOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthHeaderOutputReference.Initializer"></a>
 
@@ -15605,6 +15653,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionHttpTokenAuthOutputReference <a name="ActionConnectionHttpTokenAuthOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthOutputReference.Initializer"></a>
 
@@ -16023,6 +16073,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionHttpTokenAuthTokenList <a name="ActionConnectionHttpTokenAuthTokenList" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthTokenList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthTokenList.Initializer"></a>
 
 ```go
@@ -16182,6 +16234,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionHttpTokenAuthTokenOutputReference <a name="ActionConnectionHttpTokenAuthTokenOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthTokenOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionHttpTokenAuthTokenOutputReference.Initializer"></a>
 
@@ -16579,6 +16633,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionOktaApiTokenOutputReference <a name="ActionConnectionOktaApiTokenOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionOktaApiTokenOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionOktaApiTokenOutputReference.Initializer"></a>
 
 ```go
@@ -16970,6 +17026,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionOktaOutputReference <a name="ActionConnectionOktaOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionOktaOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionOktaOutputReference.Initializer"></a>
 
 ```go
@@ -17260,6 +17318,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionServiceNowBasicAuthOutputReference <a name="ActionConnectionServiceNowBasicAuthOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionServiceNowBasicAuthOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionServiceNowBasicAuthOutputReference.Initializer"></a>
 
@@ -17723,6 +17783,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionServiceNowOutputReference <a name="ActionConnectionServiceNowOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionServiceNowOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionServiceNowOutputReference.Initializer"></a>
 
 ```go
@@ -18013,6 +18075,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference <a name="ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionSplitApiKeyApiKeyAwsSecretsManagerOutputReference.Initializer"></a>
 
@@ -18372,6 +18436,8 @@ func InternalValue() interface{}
 
 ### ActionConnectionSplitApiKeyOutputReference <a name="ActionConnectionSplitApiKeyOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionSplitApiKeyOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionSplitApiKeyOutputReference.Initializer"></a>
 
 ```go
@@ -18691,6 +18757,8 @@ func InternalValue() interface{}
 
 
 ### ActionConnectionSplitOutputReference <a name="ActionConnectionSplitOutputReference" id="@cdktn/provider-datadog.actionConnection.ActionConnectionSplitOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.actionConnection.ActionConnectionSplitOutputReference.Initializer"></a>
 

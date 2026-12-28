@@ -4,7 +4,9 @@
 
 ### DataDatadogHosts <a name="DataDatadogHosts" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHosts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts datadog_hosts}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts | datadog_hosts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHosts.Initializer"></a>
 
@@ -457,7 +459,7 @@ The construct id used in the generated config for the DataDatadogHosts to import
 
 The id of the existing DataDatadogHosts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -893,7 +895,7 @@ public readonly filter: string;
 
 String to filter search results.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#filter DataDatadogHosts#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#filter | DataDatadogHosts#filter}
 
 ---
 
@@ -907,7 +909,7 @@ public readonly from: number;
 
 Number of seconds since UNIX epoch from which you want to search your hosts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#from DataDatadogHosts#from}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#from | DataDatadogHosts#from}
 
 ---
 
@@ -921,7 +923,7 @@ public readonly includeMutedHostsData: boolean | IResolvable;
 
 Include information on the muted status of hosts and when the mute expires.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#include_muted_hosts_data DataDatadogHosts#include_muted_hosts_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#include_muted_hosts_data | DataDatadogHosts#include_muted_hosts_data}
 
 ---
 
@@ -935,7 +937,7 @@ public readonly sortDir: string;
 
 Direction of sort. Valid values are `asc`, `desc`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#sort_dir DataDatadogHosts#sort_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#sort_dir | DataDatadogHosts#sort_dir}
 
 ---
 
@@ -949,7 +951,7 @@ public readonly sortField: string;
 
 Sort hosts by this field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#sort_field DataDatadogHosts#sort_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/hosts#sort_field | DataDatadogHosts#sort_field}
 
 ---
 
@@ -989,6 +991,8 @@ const dataDatadogHostsHostListStruct: dataDatadogHosts.DataDatadogHostsHostListS
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogHostsHostListMetaOutputReference <a name="DataDatadogHostsHostListMetaOutputReference" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListMetaOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListMetaOutputReference.Initializer"></a>
 
@@ -1338,6 +1342,8 @@ public readonly internalValue: DataDatadogHostsHostListMeta;
 
 ### DataDatadogHostsHostListMetricsOutputReference <a name="DataDatadogHostsHostListMetricsOutputReference" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListMetricsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListMetricsOutputReference.Initializer"></a>
 
 ```typescript
@@ -1620,6 +1626,8 @@ public readonly internalValue: DataDatadogHostsHostListMetrics;
 
 ### DataDatadogHostsHostListStructList <a name="DataDatadogHostsHostListStructList" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListStructList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListStructList.Initializer"></a>
 
 ```typescript
@@ -1768,6 +1776,8 @@ public readonly fqn: string;
 
 
 ### DataDatadogHostsHostListStructOutputReference <a name="DataDatadogHostsHostListStructOutputReference" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogHosts.DataDatadogHostsHostListStructOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataDatadogOidcIdentityMappings <a name="DataDatadogOidcIdentityMappings" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mappings datadog_oidc_identity_mappings}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mappings | datadog_oidc_identity_mappings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappings.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataDatadogOidcIdentityMap
 
 The id of the existing DataDatadogOidcIdentityMappings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mappings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/oidc_identity_mappings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -749,6 +751,8 @@ new DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchers {
 
 ### DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersList <a name="DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersList" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersList.Initializer"></a>
 
 ```csharp
@@ -897,6 +901,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersOutputReference <a name="DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersOutputReference" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchersOutputReference.Initializer"></a>
 
@@ -1198,6 +1204,8 @@ public DataDatadogOidcIdentityMappingsOidcIdentityMappingsClaimMatchers Internal
 
 ### DataDatadogOidcIdentityMappingsOidcIdentityMappingsList <a name="DataDatadogOidcIdentityMappingsOidcIdentityMappingsList" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsList.Initializer"></a>
 
 ```csharp
@@ -1346,6 +1354,8 @@ public string Fqn { get; }
 
 
 ### DataDatadogOidcIdentityMappingsOidcIdentityMappingsOutputReference <a name="DataDatadogOidcIdentityMappingsOidcIdentityMappingsOutputReference" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogOidcIdentityMappings.DataDatadogOidcIdentityMappingsOidcIdentityMappingsOutputReference.Initializer"></a>
 

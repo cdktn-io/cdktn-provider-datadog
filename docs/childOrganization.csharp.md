@@ -4,7 +4,9 @@
 
 ### ChildOrganization <a name="ChildOrganization" id="@cdktn/provider-datadog.childOrganization.ChildOrganization"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization datadog_child_organization}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization | datadog_child_organization}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganization.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the ChildOrganization to impor
 
 The id of the existing ChildOrganization that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -894,7 +896,7 @@ new ChildOrganizationConfig {
 | <code><a href="#@cdktn/provider-datadog.childOrganization.ChildOrganizationConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.childOrganization.ChildOrganizationConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-datadog.childOrganization.ChildOrganizationConfig.property.name">Name</a></code> | <code>string</code> | Name for Child Organization after creation. |
-| <code><a href="#@cdktn/provider-datadog.childOrganization.ChildOrganizationConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#id ChildOrganization#id}. |
+| <code><a href="#@cdktn/provider-datadog.childOrganization.ChildOrganizationConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#id \| ChildOrganization#id}. |
 
 ---
 
@@ -978,7 +980,7 @@ public string Name { get; set; }
 
 Name for Child Organization after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#name ChildOrganization#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#name | ChildOrganization#name}
 
 ---
 
@@ -990,7 +992,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#id ChildOrganization#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/child_organization#id | ChildOrganization#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1078,6 +1080,8 @@ new ChildOrganizationUser {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ChildOrganizationApiKeyList <a name="ChildOrganizationApiKeyList" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApiKeyList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApiKeyList.Initializer"></a>
 
@@ -1227,6 +1231,8 @@ public string Fqn { get; }
 
 
 ### ChildOrganizationApiKeyOutputReference <a name="ChildOrganizationApiKeyOutputReference" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApiKeyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApiKeyOutputReference.Initializer"></a>
 
@@ -1517,6 +1523,8 @@ public ChildOrganizationApiKey InternalValue { get; }
 
 ### ChildOrganizationApplicationKeyList <a name="ChildOrganizationApplicationKeyList" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApplicationKeyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApplicationKeyList.Initializer"></a>
 
 ```csharp
@@ -1665,6 +1673,8 @@ public string Fqn { get; }
 
 
 ### ChildOrganizationApplicationKeyOutputReference <a name="ChildOrganizationApplicationKeyOutputReference" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApplicationKeyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationApplicationKeyOutputReference.Initializer"></a>
 
@@ -1966,6 +1976,8 @@ public ChildOrganizationApplicationKey InternalValue { get; }
 
 ### ChildOrganizationSettingsList <a name="ChildOrganizationSettingsList" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsList.Initializer"></a>
 
 ```csharp
@@ -2114,6 +2126,8 @@ public string Fqn { get; }
 
 
 ### ChildOrganizationSettingsOutputReference <a name="ChildOrganizationSettingsOutputReference" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsOutputReference.Initializer"></a>
 
@@ -2492,6 +2506,8 @@ public ChildOrganizationSettings InternalValue { get; }
 
 ### ChildOrganizationSettingsSamlAutocreateUsersDomainsList <a name="ChildOrganizationSettingsSamlAutocreateUsersDomainsList" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlAutocreateUsersDomainsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlAutocreateUsersDomainsList.Initializer"></a>
 
 ```csharp
@@ -2640,6 +2656,8 @@ public string Fqn { get; }
 
 
 ### ChildOrganizationSettingsSamlAutocreateUsersDomainsOutputReference <a name="ChildOrganizationSettingsSamlAutocreateUsersDomainsOutputReference" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlAutocreateUsersDomainsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlAutocreateUsersDomainsOutputReference.Initializer"></a>
 
@@ -2930,6 +2948,8 @@ public ChildOrganizationSettingsSamlAutocreateUsersDomains InternalValue { get; 
 
 ### ChildOrganizationSettingsSamlList <a name="ChildOrganizationSettingsSamlList" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlList.Initializer"></a>
 
 ```csharp
@@ -3078,6 +3098,8 @@ public string Fqn { get; }
 
 
 ### ChildOrganizationSettingsSamlOutputReference <a name="ChildOrganizationSettingsSamlOutputReference" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationSettingsSamlOutputReference.Initializer"></a>
 
@@ -3357,6 +3379,8 @@ public ChildOrganizationSettingsSaml InternalValue { get; }
 
 ### ChildOrganizationUserList <a name="ChildOrganizationUserList" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationUserList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationUserList.Initializer"></a>
 
 ```csharp
@@ -3505,6 +3529,8 @@ public string Fqn { get; }
 
 
 ### ChildOrganizationUserOutputReference <a name="ChildOrganizationUserOutputReference" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationUserOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.childOrganization.ChildOrganizationUserOutputReference.Initializer"></a>
 

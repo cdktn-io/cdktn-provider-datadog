@@ -4,7 +4,9 @@
 
 ### DataDatadogReferenceTableRows <a name="DataDatadogReferenceTableRows" id="@cdktn/provider-datadog.dataDatadogReferenceTableRows.DataDatadogReferenceTableRows"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows datadog_reference_table_rows}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows | datadog_reference_table_rows}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTableRows.DataDatadogReferenceTableRows.Initializer"></a>
 
@@ -442,7 +444,7 @@ The construct id used in the generated config for the DataDatadogReferenceTableR
 
 The id of the existing DataDatadogReferenceTableRows that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -790,7 +792,7 @@ List of primary key values (row IDs) to retrieve.
 
 These are the values of the table's primary key field(s). Maximum 250 IDs per request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#row_ids DataDatadogReferenceTableRows#row_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#row_ids | DataDatadogReferenceTableRows#row_ids}
 
 ---
 
@@ -804,7 +806,7 @@ public readonly tableId: string;
 
 The UUID of the reference table to query rows from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#table_id DataDatadogReferenceTableRows#table_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#table_id | DataDatadogReferenceTableRows#table_id}
 
 ---
 
@@ -818,7 +820,7 @@ public readonly rows: IResolvable | DataDatadogReferenceTableRowsRows[];
 
 rows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#rows DataDatadogReferenceTableRows#rows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/reference_table_rows#rows | DataDatadogReferenceTableRows#rows}
 
 ---
 
@@ -836,6 +838,8 @@ const dataDatadogReferenceTableRowsRows: dataDatadogReferenceTableRows.DataDatad
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogReferenceTableRowsRowsList <a name="DataDatadogReferenceTableRowsRowsList" id="@cdktn/provider-datadog.dataDatadogReferenceTableRows.DataDatadogReferenceTableRowsRowsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTableRows.DataDatadogReferenceTableRowsRowsList.Initializer"></a>
 
@@ -996,6 +1000,8 @@ public readonly internalValue: IResolvable | DataDatadogReferenceTableRowsRows[]
 
 
 ### DataDatadogReferenceTableRowsRowsOutputReference <a name="DataDatadogReferenceTableRowsRowsOutputReference" id="@cdktn/provider-datadog.dataDatadogReferenceTableRows.DataDatadogReferenceTableRowsRowsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogReferenceTableRows.DataDatadogReferenceTableRowsRowsOutputReference.Initializer"></a>
 

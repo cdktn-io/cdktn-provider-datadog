@@ -4,7 +4,9 @@
 
 ### SyntheticsConcurrencyCap <a name="SyntheticsConcurrencyCap" id="@cdktn/provider-datadog.syntheticsConcurrencyCap.SyntheticsConcurrencyCap"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/synthetics_concurrency_cap datadog_synthetics_concurrency_cap}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/synthetics_concurrency_cap | datadog_synthetics_concurrency_cap}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.syntheticsConcurrencyCap.SyntheticsConcurrencyCap.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the SyntheticsConcurrencyCap t
 
 The id of the existing SyntheticsConcurrencyCap that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/synthetics_concurrency_cap#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/synthetics_concurrency_cap#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -868,7 +870,7 @@ Value of the on-demand concurrency cap, customizing the number of Synthetic test
 
 Value must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/synthetics_concurrency_cap#on_demand_concurrency_cap SyntheticsConcurrencyCap#on_demand_concurrency_cap}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/synthetics_concurrency_cap#on_demand_concurrency_cap | SyntheticsConcurrencyCap#on_demand_concurrency_cap}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### GovernanceControl <a name="GovernanceControl" id="@cdktn/provider-datadog.governanceControl.GovernanceControl"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control datadog_governance_control}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control | datadog_governance_control}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.governanceControl.GovernanceControl.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the GovernanceControl to impor
 
 The id of the existing GovernanceControl that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1014,7 +1016,7 @@ public string DetectionType { get; set; }
 
 The detection type that uniquely identifies the control, for example `unused_api_keys`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#detection_type GovernanceControl#detection_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#detection_type | GovernanceControl#detection_type}
 
 ---
 
@@ -1028,7 +1030,7 @@ public string DetectionParameters { get; set; }
 
 Detection parameters for the control, as a JSON-encoded map of parameter names to their configured values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#detection_parameters GovernanceControl#detection_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#detection_parameters | GovernanceControl#detection_parameters}
 
 ---
 
@@ -1042,7 +1044,7 @@ public string MitigationParameters { get; set; }
 
 Mitigation parameters for the control, as a JSON-encoded map of parameter names to their configured values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#mitigation_parameters GovernanceControl#mitigation_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#mitigation_parameters | GovernanceControl#mitigation_parameters}
 
 ---
 
@@ -1056,7 +1058,7 @@ public string MitigationType { get; set; }
 
 The mitigation type configured for the control. Empty when not configured.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#mitigation_type GovernanceControl#mitigation_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#mitigation_type | GovernanceControl#mitigation_type}
 
 ---
 
@@ -1070,7 +1072,7 @@ public IResolvable|GovernanceControlNotificationSettings[] NotificationSettings 
 
 The notification settings for the control, one entry per event type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#notification_settings GovernanceControl#notification_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#notification_settings | GovernanceControl#notification_settings}
 
 ---
 
@@ -1108,7 +1110,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Whether notifications are enabled for this event type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#enabled GovernanceControl#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#enabled | GovernanceControl#enabled}
 
 ---
 
@@ -1122,7 +1124,7 @@ public string EventType { get; set; }
 
 The event type the notification settings apply to, such as `new_detection`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#event_type GovernanceControl#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#event_type | GovernanceControl#event_type}
 
 ---
 
@@ -1136,7 +1138,7 @@ public IResolvable|GovernanceControlNotificationSettingsTargets[] Targets { get;
 
 The destinations that receive notifications for this event type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#targets GovernanceControl#targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#targets | GovernanceControl#targets}
 
 ---
 
@@ -1172,7 +1174,7 @@ public string Handle { get; set; }
 
 The handle of the notification target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#handle GovernanceControl#handle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#handle | GovernanceControl#handle}
 
 ---
 
@@ -1186,13 +1188,15 @@ public string Type { get; set; }
 
 The type of notification target: `email`, `slack`, `at_mention`, or `case`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#type GovernanceControl#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/governance_control#type | GovernanceControl#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GovernanceControlNotificationSettingsList <a name="GovernanceControlNotificationSettingsList" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsList.Initializer"></a>
 
@@ -1353,6 +1357,8 @@ public IResolvable|GovernanceControlNotificationSettings[] InternalValue { get; 
 
 
 ### GovernanceControlNotificationSettingsOutputReference <a name="GovernanceControlNotificationSettingsOutputReference" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsOutputReference.Initializer"></a>
 
@@ -1700,6 +1706,8 @@ public IResolvable|GovernanceControlNotificationSettings InternalValue { get; }
 
 ### GovernanceControlNotificationSettingsTargetsList <a name="GovernanceControlNotificationSettingsTargetsList" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsTargetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsTargetsList.Initializer"></a>
 
 ```csharp
@@ -1859,6 +1867,8 @@ public IResolvable|GovernanceControlNotificationSettingsTargets[] InternalValue 
 
 
 ### GovernanceControlNotificationSettingsTargetsOutputReference <a name="GovernanceControlNotificationSettingsTargetsOutputReference" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsTargetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.governanceControl.GovernanceControlNotificationSettingsTargetsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### OrgGroupMembership <a name="OrgGroupMembership" id="@cdktn/provider-datadog.orgGroupMembership.OrgGroupMembership"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership datadog_org_group_membership}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership | datadog_org_group_membership}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.orgGroupMembership.OrgGroupMembership.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The UUID of the org group to assign the organization to. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_group_id OrgGroupMembership#org_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_group_id | OrgGroupMembership#org_group_id}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The UUID of the organization. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_uuid OrgGroupMembership#org_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_uuid | OrgGroupMembership#org_uuid}
 
 ---
 
@@ -600,7 +602,7 @@ The construct id used in the generated config for the OrgGroupMembership to impo
 
 The id of the existing OrgGroupMembership that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -988,7 +990,7 @@ public java.lang.String getOrgGroupId();
 
 The UUID of the org group to assign the organization to. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_group_id OrgGroupMembership#org_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_group_id | OrgGroupMembership#org_group_id}
 
 ---
 
@@ -1002,7 +1004,7 @@ public java.lang.String getOrgUuid();
 
 The UUID of the organization. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_uuid OrgGroupMembership#org_uuid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_membership#org_uuid | OrgGroupMembership#org_uuid}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### OrgGroupPolicy <a name="OrgGroupPolicy" id="@cdktn/provider-datadog.orgGroupPolicy.OrgGroupPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy datadog_org_group_policy}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy | datadog_org_group_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.orgGroupPolicy.OrgGroupPolicy.Initializer"></a>
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The policy content as a JSON-encoded string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#content OrgGroupPolicy#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#content | OrgGroupPolicy#content}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The UUID of the org group this policy belongs to. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#org_group_id OrgGroupPolicy#org_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#org_group_id | OrgGroupPolicy#org_group_id}
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the policy. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_name OrgGroupPolicy#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_name | OrgGroupPolicy#policy_name}
 
 ---
 
@@ -144,7 +146,7 @@ The enforcement tier of the policy.
 
 `OVERRIDE_ALLOWED` means the policy is set but member orgs may mutate it. `GROUP_MANAGED` means the policy is strictly controlled and mutations are blocked for affected orgs. `DELEGATE` means each member org controls its own value. Valid values are `OVERRIDE_ALLOWED`, `GROUP_MANAGED`, `DELEGATE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#enforcement_tier OrgGroupPolicy#enforcement_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#enforcement_tier | OrgGroupPolicy#enforcement_tier}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The type of the policy. Valid values are `org_config`, `role`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_type OrgGroupPolicy#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_type | OrgGroupPolicy#policy_type}
 
 ---
 
@@ -652,7 +654,7 @@ The construct id used in the generated config for the OrgGroupPolicy to import.
 
 The id of the existing OrgGroupPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1090,7 +1092,7 @@ public java.lang.String getContent();
 
 The policy content as a JSON-encoded string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#content OrgGroupPolicy#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#content | OrgGroupPolicy#content}
 
 ---
 
@@ -1104,7 +1106,7 @@ public java.lang.String getOrgGroupId();
 
 The UUID of the org group this policy belongs to. Must be a valid UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#org_group_id OrgGroupPolicy#org_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#org_group_id | OrgGroupPolicy#org_group_id}
 
 ---
 
@@ -1118,7 +1120,7 @@ public java.lang.String getPolicyName();
 
 The name of the policy. String length must be at least 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_name OrgGroupPolicy#policy_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_name | OrgGroupPolicy#policy_name}
 
 ---
 
@@ -1134,7 +1136,7 @@ The enforcement tier of the policy.
 
 `OVERRIDE_ALLOWED` means the policy is set but member orgs may mutate it. `GROUP_MANAGED` means the policy is strictly controlled and mutations are blocked for affected orgs. `DELEGATE` means each member org controls its own value. Valid values are `OVERRIDE_ALLOWED`, `GROUP_MANAGED`, `DELEGATE`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#enforcement_tier OrgGroupPolicy#enforcement_tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#enforcement_tier | OrgGroupPolicy#enforcement_tier}
 
 ---
 
@@ -1148,7 +1150,7 @@ public java.lang.String getPolicyType();
 
 The type of the policy. Valid values are `org_config`, `role`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_type OrgGroupPolicy#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/org_group_policy#policy_type | OrgGroupPolicy#policy_type}
 
 ---
 

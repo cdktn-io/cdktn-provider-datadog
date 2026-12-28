@@ -4,7 +4,9 @@
 
 ### IncidentNotificationRule <a name="IncidentNotificationRule" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule datadog_incident_notification_rule}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule | datadog_incident_notification_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRule.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the IncidentNotificationRule t
 
 The id of the existing IncidentNotificationRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1008,7 +1010,7 @@ Field *string
 
 The incident field to evaluate. Common values include: state, severity, services, teams. Custom fields are also supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#field IncidentNotificationRule#field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#field | IncidentNotificationRule#field}
 
 ---
 
@@ -1022,7 +1024,7 @@ Values *[]*string
 
 The value(s) to compare against. Multiple values are ORed together.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#values IncidentNotificationRule#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#values | IncidentNotificationRule#values}
 
 ---
 
@@ -1168,7 +1170,7 @@ IncidentType *string
 
 The ID of the incident type this notification rule is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#incident_type IncidentNotificationRule#incident_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#incident_type | IncidentNotificationRule#incident_type}
 
 ---
 
@@ -1182,7 +1184,7 @@ Trigger *string
 
 The trigger event for this notification rule. Valid values are: incident_created_trigger, incident_saved_trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#trigger IncidentNotificationRule#trigger}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#trigger | IncidentNotificationRule#trigger}
 
 ---
 
@@ -1196,7 +1198,7 @@ Conditions interface{}
 
 conditions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#conditions IncidentNotificationRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#conditions | IncidentNotificationRule#conditions}
 
 ---
 
@@ -1210,7 +1212,7 @@ Enabled interface{}
 
 Whether the notification rule is enabled. Defaults to `false`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#enabled IncidentNotificationRule#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#enabled | IncidentNotificationRule#enabled}
 
 ---
 
@@ -1224,7 +1226,7 @@ NotificationTemplate *string
 
 The ID of the notification template to use for this rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#notification_template IncidentNotificationRule#notification_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#notification_template | IncidentNotificationRule#notification_template}
 
 ---
 
@@ -1240,7 +1242,7 @@ List of incident fields that trigger re-notification when changed.
 
 Valid values are: status, severity, customer_impact, title, description, detected, root_cause, services, state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#renotify_on IncidentNotificationRule#renotify_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#renotify_on | IncidentNotificationRule#renotify_on}
 
 ---
 
@@ -1254,13 +1256,15 @@ Visibility *string
 
 The visibility of the notification rule. Valid values are: all, organization, private. Defaults to organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#visibility IncidentNotificationRule#visibility}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/incident_notification_rule#visibility | IncidentNotificationRule#visibility}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IncidentNotificationRuleConditionsList <a name="IncidentNotificationRuleConditionsList" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRuleConditionsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRuleConditionsList.Initializer"></a>
 
@@ -1421,6 +1425,8 @@ func InternalValue() interface{}
 
 
 ### IncidentNotificationRuleConditionsOutputReference <a name="IncidentNotificationRuleConditionsOutputReference" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRuleConditionsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.incidentNotificationRule.IncidentNotificationRuleConditionsOutputReference.Initializer"></a>
 

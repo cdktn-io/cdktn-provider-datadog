@@ -4,7 +4,9 @@
 
 ### TagPipelineRuleset <a name="TagPipelineRuleset" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRuleset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset datadog_tag_pipeline_ruleset}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset | datadog_tag_pipeline_ruleset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRuleset.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the TagPipelineRuleset to impo
 
 The id of the existing TagPipelineRuleset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -952,7 +954,7 @@ public readonly name: string;
 
 The name of the ruleset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#name TagPipelineRuleset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#name | TagPipelineRuleset#name}
 
 ---
 
@@ -966,7 +968,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the ruleset is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#enabled TagPipelineRuleset#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#enabled | TagPipelineRuleset#enabled}
 
 ---
 
@@ -980,7 +982,7 @@ public readonly rules: IResolvable | TagPipelineRulesetRules[];
 
 rules block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#rules TagPipelineRuleset#rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#rules | TagPipelineRuleset#rules}
 
 ---
 
@@ -1016,7 +1018,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether the rule is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#enabled TagPipelineRuleset#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#enabled | TagPipelineRuleset#enabled}
 
 ---
 
@@ -1030,7 +1032,7 @@ public readonly name: string;
 
 The name of the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#name TagPipelineRuleset#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#name | TagPipelineRuleset#name}
 
 ---
 
@@ -1044,7 +1046,7 @@ public readonly mapping: TagPipelineRulesetRulesMapping;
 
 mapping block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#mapping TagPipelineRuleset#mapping}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#mapping | TagPipelineRuleset#mapping}
 
 ---
 
@@ -1058,7 +1060,7 @@ public readonly query: TagPipelineRulesetRulesQuery;
 
 query block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#query TagPipelineRuleset#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#query | TagPipelineRuleset#query}
 
 ---
 
@@ -1072,7 +1074,7 @@ public readonly referenceTable: TagPipelineRulesetRulesReferenceTable;
 
 reference_table block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#reference_table TagPipelineRuleset#reference_table}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#reference_table | TagPipelineRuleset#reference_table}
 
 ---
 
@@ -1107,7 +1109,7 @@ public readonly destinationKey: string;
 
 The destination key for the mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#destination_key TagPipelineRuleset#destination_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#destination_key | TagPipelineRuleset#destination_key}
 
 ---
 
@@ -1121,7 +1123,7 @@ public readonly ifNotExists: boolean | IResolvable;
 
 Whether to apply the mapping only if the destination key doesn't exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_not_exists TagPipelineRuleset#if_not_exists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_not_exists | TagPipelineRuleset#if_not_exists}
 
 ---
 
@@ -1137,7 +1139,7 @@ Behavior when the tag already exists.
 
 Valid values: `append` (append to the existing tag value), `replace` (replace existing tag value), `do_not_apply` (never apply if tag already exists). Valid values are `append`, `replace`, `do_not_apply`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_tag_exists TagPipelineRuleset#if_tag_exists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_tag_exists | TagPipelineRuleset#if_tag_exists}
 
 ---
 
@@ -1151,7 +1153,7 @@ public readonly sourceKeys: string[];
 
 The source keys for the mapping.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#source_keys TagPipelineRuleset#source_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#source_keys | TagPipelineRuleset#source_keys}
 
 ---
 
@@ -1187,7 +1189,7 @@ public readonly addition: TagPipelineRulesetRulesQueryAddition;
 
 addition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#addition TagPipelineRuleset#addition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#addition | TagPipelineRuleset#addition}
 
 ---
 
@@ -1201,7 +1203,7 @@ public readonly caseInsensitivity: boolean | IResolvable;
 
 Whether the query matching is case insensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#case_insensitivity TagPipelineRuleset#case_insensitivity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#case_insensitivity | TagPipelineRuleset#case_insensitivity}
 
 ---
 
@@ -1215,7 +1217,7 @@ public readonly ifNotExists: boolean | IResolvable;
 
 Whether to apply the query only if the key doesn't exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_not_exists TagPipelineRuleset#if_not_exists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_not_exists | TagPipelineRuleset#if_not_exists}
 
 ---
 
@@ -1231,7 +1233,7 @@ Behavior when the tag already exists.
 
 Valid values: `append` (append to the existing tag value), `replace` (replace existing tag value), `do_not_apply` (never apply if tag already exists). Valid values are `append`, `replace`, `do_not_apply`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_tag_exists TagPipelineRuleset#if_tag_exists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_tag_exists | TagPipelineRuleset#if_tag_exists}
 
 ---
 
@@ -1247,7 +1249,7 @@ The query string.
 
 Datadog normalizes queries to a canonical form (operator casing, spacing, redundant parentheses, quoting, and similar formatting differences). The provider validates the configured value against this canonical form during planning. If the value doesn't match, the plan fails with an error showing the canonical query to use in the configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#query TagPipelineRuleset#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#query | TagPipelineRuleset#query}
 
 ---
 
@@ -1280,7 +1282,7 @@ public readonly key: string;
 
 The key to add.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#key TagPipelineRuleset#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#key | TagPipelineRuleset#key}
 
 ---
 
@@ -1294,7 +1296,7 @@ public readonly value: string;
 
 The value to add.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#value TagPipelineRuleset#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#value | TagPipelineRuleset#value}
 
 ---
 
@@ -1331,7 +1333,7 @@ public readonly caseInsensitivity: boolean | IResolvable;
 
 Whether the reference table lookup is case insensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#case_insensitivity TagPipelineRuleset#case_insensitivity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#case_insensitivity | TagPipelineRuleset#case_insensitivity}
 
 ---
 
@@ -1345,7 +1347,7 @@ public readonly fieldPairs: IResolvable | TagPipelineRulesetRulesReferenceTableF
 
 field_pairs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#field_pairs TagPipelineRuleset#field_pairs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#field_pairs | TagPipelineRuleset#field_pairs}
 
 ---
 
@@ -1359,7 +1361,7 @@ public readonly ifNotExists: boolean | IResolvable;
 
 Whether to apply the reference table only if the key doesn't exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_not_exists TagPipelineRuleset#if_not_exists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_not_exists | TagPipelineRuleset#if_not_exists}
 
 ---
 
@@ -1375,7 +1377,7 @@ Behavior when the tag already exists.
 
 Valid values: `append` (append to the existing tag value), `replace` (replace existing tag value), `do_not_apply` (never apply if tag already exists). Valid values are `append`, `replace`, `do_not_apply`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_tag_exists TagPipelineRuleset#if_tag_exists}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#if_tag_exists | TagPipelineRuleset#if_tag_exists}
 
 ---
 
@@ -1389,7 +1391,7 @@ public readonly sourceKeys: string[];
 
 The source keys for the reference table lookup.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#source_keys TagPipelineRuleset#source_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#source_keys | TagPipelineRuleset#source_keys}
 
 ---
 
@@ -1403,7 +1405,7 @@ public readonly tableName: string;
 
 The name of the reference table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#table_name TagPipelineRuleset#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#table_name | TagPipelineRuleset#table_name}
 
 ---
 
@@ -1436,7 +1438,7 @@ public readonly inputColumn: string;
 
 The input column name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#input_column TagPipelineRuleset#input_column}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#input_column | TagPipelineRuleset#input_column}
 
 ---
 
@@ -1450,13 +1452,15 @@ public readonly outputKey: string;
 
 The output key name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#output_key TagPipelineRuleset#output_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/tag_pipeline_ruleset#output_key | TagPipelineRuleset#output_key}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TagPipelineRulesetRulesList <a name="TagPipelineRulesetRulesList" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesList.Initializer"></a>
 
@@ -1617,6 +1621,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRules[];
 
 
 ### TagPipelineRulesetRulesMappingOutputReference <a name="TagPipelineRulesetRulesMappingOutputReference" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesMappingOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesMappingOutputReference.Initializer"></a>
 
@@ -1982,6 +1988,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRulesMapping;
 
 
 ### TagPipelineRulesetRulesOutputReference <a name="TagPipelineRulesetRulesOutputReference" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesOutputReference.Initializer"></a>
 
@@ -2431,6 +2439,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRules;
 
 ### TagPipelineRulesetRulesQueryAdditionOutputReference <a name="TagPipelineRulesetRulesQueryAdditionOutputReference" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesQueryAdditionOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesQueryAdditionOutputReference.Initializer"></a>
 
 ```typescript
@@ -2737,6 +2747,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRulesQueryAdditio
 
 
 ### TagPipelineRulesetRulesQueryOutputReference <a name="TagPipelineRulesetRulesQueryOutputReference" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesQueryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesQueryOutputReference.Initializer"></a>
 
@@ -3145,6 +3157,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRulesQuery;
 
 ### TagPipelineRulesetRulesReferenceTableFieldPairsList <a name="TagPipelineRulesetRulesReferenceTableFieldPairsList" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesReferenceTableFieldPairsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesReferenceTableFieldPairsList.Initializer"></a>
 
 ```typescript
@@ -3304,6 +3318,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRulesReferenceTab
 
 
 ### TagPipelineRulesetRulesReferenceTableFieldPairsOutputReference <a name="TagPipelineRulesetRulesReferenceTableFieldPairsOutputReference" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesReferenceTableFieldPairsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesReferenceTableFieldPairsOutputReference.Initializer"></a>
 
@@ -3629,6 +3645,8 @@ public readonly internalValue: IResolvable | TagPipelineRulesetRulesReferenceTab
 
 
 ### TagPipelineRulesetRulesReferenceTableOutputReference <a name="TagPipelineRulesetRulesReferenceTableOutputReference" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesReferenceTableOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.tagPipelineRuleset.TagPipelineRulesetRulesReferenceTableOutputReference.Initializer"></a>
 

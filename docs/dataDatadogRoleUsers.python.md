@@ -4,7 +4,9 @@
 
 ### DataDatadogRoleUsers <a name="DataDatadogRoleUsers" id="@cdktn/provider-datadog.dataDatadogRoleUsers.DataDatadogRoleUsers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users datadog_role_users}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users | datadog_role_users}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogRoleUsers.DataDatadogRoleUsers.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The role's identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#role_id DataDatadogRoleUsers#role_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#role_id | DataDatadogRoleUsers#role_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 When true, `filter_keyword` string is exact matched against the user's `name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#exact_match DataDatadogRoleUsers#exact_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#exact_match | DataDatadogRoleUsers#exact_match}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 Search query, can be user name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#filter DataDatadogRoleUsers#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#filter | DataDatadogRoleUsers#filter}
 
 ---
 
@@ -566,7 +568,7 @@ The construct id used in the generated config for the DataDatadogRoleUsers to im
 
 The id of the existing DataDatadogRoleUsers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -945,7 +947,7 @@ role_id: str
 
 The role's identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#role_id DataDatadogRoleUsers#role_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#role_id | DataDatadogRoleUsers#role_id}
 
 ---
 
@@ -959,7 +961,7 @@ exact_match: bool | IResolvable
 
 When true, `filter_keyword` string is exact matched against the user's `name`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#exact_match DataDatadogRoleUsers#exact_match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#exact_match | DataDatadogRoleUsers#exact_match}
 
 ---
 
@@ -973,7 +975,7 @@ filter: str
 
 Search query, can be user name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#filter DataDatadogRoleUsers#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/data-sources/role_users#filter | DataDatadogRoleUsers#filter}
 
 ---
 
@@ -991,6 +993,8 @@ dataDatadogRoleUsers.DataDatadogRoleUsersRoleUsers()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataDatadogRoleUsersRoleUsersList <a name="DataDatadogRoleUsersRoleUsersList" id="@cdktn/provider-datadog.dataDatadogRoleUsers.DataDatadogRoleUsersRoleUsersList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogRoleUsers.DataDatadogRoleUsersRoleUsersList.Initializer"></a>
 
@@ -1150,6 +1154,8 @@ fqn: str
 
 
 ### DataDatadogRoleUsersRoleUsersOutputReference <a name="DataDatadogRoleUsersRoleUsersOutputReference" id="@cdktn/provider-datadog.dataDatadogRoleUsers.DataDatadogRoleUsersRoleUsersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dataDatadogRoleUsers.DataDatadogRoleUsersRoleUsersOutputReference.Initializer"></a>
 

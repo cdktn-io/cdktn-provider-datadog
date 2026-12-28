@@ -4,7 +4,9 @@
 
 ### RumMetric <a name="RumMetric" id="@cdktn/provider-datadog.rumMetric.RumMetric"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric datadog_rum_metric}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric | datadog_rum_metric}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumMetric.RumMetric.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The type of RUM events to filter on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#event_type RumMetric#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#event_type | RumMetric#event_type}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 The name of the RUM-based metric. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#name RumMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#name | RumMetric#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#compute RumMetric#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#compute | RumMetric#compute}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#filter RumMetric#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#filter | RumMetric#filter}
 
 ---
 
@@ -154,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#group_by RumMetric#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#group_by | RumMetric#group_by}
 
 ---
 
@@ -164,7 +166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datad
 
 uniqueness block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#uniqueness RumMetric#uniqueness}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#uniqueness | RumMetric#uniqueness}
 
 ---
 
@@ -728,7 +730,7 @@ The construct id used in the generated config for the RumMetric to import.
 
 The id of the existing RumMetric that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1100,7 +1102,7 @@ public java.lang.String getAggregationType();
 
 The type of aggregation to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#aggregation_type RumMetric#aggregation_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#aggregation_type | RumMetric#aggregation_type}
 
 ---
 
@@ -1114,7 +1116,7 @@ public java.lang.Boolean|IResolvable getIncludePercentiles();
 
 Toggle to include or exclude percentile aggregations for distribution metrics. Only present when `aggregation_type` is `distribution`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#include_percentiles RumMetric#include_percentiles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#include_percentiles | RumMetric#include_percentiles}
 
 ---
 
@@ -1128,7 +1130,7 @@ public java.lang.String getPath();
 
 The path to the value the RUM-based metric will aggregate on. Only present when `aggregation_type` is `distribution`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#path RumMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#path | RumMetric#path}
 
 ---
 
@@ -1256,7 +1258,7 @@ public java.lang.String getEventType();
 
 The type of RUM events to filter on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#event_type RumMetric#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#event_type | RumMetric#event_type}
 
 ---
 
@@ -1270,7 +1272,7 @@ public java.lang.String getName();
 
 The name of the RUM-based metric. This field can't be updated after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#name RumMetric#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#name | RumMetric#name}
 
 ---
 
@@ -1284,7 +1286,7 @@ public RumMetricCompute getCompute();
 
 compute block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#compute RumMetric#compute}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#compute | RumMetric#compute}
 
 ---
 
@@ -1298,7 +1300,7 @@ public RumMetricFilter getFilter();
 
 filter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#filter RumMetric#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#filter | RumMetric#filter}
 
 ---
 
@@ -1312,7 +1314,7 @@ public IResolvable|java.util.List<RumMetricGroupBy> getGroupBy();
 
 group_by block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#group_by RumMetric#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#group_by | RumMetric#group_by}
 
 ---
 
@@ -1326,7 +1328,7 @@ public RumMetricUniqueness getUniqueness();
 
 uniqueness block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#uniqueness RumMetric#uniqueness}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#uniqueness | RumMetric#uniqueness}
 
 ---
 
@@ -1360,7 +1362,7 @@ public java.lang.String getQuery();
 
 The search query. Follows RUM search syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#query RumMetric#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#query | RumMetric#query}
 
 ---
 
@@ -1396,7 +1398,7 @@ public java.lang.String getPath();
 
 The path to the value the RUM-based metric will be aggregated over.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#path RumMetric#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#path | RumMetric#path}
 
 ---
 
@@ -1410,7 +1412,7 @@ public java.lang.String getTagName();
 
 Name of the tag that gets created. By default, `path` is used as the tag name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#tag_name RumMetric#tag_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#tag_name | RumMetric#tag_name}
 
 ---
 
@@ -1444,13 +1446,15 @@ public java.lang.String getWhen();
 
 When to count updatable events. `match` when the event is first seen, or `end` when the event is complete.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#when RumMetric#when}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/rum_metric#when | RumMetric#when}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RumMetricComputeOutputReference <a name="RumMetricComputeOutputReference" id="@cdktn/provider-datadog.rumMetric.RumMetricComputeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumMetric.RumMetricComputeOutputReference.Initializer"></a>
 
@@ -1781,6 +1785,8 @@ public IResolvable|RumMetricCompute getInternalValue();
 
 ### RumMetricFilterOutputReference <a name="RumMetricFilterOutputReference" id="@cdktn/provider-datadog.rumMetric.RumMetricFilterOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumMetric.RumMetricFilterOutputReference.Initializer"></a>
 
 ```java
@@ -2059,6 +2065,8 @@ public IResolvable|RumMetricFilter getInternalValue();
 
 ### RumMetricGroupByList <a name="RumMetricGroupByList" id="@cdktn/provider-datadog.rumMetric.RumMetricGroupByList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumMetric.RumMetricGroupByList.Initializer"></a>
 
 ```java
@@ -2218,6 +2226,8 @@ public IResolvable|java.util.List<RumMetricGroupBy> getInternalValue();
 
 
 ### RumMetricGroupByOutputReference <a name="RumMetricGroupByOutputReference" id="@cdktn/provider-datadog.rumMetric.RumMetricGroupByOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumMetric.RumMetricGroupByOutputReference.Initializer"></a>
 
@@ -2543,6 +2553,8 @@ public IResolvable|RumMetricGroupBy getInternalValue();
 
 
 ### RumMetricUniquenessOutputReference <a name="RumMetricUniquenessOutputReference" id="@cdktn/provider-datadog.rumMetric.RumMetricUniquenessOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.rumMetric.RumMetricUniquenessOutputReference.Initializer"></a>
 

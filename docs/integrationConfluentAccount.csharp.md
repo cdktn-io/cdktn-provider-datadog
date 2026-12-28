@@ -4,7 +4,9 @@
 
 ### IntegrationConfluentAccount <a name="IntegrationConfluentAccount" id="@cdktn/provider-datadog.integrationConfluentAccount.IntegrationConfluentAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account datadog_integration_confluent_account}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account | datadog_integration_confluent_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.integrationConfluentAccount.IntegrationConfluentAccount.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the IntegrationConfluentAccoun
 
 The id of the existing IntegrationConfluentAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ public string ApiKey { get; set; }
 
 The API key associated with your Confluent account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#api_key IntegrationConfluentAccount#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#api_key | IntegrationConfluentAccount#api_key}
 
 ---
 
@@ -935,7 +937,7 @@ public string ApiSecret { get; set; }
 
 The API secret associated with your Confluent account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#api_secret IntegrationConfluentAccount#api_secret}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#api_secret | IntegrationConfluentAccount#api_secret}
 
 ---
 
@@ -949,7 +951,7 @@ public string[] Tags { get; set; }
 
 A list of strings representing tags. Can be a single key, or key-value pairs separated by a colon.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#tags IntegrationConfluentAccount#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/integration_confluent_account#tags | IntegrationConfluentAccount#tags}
 
 ---
 

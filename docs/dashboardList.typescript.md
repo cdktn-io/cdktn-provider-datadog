@@ -4,7 +4,9 @@
 
 ### DashboardList <a name="DashboardList" id="@cdktn/provider-datadog.dashboardList.DashboardList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list datadog_dashboard_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list | datadog_dashboard_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dashboardList.DashboardList.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the DashboardList to import.
 
 The id of the existing DashboardList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -900,7 +902,7 @@ public readonly name: string;
 
 The name of the Dashboard List.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#name DashboardList#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#name | DashboardList#name}
 
 ---
 
@@ -914,7 +916,7 @@ public readonly dashItem: IResolvable | DashboardListDashItem[];
 
 dash_item block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#dash_item DashboardList#dash_item}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#dash_item | DashboardList#dash_item}
 
 ---
 
@@ -947,7 +949,7 @@ public readonly dashId: string;
 
 The ID of the dashboard to add.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#dash_id DashboardList#dash_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#dash_id | DashboardList#dash_id}
 
 ---
 
@@ -961,13 +963,15 @@ public readonly type: string;
 
 The type of this dashboard. Valid values are `custom_timeboard`, `custom_screenboard`, `integration_screenboard`, `integration_timeboard`, `host_timeboard`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#type DashboardList#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/datadog/datadog/4.35.0/docs/resources/dashboard_list#type | DashboardList#type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DashboardListDashItemList <a name="DashboardListDashItemList" id="@cdktn/provider-datadog.dashboardList.DashboardListDashItemList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dashboardList.DashboardListDashItemList.Initializer"></a>
 
@@ -1128,6 +1132,8 @@ public readonly internalValue: IResolvable | DashboardListDashItem[];
 
 
 ### DashboardListDashItemOutputReference <a name="DashboardListDashItemOutputReference" id="@cdktn/provider-datadog.dashboardList.DashboardListDashItemOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-datadog.dashboardList.DashboardListDashItemOutputReference.Initializer"></a>
 
